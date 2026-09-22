@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react'
 import Link from 'next/link'
+import CustomSelect from '@/components/CustomSelect'
 import {
   stockCars,
   deliveredCars,
@@ -10,6 +11,16 @@ import {
   calculateOwnership,
   budgetCarsData,
 } from '@/lib/cars'
+
+const yearOptions = [2018, 2019, 2020, 2021, 2022, 2023, 2024].map((year) => ({
+  value: String(year),
+  label: String(year),
+}))
+
+const engineOptions = [998, 1197, 1390, 1498, 1598, 1984, 2000, 2497, 2967].map((cc) => ({
+  value: String(cc),
+  label: `${cc} cc (${cc < 1000 ? '1.0' : (cc / 1000).toFixed(1)})`,
+}))
 
 // ── Hero + Search (combined) ──────────────────────────────────────────────────
 
@@ -419,30 +430,18 @@ function ImportCalcSection() {
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Год выпуска</label>
-                  <select
-                    value={year}
-                    onChange={e => setYear(Number(e.target.value))}
-                    className="w-full border border-slate bg-snow text-ink px-3 py-2.5 text-sm font-medium focus:border-navy transition-colors"
-                  >
-                    {[2020, 2021, 2022, 2023, 2024].map(y => (
-                      <option key={y} value={y}>{y}</option>
-                    ))}
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Объём двигателя</label>
-                  <select
-                    value={engineCC}
-                    onChange={e => setEngineCC(Number(e.target.value))}
-                    className="w-full border border-slate bg-snow text-ink px-3 py-2.5 text-sm font-medium focus:border-navy transition-colors"
-                  >
-                    {[998, 1197, 1390, 1498, 1598, 1984, 2000, 2497, 2967].map(cc => (
-                      <option key={cc} value={cc}>{cc < 1000 ? `${cc} cc (1.0)` : `${cc} cc (${(cc / 1000).toFixed(1)})`}</option>
-                    ))}
-                  </select>
-                </div>
+                <CustomSelect
+                  label="Год выпуска"
+                  value={String(year)}
+                  onChange={(value) => setYear(Number(value))}
+                  options={yearOptions.filter((option) => Number(option.value) >= 2020)}
+                />
+                <CustomSelect
+                  label="Объём двигателя"
+                  value={String(engineCC)}
+                  onChange={(value) => setEngineCC(Number(value))}
+                  options={engineOptions}
+                />
               </div>
             </div>
           </div>
@@ -632,10 +631,10 @@ function OwnershipSection() {
                 <label className="block text-xs font-semibold text-sand/50 uppercase tracking-wide mb-2">
                   Пробег в год: {annualKm.toLocaleString('ru-RU')} км
                 </label>
-                <input type="range" min={5000} max={50000} step={1000} value={annualKm}
+                <input type="range" min={5000} max={150000} step={5000} value={annualKm}
                   onChange={e => setAnnualKm(Number(e.target.value))} className="w-full accent-navy-light" />
                 <div className="flex justify-between text-xs text-sand/30 mt-1">
-                  <span>5 000</span><span>50 000 км</span>
+                  <span>5 000</span><span>150 000 км</span>
                 </div>
               </div>
               <div>
@@ -677,7 +676,7 @@ function OwnershipSection() {
               </div>
 
               <div className="mt-8 border-t border-sand/10 pt-6">
-                <Link href="/select"
+                <Link href="#compare-cars"
                   className="block text-center bg-navy text-sand px-5 py-3 text-sm font-semibold hover:bg-navy-dark transition-colors"
                 >
                   Сравнить стоимость владения разных авто
@@ -695,24 +694,23 @@ function OwnershipSection() {
 
 const compareData = {
   cars: [
-    { name: 'BMW X3 xDrive20i', year: 2021, price: 35000, image: 'https://images.unsplash.com/photo-1601742039554-d828f6866215?w=400&h=280&fit=crop&auto=format' },
-    { name: 'Volvo XC60 D4 AWD', year: 2020, price: 34500, image: 'https://images.unsplash.com/photo-1616788414898-0d7ec43cbe24?w=400&h=280&fit=crop&auto=format' },
-    { name: 'VW Tiguan 2.0 TSI', year: 2021, price: 27000, image: 'https://images.unsplash.com/photo-1656199133291-8bd65cc1369f?w=400&h=280&fit=crop&auto=format' },
+    { name: 'BMW X3 xDrive20i', year: 2021, image: 'https://images.unsplash.com/photo-1601742039554-d828f6866215?w=400&h=280&fit=crop&auto=format', summary: 'Динамика и статус' },
+    { name: 'Volvo XC60 D4 AWD', year: 2020, image: 'https://images.unsplash.com/photo-1616788414898-0d7ec43cbe24?w=400&h=280&fit=crop&auto=format', summary: 'Комфорт и безопасность' },
+    { name: 'VW Tiguan 2.0 TSI', year: 2021, image: 'https://images.unsplash.com/photo-1656199133291-8bd65cc1369f?w=400&h=280&fit=crop&auto=format', summary: 'Практичность и экономия' },
   ],
   rows: [
-    { label: 'Цена', values: ['$35 000', '$34 500', '$27 000'] },
-    { label: 'Стоим. владения', values: ['~850 BYN/мес', '~780 BYN/мес', '~640 BYN/мес'] },
-    { label: 'Комфорт', values: ['Высокий', 'Очень высокий', 'Хороший'] },
-    { label: 'Практичность', values: ['Хорошая', 'Очень хорошая', 'Очень хорошая'] },
-    { label: 'Обслуживание', values: ['Дорогое', 'Дорогое', 'Умеренное'] },
-    { label: 'Ликвидность', values: ['Высокая', 'Средняя', 'Очень высокая'] },
-    { label: 'Подходит для', values: ['Динамика и статус', 'Комфорт и безопасность', 'Практичность и экономия'] },
+    { label: 'Цена', values: ['$35 000', '$34 500', '$27 000'], best: 2 },
+    { label: 'Стоимость владения', values: ['~850 BYN/мес', '~780 BYN/мес', '~640 BYN/мес'], best: 2 },
+    { label: 'Комфорт', values: ['Высокий', 'Очень высокий', 'Хороший'], best: 1 },
+    { label: 'Практичность', values: ['Хорошая', 'Очень хорошая', 'Очень хорошая'], best: 2 },
+    { label: 'Обслуживание', values: ['Дорогое', 'Дорогое', 'Умеренное'], best: 2 },
+    { label: 'Ликвидность', values: ['Высокая', 'Средняя', 'Очень высокая'], best: 2 },
   ],
 }
 
 function CompareSection() {
   return (
-    <section className="bg-snow py-20 md:py-28">
+    <section id="compare-cars" className="bg-snow py-20 md:py-28">
       <div className="max-w-[1320px] mx-auto px-5 md:px-8">
         <div className="mb-10">
           <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-4">Сравнение</span>
@@ -725,43 +723,61 @@ function CompareSection() {
           </p>
         </div>
 
-        <div className="overflow-x-auto -mx-5 md:mx-0">
-          <div className="min-w-[640px] px-5 md:px-0">
-            <div className="grid grid-cols-[160px_1fr_1fr_1fr] border border-slate">
-              <div className="col-start-2 col-span-3 grid grid-cols-3 border-b border-slate">
+        <div className="-mx-5 overflow-x-auto md:mx-0">
+          <div className="min-w-[760px] px-5 md:px-0">
+            <div className="border border-slate bg-snow">
+              <div className="grid grid-cols-[180px_repeat(3,minmax(0,1fr))] border-b border-slate bg-sand/45">
+                <div className="flex items-end border-r border-slate p-5">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-stone">
+                    Параметр
+                  </span>
+                </div>
                 {compareData.cars.map(car => (
                   <div key={car.name} className="border-r border-slate last:border-r-0">
                     <div className="aspect-[16/10] overflow-hidden bg-mist">
                       <img src={car.image} alt={car.name} className="w-full h-full object-cover" />
                     </div>
-                    <div className="p-4">
-                      <div className="text-sm font-bold text-ink leading-tight">{car.name}</div>
-                      <div className="text-xs text-stone">{car.year}</div>
+                    <div className="p-5">
+                      <div className="text-base font-extrabold text-ink leading-tight">{car.name}</div>
+                      <div className="mt-1 text-xs text-stone">{car.year} · {car.summary}</div>
                     </div>
                   </div>
                 ))}
               </div>
 
               {compareData.rows.map((row, ri) => (
-                <React.Fragment key={ri}>
-                  <div className={`p-4 flex items-center border-r border-slate border-b border-b-slate ${ri % 2 === 0 ? 'bg-snow' : 'bg-sand/30'}`}>
-                    <span className="text-xs font-semibold text-stone">{row.label}</span>
+                <div
+                  key={row.label}
+                  className={`grid grid-cols-[180px_repeat(3,minmax(0,1fr))] border-b border-slate last:border-b-0 ${
+                    ri % 2 === 0 ? 'bg-snow' : 'bg-sand/25'
+                  }`}
+                >
+                  <div className="flex items-center border-r border-slate px-5 py-4">
+                    <span className="text-sm font-bold text-stone">{row.label}</span>
                   </div>
                   {row.values.map((val, ci) => (
-                    <div key={ci} className={`p-4 text-sm border-r border-slate border-b border-b-slate last:border-r-0 flex items-center ${ri % 2 === 0 ? 'bg-snow' : 'bg-sand/30'}`}>
-                      <span className={ri === 0 ? 'font-bold text-navy' : ri === 6 ? 'text-xs text-stone' : 'text-ink font-medium'}>
+                    <div key={ci} className="flex min-h-16 items-center border-r border-slate px-5 py-4 last:border-r-0">
+                      <span
+                        className={`text-sm ${
+                          row.best === ci
+                            ? 'bg-navy/8 px-2.5 py-1 font-extrabold text-navy'
+                            : ri === 0
+                              ? 'font-extrabold text-ink'
+                              : 'font-semibold text-ink'
+                        }`}
+                      >
                         {val}
                       </span>
                     </div>
                   ))}
-                </React.Fragment>
+                </div>
               ))}
             </div>
           </div>
         </div>
 
         <div className="mt-8">
-          <Link href="/select"
+          <Link href="/cars"
             className="inline-block border border-slate text-ink px-6 py-3 text-sm font-semibold hover:border-ink hover:bg-mist transition-colors"
           >
             Сравнить интересующие вас автомобили →
@@ -862,26 +878,19 @@ function HowItWorksSection() {
           </h2>
         </div>
 
-        <div className="overflow-x-auto -mx-5 md:-mx-8 pb-2">
-          <div className="flex px-5 md:px-8" style={{ minWidth: 'max-content' }}>
-            {steps.map((step, i) => (
-              <div key={step.n} className="flex items-start">
-                <div className="w-36 lg:w-40">
-                  <div className="text-[11px] font-bold text-navy uppercase tracking-widest mb-2">{step.n}</div>
-                  <div className="w-full h-px bg-navy/20 mb-4" />
-                  <h3 className="text-sm font-bold text-ink mb-2">{step.title}</h3>
-                  <p className="text-xs text-stone leading-relaxed pr-4">{step.desc}</p>
-                </div>
-                {i < steps.length - 1 && (
-                  <div className="flex-shrink-0 flex items-start pt-0 px-3 mt-2.5">
-                    <svg width="24" height="10" viewBox="0 0 24 10" fill="none">
-                      <path d="M0 5h18M14 1l4 4-4 4" stroke="#DDD9CF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </div>
-                )}
+        <div className="grid gap-px border border-slate bg-slate sm:grid-cols-2 lg:grid-cols-4">
+          {steps.map((step) => (
+            <div key={step.n} className="bg-mist p-5 md:p-6">
+              <div className="mb-5 flex items-center justify-between gap-4">
+                <span className="text-[11px] font-bold uppercase tracking-widest text-navy">
+                  {step.n}
+                </span>
+                <span className="h-px flex-1 bg-navy/20" />
               </div>
-            ))}
-          </div>
+              <h3 className="mb-2 text-sm font-extrabold text-ink">{step.title}</h3>
+              <p className="text-xs leading-relaxed text-stone">{step.desc}</p>
+            </div>
+          ))}
         </div>
 
         <div className="mt-10">

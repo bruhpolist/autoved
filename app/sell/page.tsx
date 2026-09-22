@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from 'react'
+import CustomSelect from '@/components/CustomSelect'
 
 type Step = 0 | 1 | 2 | 3 | 4
 
@@ -9,6 +10,14 @@ const conditions = [
   { value: 'good', label: 'Хорошее', desc: 'Мелкие царапины или потёртости, всё исправно' },
   { value: 'fair', label: 'Среднее', desc: 'Требует косметического ремонта или ТО' },
   { value: 'poor', label: 'Удовлетворительное', desc: 'Есть механические или кузовные проблемы' },
+]
+
+const yearOptions = [
+  { value: '', label: 'Выберите год' },
+  ...Array.from({ length: 20 }, (_, i) => {
+    const year = String(2024 - i)
+    return { value: year, label: year }
+  }),
 ]
 
 const stepHelp: {
@@ -198,19 +207,12 @@ export default function SellCarPage() {
                         />
                       </div>
                     </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Год выпуска</label>
-                      <select
-                        value={form.year}
-                        onChange={e => update('year', e.target.value)}
-                        className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium"
-                      >
-                        <option value="">Выберите год</option>
-                        {Array.from({ length: 20 }, (_, i) => 2024 - i).map(y => (
-                          <option key={y} value={String(y)}>{y}</option>
-                        ))}
-                      </select>
-                    </div>
+                    <CustomSelect
+                      label="Год выпуска"
+                      value={form.year}
+                      onChange={(value) => update('year', value)}
+                      options={yearOptions}
+                    />
                   </div>
                 </>
               )}
