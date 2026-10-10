@@ -1,0 +1,1153 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ds",
+    "group": "ds",
+    "name": "DS",
+    "models": [
+      {
+        "id": "ds-automobiles-ds-3",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 3",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-3-automobiles-ds-3-2023",
+            "modelId": "ds-automobiles-ds-3",
+            "name": "AUTOMOBILES DS 3 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2023-1-5l-bluehdi-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2023",
+                "label": "1.5L BlueHDi 8AT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 130,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2023-e-tense-54-kwh-fwd-156-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2023",
+                "label": "e-Tense 54 kWh FWD (156 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 156,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2023-1-2l-puretech-6mt-fwd-100-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2023",
+                "label": "1.2L PureTech 6MT FWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 100,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2023-1-2l-puretech-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2023",
+                "label": "1.2L PureTech 8AT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+            "modelId": "ds-automobiles-ds-3",
+            "name": "AUTOMOBILES DS 3 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-6l-bluehdi-5mt-fwd-100-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.6L BlueHDi 5MT FWD (100 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 100,
+                "torqueNm": 254,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-6l-bluehdi-6mt-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.6L BlueHDi 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 120,
+                "torqueNm": 285,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-2l-puretech-5at-fwd-82-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.2L PureTech 5AT FWD (82 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 82,
+                "torqueNm": 118,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-2l-puretech-5mt-fwd-82-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.2L PureTech 5MT FWD (82 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 82,
+                "torqueNm": 118,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-2l-puretech-5mt-fwd-110-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.2L PureTech 5MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 110,
+                "torqueNm": 205,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-2l-puretech-6at-fwd-110-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.2L PureTech 6AT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 110,
+                "torqueNm": 205,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-2l-puretech-6mt-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.2L PureTech 6MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2016-1-6l-thp-6mt-fwd-165-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2016",
+                "label": "1.6L THP 6MT FWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 165,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+            "modelId": "ds-automobiles-ds-3",
+            "name": "AUTOMOBILES DS 3 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-6l-hdi-5mt-fwd-90-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.6L HDi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 92,
+                "torqueNm": 229,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-6l-hdi-6mt-fwd-110-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.6L HDi 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-2l-vti-5mt-fwd-82-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.2L VTi 5MT FWD (82 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 82,
+                "torqueNm": 118,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-4l-vti-5mt-fwd-90-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.4L VTi 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 102,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-6l-vti-4at-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.6L VTi 4AT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-6l-vti-5mt-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.6L VTi 5MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-6l-thp-6mt-fwd-156-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.6L THP 6MT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 156,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-automobiles-ds-3-2014-1-6l-thp-6mt-fwd-163-hp",
+                "generationId": "ds-automobiles-ds-3-automobiles-ds-3-2014",
+                "label": "1.6L THP 6MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 163,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-3-cabrio",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 3 Cabrio",
+        "yearStart": 2013,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+            "modelId": "ds-automobiles-ds-3-cabrio",
+            "name": "AUTOMOBILES DS 3 Cabrio (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-6l-bluehdi-5mt-start-and-stop-fwd-100-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.6L BlueHDi 5MT Start&Stop FWD (100 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 100,
+                "torqueNm": 254,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-6l-bluehdi-6mt-start-and-stop-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.6L BlueHDi 6MT Start&Stop FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 120,
+                "torqueNm": 285,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-2l-puretech-5mt-start-and-stop-fwd-82-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.2L PureTech 5MT Start&Stop FWD (82 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 82,
+                "torqueNm": 118,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-2l-puretech-5mt-start-and-stop-fwd-110-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.2L PureTech 5MT Start&Stop FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 110,
+                "torqueNm": 205,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-2l-puretech-6at-start-and-stop-fwd-110-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.2L PureTech 6AT Start&Stop FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 110,
+                "torqueNm": 205,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-2l-puretech-6mt-start-and-stop-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.2L PureTech 6MT Start&Stop FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-1-6l-thp-6mt-start-and-stop-fwd-165-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "1.6L THP 6MT Start&Stop FWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 165,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016-performance-1-6l-thp-6mt-start-and-stop-fwd-206-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2016",
+                "label": "Performance 1.6L THP 6MT Start&Stop FWD (206 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 206,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+            "modelId": "ds-automobiles-ds-3-cabrio",
+            "name": "AUTOMOBILES DS 3 Cabrio (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013-1-6l-ehdi-5at-92-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+                "label": "1.6L eHDi 5AT (92 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 92,
+                "torqueNm": 230,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013-1-6l-ehdi-5mt-92-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+                "label": "1.6L eHDi 5MT (92 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 92,
+                "torqueNm": 230,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013-1-2l-vti-5mt-82-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+                "label": "1.2L VTi 5MT (82 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 82,
+                "torqueNm": 118,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013-1-6l-vti-4at-120-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+                "label": "1.6L VTi 4AT (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013-1-6l-vti-5mt-120-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+                "label": "1.6L VTi 5MT (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013-1-6l-thp-6mt-155-hp",
+                "generationId": "ds-automobiles-ds-3-cabrio-automobiles-ds-3-cabrio-2013",
+                "label": "1.6L THP 6MT (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 155,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-3-crossback",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 3 Crossback",
+        "yearStart": 2018,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+            "modelId": "ds-automobiles-ds-3-crossback",
+            "name": "AUTOMOBILES DS 3 Crossback (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-1-5l-bluehdi-6mt-fwd-102-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "1.5L BlueHDi 6MT FWD (102 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 102,
+                "torqueNm": 250,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-1-5l-bluehdi-6mt-fwd-110-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "1.5L BlueHDi 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 110,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-1-5l-bluehdi-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "1.5L BlueHDi 8AT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 130,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-e-tense-cvt-50-kwh-rwd-136-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "E-Tense CVT 50 KWh RWD (136 HP)",
+                "fuelType": "Electric",
+                "powerHp": 136,
+                "transmission": "CVT",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-1-2l-puretech-6mt-fwd-102-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "1.2L PureTech 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 102,
+                "torqueNm": 205,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-1-2l-puretech-8at-fwd-131-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "1.2L PureTech 8AT FWD (131 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 131,
+                "torqueNm": 230,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018-1-2l-puretech-8at-fwd-155-hp",
+                "generationId": "ds-automobiles-ds-3-crossback-automobiles-ds-3-crossback-2018",
+                "label": "1.2L PureTech 8AT FWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 155,
+                "torqueNm": 240,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-4",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 4",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-4-automobiles-ds-4-2025",
+            "modelId": "ds-automobiles-ds-4",
+            "name": "AUTOMOBILES DS 4 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2025-58-3-kwh-213-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2025",
+                "label": "58.3 KWh (213 HP)",
+                "fuelType": "Electric",
+                "powerHp": 213,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2025-phev-7at-fwd-225-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2025",
+                "label": "PHEV 7AT FWD (225 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "powerHp": 180,
+                "transmission": "7-speed automatic eDCT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ds-automobiles-ds-4-automobiles-ds-4-2021",
+            "modelId": "ds-automobiles-ds-4",
+            "name": "AUTOMOBILES DS 4 (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2021-1-5l-bluehdi-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2021",
+                "label": "1.5L BlueHDi 8AT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 130,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2021-1-2l-puretech-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2021",
+                "label": "1.2L PureTech 8AT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2021-1-6l-puretech-8at-fwd-181-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2021",
+                "label": "1.6L PureTech 8AT FWD (181 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 181,
+                "torqueNm": 250,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2021-1-6l-puretech-8at-fwd-225-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2021",
+                "label": "1.6L PureTech 8AT FWD (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 225,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-4-automobiles-ds-4-2021-1-6l-puretech-e-tense-phev-8at-fwd-225-hp",
+                "generationId": "ds-automobiles-ds-4-automobiles-ds-4-2021",
+                "label": "1.6L PureTech E-Tense PHEV 8AT FWD (225 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 180,
+                "torqueNm": 250,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-5",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 5",
+        "yearStart": 2016,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+            "modelId": "ds-automobiles-ds-5",
+            "name": "AUTOMOBILES DS 5 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-1-6l-bluehdi-6at-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "1.6L BlueHDi 6AT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-1-6l-bluehdi-6mt-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "1.6L BlueHDi 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-2-0l-bluehdi-6mt-fwd-150-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "2.0L BlueHDi 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 150,
+                "torqueNm": 370,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-2-0l-bluehdi-6mt-fwd-180-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "2.0L BlueHDi 6MT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 180,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-1-6l-thp-6at-fwd-165-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "1.6L THP 6AT FWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 165,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-1-6l-thp-6mt-fwd-210-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "1.6L THP 6MT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 210,
+                "torqueNm": 285,
+                "transmission": "6-speed automatic ETG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5-automobiles-ds-5-2016-2-0l-6at-awd-200-hp",
+                "generationId": "ds-automobiles-ds-5-automobiles-ds-5-2016",
+                "label": "2.0L 6AT AWD (200 HP)",
+                "fuelType": "Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic ETG",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-5ls",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 5LS",
+        "yearStart": 2014,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+            "modelId": "ds-automobiles-ds-5ls",
+            "name": "AUTOMOBILES DS 5LS (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-1-6l-bluehdi-6at-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "1.6L BlueHDi 6AT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 120,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-1-6l-bluehdi-6mt-fwd-120-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "1.6L BlueHDi 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 120,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-2-0l-bluehdi-6mt-fwd-150-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "2.0L BlueHDi 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 150,
+                "torqueNm": 370,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-2-0l-bluehdi-6at-fwd-180-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "2.0L BlueHDi 6AT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 180,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-1-6l-thp-6at-fwd-165-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "1.6L THP 6AT FWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 165,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-1-6l-thp-6mt-fwd-210-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "1.6L THP 6MT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 210,
+                "torqueNm": 285,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014-2-0l-etg-6at-awd-200-hp",
+                "generationId": "ds-automobiles-ds-5ls-automobiles-ds-5ls-2014",
+                "label": "2.0L ETG 6AT AWD (200 HP)",
+                "fuelType": "Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-7",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 7",
+        "yearStart": 2017,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-7-automobiles-ds-7-2026",
+            "modelId": "ds-automobiles-ds-7",
+            "name": "AUTOMOBILES DS 7 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2026-long-range-97-2-kwh-fwd-245-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2026",
+                "label": "Long Range 97.2 KWh FWD (245 HP)",
+                "fuelType": "Electric",
+                "powerHp": 245,
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ds-automobiles-ds-7-automobiles-ds-7-2022",
+            "modelId": "ds-automobiles-ds-7",
+            "name": "AUTOMOBILES DS 7 (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2022-e-tense-4x4-300",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2022",
+                "label": "E-TENSE 4x4 300",
+                "fuelType": "Hybrid Gasoline",
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2022-e-tense-225-puretech-180-8at-110-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2022",
+                "label": "E-TENSE 225 PureTech 180 8AT (110 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "powerHp": 180,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+            "modelId": "ds-automobiles-ds-7",
+            "name": "AUTOMOBILES DS 7 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-1-5l-bluehdi-6mt-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "1.5L BlueHDi 6MT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 130,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-1-5l-bluehdi-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "1.5L BlueHDi 8AT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 130,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-2-0l-bluehdi-6mt-fwd-180-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "2.0L BlueHDi 6MT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 180,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-1-2l-puretech-6mt-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "1.2L PureTech 6MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-1-2l-puretech-8at-fwd-130-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "1.2L PureTech 8AT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-1-6l-puretech-8at-fwd-180-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "1.6L Puretech 8AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 180,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-1-6l-puretech-8at-fwd-225-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "1.6L Puretech 8AT FWD (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 225,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-e-tense-1-6l-puretech-phev-8at-fwd-225-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "E-Tense 1.6L PureTech PHEV 8AT FWD (225 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 180,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-7-automobiles-ds-7-2017-e-tense-1-6l-puretech-8at-awd-300-hp",
+                "generationId": "ds-automobiles-ds-7-automobiles-ds-7-2017",
+                "label": "E-Tense 1.6L PureTech 8AT AWD (300 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 200,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-9",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS 9",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-9-automobiles-ds-9-2020",
+            "modelId": "ds-automobiles-ds-9",
+            "name": "AUTOMOBILES DS 9 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-9-automobiles-ds-9-2020-puretech-8at-225-hp",
+                "generationId": "ds-automobiles-ds-9-automobiles-ds-9-2020",
+                "label": "PureTech 8AT (225 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 225,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-9-automobiles-ds-9-2020-e-tense-puretech-8at-225-hp",
+                "generationId": "ds-automobiles-ds-9-automobiles-ds-9-2020",
+                "label": "E-TENSE PureTech 8AT (225 HP)",
+                "fuelType": "Hybrid",
+                "powerHp": 225,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-9-automobiles-ds-9-2020-e-tense-puretech-8at-250-hp",
+                "generationId": "ds-automobiles-ds-9-automobiles-ds-9-2020",
+                "label": "E-TENSE PureTech 8AT (250 HP)",
+                "fuelType": "Hybrid",
+                "powerHp": 250,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-9-automobiles-ds-9-2020-e-tense-puretech-8at-awd-360-hp",
+                "generationId": "ds-automobiles-ds-9-automobiles-ds-9-2020",
+                "label": "E-TENSE PureTech 8AT AWD (360 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 200,
+                "torqueNm": 300,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ds-automobiles-ds-n8",
+        "makeId": "ds",
+        "name": "AUTOMOBILES DS N8",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "ds-automobiles-ds-n8-automobiles-ds-n8-2024",
+            "modelId": "ds-automobiles-ds-n8",
+            "name": "AUTOMOBILES DS N8 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "ds-automobiles-ds-n8-automobiles-ds-n8-2024-74-kwh-fwd-230-hp",
+                "generationId": "ds-automobiles-ds-n8-automobiles-ds-n8-2024",
+                "label": "74 KWh FWD (230 HP)",
+                "fuelType": "Electric",
+                "powerHp": 230,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-n8-automobiles-ds-n8-2024-long-range-97-2-kwh-fwd-245-hp",
+                "generationId": "ds-automobiles-ds-n8-automobiles-ds-n8-2024",
+                "label": "Long Range 97.2 KWh FWD (245 HP)",
+                "fuelType": "Electric",
+                "powerHp": 245,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ds-automobiles-ds-n8-automobiles-ds-n8-2024-long-range-97-2-kwh-awd-350-hp",
+                "generationId": "ds-automobiles-ds-n8-automobiles-ds-n8-2024",
+                "label": "Long Range 97.2 KWh AWD (350 HP)",
+                "fuelType": "Electric",
+                "powerHp": 350,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

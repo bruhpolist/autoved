@@ -1,0 +1,3195 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "mercedes-amg",
+    "group": "mercedes-amg",
+    "name": "Mercedes-AMG",
+    "models": [
+      {
+        "id": "mercedes-amg-a-class",
+        "makeId": "mercedes-amg",
+        "name": "A-Class",
+        "yearStart": 2015,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "mercedes-amg-a-class-a-class-2019",
+            "modelId": "mercedes-amg-a-class",
+            "name": "A-Class (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-a-class-a-class-2019-2-0l-7at-awd-306-hp",
+                "generationId": "mercedes-amg-a-class-a-class-2019",
+                "label": "2.0L 7AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-a-class-a-class-2019-2",
+            "modelId": "mercedes-amg-a-class",
+            "name": "A-Class (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-a-class-a-class-2019-2-a-45-2-0l-8at-awd-387-hp",
+                "generationId": "mercedes-amg-a-class-a-class-2019-2",
+                "label": "A 45 2.0L 8AT AWD (387 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 387,
+                "torqueNm": 480,
+                "transmission": "8-speed automatic AMG Speedshift DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-a-class-a-class-2019-2-a-45-s-2-0l-8at-awd-421-hp",
+                "generationId": "mercedes-amg-a-class-a-class-2019-2",
+                "label": "A 45 S 2.0L 8AT AWD (421 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic AMG Speedshift DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-a-class-a-class-2018",
+            "modelId": "mercedes-amg-a-class",
+            "name": "A-Class (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-a-class-a-class-2018-2-0l-4matic-7at-awd-306-hp",
+                "generationId": "mercedes-amg-a-class-a-class-2018",
+                "label": "2.0L 4MATIC 7AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 19991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "7-Speed automatic with AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-a-class-a-class-2015",
+            "modelId": "mercedes-amg-a-class",
+            "name": "A-Class (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-a-class-a-class-2015-2-0l-4matic-7at-awd-381-hp",
+                "generationId": "mercedes-amg-a-class-a-class-2015",
+                "label": "2.0L 4MATIC 7AT AWD (381 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 381,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-c-class",
+        "makeId": "mercedes-amg",
+        "name": "C-Class",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "mercedes-amg-c-class-c-class-wagon-2022",
+            "modelId": "mercedes-amg-c-class",
+            "name": "C-Class Wagon (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-c-class-wagon-2022-2-0l-4matic-9at-awd-408-hp",
+                "generationId": "mercedes-amg-c-class-c-class-wagon-2022",
+                "label": "2.0L 4MATIC 9AT AWD (408 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 408,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-c-class-wagon-2022-2",
+            "modelId": "mercedes-amg-c-class",
+            "name": "C-Class Wagon (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-c-class-wagon-2022-2-2-0l-phev-4matic-9at-awd-680-hp",
+                "generationId": "mercedes-amg-c-class-c-class-wagon-2022-2",
+                "label": "2.0L PHEV 4MATIC+ 9AT AWD (680 HP)",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 476,
+                "torqueNm": 545,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-c-class-coupe-2018",
+            "modelId": "mercedes-amg-c-class",
+            "name": "C-CLASS COUPE (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-c-class-coupe-2018-3-0l-v6-9at-awd-390-hp",
+                "generationId": "mercedes-amg-c-class-c-class-coupe-2018",
+                "label": "3.0L V6 9AT AWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 390,
+                "torqueNm": 520,
+                "transmission": "9-Speed automatic (AMG SPEEDSHIFT MCT 9G)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-c-class-coupe-2018-2",
+            "modelId": "mercedes-amg-c-class",
+            "name": "C-CLASS COUPE (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-c-class-coupe-2018-2-4-0l-v8-9g-rwd-476-hp",
+                "generationId": "mercedes-amg-c-class-c-class-coupe-2018-2",
+                "label": "4.0L V8 9G RWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 650,
+                "transmission": "9-Speed automatic (AMG SPEEDSHIFT MCT 9G)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-c-class-c-class-coupe-2018-2-4-0l-v8-9g-rwd-510-hp",
+                "generationId": "mercedes-amg-c-class-c-class-coupe-2018-2",
+                "label": "4.0L V8 9G RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "9-Speed automatic (AMG SPEEDSHIFT MCT 9G)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-c-class-coupe-2016",
+            "modelId": "mercedes-amg-c-class",
+            "name": "C-CLASS COUPE (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-c-class-coupe-2016-4-0-v8-7at-476-hp",
+                "generationId": "mercedes-amg-c-class-c-class-coupe-2016",
+                "label": "4.0 V8 7AT (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 475.9,
+                "torqueNm": 650,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-c-class-c-class-coupe-2016-4-0-v8-s-7at-510-hp",
+                "generationId": "mercedes-amg-c-class-c-class-coupe-2016",
+                "label": "4.0 V8 S 7AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-c-class-wagon-2015",
+            "modelId": "mercedes-amg-c-class",
+            "name": "C-Class Wagon (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-c-class-wagon-2015-3-0-v6-4matic-9at-367-hp",
+                "generationId": "mercedes-amg-c-class-c-class-wagon-2015",
+                "label": "3.0 V6 4MATIC 9AT (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-c-class-2",
+        "makeId": "mercedes-amg",
+        "name": "C-CLASS",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "mercedes-amg-c-class-2-c-class-2022",
+            "modelId": "mercedes-amg-c-class-2",
+            "name": "C-CLASS (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-2-c-class-2022-2-0l-4matic-9at-awd-408-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-2022",
+                "label": "2.0L 4MATIC 9AT AWD (408 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 408,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-2-c-class-2022-2",
+            "modelId": "mercedes-amg-c-class-2",
+            "name": "C-CLASS (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-2-c-class-2022-2-2-0l-phev-4matic-9at-awd-680-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-2022-2",
+                "label": "2.0L PHEV 4MATIC+ 9AT AWD (680 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 476,
+                "torqueNm": 545,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-2-c-class-2018",
+            "modelId": "mercedes-amg-c-class-2",
+            "name": "C-CLASS (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-2-c-class-2018-3-0l-v6-4matic-9at-390-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-2018",
+                "label": "3.0L V6 4MATIC 9AT (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 390.2,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-2-c-class-cabriolet-2016",
+            "modelId": "mercedes-amg-c-class-2",
+            "name": "C-CLASS Cabriolet (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-2-c-class-cabriolet-2016-4-0-v8-7at-476-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-cabriolet-2016",
+                "label": "4.0 V8 7AT (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 475.9,
+                "torqueNm": 650,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-c-class-2-c-class-cabriolet-2016-4-0-v8-s-7at-510-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-cabriolet-2016",
+                "label": "4.0 V8 S 7AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-2-c-class-2015",
+            "modelId": "mercedes-amg-c-class-2",
+            "name": "C-CLASS (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-2-c-class-2015-3-0-v6-4matic-9at-367-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-2015",
+                "label": "3.0 V6 4MATIC 9AT (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-c-class-2-c-class-2015-2",
+            "modelId": "mercedes-amg-c-class-2",
+            "name": "C-CLASS (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-2-c-class-2015-2-4-0l-v8-7at-rwd-476-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-2015-2",
+                "label": "4.0L V8 7AT RWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 649,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-c-class-2-c-class-2015-2-s-4-0l-v8-7at-rwd-510-hp",
+                "generationId": "mercedes-amg-c-class-2-c-class-2015-2",
+                "label": "S 4.0L V8 7AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-c-class-t-modell",
+        "makeId": "mercedes-amg",
+        "name": "C-CLASS T-MODELL",
+        "yearStart": 2018,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "mercedes-amg-c-class-t-modell-c-class-t-modell-2018",
+            "modelId": "mercedes-amg-c-class-t-modell",
+            "name": "C-CLASS T-MODELL (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-c-class-t-modell-c-class-t-modell-2018-3-0-v6-4matic-9at-390-hp",
+                "generationId": "mercedes-amg-c-class-t-modell-c-class-t-modell-2018",
+                "label": "3.0 V6 4MATIC 9AT (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 390,
+                "torqueNm": 520,
+                "transmission": "AMG Speedshift TCT 9G",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-cla-45-shooting-brake",
+        "makeId": "mercedes-amg",
+        "name": "CLA 45 Shooting Brake",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "mercedes-amg-cla-45-shooting-brake-cla-45-shooting-brake-2026",
+            "modelId": "mercedes-amg-cla-45-shooting-brake",
+            "name": "CLA 45 Shooting Brake (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-45-shooting-brake-cla-45-shooting-brake-2026-94-kwh-4matic-680-hp",
+                "generationId": "mercedes-amg-cla-45-shooting-brake-cla-45-shooting-brake-2026",
+                "label": "94 kWh 4MATIC+ (680 HP)",
+                "fuelType": "Electric",
+                "powerHp": 680,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-cla-shooting-brake",
+        "makeId": "mercedes-amg",
+        "name": "CLA Shooting brake",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2023",
+            "modelId": "mercedes-amg-cla-shooting-brake",
+            "name": "CLA Shooting brake (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2023-35-4matic-8at-awd-306-hp",
+                "generationId": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2023",
+                "label": "35 4MATIC 8AT AWD 306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019",
+            "modelId": "mercedes-amg-cla-shooting-brake",
+            "name": "CLA Shooting brake (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019-2-0l-4matic-7at-awd-306-hp",
+                "generationId": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019",
+                "label": "2.0L 4MATIC 7AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic AMG SPEEDSHIFT DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019-2",
+            "modelId": "mercedes-amg-cla-shooting-brake",
+            "name": "CLA Shooting brake (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019-2-2-0l-4matic-cla-45-8at-awd-387-hp",
+                "generationId": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019-2",
+                "label": "2.0L 4MATIC CLA 45 8AT AWD (387 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 387,
+                "torqueNm": 480,
+                "transmission": "8-speed automatic AMG Speedshift DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019-2-2-0l-4matic-cla-45-s-8at-awd-421-hp",
+                "generationId": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2019-2",
+                "label": "2.0L 4MATIC CLA 45 S 8AT AWD (421 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic AMG Speedshift DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2015",
+            "modelId": "mercedes-amg-cla-shooting-brake",
+            "name": "CLA Shooting brake (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2015-2-0l-4matic-7at-awd-360-hp",
+                "generationId": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2015",
+                "label": "2.0L 4MATIC 7AT AWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 360,
+                "torqueNm": 450,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2015-2-0l-4matic-7at-awd-380-hp",
+                "generationId": "mercedes-amg-cla-shooting-brake-cla-shooting-brake-2015",
+                "label": "2.0L 4MATIC 7AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 380,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-cla-class",
+        "makeId": "mercedes-amg",
+        "name": "CLA-Class",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "mercedes-amg-cla-class-cla-class-2026",
+            "modelId": "mercedes-amg-cla-class",
+            "name": "CLA-Class (2026)",
+            "yearStart": 2026,
+            "engines": []
+          },
+          {
+            "id": "mercedes-amg-cla-class-cla-class-2023",
+            "modelId": "mercedes-amg-cla-class",
+            "name": "CLA-Class (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-class-cla-class-2023-35-4matic-8at-awd-302-hp",
+                "generationId": "mercedes-amg-cla-class-cla-class-2023",
+                "label": "35 4MATIC 8AT AWD (302 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-class-cla-class-2023-2",
+            "modelId": "mercedes-amg-cla-class",
+            "name": "CLA-Class (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-class-cla-class-2023-2-45-s-4matic-8at-awd-421-hp",
+                "generationId": "mercedes-amg-cla-class-cla-class-2023-2",
+                "label": "45 S 4MATIC+ 8AT AWD (421 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-class-cla-class-2019",
+            "modelId": "mercedes-amg-cla-class",
+            "name": "CLA-Class (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-class-cla-class-2019-2-0l-7at-awd-306-hp",
+                "generationId": "mercedes-amg-cla-class-cla-class-2019",
+                "label": "2.0L 7AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-class-cla-class-2019-2",
+            "modelId": "mercedes-amg-cla-class",
+            "name": "CLA-Class (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-class-cla-class-2019-2-cla-45-2-0l-8at-awd-387-hp",
+                "generationId": "mercedes-amg-cla-class-cla-class-2019-2",
+                "label": "CLA 45 2.0L 8AT AWD (387 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 387,
+                "torqueNm": 480,
+                "transmission": "8-speed automatic AMG Speedshift DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-cla-class-cla-class-2019-2-cla-45-s-2-0l-8at-awd-421-hp",
+                "generationId": "mercedes-amg-cla-class-cla-class-2019-2",
+                "label": "CLA 45 S 2.0L 8AT AWD (421 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic AMG Speedshift DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cla-class-cla-class-2016",
+            "modelId": "mercedes-amg-cla-class",
+            "name": "CLA-Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-cla-class-cla-class-2016-2-0l-4matic-7at-awd-381-hp",
+                "generationId": "mercedes-amg-cla-class-cla-class-2016",
+                "label": "2.0L 4MATIC 7AT AWD (381 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 381,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-cle",
+        "makeId": "mercedes-amg",
+        "name": "CLE",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "mercedes-amg-cle-cle-cabriolet-2024",
+            "modelId": "mercedes-amg-cle",
+            "name": "CLE Cabriolet (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-cle-cle-cabriolet-2024-3-0l-mhev-4matic-9at-awd-449-hp",
+                "generationId": "mercedes-amg-cle-cle-cabriolet-2024",
+                "label": "3.0L MHEV 4MATIC+ 9AT AWD (449 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 449.1,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cle-cle-coupe-2023",
+            "modelId": "mercedes-amg-cle",
+            "name": "CLE Coupe (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-cle-cle-coupe-2023-cle-53-3-0l-mhev-4matic-9at-awd-449-hp",
+                "generationId": "mercedes-amg-cle-cle-coupe-2023",
+                "label": "CLE 53 3.0L MHEV 4MATIC+ 9AT AWD (449 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 449,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-cls-class",
+        "makeId": "mercedes-amg",
+        "name": "CLS-Class",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "mercedes-amg-cls-class-cls-class-2021",
+            "modelId": "mercedes-amg-cls-class",
+            "name": "CLS-Class (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-cls-class-cls-class-2021-53-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-cls-class-cls-class-2021",
+                "label": "53 4MATIC+ 9AT (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-cls-class-cls-class-2018",
+            "modelId": "mercedes-amg-cls-class",
+            "name": "CLS-Class (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-cls-class-cls-class-2018-3-0-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-cls-class-cls-class-2018",
+                "label": "3.0 4MATIC+ 9AT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (AMG SPEEDSHIFT TCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-e-class",
+        "makeId": "mercedes-amg",
+        "name": "E-Class",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "mercedes-amg-e-class-e-class-2024",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2024-3-0l-4matic-9at-awd-585-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2024",
+                "label": "3.0L 4MATIC+ 9AT AWD (585 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 449,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-e-class-e-class-2024-3-0l-4matic-9at-awd-612-hp-dynamic-plus",
+                "generationId": "mercedes-amg-e-class-e-class-2024",
+                "label": "3.0L 4MATIC+ 9AT AWD (612 HP) DYNAMIC PLUS",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 449,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-estate-2024",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class Estate (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-estate-2024-3-0l-4matic-9at-awd-585-hp",
+                "generationId": "mercedes-amg-e-class-e-class-estate-2024",
+                "label": "3.0L 4MATIC+ 9AT AWD (585 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 449,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2020",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2020-3-0l-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2020",
+                "label": "3.0L 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2020-2",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2020-2-3-0l-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2020-2",
+                "label": "3.0L 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG SPeedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2020-3",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2020-3-4-0l-v8-4matic-9at-awd-571-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2020-3",
+                "label": "4.0L V8 4MATIC+ 9AT AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 571,
+                "torqueNm": 750,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-e-class-e-class-2020-3-4-0l-v8-s-4matic-9at-awd-612-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2020-3",
+                "label": "4.0L V8 S 4MATIC+ 9AT AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2020-4",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2020-4-4-0l-v8-4matic-9at-awd-571-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2020-4",
+                "label": "4.0L V8 4MATIC+ 9AT AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 571,
+                "torqueNm": 750,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-e-class-e-class-2020-4-4-0l-v8-s-4matic-9at-awd-612-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2020-4",
+                "label": "4.0L V8 S 4MATIC+ 9AT AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-cabriolet-2020",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class Cabriolet (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-cabriolet-2020-3-0l-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-cabriolet-2020",
+                "label": "3.0L 4MATIC+ 9AT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-coupe-2020",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class Coupe (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-coupe-2020-3-0l-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-coupe-2020",
+                "label": "3.0L 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2018",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2018-3-0l-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2018",
+                "label": "3.0L 4MATIC+ 9AT (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2018-2",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2018-2-3-0l-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2018-2",
+                "label": "3.0L 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 435,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-cabriolet-2018",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class Cabriolet (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-cabriolet-2018-3-0-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-cabriolet-2018",
+                "label": "3.0 4MATIC+ 9AT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (AMG SPEEDSHIFT TCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-coupe-2018",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class Coupe (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-coupe-2018-3-0l-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-e-class-e-class-coupe-2018",
+                "label": "3.0L 4MATIC+ 9AT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (AMG SPEEDSHIFT TCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2017",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2017-4-0l-v8-4matic-9at-awd-571-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2017",
+                "label": "4.0L V8 4MATIC 9AT AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 571,
+                "torqueNm": 750,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-e-class-e-class-2017-4-0l-v8-s-4matic-9at-awd-612-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2017",
+                "label": "4.0L V8 S 4MATIC 9AT AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2016",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2016-3-0l-v6-4matic-9at-awd-401-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2016",
+                "label": "3.0L V6 4MATIC 9AT AWD (401 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 401,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2016-2",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2016-2-3-0l-v6-4matic-9at-awd-401-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2016-2",
+                "label": "3.0L V6 4MATIC 9AT AWD (401 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 401,
+                "torqueNm": 520,
+                "transmission": "8-automatic speed G-TRONIC",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2016-3",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2016-3-3-0l-v6-4matic-9at-awd-401-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2016-3",
+                "label": "3.0L V6 4MATIC 9AT AWD (401 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 401,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-e-class-e-class-2016-4",
+            "modelId": "mercedes-amg-e-class",
+            "name": "E-Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-e-class-e-class-2016-4-4-0l-v8-9at-4matic-awd-571-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2016-4",
+                "label": "4.0L V8 9AT 4MATIC+ AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 571,
+                "torqueNm": 750,
+                "transmission": "9-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-e-class-e-class-2016-4-4-0l-v8-s-9at-4matic-awd-612-hp",
+                "generationId": "mercedes-amg-e-class-e-class-2016-4",
+                "label": "4.0L V8 S 9AT 4MATIC+ AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-eqe",
+        "makeId": "mercedes-amg",
+        "name": "EQE",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "mercedes-amg-eqe-eqe-2022",
+            "modelId": "mercedes-amg-eqe",
+            "name": "EQE (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-eqe-eqe-2022-43-4matic-awd-350-kw-476-hp",
+                "generationId": "mercedes-amg-eqe-eqe-2022",
+                "label": "43 4MATIC AWD 350 KW (476 HP)",
+                "fuelType": "Electric",
+                "powerHp": 476,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-eqe-eqe-2022-53-4matic-awd-460-kw-626-hp",
+                "generationId": "mercedes-amg-eqe-eqe-2022",
+                "label": "53 4MATIC+ AWD 460 KW (626 HP)",
+                "fuelType": "Electric",
+                "powerHp": 625,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-eqe-eqe-2022-53-4matic-amg-dynamic-plus-awd-505-kw-687-hp",
+                "generationId": "mercedes-amg-eqe-eqe-2022",
+                "label": "53 4MATIC+ AMG DYNAMIC PLUS AWD 505 KW (687 HP)",
+                "fuelType": "Electric",
+                "powerHp": 687,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-eqe-suv",
+        "makeId": "mercedes-amg",
+        "name": "EQE SUV",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "mercedes-amg-eqe-suv-eqe-suv-2022",
+            "modelId": "mercedes-amg-eqe-suv",
+            "name": "EQE SUV (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-eqe-suv-eqe-suv-2022-43-4matic-476-hp",
+                "generationId": "mercedes-amg-eqe-suv-eqe-suv-2022",
+                "label": "43 4MATIC (476 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "powerHp": 476,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-eqe-suv-eqe-suv-2022-53-4matic-626-hp",
+                "generationId": "mercedes-amg-eqe-suv-eqe-suv-2022",
+                "label": "53 4MATIC (626 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "powerHp": 626,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-eqs",
+        "makeId": "mercedes-amg",
+        "name": "EQS",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "mercedes-amg-eqs-eqs-2021",
+            "modelId": "mercedes-amg-eqs",
+            "name": "EQS (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-eqs-eqs-2021-eqs-53-4matic-107-8-kwh-awd-658-hp",
+                "generationId": "mercedes-amg-eqs-eqs-2021",
+                "label": "EQS 53 4MATIC+ 107.8 KWh AWD (658 HP)",
+                "fuelType": "Electric",
+                "powerHp": 658,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-eqs-eqs-2021-53-4matic-amg-dynamic-plus-107-8-kwh-awd-761-hp",
+                "generationId": "mercedes-amg-eqs-eqs-2021",
+                "label": "53 4MATIC+ AMG Dynamic Plus 107.8 KWh AWD (761 HP)",
+                "fuelType": "Electric",
+                "powerHp": 761,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-g-63",
+        "makeId": "mercedes-amg",
+        "name": "G 63",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "mercedes-amg-g-63-g-63-2024",
+            "modelId": "mercedes-amg-g-63",
+            "name": "G 63 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-g-63-g-63-2024-4-0l-v8-mhev-9at-awd-585-hp",
+                "generationId": "mercedes-amg-g-63-g-63-2024",
+                "label": "4.0L V8 MHEV 9AT AWD (585 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-g-63-g-63-2018",
+            "modelId": "mercedes-amg-g-63",
+            "name": "G 63 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-g-63-g-63-2018-4-0-v8-4matic-9at-585-hp",
+                "generationId": "mercedes-amg-g-63-g-63-2018",
+                "label": "4.0 V8 4MATIC 9AT (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-gla",
+        "makeId": "mercedes-amg",
+        "name": "GLA",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "mercedes-amg-gla-gla-2023",
+            "modelId": "mercedes-amg-gla",
+            "name": "GLA (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gla-gla-2023-2-0l-4matic-8at-awd-306-hp",
+                "generationId": "mercedes-amg-gla-gla-2023",
+                "label": "2.0L 4MATIC 8AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gla-gla-2023-2",
+            "modelId": "mercedes-amg-gla",
+            "name": "GLA (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gla-gla-2023-2-2-0l-4matic-8at-awd-421-hp",
+                "generationId": "mercedes-amg-gla-gla-2023-2",
+                "label": "2.0L 4MATIC+ 8AT AWD (421 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gla-gla-2020",
+            "modelId": "mercedes-amg-gla",
+            "name": "GLA (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gla-gla-2020-2-0l-4matic-8at-awd-306-hp",
+                "generationId": "mercedes-amg-gla-gla-2020",
+                "label": "2.0L 4MATIC 8AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gla-gla-2020-2",
+            "modelId": "mercedes-amg-gla",
+            "name": "GLA (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gla-gla-2020-2-2-0l-4matic-8at-387-hp",
+                "generationId": "mercedes-amg-gla-gla-2020-2",
+                "label": "2.0L 4MATIC+ 8AT (387 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 387,
+                "torqueNm": 480,
+                "transmission": "8-Speed automatic AMG SPEEDSHIFT DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gla-gla-2020-2-s-2-0l-4matic-8at-421-hp",
+                "generationId": "mercedes-amg-gla-gla-2020-2",
+                "label": "S 2.0L 4MATIC+ 8AT (421 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "8-Speed automatic AMG SPEEDSHIFT DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gla-gla-2017",
+            "modelId": "mercedes-amg-gla",
+            "name": "GLA (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-gla-gla-2017-2-0l-4matic-7at-380-hp",
+                "generationId": "mercedes-amg-gla-gla-2017",
+                "label": "2.0L 4MATIC 7AT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 380,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gla-gla-2014",
+            "modelId": "mercedes-amg-gla",
+            "name": "GLA (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mercedes-amg-gla-gla-2014-2-0l-4matic-7at-360-hp",
+                "generationId": "mercedes-amg-gla-gla-2014",
+                "label": "2.0L 4MATIC 7AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 360,
+                "torqueNm": 450,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gla-gla-2014-2-0l-4matic-7at-380-hp",
+                "generationId": "mercedes-amg-gla-gla-2014",
+                "label": "2.0L 4MATIC 7AT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 380,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-glb",
+        "makeId": "mercedes-amg",
+        "name": "GLB",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "mercedes-amg-glb-glb-2023",
+            "modelId": "mercedes-amg-glb",
+            "name": "GLB (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-glb-glb-2023-2-0l-4matic-8at-awd-306-hp",
+                "generationId": "mercedes-amg-glb-glb-2023",
+                "label": "2.0L 4MATIC 8AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glb-glb-2019",
+            "modelId": "mercedes-amg-glb",
+            "name": "GLB (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-glb-glb-2019-2-0l-8at-awd-306-hp",
+                "generationId": "mercedes-amg-glb-glb-2019",
+                "label": "2.0L 8AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 306,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic AMG SpeedShift DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-glc",
+        "makeId": "mercedes-amg",
+        "name": "GLC",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2026",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2026-glc-53-4matic-9at-awd-449-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2026",
+                "label": "GLC 53 4MATIC+ 9AT AWD (449 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 449,
+                "torqueNm": 600,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2023",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2023-2-0l-mhev-4matic-9at-awd-421-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2023",
+                "label": "2.0L MHEV 4MATIC 9AT AWD (421 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2023-2",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2023-2-63-s-e-performance-2-0l-phev-4matic-9at-awd-680-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2023-2",
+                "label": "63 S E Performance 2.0L PHEV 4MATIC 9AT AWD (680 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 476,
+                "torqueNm": 545,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2019",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2019-glc-63-4-0l-v8-9at-476-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2019",
+                "label": "GLC 63 4.0L V8 9AT (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 650,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2019-glc-63-s-4-0l-v8-9at-510-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2019",
+                "label": "GLC 63 S 4.0L V8 9AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2019-2",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2019-2-3-0l-v6-4matic-9at-awd-390-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2019-2",
+                "label": "3.0L V6 4MATIC 9AT AWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 390,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2017",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2017-4-0l-v8-4matic-9at-awd-476-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2017",
+                "label": "4.0L V8 4MATIC 9AT AWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 650,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2017-s-4-0l-v8-4matic-9at-awd-510-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2017",
+                "label": "S 4.0L V8 4MATIC 9AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-glc-coupe-2016",
+            "modelId": "mercedes-amg-glc",
+            "name": "GLC Coupe (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-glc-coupe-2016-3-0l-v6-4matic-9at-awd-367-hp",
+                "generationId": "mercedes-amg-glc-glc-coupe-2016",
+                "label": "3.0L V6 4MATIC 9AT AWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-glc-class",
+        "makeId": "mercedes-amg",
+        "name": "GLC-Class",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "mercedes-amg-glc-class-glc-class-2023",
+            "modelId": "mercedes-amg-glc-class",
+            "name": "GLC-Class (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-class-glc-class-2023-2-0l-4matic-phev-9at-awd-680-hp",
+                "generationId": "mercedes-amg-glc-class-glc-class-2023",
+                "label": "2.0L 4MATIC PHEV 9AT AWD (680 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 476,
+                "torqueNm": 545,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-class-glc-class-2019",
+            "modelId": "mercedes-amg-glc-class",
+            "name": "GLC-Class (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-class-glc-class-2019-glc-63-4-0l-v8-9at-awd-476-hp",
+                "generationId": "mercedes-amg-glc-class-glc-class-2019",
+                "label": "GLC 63 4.0L V8 9AT AWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 650,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-glc-class-glc-class-2019-glc-63-s-4-0l-v8-9at-awd-510-hp",
+                "generationId": "mercedes-amg-glc-class-glc-class-2019",
+                "label": "GLC 63 S 4.0L V8 9AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 700,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-class-glc-class-2019-2",
+            "modelId": "mercedes-amg-glc-class",
+            "name": "GLC-Class (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-class-glc-class-2019-2-3-0l-v6-4matic-9at-awd-390-hp",
+                "generationId": "mercedes-amg-glc-class-glc-class-2019-2",
+                "label": "3.0L V6 4MATIC 9AT AWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 390,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-class-glc-class-2017",
+            "modelId": "mercedes-amg-glc-class",
+            "name": "GLC-Class (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-class-glc-class-2017-4-0l-v8-4matic-9at-awd-476-hp",
+                "generationId": "mercedes-amg-glc-class-glc-class-2017",
+                "label": "4.0L V8 4MATIC 9AT AWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 650,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-glc-class-glc-class-2016",
+            "modelId": "mercedes-amg-glc-class",
+            "name": "GLC-Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-glc-class-glc-class-2016-3-0l-v6-4matic-9at-awd-367-hp",
+                "generationId": "mercedes-amg-glc-class-glc-class-2016",
+                "label": "3.0L V6 4MATIC 9AT AWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-gle",
+        "makeId": "mercedes-amg",
+        "name": "GLE",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "mercedes-amg-gle-gle-2026",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-2026-3-0l-4matic-9at-awd-449-hp",
+                "generationId": "mercedes-amg-gle-gle-2026",
+                "label": "3.0L 4MATIC+ 9AT AWD (449 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2998,
+                "powerHp": 449,
+                "torqueNm": 600,
+                "transmission": "9-automatic speed AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gle-gle-2026-3-0l-matic-phev-9at-awd-585-hp",
+                "generationId": "mercedes-amg-gle-gle-2026",
+                "label": "3.0L MATIC+ PHEV 9AT AWD (585 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2998,
+                "powerHp": 449,
+                "torqueNm": 560,
+                "transmission": "9-automatic speed AMG Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2026",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2026-4-0l-v8-4matic-mhev-eq-boost-9at-awd-612-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2026",
+                "label": "4.0L V8 4MATIC MHEV EQ Boost 9AT AWD (612 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-2023",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-2023-3-0l-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-gle-gle-2023",
+                "label": "3.0L 4MATIC 9AT AWD (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-2023-2",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-2023-2-4-0l-4matic-v8-9at-awd-612-hp",
+                "generationId": "mercedes-amg-gle-gle-2023-2",
+                "label": "4.0L 4MATIC V8 9AT AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2023",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2023-3-0l-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2023",
+                "label": "3.0L 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 560,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2023-2",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2023-2-4-0l-4matic-v8-9at-awd-612-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2023-2",
+                "label": "4.0L 4MATIC+ V8 9AT AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-2019",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-2019-3-0l-9at-435-hp",
+                "generationId": "mercedes-amg-gle-gle-2019",
+                "label": "3.0L 9AT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2019",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2019-gle-63-4-0l-v8-9at-awd-4matic-571-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2019",
+                "label": "GLE 63 4.0L V8 9AT AWD 4MATIC+ (571 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 571,
+                "torqueNm": 750,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2019-gle-63-s-4-0l-v8-9at-awd-4matic-612-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2019",
+                "label": "GLE 63 S 4.0L V8 9AT AWD 4MATIC+ (612 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2019-2",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2019-2-53-4matic-9at-435-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2019-2",
+                "label": "53 4MATIC 9AT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-2016",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-2016-3-0l-v6-9at-367-hp",
+                "generationId": "mercedes-amg-gle-gle-2016",
+                "label": "3.0L V6 9At (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-Speed automatic Gtronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-2015",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-2015-63-4matic-7at-awd-557-hp",
+                "generationId": "mercedes-amg-gle-gle-2015",
+                "label": "63 4MATIC 7AT AWD (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5461,
+                "powerHp": 557,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (G TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gle-gle-2015-63-s-4matic-7at-awd-585-hp",
+                "generationId": "mercedes-amg-gle-gle-2015",
+                "label": "63 S 4MATIC 7AT AWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5461,
+                "powerHp": 585,
+                "torqueNm": 761,
+                "transmission": "7-speed automatic (G TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2015",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2015-63-4matic-7at-awd-557-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2015",
+                "label": "63 4MATIC 7AT AWD (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5461,
+                "powerHp": 557,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (G TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2015-63-s-4matic-7at-awd-585-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2015",
+                "label": "63 S 4MATIC 7AT AWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5461,
+                "powerHp": 585,
+                "torqueNm": 761,
+                "transmission": "7-speed automatic (G TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gle-gle-coupe-2015-2",
+            "modelId": "mercedes-amg-gle",
+            "name": "GLE Coupe (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "mercedes-amg-gle-gle-coupe-2015-2-3-0l-v6-9at-awd-367-hp",
+                "generationId": "mercedes-amg-gle-gle-coupe-2015-2",
+                "label": "3.0L V6 9AT AWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-Speed automatic Gtronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-gls-class",
+        "makeId": "mercedes-amg",
+        "name": "GLS- Class",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "mercedes-amg-gls-class-gls-class-2026",
+            "modelId": "mercedes-amg-gls-class",
+            "name": "GLS- Class (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mercedes-amg-gls-class-gls-class-2026-4-0l-v8-4matic-mhev-eq-boost-9at-awd-612-hp",
+                "generationId": "mercedes-amg-gls-class-gls-class-2026",
+                "label": "4.0L V8 4MATIC MHEV EQ Boost 9AT AWD (612 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gls-class-gls-class-2023",
+            "modelId": "mercedes-amg-gls-class",
+            "name": "GLS- Class (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gls-class-gls-class-2023-4-0l-v8-biturbo-4matic-9at-awd-603-hp",
+                "generationId": "mercedes-amg-gls-class-gls-class-2023",
+                "label": "4.0L V8 Biturbo 4MATIC+ 9AT AWD (603 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 603,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gls-class-gls-class-2016",
+            "modelId": "mercedes-amg-gls-class",
+            "name": "GLS- Class (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gls-class-gls-class-2016-5-5l-v8-4matic-7at-585-hp",
+                "generationId": "mercedes-amg-gls-class-gls-class-2016",
+                "label": "5.5L V8 4MATIC 7AT (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5461,
+                "powerHp": 585,
+                "torqueNm": 760,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT PLUS)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-gt",
+        "makeId": "mercedes-amg",
+        "name": "GT",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2024",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2024-2-0l-mhev-9at-rwd-421-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2024",
+                "label": "2.0L MHEV 9AT RWD (421 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 421,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2024-2",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2024-2-4-0l-v8-biturbo-9at-awd-805-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2024-2",
+                "label": "4.0L V8 Biturbo 9AT AWD (805 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 603,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2023",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2023-4-0l-v8-9at-awd-585-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2023",
+                "label": "4.0L V8 9AT AWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 800,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2020",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2020-4-0l-v8-7at-fwd-530-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2020",
+                "label": "4.0L V8 7AT FWD (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 530,
+                "transmission": "77-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-roadster-2020",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Roadster (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-roadster-2020-4-0l-v8-7at-fwd-530-hp",
+                "generationId": "mercedes-amg-gt-gt-roadster-2020",
+                "label": "4.0L V8 7AT FWD (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 530,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2019",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2019-4-0l-v8-7at-rwd-585-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2019",
+                "label": "4.0L V8 7AT RWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-roadster-2019",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Roadster (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-roadster-2019-4-0l-v8-turbo-7at-585-hp",
+                "generationId": "mercedes-amg-gt-gt-roadster-2019",
+                "label": "4.0L V8 Turbo 7AT (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-roadster-2018",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Roadster (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-roadster-2018-4-0l-v8-7at-rwd-557-hp",
+                "generationId": "mercedes-amg-gt-gt-roadster-2018",
+                "label": "4.0L V8 7AT RWD (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 557,
+                "torqueNm": 680,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-roadster-2018-2",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Roadster (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-roadster-2018-2-4-0l-v8-7at-522-hp",
+                "generationId": "mercedes-amg-gt-gt-roadster-2018-2",
+                "label": "4.0L V8 7AT (522 HP)",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 522,
+                "torqueNm": 670,
+                "transmission": "7-speed automatic 7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2017",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2017-4-0l-v8-7at-rwd-585-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2017",
+                "label": "4.0L V8 7AT RWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2017-2",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2017-2-4-0l-v8-7at-rwd-476-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2017-2",
+                "label": "4.0L V8 7AT RWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 630,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2017-3",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2017-3-4-0l-v8-7at-522-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2017-3",
+                "label": "4.0L V8 7AT (522 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 522,
+                "torqueNm": 670,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2017-4",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2017-4-4-0-v8-7at-557-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2017-4",
+                "label": "4.0 V8 7AT (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 557,
+                "torqueNm": 680,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2017-5",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2017-5-4-0-v8-7at-476-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2017-5",
+                "label": "4.0 V8 7AT (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 630,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2016",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2016-4-0l-v8-7at-rwd-585-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2016",
+                "label": "4.0L V8 7AT RWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-roadster-2016",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Roadster (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-roadster-2016-4-0l-v8-7at-rwd-476-hp",
+                "generationId": "mercedes-amg-gt-gt-roadster-2016",
+                "label": "4.0L V8 7AT RWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 630,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-roadster-2016-2",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Roadster (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-roadster-2016-2-4-0l-v8-7at-rwd-557-hp",
+                "generationId": "mercedes-amg-gt-gt-roadster-2016-2",
+                "label": "4.0L V8 7AT RWD (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 557,
+                "torqueNm": 680,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2015",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2015-4-0l-v8-7at-rwd-462-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2015",
+                "label": "4.0L V8 7AT RWD (462 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 462,
+                "torqueNm": 601,
+                "transmission": "7G-DCT dual-clutch automatic transmission",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-gt-coupe-2015-2",
+            "modelId": "mercedes-amg-gt",
+            "name": "GT Coupe (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-gt-coupe-2015-2-4-0-v8-7at-510-hp",
+                "generationId": "mercedes-amg-gt-gt-coupe-2015-2",
+                "label": "4.0 V8 7AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 650,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-gt-4-door",
+        "makeId": "mercedes-amg",
+        "name": "GT 4-DOOR",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2026",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2026-55-106-kwh-4matic-816-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2026",
+                "label": "55 106 kWh 4MATIC+ (816 HP)",
+                "fuelType": "Electric",
+                "powerHp": 816,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2026-63-106-kwh-4matic-1169-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2026",
+                "label": "63 106 kWh 4MATIC+ (1169 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1169,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2023",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2023-4-0l-v8-biturbo-9at-awd-843-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2023",
+                "label": "4.0L V8 Biturbo 9AT AWD (843 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 639,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2023-2",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2023-2-53-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2023-2",
+                "label": "53 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2020",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2020-53-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2020",
+                "label": "53 4MATIC+ 9AT AWD (435 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-3-0l-9at-awd-367-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018",
+                "label": "3.0L 9AT AWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 367,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic Speedshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-2",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-2-4-0l-v8-9g-awd-585-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-2",
+                "label": "4.0L V8 9G AWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 800,
+                "transmission": "9-Speed automatic (AMG SPEEDSHIFT MCT 9G)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-2-4-0l-v8-9g-awd-639-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-2",
+                "label": "4.0L V8 9G AWD (639 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 639,
+                "torqueNm": 900,
+                "transmission": "9-Speed automatic (AMG SPEEDSHIFT MCT 9G)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-3",
+            "modelId": "mercedes-amg-gt-4-door",
+            "name": "GT 4-DOOR COUPE (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-3-3-0-l6-4matic-9at-awd-435-hp",
+                "generationId": "mercedes-amg-gt-4-door-gt-4-door-coupe-2018-3",
+                "label": "3.0 L6 4MATIC 9AT AWD (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 435,
+                "torqueNm": 520,
+                "transmission": "AMG SPEEDSHIFT TCT 9G",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-one",
+        "makeId": "mercedes-amg",
+        "name": "ONE",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "mercedes-amg-one-one-2022",
+            "modelId": "mercedes-amg-one",
+            "name": "ONE (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mercedes-amg-one-one-2022-1-6l-v6-phev-turbo-7at-awd-1063-hp",
+                "generationId": "mercedes-amg-one-one-2022",
+                "label": "1.6L V6 PHEV Turbo 7AT AWD (1063 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 1599,
+                "powerHp": 574,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-s-class",
+        "makeId": "mercedes-amg",
+        "name": "S-Class",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "mercedes-amg-s-class-s-class-2023",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-2023-4-0l-v8-4matic-9at-awd-791-hp",
+                "generationId": "mercedes-amg-s-class-s-class-2023",
+                "label": "4.0L V8 4MATIC+ 9AT AWD (791 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 603,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-2017",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-2017-6-0l-v12-7at-awd-630-hp",
+                "generationId": "mercedes-amg-s-class-s-class-2017",
+                "label": "6.0L V12 7AT AWD (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 630,
+                "torqueNm": 1000,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-2017-2",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-2017-2-4-0l-v8-4matic-9at-awd-612-hp",
+                "generationId": "mercedes-amg-s-class-s-class-2017-2",
+                "label": "4.0L V8 4MATIC 9AT AWD (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-cabriolet-2017",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class Cabriolet (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-cabriolet-2017-4-0-v8-4matic-9at-612-hp",
+                "generationId": "mercedes-amg-s-class-s-class-cabriolet-2017",
+                "label": "4.0 V8 4MATIC 9AT (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-cabriolet-2017-2",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class Cabriolet (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-cabriolet-2017-2-6-0-v12-7at-630-hp",
+                "generationId": "mercedes-amg-s-class-s-class-cabriolet-2017-2",
+                "label": "6.0 V12 7AT (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 630,
+                "torqueNm": 1000,
+                "transmission": "7-speed automatic (7G-TRONIC PLUS)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-coupe-2017",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-coupe-2017-6-0-v12-7at-630-hp",
+                "generationId": "mercedes-amg-s-class-s-class-coupe-2017",
+                "label": "6.0 V12 7AT (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 630,
+                "torqueNm": 1000,
+                "transmission": "7-speed automatic (7G-TRONIC PLUS)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-coupe-2017-2",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-coupe-2017-2-4-0-v8-4matic-9at-612-hp",
+                "generationId": "mercedes-amg-s-class-s-class-coupe-2017-2",
+                "label": "4.0 V8 4MATIC 9AT (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-cabriolet-2016",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class Cabriolet (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-cabriolet-2016-5-5-v8-4matic-7at-585-hp",
+                "generationId": "mercedes-amg-s-class-s-class-cabriolet-2016",
+                "label": "5.5 V8 4MATIC 7AT (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5461,
+                "powerHp": 585,
+                "torqueNm": 900,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT MCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-s-class-s-class-cabriolet-2016-2",
+            "modelId": "mercedes-amg-s-class",
+            "name": "S-Class Cabriolet (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mercedes-amg-s-class-s-class-cabriolet-2016-2-6-0-v12-7at-630-hp",
+                "generationId": "mercedes-amg-s-class-s-class-cabriolet-2016-2",
+                "label": "6.0 V12 7AT (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 630,
+                "torqueNm": 1000,
+                "transmission": "7-speed automatic (AMG SPEEDSHIFT PLUS)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-sl-class",
+        "makeId": "mercedes-amg",
+        "name": "SL-Class",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "mercedes-amg-sl-class-sl-class-2023",
+            "modelId": "mercedes-amg-sl-class",
+            "name": "SL-Class (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mercedes-amg-sl-class-sl-class-2023-4-0l-v8-phev-9at-awd-816-hp",
+                "generationId": "mercedes-amg-sl-class-sl-class-2023",
+                "label": "4.0L V8 PHEV 9AT AWD (816 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 612,
+                "torqueNm": 850,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercedes-amg-sl-class-sl-class-2021",
+            "modelId": "mercedes-amg-sl-class",
+            "name": "SL-Class (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mercedes-amg-sl-class-sl-class-2021-sl-55-4matic-v8-9at-awd-476-hp",
+                "generationId": "mercedes-amg-sl-class-sl-class-2021",
+                "label": "SL 55 4MATIC+ V8 9AT AWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 476,
+                "torqueNm": 700,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-sl-class-sl-class-2021-sl-63-4matic-v8-9at-awd-585-hp",
+                "generationId": "mercedes-amg-sl-class-sl-class-2021",
+                "label": "SL 63 4MATIC+ V8 9AT AWD (585 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 585,
+                "torqueNm": 800,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercedes-amg-sl-class-sl-class-2021-sl-43-9at-rwd-381-hp",
+                "generationId": "mercedes-amg-sl-class-sl-class-2021",
+                "label": "SL 43 9AT RWD (381 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 381,
+                "torqueNm": 480,
+                "transmission": "9-speed automatic AMG Speepshift",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercedes-amg-slc",
+        "makeId": "mercedes-amg",
+        "name": "SLC",
+        "yearStart": 2016,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "mercedes-amg-slc-slc-2016",
+            "modelId": "mercedes-amg-slc",
+            "name": "SLC (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mercedes-amg-slc-slc-2016-3-0-v6-9at-367-hp",
+                "generationId": "mercedes-amg-slc-slc-2016",
+                "label": "3.0 V6 9AT (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 367,
+                "torqueNm": 520,
+                "transmission": "9-speed automatic (9G-TRONIC)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

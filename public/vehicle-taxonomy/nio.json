@@ -1,0 +1,254 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "nio",
+    "group": "nio",
+    "name": "NIO",
+    "models": [
+      {
+        "id": "nio-ec6",
+        "makeId": "nio",
+        "name": "EC6",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "nio-ec6-ec6-2020",
+            "modelId": "nio-ec6",
+            "name": "EC6 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "nio-ec6-ec6-2020-100-kwh-435-hp",
+                "generationId": "nio-ec6-ec6-2020",
+                "label": "100 KWh (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-ec6-ec6-2020-70-kwh-435-hp",
+                "generationId": "nio-ec6-ec6-2020",
+                "label": "70 KWh (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-ec6-ec6-2020-100-kwh-544-hp",
+                "generationId": "nio-ec6-ec6-2020",
+                "label": "100 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-ec6-ec6-2020-70-kwh-544-hp",
+                "generationId": "nio-ec6-ec6-2020",
+                "label": "70 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nio-ep9",
+        "makeId": "nio",
+        "name": "EP9",
+        "yearStart": 2016,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "nio-ep9-ep9-2016",
+            "modelId": "nio-ep9",
+            "name": "EP9 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "nio-ep9-ep9-2016-4wd-1360-hp",
+                "generationId": "nio-ep9-ep9-2016",
+                "label": "4WD (1360 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1360,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nio-es6",
+        "makeId": "nio",
+        "name": "ES6",
+        "yearStart": 2018,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "nio-es6-es6-2018",
+            "modelId": "nio-es6",
+            "name": "ES6 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "nio-es6-es6-2018-100-kwh-435-hp",
+                "generationId": "nio-es6-es6-2018",
+                "label": "100 KWh (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es6-es6-2018-70-kwh-435-hp",
+                "generationId": "nio-es6-es6-2018",
+                "label": "70 KWh (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es6-es6-2018-84-kwh-435-hp",
+                "generationId": "nio-es6-es6-2018",
+                "label": "84 KWh (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es6-es6-2018-100-kwh-544-hp",
+                "generationId": "nio-es6-es6-2018",
+                "label": "100 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es6-es6-2018-70-kwh-544-hp",
+                "generationId": "nio-es6-es6-2018",
+                "label": "70 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es6-es6-2018-84-kwh-544-hp",
+                "generationId": "nio-es6-es6-2018",
+                "label": "84 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nio-es8",
+        "makeId": "nio",
+        "name": "ES8",
+        "yearStart": 2018,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "nio-es8-es8-2018",
+            "modelId": "nio-es8",
+            "name": "ES8 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "nio-es8-es8-2018-100-kwh-544-hp",
+                "generationId": "nio-es8-es8-2018",
+                "label": "100 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es8-es8-2018-70-kwh-544-hp",
+                "generationId": "nio-es8-es8-2018",
+                "label": "70 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-es8-es8-2018-84-kwh-544-hp",
+                "generationId": "nio-es8-es8-2018",
+                "label": "84 KWh (544 HP)",
+                "fuelType": "Electric",
+                "powerHp": 544,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nio-et7",
+        "makeId": "nio",
+        "name": "ET7",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "nio-et7-et7-2020",
+            "modelId": "nio-et7",
+            "name": "ET7 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "nio-et7-et7-2020-100-kwh-653-hp",
+                "generationId": "nio-et7-et7-2020",
+                "label": "100 KWh (653 HP)",
+                "fuelType": "Electric",
+                "powerHp": 653,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-et7-et7-2020-150-kwh-653-hp",
+                "generationId": "nio-et7-et7-2020",
+                "label": "150 KWh (653 HP)",
+                "fuelType": "Electric",
+                "powerHp": 653,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "nio-et7-et7-2020-70-kwh-653-hp",
+                "generationId": "nio-et7-et7-2020",
+                "label": "70 KWh (653 HP)",
+                "fuelType": "Electric",
+                "powerHp": 653,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

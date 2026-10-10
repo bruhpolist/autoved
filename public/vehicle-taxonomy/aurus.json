@@ -1,0 +1,64 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "aurus",
+    "group": "aurus",
+    "name": "Aurus",
+    "models": [
+      {
+        "id": "aurus-senat",
+        "makeId": "aurus",
+        "name": "Senat",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "aurus-senat-senat-2018",
+            "modelId": "aurus-senat",
+            "name": "Senat (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "aurus-senat-senat-2018-s600-4-4l-v8-9at-598-hp",
+                "generationId": "aurus-senat-senat-2018",
+                "label": "S600 4.4L V8 9AT (598 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4400,
+                "powerHp": 598,
+                "torqueNm": 889,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aurus-senat-senat-2018-2",
+            "modelId": "aurus-senat",
+            "name": "Senat (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "aurus-senat-senat-2018-2-l700-4-4l-v8-9at-awd-598-hp",
+                "generationId": "aurus-senat-senat-2018-2",
+                "label": "L700 4.4L V8 9AT AWD (598 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4400,
+                "powerHp": 598,
+                "torqueNm": 880,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "haval",
+    "group": "haval",
+    "name": "Haval",
+    "models": [
+      {
+        "id": "haval-dargo",
+        "makeId": "haval",
+        "name": "Dargo",
+        "yearStart": 2021,
+        "generations": []
+      },
+      {
+        "id": "haval-f7",
+        "makeId": "haval",
+        "name": "F7",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "haval-f7x",
+        "makeId": "haval",
+        "name": "F7x",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "haval-h2",
+        "makeId": "haval",
+        "name": "H2",
+        "yearStart": 2014,
+        "yearEnd": 2021,
+        "generations": []
+      },
+      {
+        "id": "haval-h6",
+        "makeId": "haval",
+        "name": "H6",
+        "yearStart": 2011,
+        "generations": []
+      },
+      {
+        "id": "haval-h9",
+        "makeId": "haval",
+        "name": "H9",
+        "yearStart": 2015,
+        "generations": []
+      },
+      {
+        "id": "haval-jolion",
+        "makeId": "haval",
+        "name": "Jolion",
+        "yearStart": 2020,
+        "generations": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "togg",
+    "group": "togg",
+    "name": "Togg",
+    "models": [
+      {
+        "id": "togg-t10f",
+        "makeId": "togg",
+        "name": "T10F",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "togg-t10f-t10f-2024",
+            "modelId": "togg-t10f",
+            "name": "T10F (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "togg-t10f-t10f-2024-long-range-88-5-kwh-rwd-218-hp",
+                "generationId": "togg-t10f-t10f-2024",
+                "label": "Long Range 88.5 KWh RWD (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "togg-t10f-t10f-2024-standard-range-52-4-kwh-rwd-218-hp",
+                "generationId": "togg-t10f-t10f-2024",
+                "label": "Standard Range 52.4 KWh RWD (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "togg-t10f-t10f-2024-88-5-kwh-awd-435-hp",
+                "generationId": "togg-t10f-t10f-2024",
+                "label": "88.5 KWh AWD (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "togg-t10x",
+        "makeId": "togg",
+        "name": "T10X",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "togg-t10x-t10x-2022",
+            "modelId": "togg-t10x",
+            "name": "T10X (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "togg-t10x-t10x-2022-long-range-88-5-kwh-rwd-218-hp",
+                "generationId": "togg-t10x-t10x-2022",
+                "label": "Long Range 88.5 KWh RWD (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "togg-t10x-t10x-2022-standard-range-52-4-rwd-218-hp",
+                "generationId": "togg-t10x-t10x-2022",
+                "label": "Standard Range 52.4 RWD (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "togg-t10x-t10x-2022-88-5-kwh-awd-435-hp",
+                "generationId": "togg-t10x-t10x-2022",
+                "label": "88.5 KWh AWD (435 HP)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

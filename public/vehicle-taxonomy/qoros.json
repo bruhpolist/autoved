@@ -1,0 +1,189 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "qoros",
+    "group": "qoros",
+    "name": "Qoros",
+    "models": [
+      {
+        "id": "qoros-3",
+        "makeId": "qoros",
+        "name": "3",
+        "yearStart": 2013,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "qoros-3-3-2015",
+            "modelId": "qoros-3",
+            "name": "3 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "qoros-3-3-2015-1-6l-turbo-6at-fwd-156-hp",
+                "generationId": "qoros-3-3-2015",
+                "label": "1.6L Turbo 6AT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 156,
+                "torqueNm": 210,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "qoros-3-3-2015-1-6l-turbo-6mt-fwd-156-hp",
+                "generationId": "qoros-3-3-2015",
+                "label": "1.6L Turbo 6MT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 156.4,
+                "torqueNm": 210,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "qoros-3-3-2014",
+            "modelId": "qoros-3",
+            "name": "3 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "qoros-3-3-2014-1-6l-6at-fwd-126-hp",
+                "generationId": "qoros-3-3-2014",
+                "label": "1.6L 6AT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 155,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "qoros-3-3-2014-1-6l-6mt-fwd-126-hp",
+                "generationId": "qoros-3-3-2014",
+                "label": "1.6L 6MT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 155,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "qoros-3-3-2014-1-6l-turbo-6at-fwd-156-hp",
+                "generationId": "qoros-3-3-2014",
+                "label": "1.6L Turbo 6AT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 210,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "qoros-3-3-2013",
+            "modelId": "qoros-3",
+            "name": "3 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "qoros-3-3-2013-1-6l-6at-fwd-126-hp",
+                "generationId": "qoros-3-3-2013",
+                "label": "1.6L 6AT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 155,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "qoros-3-3-2013-1-6l-6mt-fwd-126-hp",
+                "generationId": "qoros-3-3-2013",
+                "label": "1.6L 6MT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 155,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "qoros-3-3-2013-1-6l-turbo-6at-fwd-156-hp",
+                "generationId": "qoros-3-3-2013",
+                "label": "1.6L Turbo 6AT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 156,
+                "torqueNm": 210,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "qoros-3-3-2013-1-6l-turbo-6mt-fwd-156-hp",
+                "generationId": "qoros-3-3-2013",
+                "label": "1.6L Turbo 6MT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 156,
+                "torqueNm": 210,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "qoros-5",
+        "makeId": "qoros",
+        "name": "5",
+        "yearStart": 2016,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "qoros-5-5-2016",
+            "modelId": "qoros-5",
+            "name": "5 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "qoros-5-5-2016-1-6l-turbo-6at-156-hp",
+                "generationId": "qoros-5-5-2016",
+                "label": "1.6L Turbo 6AT (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 156,
+                "torqueNm": 210,
+                "transmission": "6-speed automatic"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

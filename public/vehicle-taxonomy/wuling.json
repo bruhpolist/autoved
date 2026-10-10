@@ -1,0 +1,44 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "wuling",
+    "group": "wuling",
+    "name": "Wuling",
+    "models": [
+      {
+        "id": "wuling-air-ev",
+        "makeId": "wuling",
+        "name": "Air EV",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "wuling-bingo",
+        "makeId": "wuling",
+        "name": "Bingo",
+        "yearStart": 2023,
+        "generations": []
+      },
+      {
+        "id": "wuling-hongguang",
+        "makeId": "wuling",
+        "name": "Hongguang",
+        "yearStart": 2010,
+        "generations": []
+      },
+      {
+        "id": "wuling-hongguang-mini-ev",
+        "makeId": "wuling",
+        "name": "Hongguang Mini EV",
+        "yearStart": 2020,
+        "generations": []
+      }
+    ]
+  }
+}

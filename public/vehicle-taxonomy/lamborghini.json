@@ -1,0 +1,1848 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "lamborghini",
+    "group": "lamborghini",
+    "name": "Lamborghini",
+    "models": [
+      {
+        "id": "lamborghini-350-gts",
+        "makeId": "lamborghini",
+        "name": "350 GTS",
+        "generations": []
+      },
+      {
+        "id": "lamborghini-aventador",
+        "makeId": "lamborghini",
+        "name": "Aventador",
+        "yearStart": 2011,
+        "generations": [
+          {
+            "id": "lamborghini-aventador-aventador-2022",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-2022-6-5l-v12-7at-awd-780-hp",
+                "generationId": "lamborghini-aventador-aventador-2022",
+                "label": "6.5L V12 7AT AWD (780 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 780,
+                "torqueNm": 720,
+                "transmission": "7-speed automatic ISR",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-roadster-2022",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador Roadster (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-roadster-2022-6-5l-v12-7at-awd-780-hp",
+                "generationId": "lamborghini-aventador-aventador-roadster-2022",
+                "label": "6.5L V12 7AT AWD (780 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 780,
+                "torqueNm": 720,
+                "transmission": "7-speed automatic ISR",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-roadster-2019",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador Roadster (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-roadster-2019-6-5l-v12-9at-awd-770-hp",
+                "generationId": "lamborghini-aventador-aventador-roadster-2019",
+                "label": "6.5L V12 9AT AWD (770 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6499,
+                "powerHp": 770,
+                "torqueNm": 720,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-2018",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-2018-6-5l-v12-7at-awd-770-hp",
+                "generationId": "lamborghini-aventador-aventador-2018",
+                "label": "6.5L V12 7AT AWD (770 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 770,
+                "torqueNm": 720,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-2017",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-2017-6-5l-v12-7at-awd-740-hp",
+                "generationId": "lamborghini-aventador-aventador-2017",
+                "label": "6.5L V12 7AT AWD (740 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 740,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-roadster-2017",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador Roadster (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-roadster-2017-6-5-v12-7at-740-hp",
+                "generationId": "lamborghini-aventador-aventador-roadster-2017",
+                "label": "6.5 V12 7AT (740 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 740,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-2015",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-2015-6-5l-v12-7at-750-hp",
+                "generationId": "lamborghini-aventador-aventador-2015",
+                "label": "6.5L V12 7AT (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 751,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-roadster-2015",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador Roadster (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-roadster-2015-6-5l-v12-7at-awd-750-hp",
+                "generationId": "lamborghini-aventador-aventador-roadster-2015",
+                "label": "6.5L V12 7AT AWD (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 750,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic (LDF)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-roadster-2012",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador Roadster (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-roadster-2012-6-5l-v12-700-hp",
+                "generationId": "lamborghini-aventador-aventador-roadster-2012",
+                "label": "6.5L V12 (700 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 700,
+                "torqueNm": 690,
+                "transmission": "7 speed ISR, shifting characteristic depending on drive select mode",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-aventador-aventador-2011",
+            "modelId": "lamborghini-aventador",
+            "name": "Aventador (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "lamborghini-aventador-aventador-2011-6-5l-v12-7at-690-hp",
+                "generationId": "lamborghini-aventador-aventador-2011",
+                "label": "6.5L V12 7AT (690 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 690,
+                "torqueNm": 690,
+                "transmission": "7 speed semi-automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-centenario",
+        "makeId": "lamborghini",
+        "name": "Centenario",
+        "yearStart": 2016,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "lamborghini-centenario-centenario-2016",
+            "modelId": "lamborghini-centenario",
+            "name": "Centenario (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lamborghini-centenario-centenario-2016-6-5l-v12-7at-awd-770-hp",
+                "generationId": "lamborghini-centenario-centenario-2016",
+                "label": "6.5L V12 7AT AWD (770 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 770,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-centenario-centenario-roadster-2016",
+            "modelId": "lamborghini-centenario",
+            "name": "Centenario Roadster (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lamborghini-centenario-centenario-roadster-2016-6-5l-v12-7at-awd-770-hp",
+                "generationId": "lamborghini-centenario-centenario-roadster-2016",
+                "label": "6.5L V12 7AT AWD (770 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 770,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-countach",
+        "makeId": "lamborghini",
+        "name": "Countach",
+        "yearStart": 1973,
+        "yearEnd": 1990,
+        "generations": [
+          {
+            "id": "lamborghini-countach-countach-1989",
+            "modelId": "lamborghini-countach",
+            "name": "Countach (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "lamborghini-countach-countach-1989-5-2l-v12-5mt-455-hp",
+                "generationId": "lamborghini-countach-countach-1989",
+                "label": "5.2L V12 5MT (455 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5167,
+                "powerHp": 455,
+                "torqueNm": 500,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-countach-countach-1985",
+            "modelId": "lamborghini-countach",
+            "name": "Countach (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "lamborghini-countach-countach-1985-5-2-v12-5mt-455-hp",
+                "generationId": "lamborghini-countach-countach-1985",
+                "label": "5.2 V12 5MT (455 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5167,
+                "powerHp": 455,
+                "torqueNm": 500,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-countach-countach-1973",
+            "modelId": "lamborghini-countach",
+            "name": "Countach (1973)",
+            "yearStart": 1973,
+            "yearEnd": 1981,
+            "engines": [
+              {
+                "id": "lamborghini-countach-countach-1973-3-9l-v12-5mt-375-hp",
+                "generationId": "lamborghini-countach-countach-1973",
+                "label": "3.9L V12 5MT (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 375,
+                "torqueNm": 365,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-diablo",
+        "makeId": "lamborghini",
+        "name": "Diablo",
+        "yearStart": 1990,
+        "yearEnd": 2001,
+        "generations": [
+          {
+            "id": "lamborghini-diablo-diablo-2000",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-2000-6-0-v12",
+                "generationId": "lamborghini-diablo-diablo-2000",
+                "label": "6.0 V12",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5992,
+                "powerHp": 550,
+                "torqueNm": 620,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-diablo-diablo-roadster-1999",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo Roadster (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-roadster-1999-5-7l-v12-5mt-530-hp",
+                "generationId": "lamborghini-diablo-diablo-roadster-1999",
+                "label": "5.7L V12 5MT (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5707,
+                "powerHp": 530,
+                "torqueNm": 605,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-diablo-diablo-1996",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-1996-5-7l-v12-5mt-530-hp",
+                "generationId": "lamborghini-diablo-diablo-1996",
+                "label": "5.7L V12 5MT (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5707,
+                "powerHp": 530,
+                "torqueNm": 605,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-diablo-diablo-roadster-1996",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo Roadster (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-roadster-1996-5-7-v12-5mt-492-hp",
+                "generationId": "lamborghini-diablo-diablo-roadster-1996",
+                "label": "5.7 V12 5MT (492 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5707,
+                "powerHp": 492,
+                "torqueNm": 580,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-diablo-diablo-1994",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-1994-5-7l-v12-5mt-530-hp",
+                "generationId": "lamborghini-diablo-diablo-1994",
+                "label": "5.7L V12 5MT (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5707,
+                "powerHp": 530,
+                "torqueNm": 580,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-diablo-diablo-1993",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-1993-5-7l-v12-5mt-530-hp",
+                "generationId": "lamborghini-diablo-diablo-1993",
+                "label": "5.7L V12 5MT (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5707,
+                "powerHp": 530,
+                "torqueNm": 605,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-diablo-diablo-1990",
+            "modelId": "lamborghini-diablo",
+            "name": "Diablo (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "lamborghini-diablo-diablo-1990-5-7-v12-5mt-492-hp",
+                "generationId": "lamborghini-diablo-diablo-1990",
+                "label": "5.7 V12 5MT (492 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5707,
+                "powerHp": 492,
+                "torqueNm": 580,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-espada",
+        "makeId": "lamborghini",
+        "name": "Espada",
+        "yearStart": 1968,
+        "yearEnd": 1976,
+        "generations": [
+          {
+            "id": "lamborghini-espada-espada-1968",
+            "modelId": "lamborghini-espada",
+            "name": "Espada (1968)",
+            "yearStart": 1968,
+            "yearEnd": 1976,
+            "engines": [
+              {
+                "id": "lamborghini-espada-espada-1968-3-9l-v12-s1-5mt-rwd-325-hp",
+                "generationId": "lamborghini-espada-espada-1968",
+                "label": "3.9L V12 S1 5MT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 325,
+                "torqueNm": 374,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-espada-espada-1968-3-9l-v12-s2-5mt-rwd-350-hp",
+                "generationId": "lamborghini-espada-espada-1968",
+                "label": "3.9L V12 S2 5MT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 350,
+                "torqueNm": 400,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-fenomeno",
+        "makeId": "lamborghini",
+        "name": "Fenomeno",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "lamborghini-fenomeno-fenomeno-roadster-2026",
+            "modelId": "lamborghini-fenomeno",
+            "name": "Fenomeno Roadster (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "lamborghini-fenomeno-fenomeno-roadster-2026-6-5l-v12-8at-awd-1080-hp",
+                "generationId": "lamborghini-fenomeno-fenomeno-roadster-2026",
+                "label": "6.5L V12 8AT AWD (1080 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 835,
+                "torqueNm": 725,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-gallardo",
+        "makeId": "lamborghini",
+        "name": "Gallardo",
+        "yearStart": 2003,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "lamborghini-gallardo-gallardo-2013",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2013-5-2l-v10-6at-awd-570-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2013",
+                "label": "5.2L V10 6AT AWD (570 HP)",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2012",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2012-5-2-v10-560-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2012",
+                "label": "5.2 V10 (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 560,
+                "torqueNm": 540,
+                "transmission": "6 Speed + reverse, A optional, robotized sequential e-gearsystem with actuation by paddles on the steering column",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2012-2",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2012-2-5-2-v10-570-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2012-2",
+                "label": "5.2 V10 (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-spyder-2012",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo Spyder (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-spyder-2012-5-2-v10-550-hp",
+                "generationId": "lamborghini-gallardo-gallardo-spyder-2012",
+                "label": "5.2 V10 (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 550,
+                "torqueNm": 540,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2011",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2011-5-2-v10-570-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2011",
+                "label": "5.2 V10 (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2010",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2010-5-2-v10-570-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2010",
+                "label": "5.2 V10 (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-spyder-2010",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo Spyder (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-spyder-2010-5-2-v10-6at-570-hp",
+                "generationId": "lamborghini-gallardo-gallardo-spyder-2010",
+                "label": "5.2 V10 6AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2009",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2009-5-2l-v10-6at-rwd-550-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2009",
+                "label": "5.2L V10 6AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 550,
+                "torqueNm": 540,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-gallardo-gallardo-2009-5-2l-v10-6mt-rwd-550-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2009",
+                "label": "5.2L V10 6MT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 550,
+                "torqueNm": 540,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2008",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2008-5-2l-v10-6mt-awd-552-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2008",
+                "label": "5.2L V10 6MT AWD (552 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 552,
+                "torqueNm": 540,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-spyder-2008",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo Spyder (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-spyder-2008-5-2l-v10-6at-awd-560-hp",
+                "generationId": "lamborghini-gallardo-gallardo-spyder-2008",
+                "label": "5.2L V10 6AT AWD (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 568,
+                "torqueNm": 540,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lamborghini-gallardo-gallardo-spyder-2008-5-2l-v10-6mt-awd-560-hp",
+                "generationId": "lamborghini-gallardo-gallardo-spyder-2008",
+                "label": "5.2L V10 6MT AWD (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 568,
+                "torqueNm": 540,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2007",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2007-5-0-v10-530-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2007",
+                "label": "5.0 V10 (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4961,
+                "powerHp": 530,
+                "torqueNm": 510,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-spyder-2006",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo Spyder (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-spyder-2006-5-0l-v10-6mt-awd-520-hp",
+                "generationId": "lamborghini-gallardo-gallardo-spyder-2006",
+                "label": "5.0L V10 6MT AWD (520 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4961,
+                "powerHp": 520,
+                "torqueNm": 510,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2005",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2005-5-0l-v10-6mt-awd-520-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2005",
+                "label": "5.0L V10 6MT AWD (520 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4961,
+                "powerHp": 520,
+                "torqueNm": 510,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-gallardo-gallardo-2003",
+            "modelId": "lamborghini-gallardo",
+            "name": "Gallardo (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lamborghini-gallardo-gallardo-2003-5-0l-v10-6mt-awd-500-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2003",
+                "label": "5.0L V10 6MT AWD (500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4961,
+                "powerHp": 499,
+                "torqueNm": 510,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lamborghini-gallardo-gallardo-2003-5-0l-v10-6mt-awd-520-hp",
+                "generationId": "lamborghini-gallardo-gallardo-2003",
+                "label": "5.0L V10 6MT AWD (520 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4961,
+                "powerHp": 519,
+                "torqueNm": 510,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-huracan",
+        "makeId": "lamborghini",
+        "name": "Huracan",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "lamborghini-huracan-huracan-2022",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2022-5-2l-v10-7at-rwd-610-hp",
+                "generationId": "lamborghini-huracan-huracan-2022",
+                "label": "5.2L V10 7AT RWD (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 610,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2022-2",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2022-2-5-2l-v10-7at-rwd-640-hp",
+                "generationId": "lamborghini-huracan-huracan-2022-2",
+                "label": "5.2L V10 7AT RWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 640,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic LDF",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2020",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2020-5-2l-v10-7at-640-hp",
+                "generationId": "lamborghini-huracan-huracan-2020",
+                "label": "5.2L V10 7AT (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 640,
+                "torqueNm": 565,
+                "transmission": "7-automatic speed LDF dual clutch",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2019",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2019-5-2l-v10-7at-rwd-610-hp",
+                "generationId": "lamborghini-huracan-huracan-2019",
+                "label": "5.2L V10 7AT RWD (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 610,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2019-2",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2019-2-5-2l-v10-7at-awd-640-hp",
+                "generationId": "lamborghini-huracan-huracan-2019-2",
+                "label": "5.2L V10 7AT AWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 640,
+                "torqueNm": 600,
+                "transmission": "7-Speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-spyder-2019",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan Spyder (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-spyder-2019-5-2l-v10-7at-awd-640-hp",
+                "generationId": "lamborghini-huracan-huracan-spyder-2019",
+                "label": "5.2L V10 7AT AWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 640,
+                "torqueNm": 600,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-spyder-2018",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan Spyder (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-spyder-2018-5-2l-v10-7at-640-hp",
+                "generationId": "lamborghini-huracan-huracan-spyder-2018",
+                "label": "5.2L V10 7AT (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 640,
+                "torqueNm": 600,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2017",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2017-5-2l-v10-7at-awd-640-hp",
+                "generationId": "lamborghini-huracan-huracan-2017",
+                "label": "5.2L V10 7AT AWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 640,
+                "torqueNm": 600,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2016",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2016-5-2l-v10-7at-rwd-580-hp",
+                "generationId": "lamborghini-huracan-huracan-2016",
+                "label": "5.2L V10 7AT RWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 580,
+                "torqueNm": 540,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-spyder-2016",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan Spyder (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-spyder-2016-5-2l-v10-7at-rwd-580-hp",
+                "generationId": "lamborghini-huracan-huracan-spyder-2016",
+                "label": "5.2L V10 7AT RWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 580,
+                "torqueNm": 540,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-spyder-2015",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan Spyder (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-spyder-2015-5-2l-v10-7at-awd-610-hp",
+                "generationId": "lamborghini-huracan-huracan-spyder-2015",
+                "label": "5.2L V10 7AT AWD (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 610,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic (LDF)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-huracan-huracan-2014",
+            "modelId": "lamborghini-huracan",
+            "name": "Huracan (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lamborghini-huracan-huracan-2014-5-2-v10-7at-610-hp",
+                "generationId": "lamborghini-huracan-huracan-2014",
+                "label": "5.2 V10 7AT (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 5204,
+                "powerHp": 610,
+                "torqueNm": 560,
+                "transmission": "7-speed dual-clutch transmission",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-jalpa",
+        "makeId": "lamborghini",
+        "name": "Jalpa",
+        "yearStart": 1981,
+        "yearEnd": 1988,
+        "generations": [
+          {
+            "id": "lamborghini-jalpa-jalpa-1981",
+            "modelId": "lamborghini-jalpa",
+            "name": "Jalpa (1981)",
+            "yearStart": 1981,
+            "yearEnd": 1988,
+            "engines": [
+              {
+                "id": "lamborghini-jalpa-jalpa-1981-3-5-v8",
+                "generationId": "lamborghini-jalpa-jalpa-1981",
+                "label": "3.5 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3485,
+                "powerHp": 258,
+                "torqueNm": 320,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-jarama",
+        "makeId": "lamborghini",
+        "name": "Jarama",
+        "yearStart": 1970,
+        "yearEnd": 1976,
+        "generations": [
+          {
+            "id": "lamborghini-jarama-jarama-1970",
+            "modelId": "lamborghini-jarama",
+            "name": "Jarama (1970)",
+            "yearStart": 1970,
+            "yearEnd": 1976,
+            "engines": [
+              {
+                "id": "lamborghini-jarama-jarama-1970-400-v12-5mt-rwd-351-hp",
+                "generationId": "lamborghini-jarama-jarama-1970",
+                "label": "400 V12 5MT RWD (351 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 351,
+                "torqueNm": 400,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-jarama-jarama-1970-400l-gts-v12-5mt-365-hp",
+                "generationId": "lamborghini-jarama-jarama-1970",
+                "label": "400L GTS V12 5MT (365 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 365,
+                "torqueNm": 410,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-lm-002",
+        "makeId": "lamborghini",
+        "name": "LM 002",
+        "yearStart": 1986,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "lamborghini-lm-002-lm-002-1986",
+            "modelId": "lamborghini-lm-002",
+            "name": "LM 002 (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "lamborghini-lm-002-lm-002-1986-5-2l-v12-5mt-450-hp",
+                "generationId": "lamborghini-lm-002-lm-002-1986",
+                "label": "5.2L V12 5MT (450 HP",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5167,
+                "powerHp": 450,
+                "torqueNm": 500,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-miura",
+        "makeId": "lamborghini",
+        "name": "Miura",
+        "yearStart": 1966,
+        "yearEnd": 1987,
+        "generations": [
+          {
+            "id": "lamborghini-miura-miura-1971",
+            "modelId": "lamborghini-miura",
+            "name": "Miura (1971)",
+            "yearStart": 1971,
+            "yearEnd": 1987,
+            "engines": [
+              {
+                "id": "lamborghini-miura-miura-1971-3-9l-v12-5mt-rwd-415-hp",
+                "generationId": "lamborghini-miura-miura-1971",
+                "label": "3.9L V12 5MT RWD (415 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 415,
+                "torqueNm": 420,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-miura-miura-1966",
+            "modelId": "lamborghini-miura",
+            "name": "Miura (1966)",
+            "yearStart": 1966,
+            "yearEnd": 1973,
+            "engines": [
+              {
+                "id": "lamborghini-miura-miura-1966-p400-v12-5mt-rwd-350-hp",
+                "generationId": "lamborghini-miura-miura-1966",
+                "label": "P400 V12 5MT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 350,
+                "torqueNm": 367,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-miura-miura-1966-p400-s-v12-5mt-rwd-370-hp",
+                "generationId": "lamborghini-miura-miura-1966",
+                "label": "P400 S V12 5MT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 370,
+                "torqueNm": 388,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-miura-miura-1966-p400-sv-v12-5mt-rwd-385-hp",
+                "generationId": "lamborghini-miura-miura-1966",
+                "label": "P400 SV V12 5MT RWD (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3929,
+                "powerHp": 385,
+                "torqueNm": 400,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-murcielago",
+        "makeId": "lamborghini",
+        "name": "Murcielago",
+        "yearStart": 2001,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "lamborghini-murcielago-murcielago-2009",
+            "modelId": "lamborghini-murcielago",
+            "name": "Murcielago (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "lamborghini-murcielago-murcielago-2009-6-5l-v12-6mt-awd-670-hp",
+                "generationId": "lamborghini-murcielago-murcielago-2009",
+                "label": "6.5L V12 6MT AWD (670 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 670,
+                "torqueNm": 660,
+                "transmission": "6-speed manual (e-Gear)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-murcielago-murcielago-roadster-2007",
+            "modelId": "lamborghini-murcielago",
+            "name": "Murcielago Roadster (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "lamborghini-murcielago-murcielago-roadster-2007-6-5l-v12-6mt-awd-640-hp",
+                "generationId": "lamborghini-murcielago-murcielago-roadster-2007",
+                "label": "6.5L V12 6MT AWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 640,
+                "torqueNm": 660,
+                "transmission": "6-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-murcielago-murcielago-2006",
+            "modelId": "lamborghini-murcielago",
+            "name": "Murcielago (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "lamborghini-murcielago-murcielago-2006-6-5l-v12-6mt-awd-640-hp",
+                "generationId": "lamborghini-murcielago-murcielago-2006",
+                "label": "6.5L V12 6MT AWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 640,
+                "torqueNm": 660,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-murcielago-murcielago-roadster-2004",
+            "modelId": "lamborghini-murcielago",
+            "name": "Murcielago Roadster (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "lamborghini-murcielago-murcielago-roadster-2004-6-2l-v12-6mt-awd-579-hp",
+                "generationId": "lamborghini-murcielago-murcielago-roadster-2004",
+                "label": "6.2L V12 6MT AWD (579 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6192,
+                "powerHp": 579,
+                "torqueNm": 650,
+                "transmission": "6-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-murcielago-murcielago-2001",
+            "modelId": "lamborghini-murcielago",
+            "name": "Murcielago (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "lamborghini-murcielago-murcielago-2001-6-2l-v12-6mt-awd-580-hp",
+                "generationId": "lamborghini-murcielago-murcielago-2001",
+                "label": "6.2L V12 6MT AWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6192,
+                "powerHp": 580,
+                "torqueNm": 650,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-reventon",
+        "makeId": "lamborghini",
+        "name": "Reventon",
+        "yearStart": 2008,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "lamborghini-reventon-reventon-2008",
+            "modelId": "lamborghini-reventon",
+            "name": "Reventon (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "lamborghini-reventon-reventon-2008-6-5l-v12-6mt-awd-650-hp",
+                "generationId": "lamborghini-reventon-reventon-2008",
+                "label": "6.5L V12 6MT AWD (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 650,
+                "torqueNm": 660,
+                "transmission": "6-speed Manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-revuelto",
+        "makeId": "lamborghini",
+        "name": "Revuelto",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "lamborghini-revuelto-revuelto-2026",
+            "modelId": "lamborghini-revuelto",
+            "name": "Revuelto (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "lamborghini-revuelto-revuelto-2026-6-5l-v12-8at-4wd-1065-hp",
+                "generationId": "lamborghini-revuelto-revuelto-2026",
+                "label": "6.5L V12 8AT 4WD (1065 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 1065,
+                "transmission": "8-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-revuelto-revuelto-2023",
+            "modelId": "lamborghini-revuelto",
+            "name": "Revuelto (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "lamborghini-revuelto-revuelto-2023-6-5l-v12-8at-awd-1015-hp",
+                "generationId": "lamborghini-revuelto-revuelto-2023",
+                "label": "6.5L V12 8AT AWD (1015 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 825,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-sian",
+        "makeId": "lamborghini",
+        "name": "Sian",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "lamborghini-sian-sian-roadster-2020",
+            "modelId": "lamborghini-sian",
+            "name": "Sian Roadster (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "lamborghini-sian-sian-roadster-2020-6-5l-v12-7at-819-hp",
+                "generationId": "lamborghini-sian-sian-roadster-2020",
+                "label": "6.5L V12 7AT (819 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 785,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-sian-sian-2019",
+            "modelId": "lamborghini-sian",
+            "name": "Sian (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-sian-sian-2019-6-5l-v12-7at-awd-819-hp",
+                "generationId": "lamborghini-sian-sian-2019",
+                "label": "6.5L V12 7AT AWD (819 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 819,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-silhouette",
+        "makeId": "lamborghini",
+        "name": "Silhouette",
+        "yearStart": 1976,
+        "yearEnd": 1979,
+        "generations": [
+          {
+            "id": "lamborghini-silhouette-silhouette-1976",
+            "modelId": "lamborghini-silhouette",
+            "name": "Silhouette (1976)",
+            "yearStart": 1976,
+            "yearEnd": 1979,
+            "engines": [
+              {
+                "id": "lamborghini-silhouette-silhouette-1976-3-0-v8",
+                "generationId": "lamborghini-silhouette-silhouette-1976",
+                "label": "3.0 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2996,
+                "powerHp": 260,
+                "torqueNm": 275,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-temerario",
+        "makeId": "lamborghini",
+        "name": "Temerario",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "lamborghini-temerario-temerario-2024",
+            "modelId": "lamborghini-temerario",
+            "name": "Temerario (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "lamborghini-temerario-temerario-2024-4-0l-v8-8at-awd-800-hp",
+                "generationId": "lamborghini-temerario-temerario-2024",
+                "label": "4.0L V8 8AT AWD (800 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3995,
+                "powerHp": 800,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-urraco",
+        "makeId": "lamborghini",
+        "name": "Urraco",
+        "yearStart": 1972,
+        "yearEnd": 1979,
+        "generations": [
+          {
+            "id": "lamborghini-urraco-urraco-1972",
+            "modelId": "lamborghini-urraco",
+            "name": "Urraco (1972)",
+            "yearStart": 1972,
+            "yearEnd": 1979,
+            "engines": [
+              {
+                "id": "lamborghini-urraco-urraco-1972-p200-v8-5mt-rwd-182-hp",
+                "generationId": "lamborghini-urraco-urraco-1972",
+                "label": "P200 V8 5MT RWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 1994,
+                "powerHp": 182,
+                "torqueNm": 176,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-urraco-urraco-1972-p250-v8-5mt-rwd-220-hp",
+                "generationId": "lamborghini-urraco-urraco-1972",
+                "label": "P250 V8 5MT RWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2463,
+                "powerHp": 220,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lamborghini-urraco-urraco-1972-p300-v8-5mt-rwd-265-hp",
+                "generationId": "lamborghini-urraco-urraco-1972",
+                "label": "P300 V8 5MT RWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2997,
+                "powerHp": 265,
+                "torqueNm": 274,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-urus",
+        "makeId": "lamborghini",
+        "name": "Urus",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "lamborghini-urus-urus-2024",
+            "modelId": "lamborghini-urus",
+            "name": "Urus (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "lamborghini-urus-urus-2024-4-0l-phev-8at-awd-800-hp",
+                "generationId": "lamborghini-urus-urus-2024",
+                "label": "4.0L PHEV 8AT AWD (800 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 620,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-urus-urus-2022",
+            "modelId": "lamborghini-urus",
+            "name": "Urus (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-urus-urus-2022-4-0l-v8-8at-4wd-666-hp",
+                "generationId": "lamborghini-urus-urus-2022",
+                "label": "4.0L V8 8AT 4WD (666 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 666,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-urus-urus-2022-2",
+            "modelId": "lamborghini-urus",
+            "name": "Urus (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-urus-urus-2022-2-4-0l-v8-8at-awd-666-hp",
+                "generationId": "lamborghini-urus-urus-2022-2",
+                "label": "4.0L V8 8AT AWD (666 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 666,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-urus-urus-2018",
+            "modelId": "lamborghini-urus",
+            "name": "Urus (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "lamborghini-urus-urus-2018-4-0l-v8-8at-awd-650-hp",
+                "generationId": "lamborghini-urus-urus-2018",
+                "label": "4.0L V8 8AT AWD (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 650,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lamborghini-veneno",
+        "makeId": "lamborghini",
+        "name": "Veneno",
+        "yearStart": 2013,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "lamborghini-veneno-veneno-roadster-2014",
+            "modelId": "lamborghini-veneno",
+            "name": "Veneno Roadster (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "lamborghini-veneno-veneno-roadster-2014-6-5-v12-750-hp",
+                "generationId": "lamborghini-veneno-veneno-roadster-2014",
+                "label": "6.5 V12 (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 751,
+                "transmission": "7-Speed Semi-Automatic ISR Transmission",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lamborghini-veneno-veneno-2013",
+            "modelId": "lamborghini-veneno",
+            "name": "Veneno (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "lamborghini-veneno-veneno-2013-6-5l-v12-750-hp",
+                "generationId": "lamborghini-veneno-veneno-2013",
+                "label": "6.5L V12 (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6498,
+                "powerHp": 751,
+                "torqueNm": 690,
+                "transmission": "7-Speed Semi-Automatic ISR Transmission",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

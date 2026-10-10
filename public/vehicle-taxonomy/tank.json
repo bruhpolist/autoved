@@ -1,0 +1,44 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "tank",
+    "group": "tank",
+    "name": "Tank",
+    "models": [
+      {
+        "id": "tank-tank-300",
+        "makeId": "tank",
+        "name": "Tank 300",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "tank-tank-400",
+        "makeId": "tank",
+        "name": "Tank 400",
+        "yearStart": 2023,
+        "generations": []
+      },
+      {
+        "id": "tank-tank-500",
+        "makeId": "tank",
+        "name": "Tank 500",
+        "yearStart": 2021,
+        "generations": []
+      },
+      {
+        "id": "tank-tank-700",
+        "makeId": "tank",
+        "name": "Tank 700",
+        "yearStart": 2023,
+        "generations": []
+      }
+    ]
+  }
+}

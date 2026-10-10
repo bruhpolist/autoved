@@ -1,0 +1,43 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "omoda",
+    "group": "omoda",
+    "name": "Omoda",
+    "models": [
+      {
+        "id": "omoda-7",
+        "makeId": "omoda",
+        "name": "7",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "omoda-7-7-2026",
+            "modelId": "omoda-7",
+            "name": "7 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "omoda-7-7-2026-1-5l-tgdi-18-5-kwh-fwd-204-hp-d",
+                "generationId": "omoda-7-7-2026",
+                "label": "1.5L TGDI 18.5 KWh FWD (204 HP)D",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 140,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

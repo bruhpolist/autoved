@@ -1,0 +1,799 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "proton",
+    "group": "proton",
+    "name": "Proton",
+    "models": [
+      {
+        "id": "proton-arena-jumbuck",
+        "makeId": "proton",
+        "name": "Arena / Jumbuck",
+        "yearStart": 2002,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "proton-arena-jumbuck-arena-jumbuck-2002",
+            "modelId": "proton-arena-jumbuck",
+            "name": "Arena / Jumbuck (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "proton-arena-jumbuck-arena-jumbuck-2002-1-5l-5mt-fwd-85-hp",
+                "generationId": "proton-arena-jumbuck-arena-jumbuck-2002",
+                "label": "1.5L 5MT FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1468,
+                "powerHp": 87,
+                "torqueNm": 123,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-ertiga",
+        "makeId": "proton",
+        "name": "Ertiga",
+        "yearStart": 2016,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "proton-ertiga-ertiga-2016",
+            "modelId": "proton-ertiga",
+            "name": "Ertiga (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "proton-ertiga-ertiga-2016-1-4l-4at-fwd-92-hp",
+                "generationId": "proton-ertiga-ertiga-2016",
+                "label": "1.4L 4AT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1373,
+                "powerHp": 92,
+                "torqueNm": 130,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-ertiga-ertiga-2016-1-4l-5mt-fwd-92-hp",
+                "generationId": "proton-ertiga-ertiga-2016",
+                "label": "1.4L 5MT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1373,
+                "powerHp": 92,
+                "torqueNm": 130,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-exora",
+        "makeId": "proton",
+        "name": "Exora",
+        "yearStart": 2009,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "proton-exora-exora-2012",
+            "modelId": "proton-exora",
+            "name": "Exora (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "proton-exora-exora-2012-1-6l-cvt-fwd-140-hp",
+                "generationId": "proton-exora-exora-2012",
+                "label": "1.6L CVT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1561,
+                "powerHp": 140,
+                "torqueNm": 205,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-exora-exora-2012-1-6l-4at-fwd-125-hp",
+                "generationId": "proton-exora-exora-2012",
+                "label": "1.6L 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 126,
+                "torqueNm": 150,
+                "transmission": "4 speed, automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-exora-exora-2012-1-6l-5mt-fwd-125-hp",
+                "generationId": "proton-exora-exora-2012",
+                "label": "1.6L 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 126,
+                "torqueNm": 150,
+                "transmission": "5-Speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "proton-exora-exora-2009",
+            "modelId": "proton-exora",
+            "name": "Exora (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "proton-exora-exora-2009-1-6l-campro-cps-4at-fwd-125-hp",
+                "generationId": "proton-exora-exora-2009",
+                "label": "1.6L CamPro CPS 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 149,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-exora-exora-2009-1-6l-campro-cps-5mt-fwd-125-hp",
+                "generationId": "proton-exora-exora-2009",
+                "label": "1.6L CamPro CPS 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 126,
+                "torqueNm": 149,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-gen-2",
+        "makeId": "proton",
+        "name": "Gen-2",
+        "yearStart": 2004,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "proton-gen-2-gen-2-2004",
+            "modelId": "proton-gen-2",
+            "name": "Gen-2 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "proton-gen-2-gen-2-2004-1-3l-5mt-fwd-95-hp",
+                "generationId": "proton-gen-2-gen-2-2004",
+                "label": "1.3L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 121,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-gen-2-gen-2-2004-1-6l-4at-fwd-110-hp",
+                "generationId": "proton-gen-2-gen-2-2004",
+                "label": "1.6L 4AT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-gen-2-gen-2-2004-1-6l-5mt-fwd-110-hp",
+                "generationId": "proton-gen-2-gen-2-2004",
+                "label": "1.6L 5MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-inspira",
+        "makeId": "proton",
+        "name": "Inspira",
+        "yearStart": 2010,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "proton-inspira-inspira-2010",
+            "modelId": "proton-inspira",
+            "name": "Inspira (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "proton-inspira-inspira-2010-1-8l-mivec-5mt-fwd-140-hp",
+                "generationId": "proton-inspira-inspira-2010",
+                "label": "1.8L MIVEC 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 140,
+                "torqueNm": 178,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-inspira-inspira-2010-1-8l-mivec-6cvt-fwd-140-hp",
+                "generationId": "proton-inspira-inspira-2010",
+                "label": "1.8L MIVEC 6CVT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 140,
+                "torqueNm": 178,
+                "transmission": "6-speed automatic CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-inspira-inspira-2010-2-0l-mivec-6cvt-fwd-150-hp",
+                "generationId": "proton-inspira-inspira-2010",
+                "label": "2.0L MIVEC 6CVT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "6 speed automatic CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-iriz",
+        "makeId": "proton",
+        "name": "Iriz",
+        "yearStart": 2014,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "proton-iriz-iriz-2014",
+            "modelId": "proton-iriz",
+            "name": "Iriz (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "proton-iriz-iriz-2014-1-3l-5mt-fwd-95-hp",
+                "generationId": "proton-iriz-iriz-2014",
+                "label": "1.3L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-iriz-iriz-2014-1-3l-cvt-fwd-95-hp",
+                "generationId": "proton-iriz-iriz-2014",
+                "label": "1.3L CVT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 120,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-iriz-iriz-2014-1-6l-cvt-fwd-109-hp",
+                "generationId": "proton-iriz-iriz-2014",
+                "label": "1.6L CVT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-perdana",
+        "makeId": "proton",
+        "name": "Perdana",
+        "yearStart": 2016,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "proton-perdana-perdana-2016",
+            "modelId": "proton-perdana",
+            "name": "Perdana (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "proton-perdana-perdana-2016-2-0l-5at-fwd-156-hp",
+                "generationId": "proton-perdana-perdana-2016",
+                "label": "2.0L 5AT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 156,
+                "torqueNm": 189,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-perdana-perdana-2016-2-4l-5at-fwd-180-hp",
+                "generationId": "proton-perdana-perdana-2016",
+                "label": "2.4L 5AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 178,
+                "torqueNm": 222,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-persona",
+        "makeId": "proton",
+        "name": "Persona",
+        "yearStart": 2007,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "proton-persona-persona-2016",
+            "modelId": "proton-persona",
+            "name": "Persona (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "proton-persona-persona-2016-1-6l-5mt-fwd-109-hp",
+                "generationId": "proton-persona-persona-2016",
+                "label": "1.6L 5MT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-persona-persona-2016-1-6l-cvt-fwd-109-hp",
+                "generationId": "proton-persona-persona-2016",
+                "label": "1.6L CVT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "proton-persona-persona-2007",
+            "modelId": "proton-persona",
+            "name": "Persona (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "proton-persona-persona-2007-1-6l-4at-fwd-111-hp",
+                "generationId": "proton-persona-persona-2007",
+                "label": "1.6L 4AT FWD (111 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-persona-persona-2007-1-6l-5mt-fwd-111-hp",
+                "generationId": "proton-persona-persona-2007",
+                "label": "1.6L 5MT FWD (111 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-preve",
+        "makeId": "proton",
+        "name": "Preve",
+        "yearStart": 2011,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "proton-preve-preve-2011",
+            "modelId": "proton-preve",
+            "name": "Preve (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "proton-preve-preve-2011-1-6l-cvt-fwd-140-hp",
+                "generationId": "proton-preve-preve-2011",
+                "label": "1.6L CVT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1561,
+                "powerHp": 140,
+                "torqueNm": 205,
+                "transmission": "7-speed CVT ProTronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-preve-preve-2011-1-6l-5mt-fwd-109-hp",
+                "generationId": "proton-preve-preve-2011",
+                "label": "1.6L 5MT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-preve-preve-2011-1-6l-cvt-fwd-109-hp",
+                "generationId": "proton-preve-preve-2011",
+                "label": "1.6L CVT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "6-speed CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-saga",
+        "makeId": "proton",
+        "name": "Saga",
+        "yearStart": 2011,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "proton-saga-saga-2016",
+            "modelId": "proton-saga",
+            "name": "Saga (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "proton-saga-saga-2016-1-3l-5mt-fwd-95-hp",
+                "generationId": "proton-saga-saga-2016",
+                "label": "1.3L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-saga-saga-2016-1-3l-cvt-fwd-95-hp",
+                "generationId": "proton-saga-saga-2016",
+                "label": "1.3L CVT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 120,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "proton-saga-saga-2011",
+            "modelId": "proton-saga",
+            "name": "Saga (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "proton-saga-saga-2011-1-3l-5mt-fwd-95-hp",
+                "generationId": "proton-saga-saga-2011",
+                "label": "1.3L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 121,
+                "transmission": "5-Speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-saga-saga-2011-1-3l-cvt-fwd-95-hp",
+                "generationId": "proton-saga-saga-2011",
+                "label": "1.3L CVT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 121,
+                "transmission": "6 speed CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-satria-neo",
+        "makeId": "proton",
+        "name": "Satria Neo",
+        "yearStart": 2006,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "proton-satria-neo-satria-neo-2006",
+            "modelId": "proton-satria-neo",
+            "name": "Satria Neo (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "proton-satria-neo-satria-neo-2006-1-3l-5mt-fwd-94-hp",
+                "generationId": "proton-satria-neo-satria-neo-2006",
+                "label": "1.3L 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-satria-neo-satria-neo-2006-1-6l-5tm-fwd-110-hp",
+                "generationId": "proton-satria-neo-satria-neo-2006",
+                "label": "1.6L 5TM FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-savvy",
+        "makeId": "proton",
+        "name": "Savvy",
+        "yearStart": 2005,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "proton-savvy-savvy-2005",
+            "modelId": "proton-savvy",
+            "name": "Savvy (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "proton-savvy-savvy-2005-1-2-5at-fwd-75-hp",
+                "generationId": "proton-savvy-savvy-2005",
+                "label": "1.2 5AT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 104,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-savvy-savvy-2005-1-2-5mt-fwd-75-hp",
+                "generationId": "proton-savvy-savvy-2005",
+                "label": "1.2 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 104,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-suprima-s",
+        "makeId": "proton",
+        "name": "Suprima S",
+        "yearStart": 2013,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "proton-suprima-s-suprima-s-2013",
+            "modelId": "proton-suprima-s",
+            "name": "Suprima S (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "proton-suprima-s-suprima-s-2013-1-6l-7at-140-hp",
+                "generationId": "proton-suprima-s-suprima-s-2013",
+                "label": "1.6L 7AT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1561,
+                "powerHp": 140,
+                "torqueNm": 205,
+                "transmission": "7-speed automatic ProTronic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "proton-waja-impian",
+        "makeId": "proton",
+        "name": "Waja / Impian",
+        "yearStart": 2001,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "proton-waja-impian-waja-impian-2001",
+            "modelId": "proton-waja-impian",
+            "name": "Waja / Impian (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "proton-waja-impian-waja-impian-2001-1-6l-4at-fwd-103-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "1.6L 4AT FWD (103 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1584,
+                "powerHp": 103,
+                "torqueNm": 140,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-waja-impian-waja-impian-2001-1-6l-5mt-fwd-103-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "1.6L 5MT FWD (103 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1584,
+                "powerHp": 103,
+                "torqueNm": 140,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-waja-impian-waja-impian-2001-1-6l-5mt-fwd-110-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "1.6L 5MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 111,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-waja-impian-waja-impian-2001-1-6l-4at-fwd-125-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "1.6L 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 126,
+                "torqueNm": 150,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-waja-impian-waja-impian-2001-1-6l-5mt-fwd-125-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "1.6L 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 126,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-waja-impian-waja-impian-2001-1-8l-4at-fwd-116-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "1.8L 4AT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1783,
+                "powerHp": 118,
+                "torqueNm": 165,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "proton-waja-impian-waja-impian-2001-2-0l-v6-4at-fwd-148-hp",
+                "generationId": "proton-waja-impian-waja-impian-2001",
+                "label": "2.0L V6 4AT FWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 179,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

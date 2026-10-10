@@ -1,0 +1,59 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "li-auto",
+    "group": "li-auto",
+    "name": "Li Auto",
+    "models": [
+      {
+        "id": "li-auto-l6",
+        "makeId": "li-auto",
+        "name": "L6",
+        "yearStart": 2024,
+        "generations": []
+      },
+      {
+        "id": "li-auto-l7",
+        "makeId": "li-auto",
+        "name": "L7",
+        "yearStart": 2023,
+        "generations": []
+      },
+      {
+        "id": "li-auto-l8",
+        "makeId": "li-auto",
+        "name": "L8",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "li-auto-l9",
+        "makeId": "li-auto",
+        "name": "L9",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "li-auto-li-one",
+        "makeId": "li-auto",
+        "name": "Li One",
+        "yearStart": 2019,
+        "yearEnd": 2022,
+        "generations": []
+      },
+      {
+        "id": "li-auto-mega",
+        "makeId": "li-auto",
+        "name": "Mega",
+        "yearStart": 2024,
+        "generations": []
+      }
+    ]
+  }
+}

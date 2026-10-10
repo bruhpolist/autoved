@@ -1,0 +1,58 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "brilliance",
+    "group": "brilliance",
+    "name": "Brilliance",
+    "models": [
+      {
+        "id": "brilliance-h230",
+        "makeId": "brilliance",
+        "name": "H230",
+        "yearStart": 2012,
+        "generations": []
+      },
+      {
+        "id": "brilliance-h330",
+        "makeId": "brilliance",
+        "name": "H330",
+        "yearStart": 2013,
+        "generations": []
+      },
+      {
+        "id": "brilliance-h530",
+        "makeId": "brilliance",
+        "name": "H530",
+        "yearStart": 2011,
+        "generations": []
+      },
+      {
+        "id": "brilliance-v3",
+        "makeId": "brilliance",
+        "name": "V3",
+        "yearStart": 2015,
+        "generations": []
+      },
+      {
+        "id": "brilliance-v5",
+        "makeId": "brilliance",
+        "name": "V5",
+        "yearStart": 2012,
+        "generations": []
+      },
+      {
+        "id": "brilliance-v7",
+        "makeId": "brilliance",
+        "name": "V7",
+        "yearStart": 2018,
+        "generations": []
+      }
+    ]
+  }
+}

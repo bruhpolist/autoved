@@ -1,0 +1,2462 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "chrysler",
+    "group": "chrysler",
+    "name": "Chrysler",
+    "models": [
+      {
+        "id": "chrysler-200",
+        "makeId": "chrysler",
+        "name": "200",
+        "yearStart": 2011,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "chrysler-200-200-2014",
+            "modelId": "chrysler-200",
+            "name": "200 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "chrysler-200-200-2014-2-4l-multiair-9at-fwd-181-hp",
+                "generationId": "chrysler-200-200-2014",
+                "label": "2.4L MultiAir 9AT FWD (181 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 184,
+                "torqueNm": 235,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-200-200-2014-3-6l-v6-9at-awd-291-hp",
+                "generationId": "chrysler-200-200-2014",
+                "label": "3.6L V6 9AT AWD (291 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 295,
+                "torqueNm": 355,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-200-200-2014-3-6l-v6-9at-fwd-291-hp",
+                "generationId": "chrysler-200-200-2014",
+                "label": "3.6L V6 9AT FWD (291 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 295,
+                "torqueNm": 355,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-200-200-2011",
+            "modelId": "chrysler-200",
+            "name": "200 (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "chrysler-200-200-2011-2-4l-6at-fwd-173-hp",
+                "generationId": "chrysler-200-200-2011",
+                "label": "2.4L 6AT FWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 173,
+                "torqueNm": 225,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-200-200-2011-3-6l-v6-6at-fwd-278-hp",
+                "generationId": "chrysler-200-200-2011",
+                "label": "3.6L V6 6AT FWD (278 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-200-200-convertible-2011",
+            "modelId": "chrysler-200",
+            "name": "200 Convertible (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "chrysler-200-200-convertible-2011-2-4l-6at-fwd-176-hp",
+                "generationId": "chrysler-200-200-convertible-2011",
+                "label": "2.4L 6AT FWD (176 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-200-200-convertible-2011-3-6l-v6-6at-fwd-286-hp",
+                "generationId": "chrysler-200-200-convertible-2011",
+                "label": "3.6L V6 6AT FWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-300",
+        "makeId": "chrysler",
+        "name": "300",
+        "yearStart": 2011,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "chrysler-300-300-2015",
+            "modelId": "chrysler-300",
+            "name": "300 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "chrysler-300-300-2015-3-6l-v6-8at-awd-292-hp",
+                "generationId": "chrysler-300-300-2015",
+                "label": "3.6L V6 8AT AWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2015-3-6l-v6-8at-rwd-292-hp",
+                "generationId": "chrysler-300-300-2015",
+                "label": "3.6L V6 8AT RWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2015-5-7l-v8-8at-rwd-363-hp",
+                "generationId": "chrysler-300-300-2015",
+                "label": "5.7L V8 8AT RWD (363 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 368,
+                "torqueNm": 534,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300-300-2011",
+            "modelId": "chrysler-300",
+            "name": "300 (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "chrysler-300-300-2011-3-0d-v6-rwd-5at-239-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "3.0D V6 RWD 5AT (239 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 239,
+                "torqueNm": 540,
+                "transmission": "5 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2011-3-6l-v6-awd-8at-296-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "3.6L V6 AWD 8AT (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "8 speed automatic ZF",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2011-3-6l-v6-rwd-8at-296-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "3.6L V6 RWD 8AT (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "8 speed automatic ZF",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2011-3-6l-v6-awd-8at-305-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "3.6L V6 AWD 8AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 305,
+                "torqueNm": 358,
+                "transmission": "8 speed automatic ZF",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2011-3-6l-v6-rwd-8at-305-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "3.6L V6 RWD 8AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 305,
+                "torqueNm": 358,
+                "transmission": "8 speed automatic ZF",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2011-5-7l-hemi-v8-awd-5at-368-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "5.7L HEMI V8 AWD 5AT (368 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 368,
+                "torqueNm": 534,
+                "transmission": "5 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300-300-2011-5-7l-hemi-v8-rwd-5at-368-hp",
+                "generationId": "chrysler-300-300-2011",
+                "label": "5.7L HEMI V8 RWD 5AT (368 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 368,
+                "torqueNm": 534,
+                "transmission": "5 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300-300-2011-2",
+            "modelId": "chrysler-300",
+            "name": "300 (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "chrysler-300-300-2011-2-6-4-srt-v8-5at-477-hp",
+                "generationId": "chrysler-300-300-2011-2",
+                "label": "6.4 SRT V8 5AT (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 477,
+                "torqueNm": 637,
+                "transmission": "5 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-300c",
+        "makeId": "chrysler",
+        "name": "300C",
+        "yearStart": 1957,
+        "generations": [
+          {
+            "id": "chrysler-300c-300c-2022",
+            "modelId": "chrysler-300c",
+            "name": "300C (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-2022-6-4l-hemi-v8-8at-485-hp",
+                "generationId": "chrysler-300c-300c-2022",
+                "label": "6.4L HEMI V8 8AT (485 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 485,
+                "torqueNm": 644,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300c-300c-touring-2006",
+            "modelId": "chrysler-300c",
+            "name": "300C Touring (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-touring-2006-6-1l-v8-5at-425-hp",
+                "generationId": "chrysler-300c-300c-touring-2006",
+                "label": "6.1L V8 5AT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 431,
+                "torqueNm": 569,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300c-300c-2005",
+            "modelId": "chrysler-300c",
+            "name": "300C (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-2005-6-1l-v8-5at-425-hp",
+                "generationId": "chrysler-300c-300c-2005",
+                "label": "6.1L V8 5AT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 430.9,
+                "torqueNm": 570,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300c-300c-2004",
+            "modelId": "chrysler-300c",
+            "name": "300C (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-2004-3-0l-v6-crd-5at-rwd-215-hp",
+                "generationId": "chrysler-300c-300c-2004",
+                "label": "3.0L V6 CRD 5AT RWD (215 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 218,
+                "torqueNm": 510,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-2004-2-7l-v6-4at-rwd-190-hp",
+                "generationId": "chrysler-300c-300c-2004",
+                "label": "2.7L V6 4AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 193,
+                "torqueNm": 258,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-2004-3-5l-v6-4at-rwd-245-hp",
+                "generationId": "chrysler-300c-300c-2004",
+                "label": "3.5L V6 4AT RWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 248,
+                "torqueNm": 340,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-2004-3-5l-v6-5at-awd-250-hp",
+                "generationId": "chrysler-300c-300c-2004",
+                "label": "3.5L V6 5AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-2004-5-7l-v8-5at-rwd-335-hp",
+                "generationId": "chrysler-300c-300c-2004",
+                "label": "5.7L V8 5AT RWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 340,
+                "torqueNm": 525,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-2004-5-7l-v8-5at-awd-340-hp",
+                "generationId": "chrysler-300c-300c-2004",
+                "label": "5.7L V8 5AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 345,
+                "torqueNm": 529,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300c-300c-touring-2004",
+            "modelId": "chrysler-300c",
+            "name": "300C Touring (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-touring-2004-3-0l-crd-5at-rwd-215-hp",
+                "generationId": "chrysler-300c-300c-touring-2004",
+                "label": "3.0L CRD 5AT RWD (215 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 218,
+                "torqueNm": 510,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-touring-2004-2-7l-v6-4at-rwd-190-hp",
+                "generationId": "chrysler-300c-300c-touring-2004",
+                "label": "2.7L V6 4AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 193,
+                "torqueNm": 257,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-touring-2004-3-5l-v6-5at-awd-245-hp",
+                "generationId": "chrysler-300c-300c-touring-2004",
+                "label": "3.5L V6 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 249,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-touring-2004-3-5l-v6-4at-rwd-245-hp",
+                "generationId": "chrysler-300c-300c-touring-2004",
+                "label": "3.5L V6 4AT RWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 249,
+                "torqueNm": 340,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-touring-2004-5-7l-v8-5at-awd-335-hp",
+                "generationId": "chrysler-300c-300c-touring-2004",
+                "label": "5.7L V8 5AT AWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 340,
+                "torqueNm": 525,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-touring-2004-5-7l-v8-5at-rwd-335-hp",
+                "generationId": "chrysler-300c-300c-touring-2004",
+                "label": "5.7L V8 5AT RWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 340,
+                "torqueNm": 525,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300c-300c-1957",
+            "modelId": "chrysler-300c",
+            "name": "300C (1957)",
+            "yearStart": 1957,
+            "yearEnd": 1959,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-1957-6-4l-v8-3at-rwd-375-hp",
+                "generationId": "chrysler-300c-300c-1957",
+                "label": "6.4L V8 3AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6435,
+                "powerHp": 381,
+                "torqueNm": 569,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-1957-6-4l-v8-3at-rwd-390-hp",
+                "generationId": "chrysler-300c-300c-1957",
+                "label": "6.4L V8 3AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6435,
+                "powerHp": 395,
+                "torqueNm": 569,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-300c-300c-1957-2",
+            "modelId": "chrysler-300c",
+            "name": "300C (1957)",
+            "yearStart": 1957,
+            "yearEnd": 1957,
+            "engines": [
+              {
+                "id": "chrysler-300c-300c-1957-2-6-4l-v8-3at-rwd-375-hp",
+                "generationId": "chrysler-300c-300c-1957-2",
+                "label": "6.4L V8 3AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6435,
+                "powerHp": 381,
+                "torqueNm": 569,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-300c-300c-1957-2-6-4l-v8-3at-rwd-390-hp",
+                "generationId": "chrysler-300c-300c-1957-2",
+                "label": "6.4L V8 3AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6435,
+                "powerHp": 395.4,
+                "torqueNm": 570,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-300m",
+        "makeId": "chrysler",
+        "name": "300M",
+        "yearStart": 1998,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "chrysler-300m-300m-1998",
+            "modelId": "chrysler-300m",
+            "name": "300M (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "chrysler-300m-300m-1998-2-7l-v6-4at-fwd-200-hp",
+                "generationId": "chrysler-300m-300m-1998",
+                "label": "2.7L V6 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 255,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-300m-300m-1998-3-5l-v6-4at-fwd-248-hp",
+                "generationId": "chrysler-300m-300m-1998",
+                "label": "3.5L V6 4AT FWD (248 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 252,
+                "torqueNm": 340,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-aspen",
+        "makeId": "chrysler",
+        "name": "Aspen",
+        "yearStart": 2006,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "chrysler-aspen-aspen-2006",
+            "modelId": "chrysler-aspen",
+            "name": "Aspen (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "chrysler-aspen-aspen-2006-4-7l-v8-5at-awd-235-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "4.7L V8 5AT AWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 238,
+                "torqueNm": 407,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-4-7l-v8-5at-rwd-235-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "4.7L V8 5AT RWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 238,
+                "torqueNm": 407,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-4-7l-v8-5at-awd-303-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "4.7L V8 5AT AWD (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 307,
+                "torqueNm": 447,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-4-7l-v8-5at-rwd-303-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "4.7L V8 5AT RWD (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 307,
+                "torqueNm": 447,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-5-7l-v8-5at-awd-335-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "5.7L V8 5AT AWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 340,
+                "torqueNm": 502,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-5-7l-v8-5at-rwd-335-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "5.7L V8 5AT RWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 340,
+                "torqueNm": 502,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-5-7l-v8-5at-awd-375-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "5.7L V8 5AT AWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 380,
+                "torqueNm": 544,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-aspen-aspen-2006-5-7l-v8-5at-rwd-375-hp",
+                "generationId": "chrysler-aspen-aspen-2006",
+                "label": "5.7L V8 5AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 380,
+                "torqueNm": 544,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-concorde",
+        "makeId": "chrysler",
+        "name": "Concorde",
+        "yearStart": 1993,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "chrysler-concorde-concorde-1998",
+            "modelId": "chrysler-concorde",
+            "name": "Concorde (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "chrysler-concorde-concorde-1998-2-7l-v6-4at-fwd-200-hp",
+                "generationId": "chrysler-concorde-concorde-1998",
+                "label": "2.7L V6 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 258,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-concorde-concorde-1998-3-2l-v6-4at-fwd-222-hp",
+                "generationId": "chrysler-concorde-concorde-1998",
+                "label": "3.2L V6 4AT FWD (222 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3221,
+                "powerHp": 225,
+                "torqueNm": 301,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-concorde-concorde-1998-3-5l-v6-4at-fwd-234-hp",
+                "generationId": "chrysler-concorde-concorde-1998",
+                "label": "3.5L V6 4AT FWD (234 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 237,
+                "torqueNm": 327,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-concorde-concorde-1998-3-5l-v6-4at-fwd-250-hp",
+                "generationId": "chrysler-concorde-concorde-1998",
+                "label": "3.5L V6 4AT FWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 327,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-concorde-concorde-1993",
+            "modelId": "chrysler-concorde",
+            "name": "Concorde (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "chrysler-concorde-concorde-1993-3-3l-v6-4at-fwd-153-hp",
+                "generationId": "chrysler-concorde-concorde-1993",
+                "label": "3.3L V6 4AT FWD (153 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 155,
+                "torqueNm": 240,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-concorde-concorde-1993-3-5l-v6-4at-fwd-214-hp",
+                "generationId": "chrysler-concorde-concorde-1993",
+                "label": "3.5L V6 4AT FWD (214 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 217,
+                "torqueNm": 300,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-crossfire",
+        "makeId": "chrysler",
+        "name": "Crossfire",
+        "yearStart": 2003,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "chrysler-crossfire-crossfire-2007",
+            "modelId": "chrysler-crossfire",
+            "name": "Crossfire (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "chrysler-crossfire-crossfire-2007-3-2l-v6-5at-fwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-2007",
+                "label": "3.2L V6 5AT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-crossfire-crossfire-2007-3-2l-v6-6mt-fwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-2007",
+                "label": "3.2L V6 6MT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-crossfire-crossfire-roadster-2007",
+            "modelId": "chrysler-crossfire",
+            "name": "Crossfire Roadster (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "chrysler-crossfire-crossfire-roadster-2007-3-2l-v6-5at-fwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-roadster-2007",
+                "label": "3.2L V6 5AT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-crossfire-crossfire-roadster-2007-3-2l-v6-6mt-fwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-roadster-2007",
+                "label": "3.2L V6 6MT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-crossfire-crossfire-2004",
+            "modelId": "chrysler-crossfire",
+            "name": "Crossfire (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-crossfire-crossfire-2004-3-2l-v6-5at-335-hp",
+                "generationId": "chrysler-crossfire-crossfire-2004",
+                "label": "3.2L V6 5AT (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 335,
+                "torqueNm": 420,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-crossfire-crossfire-roadster-2004",
+            "modelId": "chrysler-crossfire",
+            "name": "Crossfire Roadster (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "chrysler-crossfire-crossfire-roadster-2004-3-2l-v6-5at-rwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-roadster-2004",
+                "label": "3.2L V6 5AT RWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-crossfire-crossfire-roadster-2004-3-2l-v6-6mt-rwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-roadster-2004",
+                "label": "3.2L V6 6MT RWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-crossfire-crossfire-roadster-2004-2",
+            "modelId": "chrysler-crossfire",
+            "name": "Crossfire Roadster (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-crossfire-crossfire-roadster-2004-2-3-2l-v6-5at-335-hp",
+                "generationId": "chrysler-crossfire-crossfire-roadster-2004-2",
+                "label": "3.2L V6 5AT (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 335,
+                "torqueNm": 420,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-crossfire-crossfire-2003",
+            "modelId": "chrysler-crossfire",
+            "name": "Crossfire (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-crossfire-crossfire-2003-3-2l-v6-5at-rwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-2003",
+                "label": "3.2L V6 5AT RWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "chrysler-crossfire-crossfire-2003-3-2l-v6-6mt-rwd-218-hp",
+                "generationId": "chrysler-crossfire-crossfire-2003",
+                "label": "3.2L V6 6MT RWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 218,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-daytona",
+        "makeId": "chrysler",
+        "name": "Daytona",
+        "yearStart": 1992,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "chrysler-daytona-daytona-1992",
+            "modelId": "chrysler-daytona",
+            "name": "Daytona (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "chrysler-daytona-daytona-1992-2-5l-5mt-fwd-100-hp",
+                "generationId": "chrysler-daytona-daytona-1992",
+                "label": "2.5L 5MT FWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 101,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-daytona-daytona-1992-2-5l-3at-fwd-100-hp",
+                "generationId": "chrysler-daytona-daytona-1992",
+                "label": "2.5L 3AT FWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 101.4,
+                "torqueNm": 183,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-daytona-daytona-1992-3-0l-v6-4at-fwd-141-hp",
+                "generationId": "chrysler-daytona-daytona-1992",
+                "label": "3.0L V6 4AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 143,
+                "torqueNm": 232,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-daytona-daytona-1992-3-0l-v6-5mt-fwd-141-hp",
+                "generationId": "chrysler-daytona-daytona-1992",
+                "label": "3.0L V6 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 143,
+                "torqueNm": 232,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-grand-voyager",
+        "makeId": "chrysler",
+        "name": "Grand Voyager",
+        "yearStart": 2008,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "chrysler-grand-voyager-grand-voyager-as-2008",
+            "modelId": "chrysler-grand-voyager",
+            "name": "Grand Voyager (AS) (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "chrysler-grand-voyager-grand-voyager-as-2008-2-8l-crd-6at-fwd-163-hp",
+                "generationId": "chrysler-grand-voyager-grand-voyager-as-2008",
+                "label": "2.8L CRD 6AT FWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2768,
+                "powerHp": 163,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-grand-voyager-grand-voyager-as-2008-3-3i-v6-4at-fwd-172-hp",
+                "generationId": "chrysler-grand-voyager-grand-voyager-as-2008",
+                "label": "3.3i V6 4AT FWD (172 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 172,
+                "torqueNm": 278,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-grand-voyager-grand-voyager-as-2008-3-8l-v6-6at-fwd-193-hp",
+                "generationId": "chrysler-grand-voyager-grand-voyager-as-2008",
+                "label": "3.8L V6 6AT FWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 193,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-lebaron",
+        "makeId": "chrysler",
+        "name": "LeBaron",
+        "yearStart": 1982,
+        "yearEnd": 1988,
+        "generations": [
+          {
+            "id": "chrysler-lebaron-lebaron-1982",
+            "modelId": "chrysler-lebaron",
+            "name": "LeBaron (1982)",
+            "yearStart": 1982,
+            "yearEnd": 1988,
+            "engines": [
+              {
+                "id": "chrysler-lebaron-lebaron-1982-2-2l-3at-fwd-84-hp",
+                "generationId": "chrysler-lebaron-lebaron-1982",
+                "label": "2.2L 3AT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 85,
+                "torqueNm": 150,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-lebaron-lebaron-1982-2-2l-4mt-fwd-84-hp",
+                "generationId": "chrysler-lebaron-lebaron-1982",
+                "label": "2.2L 4MT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 85,
+                "torqueNm": 150,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-lebaron-lebaron-1982-2-5l-3at-fwd-100-hp",
+                "generationId": "chrysler-lebaron-lebaron-1982",
+                "label": "2.5L 3AT FWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 101.4,
+                "torqueNm": 184,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-lebaron-lebaron-1982-2-6l-3at-fwd-92-hp",
+                "generationId": "chrysler-lebaron-lebaron-1982",
+                "label": "2.6L 3AT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2555,
+                "powerHp": 93,
+                "torqueNm": 178,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-new-yorker",
+        "makeId": "chrysler",
+        "name": "New Yorker",
+        "yearStart": 1955,
+        "yearEnd": 1997,
+        "generations": [
+          {
+            "id": "chrysler-new-yorker-new-yorker-1995",
+            "modelId": "chrysler-new-yorker",
+            "name": "New Yorker (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "chrysler-new-yorker-new-yorker-1995-3-5",
+                "generationId": "chrysler-new-yorker-new-yorker-1995",
+                "label": "3.5",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3523,
+                "powerHp": 211,
+                "torqueNm": 303,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-new-yorker-new-yorker-1955",
+            "modelId": "chrysler-new-yorker",
+            "name": "New Yorker (1955)",
+            "yearStart": 1955,
+            "yearEnd": 1961,
+            "engines": [
+              {
+                "id": "chrysler-new-yorker-new-yorker-1955-5-4",
+                "generationId": "chrysler-new-yorker-new-yorker-1955",
+                "label": "5.4",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5422,
+                "powerHp": 198,
+                "torqueNm": 434,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-pacifica",
+        "makeId": "chrysler",
+        "name": "Pacifica",
+        "yearStart": 2003,
+        "generations": [
+          {
+            "id": "chrysler-pacifica-pacifica-2026",
+            "modelId": "chrysler-pacifica",
+            "name": "Pacifica (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "chrysler-pacifica-pacifica-2026-3-6l-v6-9at-awd-287-hp",
+                "generationId": "chrysler-pacifica-pacifica-2026",
+                "label": "3.6L V6 9AT AWD (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 291,
+                "torqueNm": 355,
+                "transmission": "9-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-pacifica-pacifica-2020",
+            "modelId": "chrysler-pacifica",
+            "name": "Pacifica (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "chrysler-pacifica-pacifica-2020-3-6l-v6-9at-awd-287-hp",
+                "generationId": "chrysler-pacifica-pacifica-2020",
+                "label": "3.6L V6 9AT AWD (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 355,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-pacifica-pacifica-2016",
+            "modelId": "chrysler-pacifica",
+            "name": "Pacifica (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "chrysler-pacifica-pacifica-2016-3-6l-v6-9at-fwd-287-hp",
+                "generationId": "chrysler-pacifica-pacifica-2016",
+                "label": "3.6L V6 9AT FWD (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 291,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pacifica-pacifica-2016-3-6l-v6-ecvt-fwd-287-hp",
+                "generationId": "chrysler-pacifica-pacifica-2016",
+                "label": "3.6L V6 eCVT FWD (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 287,
+                "torqueNm": 355,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-pacifica-pacifica-2003",
+            "modelId": "chrysler-pacifica",
+            "name": "Pacifica (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-pacifica-pacifica-2003-3-5l-v6-4at-fwd-223-hp",
+                "generationId": "chrysler-pacifica-pacifica-2003",
+                "label": "3.5L V6 4AT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 339,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pacifica-pacifica-2003-3-8l-v6-4at-fwd-213-hp",
+                "generationId": "chrysler-pacifica-pacifica-2003",
+                "label": "3.8L V6 4AT FWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 218,
+                "torqueNm": 323,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pacifica-pacifica-2003-4-0l-v6-6at-awd-256-hp",
+                "generationId": "chrysler-pacifica-pacifica-2003",
+                "label": "4.0L V6 6AT AWD (256 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3952,
+                "powerHp": 256,
+                "torqueNm": 355,
+                "transmission": "6-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pacifica-pacifica-2003-4-0l-v6-6at-fwd-256-hp",
+                "generationId": "chrysler-pacifica-pacifica-2003",
+                "label": "4.0L V6 6AT FWD (256 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3952,
+                "powerHp": 256,
+                "torqueNm": 355,
+                "transmission": "6-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-pt-cruiser",
+        "makeId": "chrysler",
+        "name": "PT Cruiser",
+        "yearStart": 2000,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "chrysler-pt-cruiser-pt-cruiser-2006",
+            "modelId": "chrysler-pt-cruiser",
+            "name": "PT Cruiser (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-2l-crd-5mt-fwd-150-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.2L CRD 5MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 150,
+                "torqueNm": 300,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-1-6l-5mt-fwd-115-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "1.6L 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 157,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-4l-4at-fwd-143-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.4L 4AT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 143,
+                "torqueNm": 214,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-4l-5mt-fwd-143-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.4L 5MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 143,
+                "torqueNm": 214,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-4l-4at-fwd-150-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.4L 4AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 150,
+                "torqueNm": 224,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-4l-5mt-fwd-150-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.4L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 150,
+                "torqueNm": 224,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-4l-turbo-4at-fwd-180-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.4L Turbo 4AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 179,
+                "torqueNm": 285,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2006-2-4l-gt-turbo-5mt-fwd-223-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2006",
+                "label": "2.4L GT Turbo 5MT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 223,
+                "torqueNm": 332,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2006",
+            "modelId": "chrysler-pt-cruiser",
+            "name": "PT Cruiser Convertible (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2006-2-4l-5mt-fwd-143-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2006",
+                "label": "2.4L 5MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 143,
+                "torqueNm": 220,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2006-2-4l-4at-fwd-150-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2006",
+                "label": "2.4L 4AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 150,
+                "torqueNm": 224,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2006-2-4l-5mt-fwd-150-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2006",
+                "label": "2.4L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 150,
+                "torqueNm": 224,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2006-2-4l-turbo-4at-fwd-180-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2006",
+                "label": "2.4L Turbo 4AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 179,
+                "torqueNm": 285,
+                "transmission": "4 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2006-2-4l-gt-turbo-5mt-fwd-223-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2006",
+                "label": "2.4L GT Turbo 5MT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 223,
+                "torqueNm": 332,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2004",
+            "modelId": "chrysler-pt-cruiser",
+            "name": "PT Cruiser Convertible (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2004-2-4l-5mt-fwd-143-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2004",
+                "label": "2.4L 5MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 143,
+                "torqueNm": 214,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2004-2-4l-turbo-4at-fwd-182-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2004",
+                "label": "2.4L Turbo 4AT FWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 182,
+                "torqueNm": 285,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-convertible-2004-2-4l-turbo-5mt-fwd-223-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-convertible-2004",
+                "label": "2.4L Turbo 5MT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 223,
+                "torqueNm": 332,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-pt-cruiser-pt-cruiser-2000",
+            "modelId": "chrysler-pt-cruiser",
+            "name": "PT Cruiser (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2000-2-2l-crd-5mt-fwd-121-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2000",
+                "label": "2.2L CRD 5MT FWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2148,
+                "powerHp": 121,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2000-1-6l-5mt-fwd-116-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2000",
+                "label": "1.6L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 157,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2000-2-0l-4at-fwd-141-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2000",
+                "label": "2.0L 4AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 141,
+                "torqueNm": 188,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2000-2-0l-5mt-fwd-141-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2000",
+                "label": "2.0L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 141,
+                "torqueNm": 188,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2000-2-4l-5mt-fwd-143-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2000",
+                "label": "2.4L 5MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 143,
+                "torqueNm": 214,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-pt-cruiser-pt-cruiser-2000-2-4l-turbo-5mt-fwd-223-hp",
+                "generationId": "chrysler-pt-cruiser-pt-cruiser-2000",
+                "label": "2.4L Turbo 5MT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 223,
+                "torqueNm": 332,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-saratoga",
+        "makeId": "chrysler",
+        "name": "Saratoga",
+        "yearStart": 1989,
+        "yearEnd": 1995,
+        "generations": [
+          {
+            "id": "chrysler-saratoga-saratoga-1989",
+            "modelId": "chrysler-saratoga",
+            "name": "Saratoga (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "chrysler-saratoga-saratoga-1989-2-5l-3at-fwd-97-hp",
+                "generationId": "chrysler-saratoga-saratoga-1989",
+                "label": "2.5L 3AT FWD (97 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 99,
+                "torqueNm": 184,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-saratoga-saratoga-1989-2-5l-5mt-fwd-97-hp",
+                "generationId": "chrysler-saratoga-saratoga-1989",
+                "label": "2.5L 5MT FWD (97 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 99,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-saratoga-saratoga-1989-3-0l-v6-4at-fwd-141-hp",
+                "generationId": "chrysler-saratoga-saratoga-1989",
+                "label": "3.0L V6 4AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 141,
+                "torqueNm": 225,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-sebring",
+        "makeId": "chrysler",
+        "name": "Sebring",
+        "yearStart": 2000,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "chrysler-sebring-sebring-convertible-2007",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Convertible (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-convertible-2007-2-0l-crd-6mt-140-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2007",
+                "label": "2.0L CRD 6MT (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1969,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2007-2-4l-4at-175-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2007",
+                "label": "2.4L 4AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2007-2-7l-4at-192-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2007",
+                "label": "2.7L 4AT (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 192,
+                "torqueNm": 256,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2007-3-5l-6at-238-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2007",
+                "label": "3.5L 6AT (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 238,
+                "torqueNm": 315,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-sedan-2006",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Sedan (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-sedan-2006-2-0l-crd-6mt-fwd-140-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2006",
+                "label": "2.0L CRD 6MT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2006-2-0l-5mt-fwd-152-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2006",
+                "label": "2.0L 5MT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 152,
+                "torqueNm": 190,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2006-2-4l-4at-fwd-175-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2006",
+                "label": "2.4L 4AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 222,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2006-2-7l-4at-fwd-194-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2006",
+                "label": "2.7L 4AT FWD (194 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 193,
+                "torqueNm": 298,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2006-3-5l-6at-fwd-253-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2006",
+                "label": "3.5L 6AT FWD (253 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 339,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-convertible-2003",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Convertible (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-convertible-2003-2-0l-5mt-fwd-139-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2003",
+                "label": "2.0L 5MT FWD (139 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 141,
+                "torqueNm": 188,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2003-2-4l-4at-fwd-150-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2003",
+                "label": "2.4L 4AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2492,
+                "powerHp": 152,
+                "torqueNm": 226,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2003-2-7l-v6-4at-fwd-200-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2003",
+                "label": "2.7L V6 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 262,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-coupe-2003",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Coupe (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-coupe-2003-2-4l-5mt-fwd-150-hp",
+                "generationId": "chrysler-sebring-sebring-coupe-2003",
+                "label": "2.4L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 150,
+                "torqueNm": 214,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-coupe-2003-3-0l-v6-5mt-fwd-203-hp",
+                "generationId": "chrysler-sebring-sebring-coupe-2003",
+                "label": "3.0L V6 5MT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 203,
+                "torqueNm": 278,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-sedan-2003",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Sedan (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-sedan-2003-2-0l-5mt-fwd-141-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2003",
+                "label": "2.0L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 141,
+                "torqueNm": 188,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2003-2-4l-turbo-5mt-fwd-215-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2003",
+                "label": "2.4L Turbo 5MT FWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 215,
+                "torqueNm": 307,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2003-2-7l-v6-4at-fwd-203-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2003",
+                "label": "2.7L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 260,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-convertible-2001",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Convertible (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-convertible-2001-2-0l-5mt-fwd-139-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2001",
+                "label": "2.0L 5MT FWD (139 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 141,
+                "torqueNm": 188,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2001-2-4l-4at-fwd-150-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2001",
+                "label": "2.4L 4AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 152,
+                "torqueNm": 226,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2001-2-4l-turbo-5mt-fwd-215-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2001",
+                "label": "2.4L Turbo 5MT FWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 218,
+                "torqueNm": 332,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-convertible-2001-2-7l-v6-4at-fwd-200-hp",
+                "generationId": "chrysler-sebring-sebring-convertible-2001",
+                "label": "2.7L V6 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 262,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-sedan-2001",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Sedan (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-sedan-2001-2-0l-5mt-fwd-193-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2001",
+                "label": "2.0L 5MT FWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 193,
+                "torqueNm": 188,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2001-2-4l-5mt-fwd-152-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2001",
+                "label": "2.4L 5MT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 152,
+                "torqueNm": 226,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2001-2-4l-turbo-5mt-fwd-218-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2001",
+                "label": "2.4L Turbo 5MT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 218,
+                "torqueNm": 332,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-sedan-2001-2-7l-v6-5mt-fwd-203-hp",
+                "generationId": "chrysler-sebring-sebring-sedan-2001",
+                "label": "2.7L V6 5MT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 262,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-sebring-sebring-coupe-2000",
+            "modelId": "chrysler-sebring",
+            "name": "Sebring Coupe (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "chrysler-sebring-sebring-coupe-2000-2-4l-5mt-141-hp",
+                "generationId": "chrysler-sebring-sebring-coupe-2000",
+                "label": "2.4L 5MT (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 141,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-coupe-2000-2-4l-5mt-150-hp",
+                "generationId": "chrysler-sebring-sebring-coupe-2000",
+                "label": "2.4L 5MT (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 150,
+                "torqueNm": 214,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-sebring-sebring-coupe-2000-3-0l-v6-5mt-203-hp",
+                "generationId": "chrysler-sebring-sebring-coupe-2000",
+                "label": "3.0L V6 5MT (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 203,
+                "torqueNm": 278,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-town-and-country",
+        "makeId": "chrysler",
+        "name": "Town & Country",
+        "yearStart": 2000,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "chrysler-town-and-country-town-and-country-2007",
+            "modelId": "chrysler-town-and-country",
+            "name": "Town & Country (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "chrysler-town-and-country-town-and-country-2007-3-3l-v6-4at-fwd-178-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2007",
+                "label": "3.3L V6 4AT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 178,
+                "torqueNm": 278,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2007-3-6l-v6-6at-fwd-286-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2007",
+                "label": "3.6L V6 6AT FWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2007-3-8l-v6-6at-fwd-200-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2007",
+                "label": "3.8L V6 6AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 200,
+                "torqueNm": 312,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2007-4-0l-v6-6at-fwd-257-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2007",
+                "label": "4.0L V6 6AT FWD (257 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3952,
+                "powerHp": 257,
+                "torqueNm": 351,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-town-and-country-town-and-country-2004",
+            "modelId": "chrysler-town-and-country",
+            "name": "Town & Country (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "chrysler-town-and-country-town-and-country-2004-3-3l-v6-4at-182-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2004",
+                "label": "3.3L V6 4AT (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 182,
+                "torqueNm": 339,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2004-3-8l-v6-4at-208-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2004",
+                "label": "3.8L V6 4AT (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 208,
+                "torqueNm": 325,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chrysler-town-and-country-town-and-country-2000",
+            "modelId": "chrysler-town-and-country",
+            "name": "Town & Country (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "chrysler-town-and-country-town-and-country-2000-2-5l-crd-5mt-145-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2000",
+                "label": "2.5L CRD 5MT (145 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 141,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2000-2-4l-5mt-147-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2000",
+                "label": "2.4L 5MT (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 147,
+                "torqueNm": 218,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2000-3-3l-v6-4at-182-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2000",
+                "label": "3.3L V6 4AT (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 182,
+                "torqueNm": 278,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-town-and-country-town-and-country-2000-3-8l-v6-4at-218-hp",
+                "generationId": "chrysler-town-and-country-town-and-country-2000",
+                "label": "3.8L V6 4AT (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 218,
+                "torqueNm": 332,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chrysler-voyager",
+        "makeId": "chrysler",
+        "name": "Voyager",
+        "yearStart": 2000,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "chrysler-voyager-voyager-2000",
+            "modelId": "chrysler-voyager",
+            "name": "Voyager (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "chrysler-voyager-voyager-2000-2-5l-crd-4at-fwd-141-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "2.5L CRD 4AT FWD (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 141,
+                "torqueNm": 320,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-2-5l-crd-5mt-fwd-141-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "2.5L CRD 5MT FWD (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 141,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-2-4l-4at-fwd-147-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "2.4L 4AT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 147,
+                "torqueNm": 218,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-2-4l-5mt-fwd-147-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "2.4L 5MT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 147,
+                "torqueNm": 218,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-3-3l-v6-4at-awd-182-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "3.3L V6 4AT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 174,
+                "torqueNm": 278,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-3-3l-v6-4at-fwd-182-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "3.3L V6 4AT FWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 174,
+                "torqueNm": 278,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-3-8l-v6-4at-awd-217-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "3.8L V6 4AT AWD (217 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 218,
+                "torqueNm": 332,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chrysler-voyager-voyager-2000-3-8l-v6-4at-fwd-217-hp",
+                "generationId": "chrysler-voyager-voyager-2000",
+                "label": "3.8L V6 4AT FWD (217 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 218,
+                "torqueNm": 332,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

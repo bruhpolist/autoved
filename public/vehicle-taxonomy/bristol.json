@@ -1,0 +1,409 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "bristol",
+    "group": "bristol",
+    "name": "Bristol",
+    "models": [
+      {
+        "id": "bristol-411",
+        "makeId": "bristol",
+        "name": "411",
+        "yearStart": 1972,
+        "yearEnd": 1974,
+        "generations": [
+          {
+            "id": "bristol-411-411-1972",
+            "modelId": "bristol-411",
+            "name": "411 (1972)",
+            "yearStart": 1972,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "bristol-411-411-1972-6-3l-v8-3at-340-hp",
+                "generationId": "bristol-411-411-1972",
+                "label": "6.3L V8 3AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6286,
+                "powerHp": 340,
+                "torqueNm": 576,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bristol-412",
+        "makeId": "bristol",
+        "name": "412",
+        "yearStart": 1975,
+        "yearEnd": 1978,
+        "generations": [
+          {
+            "id": "bristol-412-412-1975",
+            "modelId": "bristol-412",
+            "name": "412 (1975)",
+            "yearStart": 1975,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "bristol-412-412-1975-6-6l-v8-3at-264-hp",
+                "generationId": "bristol-412-412-1975",
+                "label": "6.6L V8 3AT (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6556,
+                "powerHp": 264,
+                "torqueNm": 454,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bristol-603",
+        "makeId": "bristol",
+        "name": "603",
+        "yearStart": 1976,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "bristol-603-603-1982",
+            "modelId": "bristol-603",
+            "name": "603 (1982)",
+            "yearStart": 1982,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "bristol-603-603-1982-5-9l-v8-3at-172-hp",
+                "generationId": "bristol-603-603-1982",
+                "label": "5.9L V8 3AT (172 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 172,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bristol-603-603-1976",
+            "modelId": "bristol-603",
+            "name": "603 (1976)",
+            "yearStart": 1976,
+            "yearEnd": 1982,
+            "engines": [
+              {
+                "id": "bristol-603-603-1976-5-9-v8",
+                "generationId": "bristol-603-603-1976",
+                "label": "5.9 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 175,
+                "torqueNm": 366,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bristol-blenheim",
+        "makeId": "bristol",
+        "name": "Blenheim",
+        "yearStart": 1994,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "bristol-blenheim-blenheim-2004",
+            "modelId": "bristol-blenheim",
+            "name": "Blenheim (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bristol-blenheim-blenheim-2004-5-6l-v8-5at-rwd-375-hp",
+                "generationId": "bristol-blenheim-blenheim-2004",
+                "label": "5.6L V8 5AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 375,
+                "torqueNm": 530,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bristol-blenheim-blenheim-2004-5-9l-v8-4at-rwd-390-hp",
+                "generationId": "bristol-blenheim-blenheim-2004",
+                "label": "5.9L V8 4AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 390,
+                "torqueNm": 530,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bristol-blenheim-blenheim-2004-5-9l-v8-4at-rwd-400-hp",
+                "generationId": "bristol-blenheim-blenheim-2004",
+                "label": "5.9L V8 4AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 400,
+                "torqueNm": 530,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bristol-blenheim-blenheim-2002",
+            "modelId": "bristol-blenheim",
+            "name": "Blenheim (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bristol-blenheim-blenheim-2002-5-9l-v8-4at-350-hp",
+                "generationId": "bristol-blenheim-blenheim-2002",
+                "label": "5.9L V8 4AT (350 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 350,
+                "torqueNm": 530,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bristol-blenheim-blenheim-1999",
+            "modelId": "bristol-blenheim",
+            "name": "Blenheim (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bristol-blenheim-blenheim-1999-5-9l-v8-4at-rwd-350-hp",
+                "generationId": "bristol-blenheim-blenheim-1999",
+                "label": "5.9L V8 4AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 350,
+                "torqueNm": 530,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bristol-blenheim-blenheim-1999-5-9l-v8-4at-rwd-400-hp",
+                "generationId": "bristol-blenheim-blenheim-1999",
+                "label": "5.9L V8 4AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 400,
+                "torqueNm": 556,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bristol-blenheim-blenheim-1998",
+            "modelId": "bristol-blenheim",
+            "name": "Blenheim (1998)",
+            "yearStart": 1998,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "bristol-blenheim-blenheim-1998-5-9-v8",
+                "generationId": "bristol-blenheim-blenheim-1998",
+                "label": "5.9 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bristol-blenheim-blenheim-1994",
+            "modelId": "bristol-blenheim",
+            "name": "Blenheim (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "bristol-blenheim-blenheim-1994-5-9-v8-4at-231-hp",
+                "generationId": "bristol-blenheim-blenheim-1994",
+                "label": "5.9 V8 4AT (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 231,
+                "torqueNm": 440,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bristol-bullet",
+        "makeId": "bristol",
+        "name": "Bullet",
+        "yearStart": 2017,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "bristol-bullet-bullet-2017",
+            "modelId": "bristol-bullet",
+            "name": "Bullet (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "bristol-bullet-bullet-2017-4-8l-v8-6at-rwd-370-hp",
+                "generationId": "bristol-bullet-bullet-2017",
+                "label": "4.8L V8 6AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 374,
+                "torqueNm": 502,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bristol-bullet-bullet-2017-4-8l-v8-6mt-rwd-370-hp",
+                "generationId": "bristol-bullet-bullet-2017",
+                "label": "4.8L V8 6MT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 374,
+                "torqueNm": 502,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bristol-fighter",
+        "makeId": "bristol",
+        "name": "Fighter",
+        "yearStart": 2002,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "bristol-fighter-fighter-2006",
+            "modelId": "bristol-fighter",
+            "name": "Fighter (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bristol-fighter-fighter-2006-8-0l-v10-6mt-rwd-1026-hp",
+                "generationId": "bristol-fighter-fighter-2006",
+                "label": "8.0L V10 6MT RWD (1026 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 7994,
+                "powerHp": 1026,
+                "torqueNm": 1405,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bristol-fighter-fighter-2002",
+            "modelId": "bristol-fighter",
+            "name": "Fighter (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bristol-fighter-fighter-2002-8-0l-v10-6mt-rwd-532-hp",
+                "generationId": "bristol-fighter-fighter-2002",
+                "label": "8.0L V10 6MT RWD (532 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 7994,
+                "powerHp": 532,
+                "torqueNm": 712,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bristol-fighter-fighter-2002-8-0l-v10-6mt-rwd-636-hp",
+                "generationId": "bristol-fighter-fighter-2002",
+                "label": "8.0L V10 6MT RWD (636 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 7994,
+                "powerHp": 636,
+                "torqueNm": 800,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bristol-series-6",
+        "makeId": "bristol",
+        "name": "Series 6",
+        "yearStart": 2010,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "bristol-series-6-series-6-2010",
+            "modelId": "bristol-series-6",
+            "name": "Series 6 (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bristol-series-6-series-6-2010-5-9l-v8-4at-390-hp",
+                "generationId": "bristol-series-6-series-6-2010",
+                "label": "5.9L V8 4AT (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 390,
+                "torqueNm": 530,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

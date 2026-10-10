@@ -1,0 +1,2314 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "aston-martin",
+    "group": "aston-martin",
+    "name": "Aston Martin",
+    "models": [
+      {
+        "id": "aston-martin-cygnet",
+        "makeId": "aston-martin",
+        "name": "Cygnet",
+        "yearStart": 2011,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "aston-martin-cygnet-cygnet-2011",
+            "modelId": "aston-martin-cygnet",
+            "name": "Cygnet (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "aston-martin-cygnet-cygnet-2011-1-3l-6mt-98-hp",
+                "generationId": "aston-martin-cygnet-cygnet-2011",
+                "label": "1.3L 6MT (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1329,
+                "powerHp": 98,
+                "torqueNm": 125,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "aston-martin-cygnet-cygnet-2011-1-3l-cvt-98-hp",
+                "generationId": "aston-martin-cygnet-cygnet-2011",
+                "label": "1.3L CVT (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1329,
+                "powerHp": 98,
+                "torqueNm": 125,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db-ar1",
+        "makeId": "aston-martin",
+        "name": "DB AR1",
+        "yearStart": 2003,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "aston-martin-db-ar1-db-ar1-2003",
+            "modelId": "aston-martin-db-ar1",
+            "name": "DB AR1 (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "aston-martin-db-ar1-db-ar1-2003-5-9l-v12-6mt-420-hp",
+                "generationId": "aston-martin-db-ar1-db-ar1-2003",
+                "label": "5.9L V12 6MT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 420,
+                "torqueNm": 542,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db11",
+        "makeId": "aston-martin",
+        "name": "DB11",
+        "yearStart": 2016,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "aston-martin-db11-db11-2018",
+            "modelId": "aston-martin-db11",
+            "name": "DB11 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "aston-martin-db11-db11-2018-5-2l-v12-8at-630-hp",
+                "generationId": "aston-martin-db11-db11-2018",
+                "label": "5.2L V12 8AT (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 630,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db11-db11-2016",
+            "modelId": "aston-martin-db11",
+            "name": "DB11 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "aston-martin-db11-db11-2016-4-0l-v8-8at-rwd-510-hp",
+                "generationId": "aston-martin-db11-db11-2016",
+                "label": "4.0L V8 8AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3983,
+                "powerHp": 510,
+                "torqueNm": 675,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db11-db11-2016-5-2l-v12-8at-rwd-608-hp",
+                "generationId": "aston-martin-db11-db11-2016",
+                "label": "5.2L V12 8AT RWD (608 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 608,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db11-volante",
+        "makeId": "aston-martin",
+        "name": "DB11 Volante",
+        "yearStart": 2018,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "aston-martin-db11-volante-db11-volante-2018",
+            "modelId": "aston-martin-db11-volante",
+            "name": "DB11 Volante (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "aston-martin-db11-volante-db11-volante-2018-4-0-v8-8at-510-hp",
+                "generationId": "aston-martin-db11-volante-db11-volante-2018",
+                "label": "4.0 V8 8AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3983,
+                "powerHp": 503,
+                "torqueNm": 675,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db12",
+        "makeId": "aston-martin",
+        "name": "DB12",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "aston-martin-db12-db12-2023",
+            "modelId": "aston-martin-db12",
+            "name": "DB12 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "aston-martin-db12-db12-2023-4-0l-v8-8at-rwd-680-hp",
+                "generationId": "aston-martin-db12-db12-2023",
+                "label": "4.0L V8 8AT RWD (680 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 680,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db12-volante",
+        "makeId": "aston-martin",
+        "name": "DB12 Volante",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "aston-martin-db12-volante-db12-volante-2023",
+            "modelId": "aston-martin-db12-volante",
+            "name": "DB12 Volante (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "aston-martin-db12-volante-db12-volante-2023-4-0l-v8-turbo-8at-rwd-680-hp",
+                "generationId": "aston-martin-db12-volante-db12-volante-2023",
+                "label": "4.0L V8 Turbo 8AT RWD (680 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 680,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db6",
+        "makeId": "aston-martin",
+        "name": "DB6",
+        "yearStart": 1965,
+        "yearEnd": 1970,
+        "generations": [
+          {
+            "id": "aston-martin-db6-db6-1965",
+            "modelId": "aston-martin-db6",
+            "name": "DB6 (1965)",
+            "yearStart": 1965,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "aston-martin-db6-db6-1965-4-0l-5mt-286-hp",
+                "generationId": "aston-martin-db6-db6-1965",
+                "label": "4.0L 5MT (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 286,
+                "torqueNm": 370,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db6-volante",
+        "makeId": "aston-martin",
+        "name": "DB6 Volante",
+        "yearStart": 1965,
+        "yearEnd": 1970,
+        "generations": [
+          {
+            "id": "aston-martin-db6-volante-db6-volante-1965",
+            "modelId": "aston-martin-db6-volante",
+            "name": "DB6 Volante (1965)",
+            "yearStart": 1965,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "aston-martin-db6-volante-db6-volante-1965-4-0l-5mt-286-hp",
+                "generationId": "aston-martin-db6-volante-db6-volante-1965",
+                "label": "4.0L 5MT (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 286,
+                "torqueNm": 370,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db7",
+        "makeId": "aston-martin",
+        "name": "DB7",
+        "yearStart": 1993,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "aston-martin-db7-db7-2003",
+            "modelId": "aston-martin-db7",
+            "name": "DB7 (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "aston-martin-db7-db7-2003-5-9l-v12-6mt-435-hp",
+                "generationId": "aston-martin-db7-db7-2003",
+                "label": "5.9L V12 6MT (435 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 435,
+                "torqueNm": 556,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db7-db7-2003-2",
+            "modelId": "aston-martin-db7",
+            "name": "DB7 (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "aston-martin-db7-db7-2003-2-5-9-v12-6mt-440-hp",
+                "generationId": "aston-martin-db7-db7-2003-2",
+                "label": "5.9 V12 6MT (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 440,
+                "torqueNm": 556,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db7-db7-1999",
+            "modelId": "aston-martin-db7",
+            "name": "DB7 (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "aston-martin-db7-db7-1999-5-9l-v12-5at-420-hp",
+                "generationId": "aston-martin-db7-db7-1999",
+                "label": "5.9L V12 5AT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 420,
+                "torqueNm": 540,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db7-db7-1999-5-9l-v12-6mt-420-hp",
+                "generationId": "aston-martin-db7-db7-1999",
+                "label": "5.9L V12 6MT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 420,
+                "torqueNm": 540,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db7-db7-1993",
+            "modelId": "aston-martin-db7",
+            "name": "DB7 (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "aston-martin-db7-db7-1993-3-2l-4at-340-hp",
+                "generationId": "aston-martin-db7-db7-1993",
+                "label": "3.2L 4AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3229,
+                "powerHp": 340,
+                "torqueNm": 500,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db7-db7-1993-3-2l-5mt-340-hp",
+                "generationId": "aston-martin-db7-db7-1993",
+                "label": "3.2L 5MT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3229,
+                "powerHp": 340,
+                "torqueNm": 500,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db7-volante",
+        "makeId": "aston-martin",
+        "name": "DB7 Volante",
+        "yearStart": 1996,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "aston-martin-db7-volante-db7-volante-1999",
+            "modelId": "aston-martin-db7-volante",
+            "name": "DB7 Volante (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "aston-martin-db7-volante-db7-volante-1999-5-9l-v12-5at-420-hp",
+                "generationId": "aston-martin-db7-volante-db7-volante-1999",
+                "label": "5.9L V12 5AT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 420,
+                "torqueNm": 540,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db7-volante-db7-volante-1999-5-9l-v12-6mt-420-hp",
+                "generationId": "aston-martin-db7-volante-db7-volante-1999",
+                "label": "5.9L V12 6MT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 420,
+                "torqueNm": 540,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db7-volante-db7-volante-1996",
+            "modelId": "aston-martin-db7-volante",
+            "name": "DB7 Volante (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "aston-martin-db7-volante-db7-volante-1996-3-2l-4at-340-hp",
+                "generationId": "aston-martin-db7-volante-db7-volante-1996",
+                "label": "3.2L 4AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3239,
+                "powerHp": 340,
+                "torqueNm": 500,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db7-volante-db7-volante-1996-3-2l-5mt-340-hp",
+                "generationId": "aston-martin-db7-volante-db7-volante-1996",
+                "label": "3.2L 5MT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3239,
+                "powerHp": 340,
+                "torqueNm": 500,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db9",
+        "makeId": "aston-martin",
+        "name": "DB9",
+        "yearStart": 2004,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "aston-martin-db9-db9-2014",
+            "modelId": "aston-martin-db9",
+            "name": "DB9 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "aston-martin-db9-db9-2014-6-0-v12-6at-517-hp",
+                "generationId": "aston-martin-db9-db9-2014",
+                "label": "6.0 V12 6AT (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 620,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db9-db9-2013",
+            "modelId": "aston-martin-db9",
+            "name": "DB9 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "aston-martin-db9-db9-2013-5-9l-v12-6at-517-hp",
+                "generationId": "aston-martin-db9-db9-2013",
+                "label": "5.9L V12 6AT (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 620,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db9-db9-2013-5-9l-v12-6mt-517-hp",
+                "generationId": "aston-martin-db9-db9-2013",
+                "label": "5.9L V12 6MT (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 620,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db9-db9-2010",
+            "modelId": "aston-martin-db9",
+            "name": "DB9 (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-db9-db9-2010-6-0l-v12-6at-rwd-477-hp",
+                "generationId": "aston-martin-db9-db9-2010",
+                "label": "6.0L V12 6AT RWD (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 477,
+                "torqueNm": 599,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db9-db9-2010-6-0l-v12-6mt-rwd-477-hp",
+                "generationId": "aston-martin-db9-db9-2010",
+                "label": "6.0L V12 6MT RWD (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 477,
+                "torqueNm": 599,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db9-db9-2004",
+            "modelId": "aston-martin-db9",
+            "name": "DB9 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "aston-martin-db9-db9-2004-6-0l-v12-6at-450-hp",
+                "generationId": "aston-martin-db9-db9-2004",
+                "label": "6.0L V12 6AT (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 450,
+                "torqueNm": 570,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db9-db9-2004-6-0l-v12-6mt-450-hp",
+                "generationId": "aston-martin-db9-db9-2004",
+                "label": "6.0L V12 6MT (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 450,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-db9-volante",
+        "makeId": "aston-martin",
+        "name": "DB9 Volante",
+        "yearStart": 2004,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "aston-martin-db9-volante-db9-volante-2013",
+            "modelId": "aston-martin-db9-volante",
+            "name": "DB9 Volante (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "aston-martin-db9-volante-db9-volante-2013-5-9l-v12-6at-rwd-517-hp",
+                "generationId": "aston-martin-db9-volante-db9-volante-2013",
+                "label": "5.9L V12 6AT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 620,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db9-volante-db9-volante-2013-5-9l-v12-6mt-rwd-517-hp",
+                "generationId": "aston-martin-db9-volante-db9-volante-2013",
+                "label": "5.9L V12 6MT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 620,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db9-volante-db9-volante-2010",
+            "modelId": "aston-martin-db9-volante",
+            "name": "DB9 Volante (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-db9-volante-db9-volante-2010-6-0l-v12-6at-477-hp",
+                "generationId": "aston-martin-db9-volante-db9-volante-2010",
+                "label": "6.0L V12 6AT (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 477,
+                "torqueNm": 599,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db9-volante-db9-volante-2010-6-0l-v12-6mt-477-hp",
+                "generationId": "aston-martin-db9-volante-db9-volante-2010",
+                "label": "6.0L V12 6MT (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 477,
+                "torqueNm": 599,
+                "transmission": "six-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-db9-volante-db9-volante-2004",
+            "modelId": "aston-martin-db9-volante",
+            "name": "DB9 Volante (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "aston-martin-db9-volante-db9-volante-2004-6-0-v12-6at-450-hp",
+                "generationId": "aston-martin-db9-volante-db9-volante-2004",
+                "label": "6.0 V12 6AT (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 450,
+                "torqueNm": 570,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-db9-volante-db9-volante-2004-6-0-v12-6mt-450-hp",
+                "generationId": "aston-martin-db9-volante-db9-volante-2004",
+                "label": "6.0 V12 6MT (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 450,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-dbs",
+        "makeId": "aston-martin",
+        "name": "DBS",
+        "yearStart": 1967,
+        "generations": [
+          {
+            "id": "aston-martin-dbs-dbs-2023",
+            "modelId": "aston-martin-dbs",
+            "name": "DBS (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "aston-martin-dbs-dbs-2023-5-2l-v12-8at-rwd-770-hp",
+                "generationId": "aston-martin-dbs-dbs-2023",
+                "label": "5.2L V12 8AT RWD (770 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 770,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-dbs-dbs-2019",
+            "modelId": "aston-martin-dbs",
+            "name": "DBS (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "aston-martin-dbs-dbs-2019-5-2l-v12-8at-725-hp",
+                "generationId": "aston-martin-dbs-dbs-2019",
+                "label": "5.2L V12 8AT (725 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 725,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-dbs-dbs-2018",
+            "modelId": "aston-martin-dbs",
+            "name": "DBS (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "aston-martin-dbs-dbs-2018-5-2l-v12-8at-725-hp",
+                "generationId": "aston-martin-dbs-dbs-2018",
+                "label": "5.2L V12 8AT (725 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 725,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-dbs-dbs-2008",
+            "modelId": "aston-martin-dbs",
+            "name": "DBS (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-dbs-dbs-2008-5-9l-v12-6at-rwd-517-hp",
+                "generationId": "aston-martin-dbs-dbs-2008",
+                "label": "5.9L V12 6AT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 569,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-dbs-dbs-2008-5-9l-v12-6mt-rwd-517-hp",
+                "generationId": "aston-martin-dbs-dbs-2008",
+                "label": "5.9L V12 6MT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 569,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-dbs-dbs-1967",
+            "modelId": "aston-martin-dbs",
+            "name": "DBS (1967)",
+            "yearStart": 1967,
+            "yearEnd": 1972,
+            "engines": [
+              {
+                "id": "aston-martin-dbs-dbs-1967-4-0l-5mt-286-hp",
+                "generationId": "aston-martin-dbs-dbs-1967",
+                "label": "4.0L 5MT (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 286,
+                "torqueNm": 380,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-dbs-volante",
+        "makeId": "aston-martin",
+        "name": "DBS Volante",
+        "yearStart": 2009,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "aston-martin-dbs-volante-dbs-volante-2009",
+            "modelId": "aston-martin-dbs-volante",
+            "name": "DBS Volante (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-dbs-volante-dbs-volante-2009-5-9l-v12-6at-rwd-517-hp",
+                "generationId": "aston-martin-dbs-volante-dbs-volante-2009",
+                "label": "5.9L V12 6AT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 569,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-dbs-volante-dbs-volante-2009-5-9l-v12-6mt-rwd-517-hp",
+                "generationId": "aston-martin-dbs-volante-dbs-volante-2009",
+                "label": "5.9L V12 6MT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 569,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-dbx",
+        "makeId": "aston-martin",
+        "name": "DBX",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "aston-martin-dbx-dbx-2025",
+            "modelId": "aston-martin-dbx",
+            "name": "DBX (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "aston-martin-dbx-dbx-2025-4-0l-v8-9at-awd-727-hp",
+                "generationId": "aston-martin-dbx-dbx-2025",
+                "label": "4.0L V8 9AT AWD (727 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 727,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-dbx-dbx-2022",
+            "modelId": "aston-martin-dbx",
+            "name": "DBX (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "aston-martin-dbx-dbx-2022-4-0l-v8-twin-turbo-9at-awd-707-hp",
+                "generationId": "aston-martin-dbx-dbx-2022",
+                "label": "4.0L V8 Twin Turbo 9AT AWD (707 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 707,
+                "torqueNm": 900,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-dbx-dbx-2020",
+            "modelId": "aston-martin-dbx",
+            "name": "DBX (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "aston-martin-dbx-dbx-2020-4-0l-v8-9at-550-hp",
+                "generationId": "aston-martin-dbx-dbx-2020",
+                "label": "4.0L V8 9AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 550,
+                "torqueNm": 700,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-lagonda",
+        "makeId": "aston-martin",
+        "name": "Lagonda",
+        "yearStart": 1976,
+        "yearEnd": 1989,
+        "generations": [
+          {
+            "id": "aston-martin-lagonda-lagonda-1986",
+            "modelId": "aston-martin-lagonda",
+            "name": "Lagonda (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "aston-martin-lagonda-lagonda-1986-5-4l-v8-3at-313-hp",
+                "generationId": "aston-martin-lagonda-lagonda-1986",
+                "label": "5.4L V8 3AT (313 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5341,
+                "powerHp": 313,
+                "torqueNm": 434,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-lagonda-lagonda-1976",
+            "modelId": "aston-martin-lagonda",
+            "name": "Lagonda (1976)",
+            "yearStart": 1976,
+            "yearEnd": 1986,
+            "engines": [
+              {
+                "id": "aston-martin-lagonda-lagonda-1976-5-4l-v8-3at-280-hp",
+                "generationId": "aston-martin-lagonda-lagonda-1976",
+                "label": "5.4L V8 3AT (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5341,
+                "powerHp": 280,
+                "torqueNm": 488,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-one-77",
+        "makeId": "aston-martin",
+        "name": "One-77",
+        "yearStart": 2009,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "aston-martin-one-77-one-77-2009",
+            "modelId": "aston-martin-one-77",
+            "name": "One-77 (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-one-77-one-77-2009-7-3-v12-6at-760-hp",
+                "generationId": "aston-martin-one-77-one-77-2009",
+                "label": "7.3 V12 6AT (760 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7312,
+                "powerHp": 760,
+                "torqueNm": 750,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-rapide",
+        "makeId": "aston-martin",
+        "name": "Rapide",
+        "yearStart": 2010,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "aston-martin-rapide-rapide-2010",
+            "modelId": "aston-martin-rapide",
+            "name": "Rapide (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "aston-martin-rapide-rapide-2010-6-0l-v12-7at-476-hp",
+                "generationId": "aston-martin-rapide-rapide-2010",
+                "label": "6.0L V12 7AT (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 476,
+                "torqueNm": 601,
+                "transmission": "6-speed automatic (Touchtronic 2)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-rapide-amr",
+        "makeId": "aston-martin",
+        "name": "Rapide AMR",
+        "yearStart": 2017,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "aston-martin-rapide-amr-rapide-amr-2017",
+            "modelId": "aston-martin-rapide-amr",
+            "name": "Rapide AMR (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "aston-martin-rapide-amr-rapide-amr-2017-6-0l-v12-8at-rwd-603-hp",
+                "generationId": "aston-martin-rapide-amr-rapide-amr-2017",
+                "label": "6.0L V12 8AT RWD (603 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 603,
+                "torqueNm": 630,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-rapide-e",
+        "makeId": "aston-martin",
+        "name": "Rapide E",
+        "yearStart": 2019,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "aston-martin-rapide-e-rapide-e-2019",
+            "modelId": "aston-martin-rapide-e",
+            "name": "Rapide E (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "aston-martin-rapide-e-rapide-e-2019-450-kw-610-hp",
+                "generationId": "aston-martin-rapide-e-rapide-e-2019",
+                "label": "450 Kw (610 HP)",
+                "fuelType": "Electric",
+                "powerHp": 610,
+                "torqueNm": 970,
+                "transmission": "Single speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-rapide-s",
+        "makeId": "aston-martin",
+        "name": "Rapide S",
+        "yearStart": 2013,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "aston-martin-rapide-s-rapide-s-2013",
+            "modelId": "aston-martin-rapide-s",
+            "name": "Rapide S (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-rapide-s-rapide-s-2013-6-0l-v12-6at-558-hp",
+                "generationId": "aston-martin-rapide-s-rapide-s-2013",
+                "label": "6.0L V12 6AT (558 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 558,
+                "torqueNm": 620,
+                "transmission": "six-speed gearbox with electronic shift-by-wire control system",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v12-speedster",
+        "makeId": "aston-martin",
+        "name": "V12 Speedster",
+        "yearStart": 2020,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "aston-martin-v12-speedster-v12-speedster-2020",
+            "modelId": "aston-martin-v12-speedster",
+            "name": "V12 Speedster (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "aston-martin-v12-speedster-v12-speedster-2020-5-2l-v12-twin-turbo-8at-rwd-700-hp",
+                "generationId": "aston-martin-v12-speedster-v12-speedster-2020",
+                "label": "5.2L V12 Twin-Turbo 8AT RWD (700 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v12-vantage",
+        "makeId": "aston-martin",
+        "name": "V12 Vantage",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "aston-martin-v12-vantage-v12-vantage-2022",
+            "modelId": "aston-martin-v12-vantage",
+            "name": "V12 Vantage (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-v12-vantage-2022-5-2l-v12-8at-690-hp",
+                "generationId": "aston-martin-v12-vantage-v12-vantage-2022",
+                "label": "5.2L V12 8AT (690 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 690,
+                "torqueNm": 753,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v12-vantage-v12-vantage-2022-2",
+            "modelId": "aston-martin-v12-vantage",
+            "name": "V12 Vantage (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-v12-vantage-2022-2-5-2l-v12-8at-rwd-700-hp",
+                "generationId": "aston-martin-v12-vantage-v12-vantage-2022-2",
+                "label": "5.2L V12 8AT RWD (700 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 700,
+                "torqueNm": 753,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v12-vantage-v12-vantage-2018",
+            "modelId": "aston-martin-v12-vantage",
+            "name": "V12 Vantage (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-v12-vantage-2018-6-0l-v12-7at-592-hp",
+                "generationId": "aston-martin-v12-vantage-v12-vantage-2018",
+                "label": "6.0L V12 7AT (592 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 592,
+                "torqueNm": 620,
+                "transmission": "7-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v12-vantage-v12-vantage-2013",
+            "modelId": "aston-martin-v12-vantage",
+            "name": "V12 Vantage (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-v12-vantage-2013-6-0l-v12-7at-573-hp",
+                "generationId": "aston-martin-v12-vantage-v12-vantage-2013",
+                "label": "6.0L V12 7AT (573 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 573,
+                "torqueNm": 620,
+                "transmission": "7-speed Sportshift III automatic transmission",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v12-vantage-v12-vantage-2009",
+            "modelId": "aston-martin-v12-vantage",
+            "name": "V12 Vantage (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-v12-vantage-2009-6-0l-v12-6mt-rwd-517-hp",
+                "generationId": "aston-martin-v12-vantage-v12-vantage-2009",
+                "label": "6.0L V12 6MT RWD (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v12-vantage-amr",
+        "makeId": "aston-martin",
+        "name": "V12 Vantage AMR",
+        "yearStart": 2017,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "aston-martin-v12-vantage-amr-v12-vantage-amr-2017",
+            "modelId": "aston-martin-v12-vantage-amr",
+            "name": "V12 Vantage AMR (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-amr-v12-vantage-amr-2017-6-0l-v12-7at-603-hp",
+                "generationId": "aston-martin-v12-vantage-amr-v12-vantage-amr-2017",
+                "label": "6.0L V12 7AT (603 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 603,
+                "torqueNm": 630,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-v12-vantage-amr-v12-vantage-amr-2017-6-0l-v12-7mt-603-hp",
+                "generationId": "aston-martin-v12-vantage-amr-v12-vantage-amr-2017",
+                "label": "6.0L V12 7MT (603 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 603,
+                "torqueNm": 630,
+                "transmission": "7-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v12-vantage-s",
+        "makeId": "aston-martin",
+        "name": "V12 Vantage S",
+        "yearStart": 2014,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "aston-martin-v12-vantage-s-v12-vantage-s-roadster-2014",
+            "modelId": "aston-martin-v12-vantage-s",
+            "name": "V12 Vantage S Roadster (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-v12-vantage-s-v12-vantage-s-roadster-2014-6-0l-v12-7at-573-hp",
+                "generationId": "aston-martin-v12-vantage-s-v12-vantage-s-roadster-2014",
+                "label": "6.0L V12 7AT (573 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 572.8,
+                "torqueNm": 620,
+                "transmission": "7-speed automatic Sportshift III",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v12-zagato",
+        "makeId": "aston-martin",
+        "name": "V12 Zagato",
+        "yearStart": 2012,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "aston-martin-v12-zagato-v12-zagato-2012",
+            "modelId": "aston-martin-v12-zagato",
+            "name": "V12 Zagato (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "aston-martin-v12-zagato-v12-zagato-2012-6-0l-v12-6mt-517-hp",
+                "generationId": "aston-martin-v12-zagato-v12-zagato-2012",
+                "label": "6.0L V12 6MT (517 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 517,
+                "torqueNm": 569,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v8-vantage",
+        "makeId": "aston-martin",
+        "name": "V8 Vantage",
+        "yearStart": 1973,
+        "generations": [
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2024",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2024-4-0l-v8-twin-turbo-8at-rwd-665-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2024",
+                "label": "4.0L V8 Twin Turbo 8AT RWD (665 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 665,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2024-s-4-0l-v8-twin-turbo-8at-rwd-680-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2024",
+                "label": "S 4.0L V8 Twin Turbo 8AT RWD (680 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 680,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2019",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2019-4-0l-v8-7at-rwd-510-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2019",
+                "label": "4.0L V8 7AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2018",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2018-4-0l-v8-8at-rwd-510-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2018",
+                "label": "4.0L V8 8AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3983,
+                "powerHp": 510,
+                "torqueNm": 675,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2014",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2014-4-7-v8-6at-436-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2014",
+                "label": "4.7 V8 6AT (436 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 436,
+                "torqueNm": 489,
+                "transmission": "6-speed automatic"
+              },
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2014-4-7-v8-6mt-436-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2014",
+                "label": "4.7 V8 6MT (436 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 436,
+                "torqueNm": 489,
+                "transmission": "6-speed manual"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2010",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2010-4-7l-v8-6at-426-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2010",
+                "label": "4.7L V8 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 426,
+                "torqueNm": 470,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2010-4-7l-v8-6mt-426-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2010",
+                "label": "4.7L V8 6MT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 426,
+                "torqueNm": 470,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2008",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2008-4-7l-v8-6mt-rwd-426-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2008",
+                "label": "4.7L V8 6MT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 426,
+                "torqueNm": 469,
+                "transmission": "6-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2008-4-7l-v8-7at-rwd-426-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2008",
+                "label": "4.7L V8 7AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 426,
+                "torqueNm": 469,
+                "transmission": "7-speed automatic Sportshift",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-2005",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-2005-4-3-v8",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-2005",
+                "label": "4.3 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4280,
+                "powerHp": 380,
+                "torqueNm": 410,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-1999",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-1999-5-3-v8",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-1999",
+                "label": "5.3 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5340,
+                "powerHp": 608,
+                "torqueNm": 814,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-1996",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-1996-5-3-v8",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-1996",
+                "label": "5.3 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5430,
+                "powerHp": 354,
+                "torqueNm": 500,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-1993",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-1993-5-3l-v8-6mt-557-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-1993",
+                "label": "5.3L V8 6MT (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5431,
+                "powerHp": 557,
+                "torqueNm": 745,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-1977",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (1977)",
+            "yearStart": 1977,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-1977-5-3l-v8-5mt-394-hp",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-1977",
+                "label": "5.3L V8 5MT (394 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5340,
+                "powerHp": 394,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-v8-vantage-1973",
+            "modelId": "aston-martin-v8-vantage",
+            "name": "V8 Vantage (1973)",
+            "yearStart": 1973,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-v8-vantage-1973-5-3",
+                "generationId": "aston-martin-v8-vantage-v8-vantage-1973",
+                "label": "5.3",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5340,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v8-vantage-s",
+        "makeId": "aston-martin",
+        "name": "V8 Vantage S",
+        "yearStart": 2011,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "aston-martin-v8-vantage-s-v8-vantage-s-2011",
+            "modelId": "aston-martin-v8-vantage-s",
+            "name": "V8 Vantage S (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-s-v8-vantage-s-2011-4-7l-v8-7at-436-hp",
+                "generationId": "aston-martin-v8-vantage-s-v8-vantage-s-2011",
+                "label": "4.7L V8 7AT (436 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 436,
+                "torqueNm": 489,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-vantage-s-v8-vantage-s-roadster-2011",
+            "modelId": "aston-martin-v8-vantage-s",
+            "name": "V8 Vantage S Roadster (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "aston-martin-v8-vantage-s-v8-vantage-s-roadster-2011-4-7l-v8-7at-436-hp",
+                "generationId": "aston-martin-v8-vantage-s-v8-vantage-s-roadster-2011",
+                "label": "4.7L V8 7AT (436 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 436,
+                "torqueNm": 489,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-v8-volante",
+        "makeId": "aston-martin",
+        "name": "V8 Volante",
+        "yearStart": 1978,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "aston-martin-v8-volante-v8-volante-2010",
+            "modelId": "aston-martin-v8-volante",
+            "name": "V8 Volante (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "aston-martin-v8-volante-v8-volante-2010-4-7l-v8-6mt-420-hp",
+                "generationId": "aston-martin-v8-volante-v8-volante-2010",
+                "label": "4.7L V8 6MT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 420,
+                "torqueNm": 469,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-volante-v8-volante-2008",
+            "modelId": "aston-martin-v8-volante",
+            "name": "V8 Volante (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-v8-volante-v8-volante-2008-4-7l-v8-6at-rwd-426-hp",
+                "generationId": "aston-martin-v8-volante-v8-volante-2008",
+                "label": "4.7L V8 6AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 426,
+                "torqueNm": 469,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-v8-volante-v8-volante-2008-4-7l-v8-6mt-rwd-426-hp",
+                "generationId": "aston-martin-v8-volante-v8-volante-2008",
+                "label": "4.7L V8 6MT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 426,
+                "torqueNm": 469,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-volante-v8-volante-2006",
+            "modelId": "aston-martin-v8-volante",
+            "name": "V8 Volante (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "aston-martin-v8-volante-v8-volante-2006-4-3l-v8-6mt-rwd-385-hp",
+                "generationId": "aston-martin-v8-volante-v8-volante-2006",
+                "label": "4.3L V8 6MT RWD (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4280,
+                "powerHp": 385,
+                "torqueNm": 410,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-volante-v8-volante-1998",
+            "modelId": "aston-martin-v8-volante",
+            "name": "V8 Volante (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "aston-martin-v8-volante-v8-volante-1998-5-3l-v8-6mt-rwd-557-hp",
+                "generationId": "aston-martin-v8-volante-v8-volante-1998",
+                "label": "5.3L V8 6MT RWD (557 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5340,
+                "powerHp": 556,
+                "torqueNm": 745,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-v8-volante-v8-volante-1978",
+            "modelId": "aston-martin-v8-volante",
+            "name": "V8 Volante (1978)",
+            "yearStart": 1978,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "aston-martin-v8-volante-v8-volante-1978-5-3l-v8-5mt-rwd-305-hp",
+                "generationId": "aston-martin-v8-volante-v8-volante-1978",
+                "label": "5.3L V8 5MT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5341,
+                "powerHp": 305,
+                "torqueNm": 434,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-valhalla",
+        "makeId": "aston-martin",
+        "name": "Valhalla",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "aston-martin-valhalla-valhalla-2022",
+            "modelId": "aston-martin-valhalla",
+            "name": "Valhalla (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "aston-martin-valhalla-valhalla-2022-4-0l-v8-8at-937-hp",
+                "generationId": "aston-martin-valhalla-valhalla-2022",
+                "label": "4.0L V8 8AT (937 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "powerHp": 937,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vanquish",
+        "makeId": "aston-martin",
+        "name": "Vanquish",
+        "yearStart": 2001,
+        "generations": [
+          {
+            "id": "aston-martin-vanquish-vanquish-2024",
+            "modelId": "aston-martin-vanquish",
+            "name": "Vanquish (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-vanquish-2024-5-2l-v12-rwd-835-hp",
+                "generationId": "aston-martin-vanquish-vanquish-2024",
+                "label": "5.2L V12 RWD (835 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 835,
+                "torqueNm": 1000,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-vanquish-vanquish-2012",
+            "modelId": "aston-martin-vanquish",
+            "name": "Vanquish (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-vanquish-2012-5-9l-v12-573-hp",
+                "generationId": "aston-martin-vanquish-vanquish-2012",
+                "label": "5.9L V12 (573 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 573,
+                "torqueNm": 620,
+                "transmission": "six-speed automatic (Touchtronic 2)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-vanquish-vanquish-2001",
+            "modelId": "aston-martin-vanquish",
+            "name": "Vanquish (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-vanquish-2001-5-9l-v12-5mt-rwd-457-hp",
+                "generationId": "aston-martin-vanquish-vanquish-2001",
+                "label": "5.9L V12 5MT RWD (457 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 457,
+                "torqueNm": 556,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vanquish-s",
+        "makeId": "aston-martin",
+        "name": "Vanquish S",
+        "yearStart": 2004,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "aston-martin-vanquish-s-vanquish-s-2016",
+            "modelId": "aston-martin-vanquish-s",
+            "name": "Vanquish S (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-s-vanquish-s-2016-5-9l-v12-8at-rwd-580-hp",
+                "generationId": "aston-martin-vanquish-s-vanquish-s-2016",
+                "label": "5.9L V12 8AT RWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 588,
+                "torqueNm": 630,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-vanquish-s-vanquish-s-2004",
+            "modelId": "aston-martin-vanquish-s",
+            "name": "Vanquish S (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-s-vanquish-s-2004-5-9l-v12-6at-rwd-530-hp",
+                "generationId": "aston-martin-vanquish-s-vanquish-s-2004",
+                "label": "5.9L V12 6AT RWD (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 530,
+                "torqueNm": 578,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vanquish-volante",
+        "makeId": "aston-martin",
+        "name": "Vanquish Volante",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "aston-martin-vanquish-volante-vanquish-volante-2025",
+            "modelId": "aston-martin-vanquish-volante",
+            "name": "Vanquish Volante (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-volante-vanquish-volante-2025-5-2l-v12-8at-rwd-835-hp",
+                "generationId": "aston-martin-vanquish-volante-vanquish-volante-2025",
+                "label": "5.2L V12 8AT RWD (835 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5204,
+                "powerHp": 835,
+                "torqueNm": 1000,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-vanquish-volante-vanquish-volante-2013",
+            "modelId": "aston-martin-vanquish-volante",
+            "name": "Vanquish Volante (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "aston-martin-vanquish-volante-vanquish-volante-2013-6-0l-v12-6at-573-hp",
+                "generationId": "aston-martin-vanquish-volante-vanquish-volante-2013",
+                "label": "6.0L V12 6AT (573 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 572,
+                "torqueNm": 620,
+                "transmission": "Touchtronic 2 six-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vantage",
+        "makeId": "aston-martin",
+        "name": "Vantage",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "aston-martin-vantage-vantage-roadster-2020",
+            "modelId": "aston-martin-vantage",
+            "name": "Vantage Roadster (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "aston-martin-vantage-vantage-roadster-2020-4-0l-v8-8at-510-hp",
+                "generationId": "aston-martin-vantage-vantage-roadster-2020",
+                "label": "4.0L V8 8AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3982,
+                "powerHp": 510,
+                "torqueNm": 685,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vantage-gt12",
+        "makeId": "aston-martin",
+        "name": "Vantage GT12",
+        "yearStart": 2015,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "aston-martin-vantage-gt12-vantage-gt12-2015",
+            "modelId": "aston-martin-vantage-gt12",
+            "name": "Vantage GT12 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "aston-martin-vantage-gt12-vantage-gt12-2015-6-0l-v12-7at-rwd-600-hp",
+                "generationId": "aston-martin-vantage-gt12-vantage-gt12-2015",
+                "label": "6.0L V12 7AT RWD (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 600,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vantage-gt8",
+        "makeId": "aston-martin",
+        "name": "Vantage GT8",
+        "yearStart": 2016,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "aston-martin-vantage-gt8-vantage-gt8-2016",
+            "modelId": "aston-martin-vantage-gt8",
+            "name": "Vantage GT8 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "aston-martin-vantage-gt8-vantage-gt8-2016-4-7l-v8-6mt-rwd-446-hp",
+                "generationId": "aston-martin-vantage-gt8-vantage-gt8-2016",
+                "label": "4.7L V8 6MT RWD (446 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 446,
+                "torqueNm": 490,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-vantage-gt8-vantage-gt8-2016-4-7l-v8-7at-rwd-446-hp",
+                "generationId": "aston-martin-vantage-gt8-vantage-gt8-2016",
+                "label": "4.7L V8 7AT RWD (446 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4735,
+                "powerHp": 446,
+                "torqueNm": 490,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-virage",
+        "makeId": "aston-martin",
+        "name": "Virage",
+        "yearStart": 1988,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "aston-martin-virage-virage-2011",
+            "modelId": "aston-martin-virage",
+            "name": "Virage (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-virage-virage-2011-6-0l-v12-6at-496-hp",
+                "generationId": "aston-martin-virage-virage-2011",
+                "label": "6.0L V12 6AT (496 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 496,
+                "torqueNm": 569,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-virage-virage-1988",
+            "modelId": "aston-martin-virage",
+            "name": "Virage (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "aston-martin-virage-virage-1988-5-3l-v8-4at-rwd-330-hp",
+                "generationId": "aston-martin-virage-virage-1988",
+                "label": "5.3L V8 4AT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5431,
+                "powerHp": 330,
+                "torqueNm": 475,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "aston-martin-virage-virage-1988-5-3l-v8-5mt-rwd-330-hp",
+                "generationId": "aston-martin-virage-virage-1988",
+                "label": "5.3L V8 5MT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5431,
+                "powerHp": 330,
+                "torqueNm": 475,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-virage-volante",
+        "makeId": "aston-martin",
+        "name": "Virage Volante",
+        "yearStart": 1992,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "aston-martin-virage-volante-virage-volante-2011",
+            "modelId": "aston-martin-virage-volante",
+            "name": "Virage Volante (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "aston-martin-virage-volante-virage-volante-2011-6-0l-v12-6at-497-hp",
+                "generationId": "aston-martin-virage-volante-virage-volante-2011",
+                "label": "6.0L V12 6AT (497 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5935,
+                "powerHp": 497,
+                "torqueNm": 569,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "aston-martin-virage-volante-virage-volante-1992",
+            "modelId": "aston-martin-virage-volante",
+            "name": "Virage Volante (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "aston-martin-virage-volante-virage-volante-1992-5-3l-v8-5mt-rwd-330-hp",
+                "generationId": "aston-martin-virage-volante-virage-volante-1992",
+                "label": "5.3L V8 5MT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5341,
+                "powerHp": 330,
+                "torqueNm": 465,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aston-martin-vulcan",
+        "makeId": "aston-martin",
+        "name": "Vulcan",
+        "yearStart": 2015,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "aston-martin-vulcan-vulcan-2015",
+            "modelId": "aston-martin-vulcan",
+            "name": "Vulcan (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "aston-martin-vulcan-vulcan-2015-7-0l-v12-6at-rwd-800-hp",
+                "generationId": "aston-martin-vulcan-vulcan-2015",
+                "label": "7.0L V12 6AT RWD (800 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6999,
+                "powerHp": 800,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

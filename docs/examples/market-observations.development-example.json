@@ -1,0 +1,25 @@
+{
+  "notice": "DEVELOPMENT EXAMPLE — NOT MARKET DATA. Do not auto-ingest in production.",
+  "providerId": "authorized-json-demo",
+  "importedAt": "2026-10-01T00:00:00.000Z",
+  "listings": [
+    {
+      "externalId": "dev-001",
+      "make": "BMW",
+      "model": "X3",
+      "generation": "G01",
+      "year": 2021,
+      "price": 26000,
+      "currency": "USD",
+      "mileageKm": 84000,
+      "fuelType": "diesel",
+      "engineCapacityCc": 1995,
+      "powerHp": 190,
+      "drivetrain": "all",
+      "transmission": "automatic",
+      "sellerType": "dealer",
+      "location": "Minsk",
+      "observedAt": "2026-10-01T00:00:00.000Z"
+    }
+  ]
+}

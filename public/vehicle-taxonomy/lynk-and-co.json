@@ -1,0 +1,58 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "lynk-and-co",
+    "group": "lynk-co",
+    "name": "Lynk & Co",
+    "models": [
+      {
+        "id": "lynk-and-co-01",
+        "makeId": "lynk-and-co",
+        "name": "01",
+        "yearStart": 2017,
+        "generations": []
+      },
+      {
+        "id": "lynk-and-co-02",
+        "makeId": "lynk-and-co",
+        "name": "02",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "lynk-and-co-03",
+        "makeId": "lynk-and-co",
+        "name": "03",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "lynk-and-co-05",
+        "makeId": "lynk-and-co",
+        "name": "05",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "lynk-and-co-06",
+        "makeId": "lynk-and-co",
+        "name": "06",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "lynk-and-co-09",
+        "makeId": "lynk-and-co",
+        "name": "09",
+        "yearStart": 2021,
+        "generations": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "wiesmann",
+    "group": "wiesmann",
+    "name": "Wiesmann",
+    "models": [
+      {
+        "id": "wiesmann-gt-mf4",
+        "makeId": "wiesmann",
+        "name": "GT MF4",
+        "yearStart": 2003,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "wiesmann-gt-mf4-gt-mf4-2010",
+            "modelId": "wiesmann-gt-mf4",
+            "name": "GT MF4 (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "wiesmann-gt-mf4-gt-mf4-2010-4-4l-v8-6at-408-hp",
+                "generationId": "wiesmann-gt-mf4-gt-mf4-2010",
+                "label": "4.4L V8 6AT (408 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 408,
+                "torqueNm": 601,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "wiesmann-gt-mf4-gt-mf4-2003",
+            "modelId": "wiesmann-gt-mf4",
+            "name": "GT MF4 (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "wiesmann-gt-mf4-gt-mf4-2003-4-8l-v8-6mt-rwd-367-hp",
+                "generationId": "wiesmann-gt-mf4-gt-mf4-2003",
+                "label": "4.8L V8 6MT RWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 367,
+                "torqueNm": 430,
+                "transmission": "6-speed Manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiesmann-gt-mf4-cs",
+        "makeId": "wiesmann",
+        "name": "GT MF4-CS",
+        "generations": []
+      },
+      {
+        "id": "wiesmann-gt-mf4-s",
+        "makeId": "wiesmann",
+        "name": "GT MF4-S",
+        "yearStart": 2010,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "wiesmann-gt-mf4-s-gt-mf4-s-2010",
+            "modelId": "wiesmann-gt-mf4-s",
+            "name": "GT MF4-S (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "wiesmann-gt-mf4-s-gt-mf4-s-2010-4-0l-v8-7at-420-hp",
+                "generationId": "wiesmann-gt-mf4-s-gt-mf4-s-2010",
+                "label": "4.0L V8 7AT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3999,
+                "powerHp": 420,
+                "torqueNm": 400,
+                "transmission": "7-speed double clutch transmission",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiesmann-gt-mf5",
+        "makeId": "wiesmann",
+        "name": "GT MF5",
+        "yearStart": 2008,
+        "generations": [
+          {
+            "id": "wiesmann-gt-mf5-gt-mf5-2011",
+            "modelId": "wiesmann-gt-mf5",
+            "name": "GT MF5 (2011)",
+            "yearStart": 2011,
+            "engines": [
+              {
+                "id": "wiesmann-gt-mf5-gt-mf5-2011-4-4l-v8-6at-555-hp",
+                "generationId": "wiesmann-gt-mf5-gt-mf5-2011",
+                "label": "4.4L V8 6AT (555 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 555,
+                "torqueNm": 681,
+                "transmission": "6-speed sports automatic gearbox",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "wiesmann-gt-mf5-gt-mf5-2008",
+            "modelId": "wiesmann-gt-mf5",
+            "name": "GT MF5 (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "wiesmann-gt-mf5-gt-mf5-2008-5-0l-v10-7mt-rwd-507-hp",
+                "generationId": "wiesmann-gt-mf5-gt-mf5-2008",
+                "label": "5.0L V10 7MT RWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4999,
+                "powerHp": 507,
+                "torqueNm": 519,
+                "transmission": "7-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiesmann-mf4",
+        "makeId": "wiesmann",
+        "name": "MF4",
+        "yearStart": 2009,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "wiesmann-mf4-mf4-roadster-2010",
+            "modelId": "wiesmann-mf4",
+            "name": "MF4 Roadster (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "wiesmann-mf4-mf4-roadster-2010-4-4-v8-6at-407-hp",
+                "generationId": "wiesmann-mf4-mf4-roadster-2010",
+                "label": "4.4 V8 6AT (407 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 407,
+                "torqueNm": 601,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "wiesmann-mf4-mf4-roadster-2009",
+            "modelId": "wiesmann-mf4",
+            "name": "MF4 Roadster (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "wiesmann-mf4-mf4-roadster-2009-4-8l-v8-6mt-rwd-367-hp",
+                "generationId": "wiesmann-mf4-mf4-roadster-2009",
+                "label": "4.8L V8 6MT RWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 367,
+                "torqueNm": 489,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiesmann-mf4-s",
+        "makeId": "wiesmann",
+        "name": "MF4-S",
+        "yearStart": 2010,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "wiesmann-mf4-s-mf4-s-roadster-2010",
+            "modelId": "wiesmann-mf4-s",
+            "name": "MF4-S Roadster (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "wiesmann-mf4-s-mf4-s-roadster-2010-4-0l-v8-6mt-rwd-420-hp",
+                "generationId": "wiesmann-mf4-s-mf4-s-roadster-2010",
+                "label": "4.0L V8 6MT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3999,
+                "powerHp": 420,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "wiesmann-mf4-s-mf4-s-roadster-2010-4-0l-v8-7at-rwd-420-hp",
+                "generationId": "wiesmann-mf4-s-mf4-s-roadster-2010",
+                "label": "4.0L V8 7AT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3999,
+                "powerHp": 420,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wiesmann-mf5",
+        "makeId": "wiesmann",
+        "name": "MF5",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "wiesmann-mf5-mf5-roadster-2012",
+            "modelId": "wiesmann-mf5",
+            "name": "MF5 Roadster (2012)",
+            "yearStart": 2012,
+            "engines": [
+              {
+                "id": "wiesmann-mf5-mf5-roadster-2012-4-4-v8-6at-555-hp",
+                "generationId": "wiesmann-mf5-mf5-roadster-2012",
+                "label": "4.4 V8 6AT (555 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 555,
+                "torqueNm": 681,
+                "transmission": "6-speed sports automatic gearbox",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "wiesmann-mf5-mf5-roadster-2009",
+            "modelId": "wiesmann-mf5",
+            "name": "MF5 Roadster (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "wiesmann-mf5-mf5-roadster-2009-5-0l-v10-7at-507-hp",
+                "generationId": "wiesmann-mf5-mf5-roadster-2009",
+                "label": "5.0L V10 7AT (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4395,
+                "powerHp": 507,
+                "torqueNm": 521,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

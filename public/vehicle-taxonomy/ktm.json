@@ -1,0 +1,104 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ktm",
+    "group": "ktm",
+    "name": "KTM",
+    "models": [
+      {
+        "id": "ktm-x-bow",
+        "makeId": "ktm",
+        "name": "X-Bow",
+        "yearStart": 2008,
+        "generations": [
+          {
+            "id": "ktm-x-bow-x-bow-2013",
+            "modelId": "ktm-x-bow",
+            "name": "X-Bow (2013)",
+            "yearStart": 2013,
+            "engines": [
+              {
+                "id": "ktm-x-bow-x-bow-2013-2-0-6mt-285-hp",
+                "generationId": "ktm-x-bow-x-bow-2013",
+                "label": "2.0 6MT (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 285,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ktm-x-bow-x-bow-2012",
+            "modelId": "ktm-x-bow",
+            "name": "X-Bow (2012)",
+            "yearStart": 2012,
+            "engines": [
+              {
+                "id": "ktm-x-bow-x-bow-2012-2-0-6mt-n-a",
+                "generationId": "ktm-x-bow-x-bow-2012",
+                "label": "2.0 6MT (N/A)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ktm-x-bow-x-bow-2011",
+            "modelId": "ktm-x-bow",
+            "name": "X-Bow (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ktm-x-bow-x-bow-2011-2-0-6mt-300-hp",
+                "generationId": "ktm-x-bow-x-bow-2011",
+                "label": "2.0 6MT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ktm-x-bow-x-bow-2008",
+            "modelId": "ktm-x-bow",
+            "name": "X-Bow (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "ktm-x-bow-x-bow-2008-r-2-0l-6mt-240-hp",
+                "generationId": "ktm-x-bow-x-bow-2008",
+                "label": "R 2.0L 6MT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 240,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

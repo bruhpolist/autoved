@@ -1,0 +1,57 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "rimac",
+    "group": "rimac",
+    "name": "Rimac",
+    "models": [
+      {
+        "id": "rimac-nevera",
+        "makeId": "rimac",
+        "name": "Nevera",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "rimac-nevera-nevera-2024",
+            "modelId": "rimac-nevera",
+            "name": "Nevera (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "rimac-nevera-nevera-2024-108-kwh-awd-2107-hp",
+                "generationId": "rimac-nevera-nevera-2024",
+                "label": "108 KWh AWD (2107 HP)",
+                "fuelType": "Electric",
+                "powerHp": 2107,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rimac-nevera-nevera-2021",
+            "modelId": "rimac-nevera",
+            "name": "Nevera (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "rimac-nevera-nevera-2021-120-kwh-1888-hp",
+                "generationId": "rimac-nevera-nevera-2021",
+                "label": "120 KWh (1888 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1888,
+                "transmission": "2-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

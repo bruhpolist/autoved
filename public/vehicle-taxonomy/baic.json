@@ -1,0 +1,43 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "baic",
+    "group": "baic",
+    "name": "BAIC",
+    "models": [
+      {
+        "id": "baic-motor-bj60",
+        "makeId": "baic",
+        "name": "MOTOR BJ60",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "baic-motor-bj60-motor-bj60-2023",
+            "modelId": "baic-motor-bj60",
+            "name": "MOTOR BJ60 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "baic-motor-bj60-motor-bj60-2023-2-0t-mhev-8at-awd-266-hp",
+                "generationId": "baic-motor-bj60-motor-bj60-2023",
+                "label": "2.0T MHEV 8AT AWD (266 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "powerHp": 252,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

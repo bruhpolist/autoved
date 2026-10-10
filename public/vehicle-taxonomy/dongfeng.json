@@ -1,0 +1,51 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "dongfeng",
+    "group": "dongfeng",
+    "name": "Dongfeng",
+    "models": [
+      {
+        "id": "dongfeng-ax7",
+        "makeId": "dongfeng",
+        "name": "AX7",
+        "yearStart": 2014,
+        "generations": []
+      },
+      {
+        "id": "dongfeng-fengon-500",
+        "makeId": "dongfeng",
+        "name": "Fengon 500",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "dongfeng-fengon-580",
+        "makeId": "dongfeng",
+        "name": "Fengon 580",
+        "yearStart": 2016,
+        "generations": []
+      },
+      {
+        "id": "dongfeng-rich-6",
+        "makeId": "dongfeng",
+        "name": "Rich 6",
+        "yearStart": 2017,
+        "generations": []
+      },
+      {
+        "id": "dongfeng-t5-evo",
+        "makeId": "dongfeng",
+        "name": "T5 Evo",
+        "yearStart": 2021,
+        "generations": []
+      }
+    ]
+  }
+}

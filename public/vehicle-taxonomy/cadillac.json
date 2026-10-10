@@ -1,0 +1,3339 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "cadillac",
+    "group": "cadillac",
+    "name": "Cadillac",
+    "models": [
+      {
+        "id": "cadillac-allante",
+        "makeId": "cadillac",
+        "name": "Allante",
+        "yearStart": 1987,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "cadillac-allante-allante-1987",
+            "modelId": "cadillac-allante",
+            "name": "Allante (1987)",
+            "yearStart": 1987,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "cadillac-allante-allante-1987-4-1l-v8-4at-fwd-170-hp",
+                "generationId": "cadillac-allante-allante-1987",
+                "label": "4.1L V8 4AT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4087,
+                "powerHp": 172,
+                "torqueNm": 319,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-allante-allante-1987-4-5l-v8-4at-fwd-200-hp",
+                "generationId": "cadillac-allante-allante-1987",
+                "label": "4.5L V8 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4467,
+                "powerHp": 203,
+                "torqueNm": 366,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-allante-allante-1987-4-6l-v8-4at-fwd-295-hp",
+                "generationId": "cadillac-allante-allante-1987",
+                "label": "4.6L V8 4AT FWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 299,
+                "torqueNm": 393,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ats",
+        "makeId": "cadillac",
+        "name": "ATS",
+        "yearStart": 2012,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "cadillac-ats-ats-coupe-2014",
+            "modelId": "cadillac-ats",
+            "name": "ATS Coupe (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-ats-ats-coupe-2014-2-0l-turbo-6mt-awd-276-hp",
+                "generationId": "cadillac-ats-ats-coupe-2014",
+                "label": "2.0L Turbo 6MT AWD (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-coupe-2014-2-0l-turbo-6mt-rwd-276-hp",
+                "generationId": "cadillac-ats-ats-coupe-2014",
+                "label": "2.0L Turbo 6MT RWD (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-coupe-2014-3-6l-v6-6at-awd-325-hp",
+                "generationId": "cadillac-ats-ats-coupe-2014",
+                "label": "3.6L V6 6AT AWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 325,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-coupe-2014-3-6l-v6-6at-rwd-325-hp",
+                "generationId": "cadillac-ats-ats-coupe-2014",
+                "label": "3.6L V6 6AT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 325,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ats-ats-2012",
+            "modelId": "cadillac-ats",
+            "name": "ATS (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-ats-ats-2012-2-0l-turbo-awd-6at-276-hp",
+                "generationId": "cadillac-ats-ats-2012",
+                "label": "2.0L Turbo AWD 6AT (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 353,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-2012-2-0l-turbo-rwd-6at-276-hp",
+                "generationId": "cadillac-ats-ats-2012",
+                "label": "2.0L Turbo RWD 6AT (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 353,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-2012-2-0l-turbo-rwd-6mt-276-hp",
+                "generationId": "cadillac-ats-ats-2012",
+                "label": "2.0L Turbo RWD 6MT (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 353,
+                "transmission": "6 speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-2012-2-5l-6at-rwd-205-hp",
+                "generationId": "cadillac-ats-ats-2012",
+                "label": "2.5L 6AT RWD (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 205,
+                "torqueNm": 259,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-2012-3-6l-v6-awd-6at-325-hp",
+                "generationId": "cadillac-ats-ats-2012",
+                "label": "3.6L V6 AWD 6AT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 325,
+                "torqueNm": 373,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-ats-2012-3-6l-v6-rwd-6at-325-hp",
+                "generationId": "cadillac-ats-ats-2012",
+                "label": "3.6L V6 RWD 6AT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 325,
+                "torqueNm": 373,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ats-v",
+        "makeId": "cadillac",
+        "name": "ATS-V",
+        "yearStart": 2015,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "cadillac-ats-v-ats-v-2015",
+            "modelId": "cadillac-ats-v",
+            "name": "ATS-V (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-ats-v-ats-v-2015-3-6l-v6-6mt-rwd-464-hp",
+                "generationId": "cadillac-ats-v-ats-v-2015",
+                "label": "3.6L V6 6MT RWD (464 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 470,
+                "torqueNm": 602,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-v-ats-v-2015-3-6l-v6-8at-rwd-464-hp",
+                "generationId": "cadillac-ats-v-ats-v-2015",
+                "label": "3.6L V6 8AT RWD (464 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 470,
+                "torqueNm": 602,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ats-v-ats-v-coupe-2015",
+            "modelId": "cadillac-ats-v",
+            "name": "ATS-V Coupe (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-ats-v-ats-v-coupe-2015-3-6l-v6-6mt-rwd-464-hp",
+                "generationId": "cadillac-ats-v-ats-v-coupe-2015",
+                "label": "3.6L V6 6MT RWD (464 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 470,
+                "torqueNm": 602,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ats-v-ats-v-coupe-2015-3-6l-v6-8at-rwd-464-hp",
+                "generationId": "cadillac-ats-v-ats-v-coupe-2015",
+                "label": "3.6L V6 8AT RWD (464 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 470,
+                "torqueNm": 602,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-bls",
+        "makeId": "cadillac",
+        "name": "BLS",
+        "yearStart": 2006,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "cadillac-bls-bls-wagon-2007",
+            "modelId": "cadillac-bls",
+            "name": "BLS Wagon (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "cadillac-bls-bls-wagon-2007-1-9d-6at-fwd-150-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "1.9D 6AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-1-9d-6mt-fwd-150-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "1.9D 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-1-9d-6at-fwd-180-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "1.9D 6AT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 179,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-1-9d-6mt-fwd-180-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "1.9D 6MT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 179,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-5at-fwd-200-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 5AT FWD (200 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 300,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-6mt-fwd-200-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 6MT FWD (200 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-6at-fwd-175-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 6AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 359,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-6mt-fwd-175-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 6MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 359,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-6at-awd-210-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 6AT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 210,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-6mt-awd-210-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 6MT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 210,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-5at-fwd-210-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 5AT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 210,
+                "torqueNm": 300,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-0l-turbo-6mt-fwd-210-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.0L Turbo 6MT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 210,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-8l-v6-6at-awd-255-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.8L V6 6AT AWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 255,
+                "torqueNm": 365,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-8l-v6-6mt-awd-255-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.8L V6 6MT AWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 255,
+                "torqueNm": 365,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-wagon-2007-2-8l-v6-6at-awd-280-hp",
+                "generationId": "cadillac-bls-bls-wagon-2007",
+                "label": "2.8L V6 6AT AWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 280,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-bls-bls-2006",
+            "modelId": "cadillac-bls",
+            "name": "BLS (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "cadillac-bls-bls-2006-1-9l-d-6at-fwd-150-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "1.9L D 6AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-1-9l-d-6mt-fwd-150-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "1.9L D 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-1-9l-d-6at-fwd-180-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "1.9L D 6AT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 180,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-1-9l-d-6mt-fwd-180-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "1.9L D 6MT FWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 180,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-0l-turbo-5at-fwd-175-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.0L Turbo 5AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 359,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-0l-turbo-5mt-fwd-175-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.0L Turbo 5MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 359,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-0l-turbo-6at-awd-210-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.0L Turbo 6AT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 209,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-0l-turbo-6mt-awd-210-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.0L Turbo 6MT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 209,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-0l-turbo-6at-fwd-210-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.0L Turbo 6AT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 209,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-0l-turbo-6mt-fwd-210-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.0L Turbo 6MT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 209,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-8l-v6-6at-fwd-255-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.8L V6 6AT FWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 256,
+                "torqueNm": 365,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-8l-v6-6mt-fwd-255-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.8L V6 6MT FWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 256,
+                "torqueNm": 365,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-bls-bls-2006-2-8l-v6-6at-awd-280-hp",
+                "generationId": "cadillac-bls-bls-2006",
+                "label": "2.8L V6 6AT AWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 280,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-brougham",
+        "makeId": "cadillac",
+        "name": "Brougham",
+        "yearStart": 1992,
+        "yearEnd": 1996,
+        "generations": [
+          {
+            "id": "cadillac-brougham-brougham-1992",
+            "modelId": "cadillac-brougham",
+            "name": "Brougham (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "cadillac-brougham-brougham-1992-5-7",
+                "generationId": "cadillac-brougham-brougham-1992",
+                "label": "5.7",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5733,
+                "powerHp": 188,
+                "torqueNm": 407,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-catera",
+        "makeId": "cadillac",
+        "name": "Catera",
+        "yearStart": 1997,
+        "yearEnd": 2001,
+        "generations": [
+          {
+            "id": "cadillac-catera-catera-1997",
+            "modelId": "cadillac-catera",
+            "name": "Catera (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "cadillac-catera-catera-1997-3-0l-v6-200-hp-4at",
+                "generationId": "cadillac-catera-catera-1997",
+                "label": "3.0L V6 (200 HP) 4AT",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2962,
+                "powerHp": 203,
+                "torqueNm": 260,
+                "transmission": "4 Speed, automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-celestiq",
+        "makeId": "cadillac",
+        "name": "Celestiq",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "cadillac-celestiq-celestiq-2023",
+            "modelId": "cadillac-celestiq",
+            "name": "Celestiq (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "cadillac-celestiq-celestiq-2023-111-kwh-awd-600-hp",
+                "generationId": "cadillac-celestiq-celestiq-2023",
+                "label": "111 KWh AWD (600 HP)",
+                "fuelType": "Electric",
+                "powerHp": 600,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ct4",
+        "makeId": "cadillac",
+        "name": "CT4",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "cadillac-ct4-ct4-2019",
+            "modelId": "cadillac-ct4",
+            "name": "CT4 (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "cadillac-ct4-ct4-2019-2-0l-turbo-8at-awd-240-hp",
+                "generationId": "cadillac-ct4-ct4-2019",
+                "label": "2.0L Turbo 8AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 240,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct4-ct4-2019-2-0l-turbo-8at-rwd-240-hp",
+                "generationId": "cadillac-ct4-ct4-2019",
+                "label": "2.0L Turbo 8AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 240.3,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct4-ct4-2019-2-7l-turbo-8at-awd-313-hp",
+                "generationId": "cadillac-ct4-ct4-2019",
+                "label": "2.7L Turbo 8AT AWD (313 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 313,
+                "torqueNm": 472,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct4-ct4-2019-2-7l-turbo-8at-rwd-313-hp",
+                "generationId": "cadillac-ct4-ct4-2019",
+                "label": "2.7L Turbo 8AT RWD (313 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 313.3,
+                "torqueNm": 472,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ct4-v",
+        "makeId": "cadillac",
+        "name": "CT4-V",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "cadillac-ct4-v-ct4-v-2021",
+            "modelId": "cadillac-ct4-v",
+            "name": "CT4-V (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "cadillac-ct4-v-ct4-v-2021-3-6l-v6-10at-472-hp",
+                "generationId": "cadillac-ct4-v-ct4-v-2021",
+                "label": "3.6L V6 10AT (472 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 472,
+                "torqueNm": 603,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ct4-v-ct4-v-2019",
+            "modelId": "cadillac-ct4-v",
+            "name": "CT4-V (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "cadillac-ct4-v-ct4-v-2019-2-7l-10at-320-hp",
+                "generationId": "cadillac-ct4-v-ct4-v-2019",
+                "label": "2.7L 10AT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 320,
+                "torqueNm": 500,
+                "transmission": "10-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ct5",
+        "makeId": "cadillac",
+        "name": "CT5",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "cadillac-ct5-ct5-2023",
+            "modelId": "cadillac-ct5",
+            "name": "CT5 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "cadillac-ct5-ct5-2023-2-0l-turbo-10at-awd-240-hp",
+                "generationId": "cadillac-ct5-ct5-2023",
+                "label": "2.0L Turbo 10AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 240,
+                "torqueNm": 350,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct5-ct5-2023-2-0l-turbo-10at-rwd-240-hp",
+                "generationId": "cadillac-ct5-ct5-2023",
+                "label": "2.0L Turbo 10AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 240,
+                "torqueNm": 350,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct5-ct5-2023-3-0l-turbo-v6-10at-awd-340-hp",
+                "generationId": "cadillac-ct5-ct5-2023",
+                "label": "3.0L Turbo V6 10AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 340,
+                "torqueNm": 550,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct5-ct5-2023-3-0l-turbo-v6-10at-rwd-340-hp",
+                "generationId": "cadillac-ct5-ct5-2023",
+                "label": "3.0L Turbo V6 10AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 340,
+                "torqueNm": 550,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ct5-ct5-2019",
+            "modelId": "cadillac-ct5",
+            "name": "CT5 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "cadillac-ct5-ct5-2019-3-0l-v6-10at-rwd-335-hp",
+                "generationId": "cadillac-ct5-ct5-2019",
+                "label": "3.0L V6 10AT RWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 335,
+                "torqueNm": 542,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct5-ct5-2019-2-0l-10at-rwd-237-hp",
+                "generationId": "cadillac-ct5-ct5-2019",
+                "label": "2.0L 10AT RWD (237 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 237,
+                "torqueNm": 350,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ct5-v",
+        "makeId": "cadillac",
+        "name": "CT5-V",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "cadillac-ct5-v-ct5-v-2024",
+            "modelId": "cadillac-ct5-v",
+            "name": "CT5-V (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cadillac-ct5-v-ct5-v-2024-3-0l-v6-10at-awd-365-hp",
+                "generationId": "cadillac-ct5-v-ct5-v-2024",
+                "label": "3.0L V6 10AT AWD (365 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2990,
+                "powerHp": 365,
+                "torqueNm": 550,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct5-v-ct5-v-2024-3-0l-v6-10at-rwd-365-hp",
+                "generationId": "cadillac-ct5-v-ct5-v-2024",
+                "label": "3.0L V6 10AT RWD (365 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2990,
+                "powerHp": 365,
+                "torqueNm": 550,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ct5-v-ct5-v-2024-2",
+            "modelId": "cadillac-ct5-v",
+            "name": "CT5-V (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cadillac-ct5-v-ct5-v-2024-2-6-2l-v8-10at-rwd-668-hp",
+                "generationId": "cadillac-ct5-v-ct5-v-2024-2",
+                "label": "6.2L V8 10AT RWD (668 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 668,
+                "torqueNm": 893,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct5-v-ct5-v-2024-2-6-2l-v8-6mt-rwd-668-hp",
+                "generationId": "cadillac-ct5-v-ct5-v-2024-2",
+                "label": "6.2L V8 6MT RWD (668 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 668,
+                "torqueNm": 893,
+                "transmission": "6-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ct5-v-ct5-v-2021",
+            "modelId": "cadillac-ct5-v",
+            "name": "CT5-V (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cadillac-ct5-v-ct5-v-2021-6-2l-supercharged-v8-10at-668-hp",
+                "generationId": "cadillac-ct5-v-ct5-v-2021",
+                "label": "6.2L Supercharged V8 10AT (668 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 668,
+                "torqueNm": 893,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ct5-v-ct5-v-2019",
+            "modelId": "cadillac-ct5-v",
+            "name": "CT5-V (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cadillac-ct5-v-ct5-v-2019-3-0l-v6-10-at-355-hp",
+                "generationId": "cadillac-ct5-v-ct5-v-2019",
+                "label": "3.0L V6 10 AT (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 355,
+                "torqueNm": 542,
+                "transmission": "10-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-ct6",
+        "makeId": "cadillac",
+        "name": "CT6",
+        "yearStart": 2016,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "cadillac-ct6-ct6-2018",
+            "modelId": "cadillac-ct6",
+            "name": "CT6 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "cadillac-ct6-ct6-2018-4-2l-v8-10at-550-hp",
+                "generationId": "cadillac-ct6-ct6-2018",
+                "label": "4.2L V8 10AT (550 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 550,
+                "transmission": "10-Sped automatic"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-ct6-ct6-2016",
+            "modelId": "cadillac-ct6",
+            "name": "CT6 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "cadillac-ct6-ct6-2016-2-0l-8at-rwd-269-hp",
+                "generationId": "cadillac-ct6-ct6-2016",
+                "label": "2.0L 8AT RWD (269 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 269,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct6-ct6-2016-3-0l-v6-8at-awd-409-hp",
+                "generationId": "cadillac-ct6-ct6-2016",
+                "label": "3.0L V6 8AT AWD (409 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2990,
+                "powerHp": 409,
+                "torqueNm": 542,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct6-ct6-2016-3-6l-v6-8at-awd-340-hp",
+                "generationId": "cadillac-ct6-ct6-2016",
+                "label": "3.6L V6 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3654,
+                "powerHp": 340,
+                "torqueNm": 385,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-ct6-ct6-2016-2-0t-ltg-evt-rwd-340-hp",
+                "generationId": "cadillac-ct6-ct6-2016",
+                "label": "2.0T LTG EVT RWD (340 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 400,
+                "transmission": "automatic transmission EVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-cts",
+        "makeId": "cadillac",
+        "name": "CTS",
+        "yearStart": 2002,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "cadillac-cts-cts-2013",
+            "modelId": "cadillac-cts",
+            "name": "CTS (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-cts-cts-2013-2-0l-turbo-6at-awd-276-hp",
+                "generationId": "cadillac-cts-cts-2013",
+                "label": "2.0L Turbo 6AT AWD (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 400,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2013-2-0l-turbo-6at-rwd-276-hp",
+                "generationId": "cadillac-cts-cts-2013",
+                "label": "2.0L Turbo 6AT RWD (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 400,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2013-3-6l-v6-6at-awd-321-hp",
+                "generationId": "cadillac-cts-cts-2013",
+                "label": "3.6L V6 6AT AWD (321 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 239,
+                "torqueNm": 373,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2013-3-6l-v6-6at-rwd-321-hp",
+                "generationId": "cadillac-cts-cts-2013",
+                "label": "3.6L V6 6AT RWD (321 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 239,
+                "torqueNm": 373,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2013-3-6l-v6-twin-turbo-8at-rwd-426-hp",
+                "generationId": "cadillac-cts-cts-2013",
+                "label": "3.6L V6 Twin-Turbo 8AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 426,
+                "torqueNm": 583,
+                "transmission": "8 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-cts-cts-coupe-2011",
+            "modelId": "cadillac-cts",
+            "name": "CTS Coupe (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "cadillac-cts-cts-coupe-2011-3-6l-v6-awd-6at-322-hp",
+                "generationId": "cadillac-cts-cts-coupe-2011",
+                "label": "3.6L V6 AWD 6AT (322 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 322,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-coupe-2011-3-6l-v6-rwd-6at-322-hp",
+                "generationId": "cadillac-cts-cts-coupe-2011",
+                "label": "3.6L V6 RWD 6AT (322 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 322,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-cts-cts-2007",
+            "modelId": "cadillac-cts",
+            "name": "CTS (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "cadillac-cts-cts-2007-2-8l-v6-6at-rwd-211-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "2.8L V6 6AT RWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 213,
+                "torqueNm": 263,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-2-8l-v6-6mt-rwd-211-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "2.8L V6 6MT RWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 213,
+                "torqueNm": 263,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-3-0l-v6-6mt-rwd-270-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "3.0L V6 6MT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 273,
+                "torqueNm": 298,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-3-6l-v6-6mt-rwd-261-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "3.6L V6 6MT RWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 261,
+                "torqueNm": 342,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-3-6l-v6-6mt-rwd-304-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "3.6L V6 6MT RWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 342,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-3-6l-v6-6at-awd-311-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "3.6L V6 6AT AWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 311,
+                "torqueNm": 374,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-3-6l-v6-6at-rwd-311-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "3.6L V6 6AT RWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 311,
+                "torqueNm": 374,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2007-3-6l-v6-6mt-rwd-311-hp",
+                "generationId": "cadillac-cts-cts-2007",
+                "label": "3.6L V6 6MT RWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 311,
+                "torqueNm": 374,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-cts-cts-2002",
+            "modelId": "cadillac-cts",
+            "name": "CTS (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-cts-cts-2002-2-6l-v6-5at-rwd-178-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "2.6L V6 5AT RWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2597,
+                "powerHp": 181,
+                "torqueNm": 232,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-2-6l-v6-5mt-rwd-178-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "2.6L V6 5MT RWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2597,
+                "powerHp": 181,
+                "torqueNm": 232,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-2-8l-v6-5at-rwd-212-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "2.8L V6 5AT RWD (212 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 215,
+                "torqueNm": 262,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-2-8l-v6-5mt-rwd-212-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "2.8L V6 5MT RWD (212 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 215,
+                "torqueNm": 262,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-3-2l-v6-5at-rwd-215-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "3.2L V6 5AT RWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3175,
+                "powerHp": 218,
+                "torqueNm": 296,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-3-2l-v6-5mt-rwd-215-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "3.2L V6 5MT RWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3175,
+                "powerHp": 218,
+                "torqueNm": 296,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-3-6l-v6-5at-rwd-253-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "3.6L V6 5AT RWD (253 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 257,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-cts-2002-3-6l-v6-5mt-rwd-253-hp",
+                "generationId": "cadillac-cts-cts-2002",
+                "label": "3.6L V6 5MT RWD (253 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 257,
+                "torqueNm": 340,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-cts-sport",
+        "makeId": "cadillac",
+        "name": "CTS Sport",
+        "yearStart": 2009,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "cadillac-cts-sport-cts-sport-wagon-2009",
+            "modelId": "cadillac-cts-sport",
+            "name": "CTS Sport Wagon (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "cadillac-cts-sport-cts-sport-wagon-2009-3-0l-v6-6at-rwd-276-hp",
+                "generationId": "cadillac-cts-sport-cts-sport-wagon-2009",
+                "label": "3.0L V6 6AT RWD (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 276,
+                "torqueNm": 302,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-sport-cts-sport-wagon-2009-3-6l-v6-6at-awd-322-hp",
+                "generationId": "cadillac-cts-sport-cts-sport-wagon-2009",
+                "label": "3.6L V6 6AT AWD (322 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 322,
+                "torqueNm": 372,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-sport-cts-sport-wagon-2009-3-6l-v6-6at-rwd-322-hp",
+                "generationId": "cadillac-cts-sport-cts-sport-wagon-2009",
+                "label": "3.6L V6 6AT RWD (322 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 322,
+                "torqueNm": 372,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-cts-v-series",
+        "makeId": "cadillac",
+        "name": "CTS V-Series",
+        "yearStart": 2003,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "cadillac-cts-v-series-cts-v-series-2015",
+            "modelId": "cadillac-cts-v-series",
+            "name": "CTS V-Series (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-cts-v-series-cts-v-series-2015-6-2-v8-8at-640-hp",
+                "generationId": "cadillac-cts-v-series-cts-v-series-2015",
+                "label": "6.2 V8 8AT (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 649,
+                "torqueNm": 854,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-cts-v-series-cts-v-series-2008",
+            "modelId": "cadillac-cts-v-series",
+            "name": "CTS V-Series (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "cadillac-cts-v-series-cts-v-series-2008-6-2l-v8-6at-rwd-550-hp",
+                "generationId": "cadillac-cts-v-series-cts-v-series-2008",
+                "label": "6.2L V8 6AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 550,
+                "torqueNm": 745,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-v-series-cts-v-series-2008-6-2l-v8-6mt-rwd-550-hp",
+                "generationId": "cadillac-cts-v-series-cts-v-series-2008",
+                "label": "6.2L V8 6MT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 550,
+                "torqueNm": 745,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-cts-v-series-cts-v-series-2003",
+            "modelId": "cadillac-cts-v-series",
+            "name": "CTS V-Series (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-cts-v-series-cts-v-series-2003-5-7l-v8-6mt-400-hp",
+                "generationId": "cadillac-cts-v-series-cts-v-series-2003",
+                "label": "5.7L V8 6MT (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 405,
+                "torqueNm": 533,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-cts-v",
+        "makeId": "cadillac",
+        "name": "CTS-V",
+        "yearStart": 2012,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "cadillac-cts-v-cts-v-coupe-2012",
+            "modelId": "cadillac-cts-v",
+            "name": "CTS-V Coupe (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "cadillac-cts-v-cts-v-coupe-2012-6-2l-sc-v8-6at-rwd-564-hp",
+                "generationId": "cadillac-cts-v-cts-v-coupe-2012",
+                "label": "6.2L SC V8 6AT RWD (564 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 564,
+                "torqueNm": 747,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-v-cts-v-coupe-2012-6-2l-sc-v8-6mt-rwd-564-hp",
+                "generationId": "cadillac-cts-v-cts-v-coupe-2012",
+                "label": "6.2L SC V8 6MT RWD (564 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 564,
+                "torqueNm": 747,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-cts-v-sport",
+        "makeId": "cadillac",
+        "name": "CTS-V Sport",
+        "yearStart": 2010,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "cadillac-cts-v-sport-cts-v-sport-wagon-2010",
+            "modelId": "cadillac-cts-v-sport",
+            "name": "CTS-V Sport Wagon (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "cadillac-cts-v-sport-cts-v-sport-wagon-2010-6-2l-sc-v8-rwd-6at-564-hp",
+                "generationId": "cadillac-cts-v-sport-cts-v-sport-wagon-2010",
+                "label": "6.2L SC V8 RWD 6AT (564 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 564,
+                "torqueNm": 747,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-cts-v-sport-cts-v-sport-wagon-2010-6-2l-sc-v8-rwd-6mt-564-hp",
+                "generationId": "cadillac-cts-v-sport-cts-v-sport-wagon-2010",
+                "label": "6.2L SC V8 RWD 6MT (564 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 564,
+                "torqueNm": 747,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-deville",
+        "makeId": "cadillac",
+        "name": "DeVille",
+        "yearStart": 1994,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "cadillac-deville-deville-1999",
+            "modelId": "cadillac-deville",
+            "name": "DeVille (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "cadillac-deville-deville-1999-4-6l-v8-4at-279-hp",
+                "generationId": "cadillac-deville-deville-1999",
+                "label": "4.6L V8 4AT (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 279,
+                "torqueNm": 407,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-deville-deville-1999-4-6l-v8-4at-294-hp",
+                "generationId": "cadillac-deville-deville-1999",
+                "label": "4.6L V8 4AT (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 294,
+                "torqueNm": 400,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-deville-deville-1994",
+            "modelId": "cadillac-deville",
+            "name": "DeVille (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "cadillac-deville-deville-1994-4-6",
+                "generationId": "cadillac-deville-deville-1994",
+                "label": "4.6",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 304,
+                "torqueNm": 400,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-dts",
+        "makeId": "cadillac",
+        "name": "DTS",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "cadillac-dts-dts-2008",
+            "modelId": "cadillac-dts",
+            "name": "DTS (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "cadillac-dts-dts-2008-4-6l-v8-4at-fwd-279-hp",
+                "generationId": "cadillac-dts-dts-2008",
+                "label": "4.6L V8 4AT FWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 279,
+                "torqueNm": 390,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-dts-dts-2008-4-6l-v8-4at-fwd-295-hp",
+                "generationId": "cadillac-dts-dts-2008",
+                "label": "4.6L V8 4AT FWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 295,
+                "torqueNm": 388,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-dts-dts-2005",
+            "modelId": "cadillac-dts",
+            "name": "DTS (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-dts-dts-2005-4-6l-v8-4at-275-hp",
+                "generationId": "cadillac-dts-dts-2005",
+                "label": "4.6L V8 4AT (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 278.8,
+                "torqueNm": 400,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-dts-dts-2005-4-6l-v8-4at-292-hp",
+                "generationId": "cadillac-dts-dts-2005",
+                "label": "4.6L V8 4AT (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 296,
+                "torqueNm": 390,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-eldorado",
+        "makeId": "cadillac",
+        "name": "Eldorado",
+        "yearStart": 1957,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "cadillac-eldorado-eldorado-1991",
+            "modelId": "cadillac-eldorado",
+            "name": "Eldorado (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "cadillac-eldorado-eldorado-1991-4-6l-4at-fwd-279-hp",
+                "generationId": "cadillac-eldorado-eldorado-1991",
+                "label": "4.6L 4AT FWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 279,
+                "torqueNm": 407,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-eldorado-eldorado-1991-4-6l-4at-fwd-304-hp",
+                "generationId": "cadillac-eldorado-eldorado-1991",
+                "label": "4.6L 4AT FWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 304,
+                "torqueNm": 393,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-eldorado-eldorado-1991-4-6l-4at-fwd-305-hp",
+                "generationId": "cadillac-eldorado-eldorado-1991",
+                "label": "4.6L 4AT FWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 305,
+                "torqueNm": 400,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-eldorado-eldorado-1971",
+            "modelId": "cadillac-eldorado",
+            "name": "Eldorado (1971)",
+            "yearStart": 1971,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "cadillac-eldorado-eldorado-1971-8-2",
+                "generationId": "cadillac-eldorado-eldorado-1971",
+                "label": "8.2",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 8189,
+                "powerHp": 370,
+                "torqueNm": 725,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-eldorado-eldorado-1967",
+            "modelId": "cadillac-eldorado",
+            "name": "Eldorado (1967)",
+            "yearStart": 1967,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "cadillac-eldorado-eldorado-1967-7-7",
+                "generationId": "cadillac-eldorado-eldorado-1967",
+                "label": "7.7",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7725,
+                "powerHp": 380,
+                "torqueNm": 712,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-eldorado-eldorado-1959",
+            "modelId": "cadillac-eldorado",
+            "name": "Eldorado (1959)",
+            "yearStart": 1959,
+            "yearEnd": 1966,
+            "engines": [
+              {
+                "id": "cadillac-eldorado-eldorado-1959-6-4l-v8-3at-350-hp",
+                "generationId": "cadillac-eldorado-eldorado-1959",
+                "label": "6.4L V8 3AT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6382,
+                "powerHp": 350,
+                "torqueNm": 590,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-eldorado-eldorado-1957",
+            "modelId": "cadillac-eldorado",
+            "name": "Eldorado (1957)",
+            "yearStart": 1957,
+            "yearEnd": 1959,
+            "engines": [
+              {
+                "id": "cadillac-eldorado-eldorado-1957-6-0l-v8-3at-330-hp",
+                "generationId": "cadillac-eldorado-eldorado-1957",
+                "label": "6.0L V8 3AT (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5873,
+                "powerHp": 330,
+                "torqueNm": 542,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-elr",
+        "makeId": "cadillac",
+        "name": "ELR",
+        "yearStart": 2014,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "cadillac-elr-elr-2014",
+            "modelId": "cadillac-elr",
+            "name": "ELR (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "cadillac-elr-elr-2014-1-4l-cvt-207-hp",
+                "generationId": "cadillac-elr-elr-2014",
+                "label": "1.4L CVT (207 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1398,
+                "powerHp": 86,
+                "torqueNm": 400,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-escalade",
+        "makeId": "cadillac",
+        "name": "Escalade",
+        "yearStart": 2000,
+        "generations": [
+          {
+            "id": "cadillac-escalade-escalade-2024",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2024-6-2l-v8-10at-awd-426-hp",
+                "generationId": "cadillac-escalade-escalade-2024",
+                "label": "6.2L V8 10AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 425.8,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic Hydra-Matic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2024-6-2l-v8-10at-rwd-426-hp",
+                "generationId": "cadillac-escalade-escalade-2024",
+                "label": "6.2L V8 10AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 426,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic Hydra-Matic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2024-2",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2024-2-6-2l-v8-supercharged-10at-awd-682-hp",
+                "generationId": "cadillac-escalade-escalade-2024-2",
+                "label": "6.2L V8 Supercharged 10AT AWD (682 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 682,
+                "torqueNm": 885,
+                "transmission": "10-speed automatic Hydra-Matic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2023",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2023-200-kwh-680-hp",
+                "generationId": "cadillac-escalade-escalade-2023",
+                "label": "200 KWh (680 HP)",
+                "fuelType": "Electric",
+                "powerHp": 680,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2022",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2022-6-2l-v8-10at-awd-682-hp",
+                "generationId": "cadillac-escalade-escalade-2022",
+                "label": "6.2L V8 10AT AWD (682 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 682,
+                "torqueNm": 885,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2020",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2020-3-0l-dohc-i-6-10at-awd-277-hp",
+                "generationId": "cadillac-escalade-escalade-2020",
+                "label": "3.0L DOHC I-6 10AT AWD (277 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 277,
+                "torqueNm": 623,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2020-3-0l-dohc-i-6-10at-rwd-277-hp",
+                "generationId": "cadillac-escalade-escalade-2020",
+                "label": "3.0L DOHC I-6 10AT RWD (277 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 277,
+                "torqueNm": 623,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2020-6-2l-v8-10at-awd-420-hp",
+                "generationId": "cadillac-escalade-escalade-2020",
+                "label": "6.2L V8 10AT AWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 624,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2020-6-2l-v8-10at-rwd-420-hp",
+                "generationId": "cadillac-escalade-escalade-2020",
+                "label": "6.2L V8 10AT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 624,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2014",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2014-6-2l-v8-4wd-8at-426-hp",
+                "generationId": "cadillac-escalade-escalade-2014",
+                "label": "6.2L V8 4WD 8AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 426,
+                "torqueNm": 624,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2014-6-2l-v8-ecotec3-flexfuel-4wd-6at-426-hp",
+                "generationId": "cadillac-escalade-escalade-2014",
+                "label": "6.2L V8 EcoTec3 FlexFuel 4WD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 426,
+                "torqueNm": 624,
+                "transmission": "Hydra-Matic 6L80 6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2014-6-2l-v8-2wd-8at-426-hp",
+                "generationId": "cadillac-escalade-escalade-2014",
+                "label": "6.2L V8 2WD 8AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 426,
+                "torqueNm": 624,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2014-6-2l-v8-ecotec3-flexfuel-2wd-6at-426-hp",
+                "generationId": "cadillac-escalade-escalade-2014",
+                "label": "6.2L V8 EcoTec3 FlexFuel 2WD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 426,
+                "torqueNm": 624,
+                "transmission": "Hydra-Matic 6L80 6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2006",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2006-6-2l-6at-409-hp",
+                "generationId": "cadillac-escalade-escalade-2006",
+                "label": "6.2L 6AT (409 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6199,
+                "powerHp": 409,
+                "torqueNm": 565,
+                "transmission": "6-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-escalade-2000",
+            "modelId": "cadillac-escalade",
+            "name": "Escalade (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "cadillac-escalade-escalade-2000-5-3l-4at-rwd-299-hp",
+                "generationId": "cadillac-escalade-escalade-2000",
+                "label": "5.3L 4AT RWD (299 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 299,
+                "torqueNm": 454,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-escalade-2000-6-0l-4at-rwd-350-hp",
+                "generationId": "cadillac-escalade-escalade-2000",
+                "label": "6.0L 4AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 349,
+                "torqueNm": 515,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-escalade-esv",
+        "makeId": "cadillac",
+        "name": "Escalade ESV",
+        "yearStart": 2002,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "cadillac-escalade-esv-escalade-esv-2020",
+            "modelId": "cadillac-escalade-esv",
+            "name": "Escalade ESV (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2020-3-0l-dohc-i-6-10at-awd-277-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2020",
+                "label": "3.0L DOHC I-6 10AT AWD (277 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 277,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2020-3-0l-dohc-i-6-10at-rwd-277-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2020",
+                "label": "3.0L DOHC I-6 10AT RWD (277 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 277,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2020-6-2l-v8-10at-awd-420-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2020",
+                "label": "6.2L V8 10AT AWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2020-6-2l-v8-10at-rwd-420-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2020",
+                "label": "6.2L V8 10AT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-esv-escalade-esv-2014",
+            "modelId": "cadillac-escalade-esv",
+            "name": "Escalade ESV (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2014-6-2l-v8-ecotec3-flexfuel-awd-6at-426-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2014",
+                "label": "6.2L V8 EcoTec3 FlexFuel AWD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 426,
+                "torqueNm": 624,
+                "transmission": "Hydra-Matic 6L80 6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2014-6-2l-v8-ecotec3-flexfuel-6at-rwd-426-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2014",
+                "label": "6.2L V8 EcoTec3 FlexFuel 6AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 426,
+                "torqueNm": 624,
+                "transmission": "Hydra-Matic 6L80 8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-esv-escalade-esv-2006",
+            "modelId": "cadillac-escalade-esv",
+            "name": "Escalade ESV (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2006-6-2",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2006",
+                "label": "6.2",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6199,
+                "powerHp": 409,
+                "torqueNm": 565,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-esv-escalade-esv-2002",
+            "modelId": "cadillac-escalade-esv",
+            "name": "Escalade ESV (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "cadillac-escalade-esv-escalade-esv-2002-6-0-4at-350-hp",
+                "generationId": "cadillac-escalade-esv-escalade-esv-2002",
+                "label": "6.0 4AT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 350,
+                "torqueNm": 515,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-escalade-ext",
+        "makeId": "cadillac",
+        "name": "Escalade EXT",
+        "yearStart": 2001,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "cadillac-escalade-ext-escalade-ext-2006",
+            "modelId": "cadillac-escalade-ext",
+            "name": "Escalade EXT (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "cadillac-escalade-ext-escalade-ext-2006-6-2l-v8-6at-409-hp",
+                "generationId": "cadillac-escalade-ext-escalade-ext-2006",
+                "label": "6.2L V8 6AT (409 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6199,
+                "powerHp": 409,
+                "torqueNm": 565,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-escalade-ext-escalade-ext-2001",
+            "modelId": "cadillac-escalade-ext",
+            "name": "Escalade EXT (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "cadillac-escalade-ext-escalade-ext-2001-6-0",
+                "generationId": "cadillac-escalade-ext-escalade-ext-2001",
+                "label": "6.0",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 350,
+                "torqueNm": 515,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-escalade-iql",
+        "makeId": "cadillac",
+        "name": "Escalade IQL",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "cadillac-escalade-iql-escalade-iql-2025",
+            "modelId": "cadillac-escalade-iql",
+            "name": "Escalade IQL (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "cadillac-escalade-iql-escalade-iql-2025-dual-motor-awd-205-kwh-750-hp",
+                "generationId": "cadillac-escalade-iql-escalade-iql-2025",
+                "label": "Dual Motor AWD 205 KWh (750 HP)",
+                "fuelType": "Electric",
+                "powerHp": 750,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-lyriq",
+        "makeId": "cadillac",
+        "name": "Lyriq",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "cadillac-lyriq-lyriq-2022",
+            "modelId": "cadillac-lyriq",
+            "name": "Lyriq (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "cadillac-lyriq-lyriq-2022-102-kwh-347-hp",
+                "generationId": "cadillac-lyriq-lyriq-2022",
+                "label": "102 KWh (347 HP)",
+                "fuelType": "Electric",
+                "powerHp": 347,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-lyriq-lyriq-2022-102-kwh-507-hp",
+                "generationId": "cadillac-lyriq-lyriq-2022",
+                "label": "102 KWh (507 HP)",
+                "fuelType": "Electric",
+                "powerHp": 507,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-lyriq-v",
+        "makeId": "cadillac",
+        "name": "Lyriq-V",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "cadillac-lyriq-v-lyriq-v-2025",
+            "modelId": "cadillac-lyriq-v",
+            "name": "Lyriq-V (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "cadillac-lyriq-v-lyriq-v-2025-dual-motor-102-kwh-awd-615-hp",
+                "generationId": "cadillac-lyriq-v-lyriq-v-2025",
+                "label": "Dual Motor 102 KWh AWD (615 HP)",
+                "fuelType": "Electric",
+                "powerHp": 615,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-optiq",
+        "makeId": "cadillac",
+        "name": "Optiq",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "cadillac-optiq-optiq-2023",
+            "modelId": "cadillac-optiq",
+            "name": "Optiq (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "cadillac-optiq-optiq-2023-dual-motor-85-kwh-awd-300-hp",
+                "generationId": "cadillac-optiq-optiq-2023",
+                "label": "Dual Motor 85 KWh AWD (300 HP)",
+                "fuelType": "Electric",
+                "powerHp": 300,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-optiq-v",
+        "makeId": "cadillac",
+        "name": "Optiq-V",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "cadillac-optiq-v-optiq-v-2025",
+            "modelId": "cadillac-optiq-v",
+            "name": "Optiq-V (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "cadillac-optiq-v-optiq-v-2025-dual-motor-85-kwh-awd-519-hp",
+                "generationId": "cadillac-optiq-v-optiq-v-2025",
+                "label": "Dual Motor 85 KWh AWD (519 HP)",
+                "fuelType": "Electric",
+                "powerHp": 519,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-seville",
+        "makeId": "cadillac",
+        "name": "Seville",
+        "yearStart": 1992,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "cadillac-seville-seville-1998",
+            "modelId": "cadillac-seville",
+            "name": "Seville (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "cadillac-seville-seville-1998-4-6l-v8-4at-275-hp",
+                "generationId": "cadillac-seville-seville-1998",
+                "label": "4.6L V8 4AT (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 279,
+                "torqueNm": 407,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-seville-seville-1998-4-6l-v8-4at-300-hp",
+                "generationId": "cadillac-seville-seville-1998",
+                "label": "4.6L V8 4AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 305,
+                "torqueNm": 400,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-seville-seville-1992",
+            "modelId": "cadillac-seville",
+            "name": "Seville (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "cadillac-seville-seville-1992-4-9",
+                "generationId": "cadillac-seville-seville-1992",
+                "label": "4.9",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4893,
+                "powerHp": 203,
+                "torqueNm": 373,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-srx",
+        "makeId": "cadillac",
+        "name": "SRX",
+        "yearStart": 2004,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "cadillac-srx-srx-2009",
+            "modelId": "cadillac-srx",
+            "name": "SRX (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "cadillac-srx-srx-2009-2-8l-v6-6at-awd-300-hp",
+                "generationId": "cadillac-srx-srx-2009",
+                "label": "2.8L V6 6AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 305,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2009-3-0l-v6-6at-awd-265-hp",
+                "generationId": "cadillac-srx-srx-2009",
+                "label": "3.0L V6 6AT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 269,
+                "torqueNm": 302,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2009-3-0l-v6-6at-fwd-265-hp",
+                "generationId": "cadillac-srx-srx-2009",
+                "label": "3.0L V6 6AT FWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 269,
+                "torqueNm": 302,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2009-3-6l-v6-6at-awd-309-hp",
+                "generationId": "cadillac-srx-srx-2009",
+                "label": "3.6L V6 6AT AWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 313,
+                "torqueNm": 359,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2009-3-6l-v6-6at-fwd-309-hp",
+                "generationId": "cadillac-srx-srx-2009",
+                "label": "3.6L V6 6AT FWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 313,
+                "torqueNm": 359,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-srx-srx-2005",
+            "modelId": "cadillac-srx",
+            "name": "SRX (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "cadillac-srx-srx-2005-3-6l-v6-5at-264-hp",
+                "generationId": "cadillac-srx-srx-2005",
+                "label": "3.6L V6 5AT (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 264,
+                "torqueNm": 339,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2005-4-6l-v8-5at-325-hp",
+                "generationId": "cadillac-srx-srx-2005",
+                "label": "4.6L V8 5AT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4572,
+                "powerHp": 325,
+                "torqueNm": 427,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-srx-srx-2004",
+            "modelId": "cadillac-srx",
+            "name": "SRX (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "cadillac-srx-srx-2004-3-6l-v6-5at-rwd-258-hp",
+                "generationId": "cadillac-srx-srx-2004",
+                "label": "3.6L V6 5AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 258.5,
+                "torqueNm": 346,
+                "transmission": "5-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2004-3-6l-v6-5at-awd-258-hp",
+                "generationId": "cadillac-srx-srx-2004",
+                "label": "3.6L V6 5AT AWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 259,
+                "torqueNm": 346,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2004-4-6l-v8-32v-5at-awd-328-hp",
+                "generationId": "cadillac-srx-srx-2004",
+                "label": "4.6L V8 32V 5AT AWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 328,
+                "torqueNm": 420,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-srx-srx-2004-4-6l-v8-32v-5at-rwd-328-hp",
+                "generationId": "cadillac-srx-srx-2004",
+                "label": "4.6L V8 32V 5AT RWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 328.5,
+                "torqueNm": 420,
+                "transmission": "5-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-sts",
+        "makeId": "cadillac",
+        "name": "STS",
+        "yearStart": 2004,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "cadillac-sts-sts-2007",
+            "modelId": "cadillac-sts",
+            "name": "STS (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "cadillac-sts-sts-2007-3-6l-v6-6at-306-hp",
+                "generationId": "cadillac-sts-sts-2007",
+                "label": "3.6L V6 6AT (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 306,
+                "torqueNm": 369,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-sts-sts-2007-4-6l-v8-6at-325-hp",
+                "generationId": "cadillac-sts-sts-2007",
+                "label": "4.6L V8 6AT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 325,
+                "torqueNm": 427,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-sts-sts-2006",
+            "modelId": "cadillac-sts",
+            "name": "STS (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-sts-sts-2006-3-6l-v6-5at-rwd-257-hp",
+                "generationId": "cadillac-sts-sts-2006",
+                "label": "3.6L V6 5AT RWD (257 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 257,
+                "torqueNm": 342,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-sts-sts-2006-4-4l-v8-6at-rwd-476-hp",
+                "generationId": "cadillac-sts-sts-2006",
+                "label": "4.4L V8 6AT RWD (476 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4371,
+                "powerHp": 476,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-sts-sts-2006-4-6l-v8-5mt-rwd-325-hp",
+                "generationId": "cadillac-sts-sts-2006",
+                "label": "4.6L V8 5MT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 325,
+                "torqueNm": 427,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-sts-sts-2004",
+            "modelId": "cadillac-sts",
+            "name": "STS (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-sts-sts-2004-3-6l-v6-5at-awd-256-hp",
+                "generationId": "cadillac-sts-sts-2004",
+                "label": "3.6L V6 5AT AWD (256 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 257,
+                "torqueNm": 339,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-sts-sts-2004-3-6l-v6-5at-rwd-256-hp",
+                "generationId": "cadillac-sts-sts-2004",
+                "label": "3.6L V6 5AT RWD (256 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 257,
+                "torqueNm": 339,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cadillac-sts-sts-2004-4-6l-v8-6at-awd-325-hp",
+                "generationId": "cadillac-sts-sts-2004",
+                "label": "4.6L V8 6AT AWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 325,
+                "torqueNm": 427,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-sts-sts-2004-4-6l-v8-6at-rwd-325-hp",
+                "generationId": "cadillac-sts-sts-2004",
+                "label": "4.6L V8 6AT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 325,
+                "torqueNm": 427,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-vistiq",
+        "makeId": "cadillac",
+        "name": "Vistiq",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "cadillac-vistiq-vistiq-2023",
+            "modelId": "cadillac-vistiq",
+            "name": "Vistiq (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "cadillac-vistiq-vistiq-2023-102-kw-awd-615-hp",
+                "generationId": "cadillac-vistiq-vistiq-2023",
+                "label": "102 KW AWD (615 HP)",
+                "fuelType": "Electric",
+                "powerHp": 615,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-xlr",
+        "makeId": "cadillac",
+        "name": "XLR",
+        "yearStart": 2003,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "cadillac-xlr-xlr-2008",
+            "modelId": "cadillac-xlr",
+            "name": "XLR (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "cadillac-xlr-xlr-2008-4-6-v8-5at-325-hp",
+                "generationId": "cadillac-xlr-xlr-2008",
+                "label": "4.6 V8 5AT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 325,
+                "torqueNm": 420,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-xlr-xlr-2005",
+            "modelId": "cadillac-xlr",
+            "name": "XLR (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-xlr-xlr-2005-4-4l-v8-6at-rwd-449-hp",
+                "generationId": "cadillac-xlr-xlr-2005",
+                "label": "4.4L V8 6AT RWD (449 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4371,
+                "powerHp": 449,
+                "torqueNm": 561,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-xlr-xlr-2003",
+            "modelId": "cadillac-xlr",
+            "name": "XLR (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "cadillac-xlr-xlr-2003-4-6l-v8-5at-rwd-326-hp",
+                "generationId": "cadillac-xlr-xlr-2003",
+                "label": "4.6L V8 5AT RWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 326,
+                "torqueNm": 420,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-xlr-v-series",
+        "makeId": "cadillac",
+        "name": "XLR V-Series",
+        "yearStart": 2008,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "cadillac-xlr-v-series-xlr-v-series-2008",
+            "modelId": "cadillac-xlr-v-series",
+            "name": "XLR V-Series (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "cadillac-xlr-v-series-xlr-v-series-2008-4-4l-v8-6at-rwd-449-hp",
+                "generationId": "cadillac-xlr-v-series-xlr-v-series-2008",
+                "label": "4.4L V8 6AT RWD (449 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4371,
+                "powerHp": 449,
+                "torqueNm": 561,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-xt4",
+        "makeId": "cadillac",
+        "name": "XT4",
+        "yearStart": 2018,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "cadillac-xt4-xt4-2023",
+            "modelId": "cadillac-xt4",
+            "name": "XT4 (2023)",
+            "yearStart": 2023,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "cadillac-xt4-xt4-2023-2-0l-turbocharged-9at-fwd-238-hp",
+                "generationId": "cadillac-xt4-xt4-2023",
+                "label": "2.0L Turbocharged 9AT FWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 238,
+                "torqueNm": 350
+              }
+            ]
+          },
+          {
+            "id": "cadillac-xt4-xt4-2018",
+            "modelId": "cadillac-xt4",
+            "name": "XT4 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "cadillac-xt4-xt4-2018-2-0l-9at-awd-241-hp",
+                "generationId": "cadillac-xt4-xt4-2018",
+                "label": "2.0L 9AT AWD (241 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 241,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic Hydra-Matic 9T50",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-xt4-xt4-2018-2-0l-9at-fwd-241-hp",
+                "generationId": "cadillac-xt4-xt4-2018",
+                "label": "2.0L 9AT FWD (241 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 241,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic Hydra-Matic 9T50",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-xt5",
+        "makeId": "cadillac",
+        "name": "XT5",
+        "yearStart": 2016,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "cadillac-xt5-xt5-2019",
+            "modelId": "cadillac-xt5",
+            "name": "XT5 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cadillac-xt5-xt5-2019-2-0l-vvt-9at-fwd-237-hp",
+                "generationId": "cadillac-xt5-xt5-2019",
+                "label": "2.0L VVT 9AT FWD (237 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 237,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-xt5-xt5-2019-3-6l-v6-vvt-9at-fwd-310-hp",
+                "generationId": "cadillac-xt5-xt5-2019",
+                "label": "3.6L V6 VVT 9AT FWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 310,
+                "torqueNm": 367,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-xt5-xt5-2016",
+            "modelId": "cadillac-xt5",
+            "name": "XT5 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-xt5-xt5-2016-2-0l-8at-awd-261-hp",
+                "generationId": "cadillac-xt5-xt5-2016",
+                "label": "2.0L 8AT AWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-xt5-xt5-2016-2-0l-8at-fwd-261-hp",
+                "generationId": "cadillac-xt5-xt5-2016",
+                "label": "2.0L 8AT FWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-xt5-xt5-2016-3-6l-v6-8at-awd-314-hp",
+                "generationId": "cadillac-xt5-xt5-2016",
+                "label": "3.6L V6 8AT AWD (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3648,
+                "powerHp": 314,
+                "torqueNm": 367,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-xt5-xt5-2016-3-6l-v6-8at-fwd-314-hp",
+                "generationId": "cadillac-xt5-xt5-2016",
+                "label": "3.6L V6 8AT FWD (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3648,
+                "powerHp": 314,
+                "torqueNm": 367,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cadillac-xt6",
+        "makeId": "cadillac",
+        "name": "XT6",
+        "yearStart": 2019,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "cadillac-xt6-xt6-2019",
+            "modelId": "cadillac-xt6",
+            "name": "XT6 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2025,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "cadillac-xts",
+        "makeId": "cadillac",
+        "name": "XTS",
+        "yearStart": 2013,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "cadillac-xts-xts-2017",
+            "modelId": "cadillac-xts",
+            "name": "XTS (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "cadillac-xts-xts-2017-3-6l-v6-6at-awd-304-hp",
+                "generationId": "cadillac-xts-xts-2017",
+                "label": "3.6L V6 6AT AWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 308,
+                "torqueNm": 358,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-xts-xts-2017-3-6l-v6-6at-fwd-304-hp",
+                "generationId": "cadillac-xts-xts-2017",
+                "label": "3.6L V6 6AT FWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 308,
+                "torqueNm": 358,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-xts-xts-2017-3-6l-v6-6at-awd-410-hp",
+                "generationId": "cadillac-xts-xts-2017",
+                "label": "3.6L V6 6AT AWD (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 410,
+                "torqueNm": 500,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cadillac-xts-xts-2013",
+            "modelId": "cadillac-xts",
+            "name": "XTS (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "cadillac-xts-xts-2013-2-0l-6at-rwd-272-hp",
+                "generationId": "cadillac-xts-xts-2013",
+                "label": "2.0L 6AT RWD (272 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 276,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cadillac-xts-xts-2013-3-6l-v6-6at-awd-305-hp",
+                "generationId": "cadillac-xts-xts-2013",
+                "label": "3.6L V6 6AT AWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 371,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cadillac-xts-xts-2013-3-6l-v6-6at-rwd-305-hp",
+                "generationId": "cadillac-xts-xts-2013",
+                "label": "3.6L V6 6AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 371,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

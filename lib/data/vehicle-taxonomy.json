@@ -1,0 +1,1001 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "stats": {
+    "makes": 164,
+    "models": 2649,
+    "generations": 7217,
+    "engineVariants": 30509
+  },
+  "makes": [
+    {
+      "id": "ac",
+      "group": "ac",
+      "name": "AC",
+      "modelCount": 3
+    },
+    {
+      "id": "acura",
+      "group": "acura",
+      "name": "Acura",
+      "modelCount": 19
+    },
+    {
+      "id": "alfa-romeo",
+      "group": "alfa-romeo",
+      "name": "Alfa Romeo",
+      "modelCount": 43
+    },
+    {
+      "id": "alpine",
+      "group": "alpine",
+      "name": "Alpine",
+      "modelCount": 4
+    },
+    {
+      "id": "arcfox",
+      "group": "arcfox",
+      "name": "Arcfox",
+      "modelCount": 2
+    },
+    {
+      "id": "ariel",
+      "group": "ariel",
+      "name": "Ariel",
+      "modelCount": 2
+    },
+    {
+      "id": "aro",
+      "group": "aro",
+      "name": "Aro",
+      "modelCount": 3
+    },
+    {
+      "id": "artega",
+      "group": "artega",
+      "name": "Artega",
+      "modelCount": 2
+    },
+    {
+      "id": "aston-martin",
+      "group": "aston-martin",
+      "name": "Aston Martin",
+      "modelCount": 39
+    },
+    {
+      "id": "audi",
+      "group": "audi",
+      "name": "Audi",
+      "modelCount": 78
+    },
+    {
+      "id": "aurus",
+      "group": "aurus",
+      "name": "Aurus",
+      "modelCount": 1
+    },
+    {
+      "id": "baic",
+      "group": "baic",
+      "name": "BAIC",
+      "modelCount": 1
+    },
+    {
+      "id": "bentley",
+      "group": "bentley",
+      "name": "Bentley",
+      "modelCount": 16
+    },
+    {
+      "id": "bestune",
+      "group": "bestune",
+      "name": "Bestune",
+      "modelCount": 4
+    },
+    {
+      "id": "bmw",
+      "group": "bmw",
+      "name": "BMW",
+      "modelCount": 65
+    },
+    {
+      "id": "borgward",
+      "group": "borgward",
+      "name": "Borgward",
+      "modelCount": 1
+    },
+    {
+      "id": "brilliance",
+      "group": "brilliance",
+      "name": "Brilliance",
+      "modelCount": 6
+    },
+    {
+      "id": "bristol",
+      "group": "bristol",
+      "name": "Bristol",
+      "modelCount": 7
+    },
+    {
+      "id": "bufori",
+      "group": "bufori",
+      "name": "Bufori",
+      "modelCount": 3
+    },
+    {
+      "id": "bugatti",
+      "group": "bugatti",
+      "name": "Bugatti",
+      "modelCount": 13
+    },
+    {
+      "id": "buick",
+      "group": "buick",
+      "name": "Buick",
+      "modelCount": 27
+    },
+    {
+      "id": "byd",
+      "group": "byd",
+      "name": "BYD",
+      "modelCount": 5
+    },
+    {
+      "id": "cadillac",
+      "group": "cadillac",
+      "name": "Cadillac",
+      "modelCount": 39
+    },
+    {
+      "id": "caterham",
+      "group": "caterham",
+      "name": "Caterham",
+      "modelCount": 8
+    },
+    {
+      "id": "changan",
+      "group": "changan",
+      "name": "Changan",
+      "modelCount": 12
+    },
+    {
+      "id": "chery",
+      "group": "chery",
+      "name": "Chery",
+      "modelCount": 3
+    },
+    {
+      "id": "chevrolet",
+      "group": "chevrolet",
+      "name": "Chevrolet",
+      "modelCount": 58
+    },
+    {
+      "id": "chrysler",
+      "group": "chrysler",
+      "name": "Chrysler",
+      "modelCount": 17
+    },
+    {
+      "id": "citroen",
+      "group": "citroen",
+      "name": "Citroën",
+      "modelCount": 52
+    },
+    {
+      "id": "cupra",
+      "group": "cupra",
+      "name": "Cupra",
+      "modelCount": 8
+    },
+    {
+      "id": "dacia",
+      "group": "dacia",
+      "name": "Dacia",
+      "modelCount": 28
+    },
+    {
+      "id": "daewoo",
+      "group": "daewoo",
+      "name": "Daewoo",
+      "modelCount": 16
+    },
+    {
+      "id": "daihatsu",
+      "group": "daihatsu",
+      "name": "Daihatsu",
+      "modelCount": 17
+    },
+    {
+      "id": "datsun",
+      "group": "datsun",
+      "name": "Datsun",
+      "modelCount": 4
+    },
+    {
+      "id": "dmc",
+      "group": "dmc",
+      "name": "DMC",
+      "modelCount": 1
+    },
+    {
+      "id": "dodge",
+      "group": "dodge",
+      "name": "Dodge",
+      "modelCount": 24
+    },
+    {
+      "id": "dongfeng",
+      "group": "dongfeng",
+      "name": "Dongfeng",
+      "modelCount": 5
+    },
+    {
+      "id": "donkervoort",
+      "group": "donkervoort",
+      "name": "Donkervoort",
+      "modelCount": 2
+    },
+    {
+      "id": "dr",
+      "group": "dr",
+      "name": "DR",
+      "modelCount": 4
+    },
+    {
+      "id": "ds",
+      "group": "ds",
+      "name": "DS",
+      "modelCount": 9
+    },
+    {
+      "id": "eagle",
+      "group": "eagle",
+      "name": "Eagle",
+      "modelCount": 3
+    },
+    {
+      "id": "el-nasr",
+      "group": "el-nasr",
+      "name": "El Nasr",
+      "modelCount": 9
+    },
+    {
+      "id": "ferrari",
+      "group": "ferrari",
+      "name": "Ferrari",
+      "modelCount": 56
+    },
+    {
+      "id": "fiat",
+      "group": "fiat",
+      "name": "Fiat",
+      "modelCount": 74
+    },
+    {
+      "id": "fisker",
+      "group": "fisker",
+      "name": "Fisker",
+      "modelCount": 2
+    },
+    {
+      "id": "ford",
+      "group": "ford",
+      "name": "Ford",
+      "modelCount": 85
+    },
+    {
+      "id": "foton",
+      "group": "foton",
+      "name": "Foton",
+      "modelCount": 3
+    },
+    {
+      "id": "fso",
+      "group": "fso",
+      "name": "FSO",
+      "modelCount": 6
+    },
+    {
+      "id": "gac",
+      "group": "gac",
+      "name": "GAC",
+      "modelCount": 11
+    },
+    {
+      "id": "gaz",
+      "group": "gaz",
+      "name": "GAZ",
+      "modelCount": 3
+    },
+    {
+      "id": "geely",
+      "group": "geely",
+      "name": "Geely",
+      "modelCount": 6
+    },
+    {
+      "id": "genesis",
+      "group": "genesis",
+      "name": "Genesis",
+      "modelCount": 8
+    },
+    {
+      "id": "gmc",
+      "group": "gmc",
+      "name": "GMC",
+      "modelCount": 21
+    },
+    {
+      "id": "gordon-murray-automotive",
+      "group": "gordon-murray-automotive",
+      "name": "Gordon Murray Automotive",
+      "modelCount": 2
+    },
+    {
+      "id": "great-wall",
+      "group": "great-wall",
+      "name": "Great Wall",
+      "modelCount": 4
+    },
+    {
+      "id": "gta",
+      "group": "gta",
+      "name": "GTA",
+      "modelCount": 1
+    },
+    {
+      "id": "haval",
+      "group": "haval",
+      "name": "Haval",
+      "modelCount": 7
+    },
+    {
+      "id": "hindustan",
+      "group": "hindustan",
+      "name": "Hindustan",
+      "modelCount": 3
+    },
+    {
+      "id": "holden",
+      "group": "holden",
+      "name": "Holden",
+      "modelCount": 31
+    },
+    {
+      "id": "honda",
+      "group": "honda",
+      "name": "Honda",
+      "modelCount": 52
+    },
+    {
+      "id": "hongqi",
+      "group": "hongqi",
+      "name": "Hongqi",
+      "modelCount": 5
+    },
+    {
+      "id": "hummer",
+      "group": "hummer",
+      "name": "Hummer",
+      "modelCount": 8
+    },
+    {
+      "id": "hyundai",
+      "group": "hyundai",
+      "name": "Hyundai",
+      "modelCount": 51
+    },
+    {
+      "id": "ineos",
+      "group": "ineos",
+      "name": "Ineos",
+      "modelCount": 1
+    },
+    {
+      "id": "infiniti",
+      "group": "infiniti",
+      "name": "Infiniti",
+      "modelCount": 22
+    },
+    {
+      "id": "iran-khodro",
+      "group": "iran-khodro",
+      "name": "Iran Khodro",
+      "modelCount": 6
+    },
+    {
+      "id": "isuzu",
+      "group": "isuzu",
+      "name": "Isuzu",
+      "modelCount": 10
+    },
+    {
+      "id": "jac",
+      "group": "jac",
+      "name": "JAC",
+      "modelCount": 8
+    },
+    {
+      "id": "jaguar",
+      "group": "jaguar",
+      "name": "Jaguar",
+      "modelCount": 19
+    },
+    {
+      "id": "jeep",
+      "group": "jeep",
+      "name": "Jeep",
+      "modelCount": 14
+    },
+    {
+      "id": "jetour",
+      "group": "jetour",
+      "name": "Jetour",
+      "modelCount": 4
+    },
+    {
+      "id": "karma",
+      "group": "karma",
+      "name": "Karma",
+      "modelCount": 2
+    },
+    {
+      "id": "kgm",
+      "group": "kgm",
+      "name": "KGM",
+      "modelCount": 6
+    },
+    {
+      "id": "kia",
+      "group": "kia",
+      "name": "Kia",
+      "modelCount": 47
+    },
+    {
+      "id": "koenigsegg",
+      "group": "koenigsegg",
+      "name": "Koenigsegg",
+      "modelCount": 11
+    },
+    {
+      "id": "ktm",
+      "group": "ktm",
+      "name": "KTM",
+      "modelCount": 1
+    },
+    {
+      "id": "lada",
+      "group": "lada",
+      "name": "Lada",
+      "modelCount": 9
+    },
+    {
+      "id": "lamborghini",
+      "group": "lamborghini",
+      "name": "Lamborghini",
+      "modelCount": 22
+    },
+    {
+      "id": "lancia",
+      "group": "lancia",
+      "name": "Lancia",
+      "modelCount": 27
+    },
+    {
+      "id": "land-rover",
+      "group": "land-rover",
+      "name": "Land Rover",
+      "modelCount": 16
+    },
+    {
+      "id": "leapmotor",
+      "group": "leapmotor",
+      "name": "Leapmotor",
+      "modelCount": 4
+    },
+    {
+      "id": "lexus",
+      "group": "lexus",
+      "name": "Lexus",
+      "modelCount": 22
+    },
+    {
+      "id": "li-auto",
+      "group": "li-auto",
+      "name": "Li Auto",
+      "modelCount": 6
+    },
+    {
+      "id": "lightyear",
+      "group": "lightyear",
+      "name": "Lightyear",
+      "modelCount": 2
+    },
+    {
+      "id": "lincoln",
+      "group": "lincoln",
+      "name": "Lincoln",
+      "modelCount": 15
+    },
+    {
+      "id": "lotus",
+      "group": "lotus",
+      "name": "Lotus",
+      "modelCount": 14
+    },
+    {
+      "id": "lucid",
+      "group": "lucid",
+      "name": "Lucid",
+      "modelCount": 2
+    },
+    {
+      "id": "lynk-and-co",
+      "group": "lynk-co",
+      "name": "Lynk & Co",
+      "modelCount": 6
+    },
+    {
+      "id": "mahindra",
+      "group": "mahindra",
+      "name": "Mahindra",
+      "modelCount": 4
+    },
+    {
+      "id": "marussia",
+      "group": "marussia",
+      "name": "Marussia",
+      "modelCount": 2
+    },
+    {
+      "id": "maruti-suzuki",
+      "group": "maruti-suzuki",
+      "name": "Maruti Suzuki",
+      "modelCount": 9
+    },
+    {
+      "id": "maserati",
+      "group": "maserati",
+      "name": "Maserati",
+      "modelCount": 19
+    },
+    {
+      "id": "maybach",
+      "group": "maybach",
+      "name": "Maybach",
+      "modelCount": 3
+    },
+    {
+      "id": "mazda",
+      "group": "mazda",
+      "name": "Mazda",
+      "modelCount": 39
+    },
+    {
+      "id": "mclaren",
+      "group": "mclaren",
+      "name": "McLaren",
+      "modelCount": 23
+    },
+    {
+      "id": "mercedes-amg",
+      "group": "mercedes-amg",
+      "name": "Mercedes-AMG",
+      "modelCount": 26
+    },
+    {
+      "id": "mercedes-benz",
+      "group": "mercedes-benz",
+      "name": "Mercedes-Benz",
+      "modelCount": 88
+    },
+    {
+      "id": "mercury",
+      "group": "mercury",
+      "name": "Mercury",
+      "modelCount": 10
+    },
+    {
+      "id": "mg",
+      "group": "mg",
+      "name": "MG",
+      "modelCount": 17
+    },
+    {
+      "id": "mini",
+      "group": "mini",
+      "name": "MINI",
+      "modelCount": 10
+    },
+    {
+      "id": "mitsubishi",
+      "group": "mitsubishi",
+      "name": "Mitsubishi",
+      "modelCount": 28
+    },
+    {
+      "id": "morgan",
+      "group": "morgan",
+      "name": "Morgan",
+      "modelCount": 12
+    },
+    {
+      "id": "moskvitch",
+      "group": "moskvitch",
+      "name": "Moskvitch",
+      "modelCount": 4
+    },
+    {
+      "id": "nio",
+      "group": "nio",
+      "name": "NIO",
+      "modelCount": 5
+    },
+    {
+      "id": "nissan",
+      "group": "nissan",
+      "name": "Nissan",
+      "modelCount": 58
+    },
+    {
+      "id": "oldsmobile",
+      "group": "oldsmobile",
+      "name": "Oldsmobile",
+      "modelCount": 7
+    },
+    {
+      "id": "omoda",
+      "group": "omoda",
+      "name": "Omoda",
+      "modelCount": 1
+    },
+    {
+      "id": "opel",
+      "group": "opel",
+      "name": "Opel",
+      "modelCount": 50
+    },
+    {
+      "id": "ora",
+      "group": "ora",
+      "name": "Ora",
+      "modelCount": 4
+    },
+    {
+      "id": "pagani",
+      "group": "pagani",
+      "name": "Pagani",
+      "modelCount": 7
+    },
+    {
+      "id": "panoz",
+      "group": "panoz",
+      "name": "Panoz",
+      "modelCount": 5
+    },
+    {
+      "id": "perodua",
+      "group": "perodua",
+      "name": "Perodua",
+      "modelCount": 5
+    },
+    {
+      "id": "peugeot",
+      "group": "peugeot",
+      "name": "Peugeot",
+      "modelCount": 55
+    },
+    {
+      "id": "pininfarina",
+      "group": "pininfarina",
+      "name": "Pininfarina",
+      "modelCount": 2
+    },
+    {
+      "id": "plymouth",
+      "group": "plymouth",
+      "name": "Plymouth",
+      "modelCount": 6
+    },
+    {
+      "id": "polestar",
+      "group": "polestar",
+      "name": "Polestar",
+      "modelCount": 5
+    },
+    {
+      "id": "pontiac",
+      "group": "pontiac",
+      "name": "Pontiac",
+      "modelCount": 18
+    },
+    {
+      "id": "porsche",
+      "group": "porsche",
+      "name": "Porsche",
+      "modelCount": 99
+    },
+    {
+      "id": "proton",
+      "group": "proton",
+      "name": "Proton",
+      "modelCount": 14
+    },
+    {
+      "id": "qoros",
+      "group": "qoros",
+      "name": "Qoros",
+      "modelCount": 2
+    },
+    {
+      "id": "ram",
+      "group": "ram",
+      "name": "Ram",
+      "modelCount": 3
+    },
+    {
+      "id": "renault",
+      "group": "renault",
+      "name": "Renault",
+      "modelCount": 65
+    },
+    {
+      "id": "rimac",
+      "group": "rimac",
+      "name": "Rimac",
+      "modelCount": 1
+    },
+    {
+      "id": "rivian",
+      "group": "rivian",
+      "name": "Rivian",
+      "modelCount": 5
+    },
+    {
+      "id": "rolls-royce",
+      "group": "rolls-royce",
+      "name": "Rolls-Royce",
+      "modelCount": 17
+    },
+    {
+      "id": "rover",
+      "group": "rover",
+      "name": "Rover",
+      "modelCount": 1
+    },
+    {
+      "id": "saab",
+      "group": "saab",
+      "name": "Saab",
+      "modelCount": 13
+    },
+    {
+      "id": "saipa",
+      "group": "saipa",
+      "name": "Saipa",
+      "modelCount": 6
+    },
+    {
+      "id": "saleen",
+      "group": "saleen",
+      "name": "Saleen",
+      "modelCount": 2
+    },
+    {
+      "id": "samsung",
+      "group": "samsung",
+      "name": "Samsung",
+      "modelCount": 3
+    },
+    {
+      "id": "santana",
+      "group": "santana",
+      "name": "Santana",
+      "modelCount": 4
+    },
+    {
+      "id": "saturn",
+      "group": "saturn",
+      "name": "Saturn",
+      "modelCount": 8
+    },
+    {
+      "id": "scion",
+      "group": "scion",
+      "name": "Scion",
+      "modelCount": 8
+    },
+    {
+      "id": "scout",
+      "group": "scout",
+      "name": "Scout",
+      "modelCount": 2
+    },
+    {
+      "id": "seat",
+      "group": "seat",
+      "name": "SEAT",
+      "modelCount": 29
+    },
+    {
+      "id": "skoda",
+      "group": "skoda",
+      "name": "Škoda",
+      "modelCount": 36
+    },
+    {
+      "id": "smart",
+      "group": "smart",
+      "name": "Smart",
+      "modelCount": 14
+    },
+    {
+      "id": "speranza",
+      "group": "speranza",
+      "name": "Speranza",
+      "modelCount": 8
+    },
+    {
+      "id": "spyker",
+      "group": "spyker",
+      "name": "Spyker",
+      "modelCount": 5
+    },
+    {
+      "id": "ssangyong",
+      "group": "ssangyong",
+      "name": "SsangYong",
+      "modelCount": 10
+    },
+    {
+      "id": "subaru",
+      "group": "subaru",
+      "name": "Subaru",
+      "modelCount": 29
+    },
+    {
+      "id": "suzuki",
+      "group": "suzuki",
+      "name": "Suzuki",
+      "modelCount": 25
+    },
+    {
+      "id": "tank",
+      "group": "tank",
+      "name": "Tank",
+      "modelCount": 4
+    },
+    {
+      "id": "tata",
+      "group": "tata",
+      "name": "Tata",
+      "modelCount": 11
+    },
+    {
+      "id": "tesla",
+      "group": "tesla",
+      "name": "Tesla",
+      "modelCount": 6
+    },
+    {
+      "id": "togg",
+      "group": "togg",
+      "name": "Togg",
+      "modelCount": 2
+    },
+    {
+      "id": "toyota",
+      "group": "toyota",
+      "name": "Toyota",
+      "modelCount": 69
+    },
+    {
+      "id": "trabant",
+      "group": "trabant",
+      "name": "Trabant",
+      "modelCount": 2
+    },
+    {
+      "id": "tvr",
+      "group": "tvr",
+      "name": "TVR",
+      "modelCount": 10
+    },
+    {
+      "id": "uaz",
+      "group": "uaz",
+      "name": "UAZ",
+      "modelCount": 4
+    },
+    {
+      "id": "vauxhall",
+      "group": "vauxhall",
+      "name": "Vauxhall",
+      "modelCount": 33
+    },
+    {
+      "id": "vinfast",
+      "group": "vinfast",
+      "name": "VinFast",
+      "modelCount": 2
+    },
+    {
+      "id": "volkswagen",
+      "group": "volkswagen",
+      "name": "Volkswagen",
+      "modelCount": 82
+    },
+    {
+      "id": "volvo",
+      "group": "volvo",
+      "name": "Volvo",
+      "modelCount": 53
+    },
+    {
+      "id": "wartburg",
+      "group": "wartburg",
+      "name": "Wartburg",
+      "modelCount": 2
+    },
+    {
+      "id": "wiesmann",
+      "group": "wiesmann",
+      "name": "Wiesmann",
+      "modelCount": 7
+    },
+    {
+      "id": "wuling",
+      "group": "wuling",
+      "name": "Wuling",
+      "modelCount": 4
+    },
+    {
+      "id": "xiaomi",
+      "group": "xiaomi",
+      "name": "Xiaomi",
+      "modelCount": 1
+    },
+    {
+      "id": "xpeng",
+      "group": "xpeng",
+      "name": "XPeng",
+      "modelCount": 5
+    },
+    {
+      "id": "yugo",
+      "group": "yugo",
+      "name": "Yugo",
+      "modelCount": 4
+    },
+    {
+      "id": "zastava",
+      "group": "zastava",
+      "name": "Zastava",
+      "modelCount": 5
+    },
+    {
+      "id": "zeekr",
+      "group": "zeekr",
+      "name": "Zeekr",
+      "modelCount": 4
+    },
+    {
+      "id": "zender",
+      "group": "zender",
+      "name": "Zender",
+      "modelCount": 6
+    },
+    {
+      "id": "zenvo",
+      "group": "zenvo",
+      "name": "Zenvo",
+      "modelCount": 4
+    }
+  ]
+}

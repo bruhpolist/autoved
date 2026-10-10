@@ -1,0 +1,41 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "xiaomi",
+    "group": "xiaomi",
+    "name": "Xiaomi",
+    "models": [
+      {
+        "id": "xiaomi-su7",
+        "makeId": "xiaomi",
+        "name": "SU7",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "xiaomi-su7-su7-2024",
+            "modelId": "xiaomi-su7",
+            "name": "SU7 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "xiaomi-su7-su7-2024-73-6-kwh-rwd-299-hp",
+                "generationId": "xiaomi-su7-su7-2024",
+                "label": "73.6 KWh RWD (299 HP)",
+                "fuelType": "Electric",
+                "powerHp": 299,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

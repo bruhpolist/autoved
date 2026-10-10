@@ -1,0 +1,44 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ora",
+    "group": "ora",
+    "name": "Ora",
+    "models": [
+      {
+        "id": "ora-black-cat",
+        "makeId": "ora",
+        "name": "Black Cat",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "ora-funky-cat",
+        "makeId": "ora",
+        "name": "Funky Cat",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "ora-good-cat",
+        "makeId": "ora",
+        "name": "Good Cat",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "ora-lightning-cat",
+        "makeId": "ora",
+        "name": "Lightning Cat",
+        "yearStart": 2023,
+        "generations": []
+      }
+    ]
+  }
+}

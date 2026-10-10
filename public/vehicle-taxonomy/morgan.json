@@ -1,0 +1,562 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "morgan",
+    "group": "morgan",
+    "name": "Morgan",
+    "models": [
+      {
+        "id": "morgan-3-wheeler",
+        "makeId": "morgan",
+        "name": "3 wheeler",
+        "yearStart": 2011,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "morgan-3-wheeler-3-wheeler-2011",
+            "modelId": "morgan-3-wheeler",
+            "name": "3 wheeler (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "morgan-3-wheeler-3-wheeler-2011-2-0l-5mt-83-hp",
+                "generationId": "morgan-3-wheeler-3-wheeler-2011",
+                "label": "2.0L 5MT (83 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 1983,
+                "powerHp": 83,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "morgan-3-wheeler-3-wheeler-2011-2-0l-5mt-115-hp",
+                "generationId": "morgan-3-wheeler-3-wheeler-2011",
+                "label": "2.0L 5MT (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 1983,
+                "powerHp": 117,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-4-4-2-seater",
+        "makeId": "morgan",
+        "name": "4/4 2 Seater",
+        "yearStart": 2008,
+        "generations": [
+          {
+            "id": "morgan-4-4-2-seater-4-4-2-seater-2008",
+            "modelId": "morgan-4-4-2-seater",
+            "name": "4/4 2 Seater (2008)",
+            "yearStart": 2008,
+            "engines": [
+              {
+                "id": "morgan-4-4-2-seater-4-4-2-seater-2008-1-6l-i4",
+                "generationId": "morgan-4-4-2-seater-4-4-2-seater-2008",
+                "label": "1.6l i4",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1595,
+                "powerHp": 110,
+                "torqueNm": 132,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-4-4-4-seater",
+        "makeId": "morgan",
+        "name": "4/4 4 Seater",
+        "yearStart": 2006,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "morgan-4-4-4-seater-4-4-4-seater-2006",
+            "modelId": "morgan-4-4-4-seater",
+            "name": "4/4 4 Seater (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "morgan-4-4-4-seater-4-4-4-seater-2006-1-8-l",
+                "generationId": "morgan-4-4-4-seater-4-4-4-seater-2006",
+                "label": "1.8 L",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "torqueNm": 161,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-aero",
+        "makeId": "morgan",
+        "name": "Aero",
+        "yearStart": 2012,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "morgan-aero-aero-coupe-2012",
+            "modelId": "morgan-aero",
+            "name": "Aero Coupe (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "morgan-aero-aero-coupe-2012-4-8-v8",
+                "generationId": "morgan-aero-aero-coupe-2012",
+                "label": "4.8 v8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 362,
+                "torqueNm": 489,
+                "transmission": "6 speed manual or automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-aero-8",
+        "makeId": "morgan",
+        "name": "Aero 8",
+        "yearStart": 2001,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "morgan-aero-8-aero-8-2015",
+            "modelId": "morgan-aero-8",
+            "name": "Aero 8 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "morgan-aero-8-aero-8-2015-4-8l-v8-6at-367-hp",
+                "generationId": "morgan-aero-8-aero-8-2015",
+                "label": "4.8L V8 6AT (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 367,
+                "torqueNm": 489,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "morgan-aero-8-aero-8-2015-4-8l-v8-6mt-367-hp",
+                "generationId": "morgan-aero-8-aero-8-2015",
+                "label": "4.8L V8 6MT (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 367,
+                "torqueNm": 489,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-aero-8-aero-8-2008",
+            "modelId": "morgan-aero-8",
+            "name": "Aero 8 (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "morgan-aero-8-aero-8-2008-4-8-v8-6mt-368-hp",
+                "generationId": "morgan-aero-8-aero-8-2008",
+                "label": "4.8 V8 6MT (368 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 368,
+                "torqueNm": 502,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-aero-8-aero-8-2004",
+            "modelId": "morgan-aero-8",
+            "name": "Aero 8 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "morgan-aero-8-aero-8-2004-4-4l-v8-6mt-325-hp",
+                "generationId": "morgan-aero-8-aero-8-2004",
+                "label": "4.4L V8 6MT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4398,
+                "powerHp": 325,
+                "torqueNm": 447,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-aero-8-aero-8-2001",
+            "modelId": "morgan-aero-8",
+            "name": "Aero 8 (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "morgan-aero-8-aero-8-2001-4-4l-v8-6mt-286-hp",
+                "generationId": "morgan-aero-8-aero-8-2001",
+                "label": "4.4L V8 6MT (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4398,
+                "powerHp": 286,
+                "torqueNm": 440,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-aero-supersports",
+        "makeId": "morgan",
+        "name": "Aero SuperSports",
+        "yearStart": 2009,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "morgan-aero-supersports-aero-supersports-2009",
+            "modelId": "morgan-aero-supersports",
+            "name": "Aero SuperSports (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "morgan-aero-supersports-aero-supersports-2009-4-8-v8",
+                "generationId": "morgan-aero-supersports-aero-supersports-2009",
+                "label": "4.8 v8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 362,
+                "torqueNm": 489,
+                "transmission": "6 speed manual or automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-aeromax",
+        "makeId": "morgan",
+        "name": "AeroMax",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "morgan-aeromax-aeromax-2005",
+            "modelId": "morgan-aeromax",
+            "name": "AeroMax (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "morgan-aeromax-aeromax-2005-4-8l-v8-6mt-rwd-368-hp",
+                "generationId": "morgan-aeromax-aeromax-2005",
+                "label": "4.8L V8 6MT RWD (368 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 337,
+                "torqueNm": 450,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-midsummer",
+        "makeId": "morgan",
+        "name": "Midsummer",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "morgan-midsummer-midsummer-coupe-2026",
+            "modelId": "morgan-midsummer",
+            "name": "Midsummer Coupe (2026)",
+            "yearStart": 2026,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "morgan-plus-4",
+        "makeId": "morgan",
+        "name": "Plus 4",
+        "yearStart": 2005,
+        "generations": [
+          {
+            "id": "morgan-plus-4-plus-4-2022",
+            "modelId": "morgan-plus-4",
+            "name": "Plus 4 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "morgan-plus-4-plus-4-2022-2-0l-6mt-rwd-255-hp",
+                "generationId": "morgan-plus-4-plus-4-2022",
+                "label": "2.0L 6MT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 255,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-plus-4-plus-4-2020",
+            "modelId": "morgan-plus-4",
+            "name": "Plus 4 (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "morgan-plus-4-plus-4-2020-2-0l-6mt-258-hp",
+                "generationId": "morgan-plus-4-plus-4-2020",
+                "label": "2.0L 6MT (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 258.5,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "morgan-plus-4-plus-4-2020-2-0l-8at-258-hp",
+                "generationId": "morgan-plus-4-plus-4-2020",
+                "label": "2.0L 8AT (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 259,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-plus-4-plus-4-2006",
+            "modelId": "morgan-plus-4",
+            "name": "Plus 4 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "morgan-plus-4-plus-4-2006-2-0l-i4",
+                "generationId": "morgan-plus-4-plus-4-2006",
+                "label": "2.0l i4",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 142,
+                "torqueNm": 254,
+                "transmission": "five speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-plus-4-plus-4-2005",
+            "modelId": "morgan-plus-4",
+            "name": "Plus 4 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "morgan-plus-4-plus-4-2005-2-0-l",
+                "generationId": "morgan-plus-4-plus-4-2005",
+                "label": "2.0 L",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 145,
+                "torqueNm": 190,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-plus-8",
+        "makeId": "morgan",
+        "name": "Plus 8",
+        "yearStart": 2012,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "morgan-plus-8-plus-8-2012",
+            "modelId": "morgan-plus-8",
+            "name": "Plus 8 (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "morgan-plus-8-plus-8-2012-4-8-v8",
+                "generationId": "morgan-plus-8-plus-8-2012",
+                "label": "4.8 v8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4799,
+                "powerHp": 362,
+                "torqueNm": 489,
+                "transmission": "6 speed manual or automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-plus-six",
+        "makeId": "morgan",
+        "name": "Plus Six",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "morgan-plus-six-plus-six-2022",
+            "modelId": "morgan-plus-six",
+            "name": "Plus Six (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "morgan-plus-six-plus-six-2022-3-0l-rwd-335-hp",
+                "generationId": "morgan-plus-six-plus-six-2022",
+                "label": "3.0L RWD (335 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 335,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-plus-six-plus-six-2019",
+            "modelId": "morgan-plus-six",
+            "name": "Plus Six (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "morgan-plus-six-plus-six-2019-b58-twinpower-turbo-8at-rwd-340-hp",
+                "generationId": "morgan-plus-six-plus-six-2019",
+                "label": "B58 TwinPower Turbo 8AT RWD (340 HP)",
+                "cylinders": 6,
+                "powerHp": 340,
+                "torqueNm": 500,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "morgan-roadster",
+        "makeId": "morgan",
+        "name": "Roadster",
+        "yearStart": 2004,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "morgan-roadster-roadster-2006",
+            "modelId": "morgan-roadster",
+            "name": "Roadster (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "morgan-roadster-roadster-2006-3-7l-v6-6mt-280-hp",
+                "generationId": "morgan-roadster-roadster-2006",
+                "label": "3.7L V6 6MT (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3721,
+                "powerHp": 280,
+                "torqueNm": 353,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "morgan-roadster-roadster-2004",
+            "modelId": "morgan-roadster",
+            "name": "Roadster (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "morgan-roadster-roadster-2004-3-0l-v6-5mt-rwd-226-hp",
+                "generationId": "morgan-roadster-roadster-2004",
+                "label": "3.0L V6 5MT RWD (226 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 226,
+                "torqueNm": 280,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "morgan-roadster-roadster-2004-3-7l-v6-6mt-rwd-284-hp",
+                "generationId": "morgan-roadster-roadster-2004",
+                "label": "3.7L V6 6MT RWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3721,
+                "powerHp": 284,
+                "torqueNm": 353,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

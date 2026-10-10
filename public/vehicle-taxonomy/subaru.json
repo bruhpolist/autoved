@@ -1,0 +1,4331 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "subaru",
+    "group": "subaru",
+    "name": "Subaru",
+    "models": [
+      {
+        "id": "subaru-360",
+        "makeId": "subaru",
+        "name": "360",
+        "yearStart": 1958,
+        "yearEnd": 1971,
+        "generations": [
+          {
+            "id": "subaru-360-360-1958",
+            "modelId": "subaru-360",
+            "name": "360 (1958)",
+            "yearStart": 1958,
+            "yearEnd": 1971,
+            "engines": [
+              {
+                "id": "subaru-360-360-1958-0-4-4mt-25-hp",
+                "generationId": "subaru-360-360-1958",
+                "label": "0.4 4MT (25 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 356,
+                "powerHp": 25,
+                "torqueNm": 30,
+                "transmission": "4 - Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-ascent",
+        "makeId": "subaru",
+        "name": "Ascent",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "subaru-ascent-ascent-2022",
+            "modelId": "subaru-ascent",
+            "name": "Ascent (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "subaru-ascent-ascent-2022-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-ascent-ascent-2022",
+                "label": "2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 260
+              }
+            ]
+          },
+          {
+            "id": "subaru-ascent-ascent-2019",
+            "modelId": "subaru-ascent",
+            "name": "Ascent (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "subaru-ascent-ascent-2019-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-ascent-ascent-2019",
+                "label": "2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 264,
+                "torqueNm": 376,
+                "transmission": "CVT (Lineartronic)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-baja",
+        "makeId": "subaru",
+        "name": "Baja",
+        "yearStart": 2003,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "subaru-baja-baja-2003",
+            "modelId": "subaru-baja",
+            "name": "Baja (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "subaru-baja-baja-2003-2-5l-4at-awd-165-hp",
+                "generationId": "subaru-baja-baja-2003",
+                "label": "2.5L 4AT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 165,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-baja-baja-2003-2-5l-5mt-awd-165-hp",
+                "generationId": "subaru-baja-baja-2003",
+                "label": "2.5L 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 165,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-baja-baja-2003-2-5l-turbo-4at-awd-210-hp",
+                "generationId": "subaru-baja-baja-2003",
+                "label": "2.5L Turbo 4AT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 209,
+                "torqueNm": 319,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-baja-baja-2003-2-5l-turbo-5mt-awd-210-hp",
+                "generationId": "subaru-baja-baja-2003",
+                "label": "2.5L Turbo 5MT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 209,
+                "torqueNm": 319,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-brz",
+        "makeId": "subaru",
+        "name": "BRZ",
+        "yearStart": 2012,
+        "generations": [
+          {
+            "id": "subaru-brz-brz-2021",
+            "modelId": "subaru-brz",
+            "name": "BRZ (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "subaru-brz-brz-2021-2-4l-6mt-rwd-231-hp",
+                "generationId": "subaru-brz-brz-2021",
+                "label": "2.4L 6MT RWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2387,
+                "powerHp": 231.2,
+                "torqueNm": 249,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "subaru-brz-brz-2021-2-4l-6at-rwd-231-hp",
+                "generationId": "subaru-brz-brz-2021",
+                "label": "2.4L 6AT RWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2487,
+                "powerHp": 231,
+                "torqueNm": 249,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-brz-brz-2016",
+            "modelId": "subaru-brz",
+            "name": "BRZ (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "subaru-brz-brz-2016-2-0l-6at-rwd-200-hp",
+                "generationId": "subaru-brz-brz-2016",
+                "label": "2.0L 6AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 205,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "subaru-brz-brz-2016-2-0l-6mt-rwd-200-hp",
+                "generationId": "subaru-brz-brz-2016",
+                "label": "2.0L 6MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 212,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-brz-brz-2012",
+            "modelId": "subaru-brz",
+            "name": "BRZ (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "subaru-brz-brz-2012-2-0l-6at-rwd-200-hp",
+                "generationId": "subaru-brz-brz-2012",
+                "label": "2.0L 6AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 205,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "subaru-brz-brz-2012-2-0l-6mt-rwd-200-hp",
+                "generationId": "subaru-brz-brz-2012",
+                "label": "2.0L 6MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-crosstrek",
+        "makeId": "subaru",
+        "name": "Crosstrek",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "subaru-crosstrek-crosstrek-2025",
+            "modelId": "subaru-crosstrek",
+            "name": "Crosstrek (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-crosstrek-crosstrek-2025-2-5l-cvt-awd-197-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2025",
+                "label": "2.5L CVT AWD (197 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "powerHp": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-crosstrek-crosstrek-2023",
+            "modelId": "subaru-crosstrek",
+            "name": "Crosstrek (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "subaru-crosstrek-crosstrek-2023-2-5l-cvt-awd-184-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2023",
+                "label": "2.5L CVT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 185,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-crosstrek-crosstrek-2023-2",
+            "modelId": "subaru-crosstrek",
+            "name": "Crosstrek (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "subaru-crosstrek-crosstrek-2023-2-2-0l-cvt-awd-154-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2023-2",
+                "label": "2.0L CVT AWD (154 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 154,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2023-2-2-5l-cvt-awd-184-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2023-2",
+                "label": "2.5L CVT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 185,
+                "torqueNm": 241,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-crosstrek-crosstrek-2020",
+            "modelId": "subaru-crosstrek",
+            "name": "Crosstrek (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "subaru-crosstrek-crosstrek-2020-2-0l-6mt-awd-152-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2020",
+                "label": "2.0L 6MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2020-2-0l-cvt-awd-152-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2020",
+                "label": "2.0L CVT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "8-speed automatic CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2020-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2020",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "8-speed automatic CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2020-2-0l-phev-cvt-awd-148-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2020",
+                "label": "2.0L PHEV CVT AWD (148 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 137,
+                "torqueNm": 182,
+                "transmission": "CVT Lineartronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-crosstrek-crosstrek-2017",
+            "modelId": "subaru-crosstrek",
+            "name": "Crosstrek (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "subaru-crosstrek-crosstrek-2017-2-5l-6mt-awd-182-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2017",
+                "label": "2.5L 6MT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2017-2-0l-6mt-awd-152-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2017",
+                "label": "2.0L 6MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1993,
+                "powerHp": 154,
+                "torqueNm": 197,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2017-2-0l-cvt-awd-152-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2017",
+                "label": "2.0L CVT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1993,
+                "powerHp": 154,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2017-2-0l-cvt-awd-148-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2017",
+                "label": "2.0L CVT AWD (148 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 137,
+                "torqueNm": 182,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-crosstrek-crosstrek-2015",
+            "modelId": "subaru-crosstrek",
+            "name": "Crosstrek (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "subaru-crosstrek-crosstrek-2015-2-0l-5mt-awd-148-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2015",
+                "label": "2.0L 5MT AWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1993,
+                "powerHp": 150.1,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-crosstrek-crosstrek-2015-2-0l-cvt-awd-148-hp",
+                "generationId": "subaru-crosstrek-crosstrek-2015",
+                "label": "2.0L CVT AWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1993,
+                "powerHp": 150.1,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-exiga-liberty",
+        "makeId": "subaru",
+        "name": "Exiga Liberty",
+        "yearStart": 2008,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "subaru-exiga-liberty-exiga-liberty-2008",
+            "modelId": "subaru-exiga-liberty",
+            "name": "Exiga Liberty (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "subaru-exiga-liberty-exiga-liberty-2008-2-5i-cvt-167-hp",
+                "generationId": "subaru-exiga-liberty-exiga-liberty-2008",
+                "label": "2.5i CVT (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 167,
+                "torqueNm": 229,
+                "transmission": "Continuously variable transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-exiga-liberty-exiga-liberty-2008-2-5i-cvt-173-hp",
+                "generationId": "subaru-exiga-liberty-exiga-liberty-2008",
+                "label": "2.5i CVT (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 235,
+                "transmission": "Continuously variable transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-exiga-liberty-exiga-liberty-2008-2-5l-gt-5at-265-hp",
+                "generationId": "subaru-exiga-liberty-exiga-liberty-2008",
+                "label": "2.5L GT 5AT (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 265,
+                "torqueNm": 350,
+                "transmission": "5 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-exiga-liberty-exiga-liberty-2008-2-5l-gt-6mt-265-hp",
+                "generationId": "subaru-exiga-liberty-exiga-liberty-2008",
+                "label": "2.5L GT 6MT (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 265,
+                "torqueNm": 350,
+                "transmission": "6-speed, Manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-forester",
+        "makeId": "subaru",
+        "name": "Forester",
+        "yearStart": 1997,
+        "generations": [
+          {
+            "id": "subaru-forester-forester-2025",
+            "modelId": "subaru-forester",
+            "name": "Forester (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2025-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-forester-forester-2025",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 182,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2025-2",
+            "modelId": "subaru-forester",
+            "name": "Forester (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2025-2-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-forester-forester-2025-2",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 182,
+                "torqueNm": 241,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2024",
+            "modelId": "subaru-forester",
+            "name": "Forester (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2024-2-5l-cvt-awd-81-hp",
+                "generationId": "subaru-forester-forester-2024",
+                "label": "2.5L CVT AWD (81 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182.5,
+                "torqueNm": 241,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2018",
+            "modelId": "subaru-forester",
+            "name": "Forester (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2018-2-5l-cvt-182-hp",
+                "generationId": "subaru-forester-forester-2018",
+                "label": "2.5L CVT (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2013",
+            "modelId": "subaru-forester",
+            "name": "Forester (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2013-2-0l-6mt-awd-147-hp",
+                "generationId": "subaru-forester-forester-2013",
+                "label": "2.0L 6MT AWD (147 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 147,
+                "torqueNm": 350,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2013-2-0l-6mt-awd-150-hp",
+                "generationId": "subaru-forester-forester-2013",
+                "label": "2.0L 6MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 198,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2013-2-0l-cvt-awd-150-hp",
+                "generationId": "subaru-forester-forester-2013",
+                "label": "2.0L CVT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 198,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2013-2-0l-cvt-awd-240-hp",
+                "generationId": "subaru-forester-forester-2013",
+                "label": "2.0L CVT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 241,
+                "torqueNm": 350,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2008",
+            "modelId": "subaru-forester",
+            "name": "Forester (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2008-2-0d-6mt-awd-147-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.0D 6MT AWD (147 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 147,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2008-2-0l-x-5mt-awd-150-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.0L X 5MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 196,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2008-2-5l-4at-awd-230-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.5L 4AT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 230,
+                "torqueNm": 320,
+                "transmission": "4 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2008-2-5l-5mt-awd-230-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.5L 5MT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 230,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2008-2-5l-5at-awd-262-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.5L 5AT AWD (262 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 262,
+                "torqueNm": 347,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2008-2-5l-4at-awd-171-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.5L 4AT AWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 171,
+                "torqueNm": 235,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2008-2-5l-5mt-awd-171-hp",
+                "generationId": "subaru-forester-forester-2008",
+                "label": "2.5L 5MT AWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 171,
+                "torqueNm": 235,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2005",
+            "modelId": "subaru-forester",
+            "name": "Forester (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2005-2-0l-x-5mt-awd-128-hp",
+                "generationId": "subaru-forester-forester-2005",
+                "label": "2.0L X 5MT AWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 158,
+                "torqueNm": 186,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2005-2-5l-xt-5mt-awd-230-hp",
+                "generationId": "subaru-forester-forester-2005",
+                "label": "2.5L XT 5MT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 230,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2002",
+            "modelId": "subaru-forester",
+            "name": "Forester (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2002-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 186,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-0l-5mt-awd-137-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.0L 5MT AWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 137,
+                "torqueNm": 186,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-0t-5mt-awd-177-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.0T 5MT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 177,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-0t-5mt-awd-220-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.0T 5MT AWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 220,
+                "torqueNm": 309,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-5l-5mt-awd-152-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.5L 5MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 152,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-5l-5mt-awd-167-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.5L 5MT AWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 167,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-5l-xt-5mt-awd-210-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.5L XT 5MT AWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 211,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2002-2-5l-sti-6mt-awd-256-hp",
+                "generationId": "subaru-forester-forester-2002",
+                "label": "2.5L STi 6MT AWD (256 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 265,
+                "torqueNm": 378,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-2000",
+            "modelId": "subaru-forester",
+            "name": "Forester (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-2000-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-forester-forester-2000",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2000-2-0l-turbo-5mt-awd-170-hp",
+                "generationId": "subaru-forester-forester-2000",
+                "label": "2.0L Turbo 5MT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 170,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-2000-2-0l-5mt-awd-240-hp",
+                "generationId": "subaru-forester-forester-2000",
+                "label": "2.0L 5MT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 2400,
+                "torqueNm": 350,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-forester-forester-1997",
+            "modelId": "subaru-forester",
+            "name": "Forester (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "subaru-forester-forester-1997-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-forester-forester-1997",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-forester-forester-1997-2-0l-turbo-5mt-awd-170-hp",
+                "generationId": "subaru-forester-forester-1997",
+                "label": "2.0L Turbo 5MT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 170,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-getaway",
+        "makeId": "subaru",
+        "name": "Getaway",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "subaru-getaway-getaway-2026",
+            "modelId": "subaru-getaway",
+            "name": "Getaway (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "subaru-getaway-getaway-2026-standard-range-77-kwh-awd",
+                "generationId": "subaru-getaway-getaway-2026",
+                "label": "Standard Range 77 KWh AWD",
+                "fuelType": "Electric",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-getaway-getaway-2026-long-range-95-8-kwh-awd-420-hp",
+                "generationId": "subaru-getaway-getaway-2026",
+                "label": "Long Range 95.8 KWh AWD (420 HP)",
+                "fuelType": "Electric",
+                "powerHp": 420,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-impreza",
+        "makeId": "subaru",
+        "name": "Impreza",
+        "yearStart": 1993,
+        "generations": [
+          {
+            "id": "subaru-impreza-impreza-2022",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2022-2-0l-cvt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2022",
+                "label": "2.0L CVT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2022-rs-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-impreza-impreza-2022",
+                "label": "RS 2.5L CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 182,
+                "torqueNm": 241,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2020",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2020-1-6i-lineartronic-awd-114-hp",
+                "generationId": "subaru-impreza-impreza-2020",
+                "label": "1.6i Lineartronic AWD (114 Hp)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "Lineartronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2020-2-0l-5mt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2020",
+                "label": "2.0L 5MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2020-2-0l-cvt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2020",
+                "label": "2.0L CVT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2020-2-0i-e-boxer-lineartronic-awd-150-hp",
+                "generationId": "subaru-impreza-impreza-2020",
+                "label": "2.0i e-Boxer Lineartronic AWD (150 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 194,
+                "transmission": "Lineartronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2020-2",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2020-2-2-0l-5mt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2020-2",
+                "label": "2.0L 5MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2020-2-2-0l-cvt-lineartronic-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2020-2",
+                "label": "2.0L CVT Lineartronic AWD (152 Hp)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 197,
+                "transmission": "CVT Lineartronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2016",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2016-2-0l-5mt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2016",
+                "label": "2.0L 5MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 154.1,
+                "torqueNm": 206,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2016-2-0l-cvt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2016",
+                "label": "2.0L CVT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 154.1,
+                "torqueNm": 206,
+                "transmission": "CVT (Lineartronic)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2016-2",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2016-2-2-0l-5mt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2016-2",
+                "label": "2.0L 5MT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 154,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2016-2-2-0l-cvt-awd-152-hp",
+                "generationId": "subaru-impreza-impreza-2016-2",
+                "label": "2.0L CVT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 154,
+                "torqueNm": 197,
+                "transmission": "CVT (Lineartronic)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2012",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2012-1-6l-5mt-awd-114-hp",
+                "generationId": "subaru-impreza-impreza-2012",
+                "label": "1.6L 5MT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 116,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-1-6l-cvt-awd-114-hp",
+                "generationId": "subaru-impreza-impreza-2012",
+                "label": "1.6L CVT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 116,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-0l-5mt-awd-148-hp",
+                "generationId": "subaru-impreza-impreza-2012",
+                "label": "2.0L 5MT AWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-0l-cvt-awd-148-hp",
+                "generationId": "subaru-impreza-impreza-2012",
+                "label": "2.0L CVT AWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2012-2",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2012-2-1-6l-5mt-awd-114-hp",
+                "generationId": "subaru-impreza-impreza-2012-2",
+                "label": "1.6L 5MT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-1-6l-cvt-awd-114-hp",
+                "generationId": "subaru-impreza-impreza-2012-2",
+                "label": "1.6L CVT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-1-6l-5mt-fwd-114-hp",
+                "generationId": "subaru-impreza-impreza-2012-2",
+                "label": "1.6L 5MT FWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-1-6l-cvt-awd-114-hp-2",
+                "generationId": "subaru-impreza-impreza-2012-2",
+                "label": "1.6L CVT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-2-0l-5mt-awd-150-hp",
+                "generationId": "subaru-impreza-impreza-2012-2",
+                "label": "2.0L 5MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2012-2-2-0l-cvt-awd-150-hp",
+                "generationId": "subaru-impreza-impreza-2012-2",
+                "label": "2.0L CVT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2007",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2007-2-0l-td-6mt-awd-150-hp",
+                "generationId": "subaru-impreza-impreza-2007",
+                "label": "2.0L TD 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2007-1-5l-4at-awd-110-hp",
+                "generationId": "subaru-impreza-impreza-2007",
+                "label": "1.5L 4AT AWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 110,
+                "torqueNm": 144,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2007-1-5l-5mt-awd-110-hp",
+                "generationId": "subaru-impreza-impreza-2007",
+                "label": "1.5L 5MT AWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 110,
+                "torqueNm": 144,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2007-2-0l-5mt-awd-150-hp",
+                "generationId": "subaru-impreza-impreza-2007",
+                "label": "2.0L 5MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 196,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2007-2-5l-t-5mt-awd-230-hp",
+                "generationId": "subaru-impreza-impreza-2007",
+                "label": "2.5L T 5MT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 230,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2005",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2005-1-5l-5mt-awd-105-hp",
+                "generationId": "subaru-impreza-impreza-2005",
+                "label": "1.5L 5MT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1493,
+                "powerHp": 105,
+                "torqueNm": 142,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2005-2-0l-r-5mt-awd-160-hp",
+                "generationId": "subaru-impreza-impreza-2005",
+                "label": "2.0L R 5MT AWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 160,
+                "torqueNm": 186,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2005-2-5l-wrx-5mt-awd-240-hp",
+                "generationId": "subaru-impreza-impreza-2005",
+                "label": "2.5L (WRX) 5MT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 230,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2005-2",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2005-2-1-5l-5mt-awd-105-hp",
+                "generationId": "subaru-impreza-impreza-2005-2",
+                "label": "1.5L 5MT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 105,
+                "torqueNm": 141,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2005-2-2-0l-r-5mt-awd-160-hp",
+                "generationId": "subaru-impreza-impreza-2005-2",
+                "label": "2.0L R 5MT AWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 160,
+                "torqueNm": 186,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2005-2-2-5l-wrx-6mt-awd-230-hp",
+                "generationId": "subaru-impreza-impreza-2005-2",
+                "label": "2.5L (WRX) 6MT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 230,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2003",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2003-1-6l-4at-awd-95-hp",
+                "generationId": "subaru-impreza-impreza-2003",
+                "label": "1.6L 4AT AWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 95,
+                "torqueNm": 143,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2003-1-6l-5mt-awd-95-hp",
+                "generationId": "subaru-impreza-impreza-2003",
+                "label": "1.6L 5MT AWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 95,
+                "torqueNm": 143,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2003-2-0l-4at-awd-125-hp",
+                "generationId": "subaru-impreza-impreza-2003",
+                "label": "2.0L 4AT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2003-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-impreza-impreza-2003",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2003-2-0l-turbo-5mt-awd-225-hp",
+                "generationId": "subaru-impreza-impreza-2003",
+                "label": "2.0L Turbo 5MT AWD (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 225,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-2000",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-2000-1-6l-5mt-awd-95-hp",
+                "generationId": "subaru-impreza-impreza-2000",
+                "label": "1.6L 5MT AWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 95,
+                "torqueNm": 143,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2000-1-6l-4at-fwd-95-hp",
+                "generationId": "subaru-impreza-impreza-2000",
+                "label": "1.6L 4AT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 95,
+                "torqueNm": 143,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2000-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-impreza-impreza-2000",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2000-2-0l-4at-fwd-125-hp",
+                "generationId": "subaru-impreza-impreza-2000",
+                "label": "2.0L 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-2000-2-0l-turbo-5mt-awd-218-hp",
+                "generationId": "subaru-impreza-impreza-2000",
+                "label": "2.0L Turbo 5MT AWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 218,
+                "torqueNm": 292,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-1998",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-1998-1-6l-5mt-fwd-95-hp",
+                "generationId": "subaru-impreza-impreza-1998",
+                "label": "1.6L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 95,
+                "torqueNm": 143,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1998-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-impreza-impreza-1998",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1998-2-0l-turbo-5mt-awd-218-hp",
+                "generationId": "subaru-impreza-impreza-1998",
+                "label": "2.0L Turbo 5MT AWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 218,
+                "torqueNm": 290,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-impreza-1993",
+            "modelId": "subaru-impreza",
+            "name": "Impreza (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "subaru-impreza-impreza-1993-1-6l-4at-fwd-90-hp",
+                "generationId": "subaru-impreza-impreza-1993",
+                "label": "1.6L 4AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 90,
+                "torqueNm": 128,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1993-1-6l-5mt-fwd-90-hp",
+                "generationId": "subaru-impreza-impreza-1993",
+                "label": "1.6L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 90,
+                "torqueNm": 128,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1993-1-8l-5mt-awd-103-hp",
+                "generationId": "subaru-impreza-impreza-1993",
+                "label": "1.8L 5MT AWD (103 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1820,
+                "powerHp": 103,
+                "torqueNm": 147,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1993-2-0l-5mt-awd-116-hp",
+                "generationId": "subaru-impreza-impreza-1993",
+                "label": "2.0L 5MT AWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 116,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1993-2-0l-5at-fwd-116-hp",
+                "generationId": "subaru-impreza-impreza-1993",
+                "label": "2.0L 5AT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 116,
+                "torqueNm": 170,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-impreza-impreza-1993-2-0l-turbo-5mt-fwd-211-hp",
+                "generationId": "subaru-impreza-impreza-1993",
+                "label": "2.0L Turbo 5MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 211,
+                "torqueNm": 270,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-impreza-wrx-sti",
+        "makeId": "subaru",
+        "name": "Impreza WRX STi",
+        "yearStart": 1998,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2008",
+            "modelId": "subaru-impreza-wrx-sti",
+            "name": "Impreza WRX STi (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2008-2-5-turbo-6mt-awd-300-hp",
+                "generationId": "subaru-impreza-wrx-sti-impreza-wrx-sti-2008",
+                "label": "2.5 Turbo 6MT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 300,
+                "torqueNm": 407,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2005",
+            "modelId": "subaru-impreza-wrx-sti",
+            "name": "Impreza WRX STi (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2005-2-5-turbo-6mt-awd-280-hp",
+                "generationId": "subaru-impreza-wrx-sti-impreza-wrx-sti-2005",
+                "label": "2.5 Turbo 6MT AWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 280,
+                "torqueNm": 392,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2003",
+            "modelId": "subaru-impreza-wrx-sti",
+            "name": "Impreza WRX STi (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2003-2-0-turbo-6mt-awd-265-hp",
+                "generationId": "subaru-impreza-wrx-sti-impreza-wrx-sti-2003",
+                "label": "2.0 Turbo 6MT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 265,
+                "torqueNm": 343,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2001",
+            "modelId": "subaru-impreza-wrx-sti",
+            "name": "Impreza WRX STi (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-2001-2-0-turbo-6mt-awd-265-hp",
+                "generationId": "subaru-impreza-wrx-sti-impreza-wrx-sti-2001",
+                "label": "2.0 Turbo 6MT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 265,
+                "torqueNm": 343,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-1998",
+            "modelId": "subaru-impreza-wrx-sti",
+            "name": "Impreza WRX STi (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "subaru-impreza-wrx-sti-impreza-wrx-sti-1998-2-0l-turbo-6mt-awd-265-hp",
+                "generationId": "subaru-impreza-wrx-sti-impreza-wrx-sti-1998",
+                "label": "2.0L Turbo 6MT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 265,
+                "torqueNm": 319,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-justy",
+        "makeId": "subaru",
+        "name": "Justy",
+        "yearStart": 1989,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "subaru-justy-justy-2008",
+            "modelId": "subaru-justy",
+            "name": "Justy (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "subaru-justy-justy-2008-1-0l-5mt-fwd-70-hp",
+                "generationId": "subaru-justy-justy-2008",
+                "label": "1.0L 5MT FWD (70 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 69,
+                "torqueNm": 94,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-justy-justy-2004",
+            "modelId": "subaru-justy",
+            "name": "Justy (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "subaru-justy-justy-2004-1-3l-5-mt-awd-69-hp",
+                "generationId": "subaru-justy-justy-2004",
+                "label": "1.3L 5 MT AWD (69 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1328,
+                "powerHp": 69,
+                "torqueNm": 118,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-justy-justy-2004-1-3l-5-mt-awd-93-hp",
+                "generationId": "subaru-justy-justy-2004",
+                "label": "1.3L 5 MT AWD (93 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1328,
+                "powerHp": 93,
+                "torqueNm": 118,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-justy-justy-2004-1-5l-5mt-awd-99-hp",
+                "generationId": "subaru-justy-justy-2004",
+                "label": "1.5L 5MT AWD (99 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 99,
+                "torqueNm": 132,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-justy-justy-1997",
+            "modelId": "subaru-justy",
+            "name": "Justy (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-justy-justy-1997-1-3l-5mt-68-hp",
+                "generationId": "subaru-justy-justy-1997",
+                "label": "1.3L 5MT (68 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 68,
+                "torqueNm": 99,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-justy-justy-1996",
+            "modelId": "subaru-justy",
+            "name": "Justy (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-justy-justy-1996-1-3l-5mt-awd-68-hp",
+                "generationId": "subaru-justy-justy-1996",
+                "label": "1.3L 5MT AWD (68 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 68,
+                "torqueNm": 99,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-justy-justy-1989",
+            "modelId": "subaru-justy",
+            "name": "Justy (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "subaru-justy-justy-1989-1-0l-5mt-awd-50-hp",
+                "generationId": "subaru-justy-justy-1989",
+                "label": "1.0L 5MT AWD (50 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 997,
+                "powerHp": 50,
+                "torqueNm": 76,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-justy-justy-1989-1-2l-5mt-awd-67-hp",
+                "generationId": "subaru-justy-justy-1989",
+                "label": "1.2L 5MT AWD (67 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1189,
+                "powerHp": 67,
+                "torqueNm": 95,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-justy-justy-1989-1-2i-5mt-awd-73-hp",
+                "generationId": "subaru-justy-justy-1989",
+                "label": "1.2i 5MT AWD (73 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1189,
+                "powerHp": 73,
+                "torqueNm": 96,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-justy-justy-1989-2",
+            "modelId": "subaru-justy",
+            "name": "Justy (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "subaru-justy-justy-1989-2-1-0l-5mt-awd-50-hp",
+                "generationId": "subaru-justy-justy-1989-2",
+                "label": "1.0L 5MT AWD (50 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 997,
+                "powerHp": 50,
+                "torqueNm": 76,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-justy-justy-1989-2-1-2l-5mt-awd-67-hp",
+                "generationId": "subaru-justy-justy-1989-2",
+                "label": "1.2L 5MT AWD (67 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1189,
+                "powerHp": 67,
+                "torqueNm": 95,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-justy-justy-1989-2-1-2i-5mt-awd-73-hp",
+                "generationId": "subaru-justy-justy-1989-2",
+                "label": "1.2i 5MT AWD (73 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1189,
+                "powerHp": 73,
+                "torqueNm": 96,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-legacy",
+        "makeId": "subaru",
+        "name": "Legacy",
+        "yearStart": 1998,
+        "generations": [
+          {
+            "id": "subaru-legacy-legacy-2022",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2022-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-legacy-legacy-2022",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2022-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-legacy-legacy-2022",
+                "label": "2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 260,
+                "torqueNm": 376,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2019",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2019-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-legacy-legacy-2019",
+                "label": "2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 260,
+                "torqueNm": 376,
+                "transmission": "CVT",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2019-2-5i-cvt-awd-182-hp",
+                "generationId": "subaru-legacy-legacy-2019",
+                "label": "2.5i CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2014",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2014-2-5i-cvt-awd-177-hp",
+                "generationId": "subaru-legacy-legacy-2014",
+                "label": "2.5i CVT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 177,
+                "torqueNm": 236,
+                "transmission": "Lineartronic CVT (Continuously Variable Transmission) includes 6- speed manual mode and steering wheel paddle control switches",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2014-3-0r-cvt-awd-260-hp",
+                "generationId": "subaru-legacy-legacy-2014",
+                "label": "3.0R CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3630,
+                "powerHp": 260,
+                "torqueNm": 335,
+                "transmission": "High-torque Lineartronic CVT includes 6-speed manual mode and steering wheel paddle control switches",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2009",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2009-2-0d-6mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-2009",
+                "label": "2.0D 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2009-2-0l-6mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-2009",
+                "label": "2.0L 6MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2009-2-0l-cvt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-2009",
+                "label": "2.0L CVT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2009-2-5i-6mt-awd-170-hp",
+                "generationId": "subaru-legacy-legacy-2009",
+                "label": "2.5i 6MT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 170,
+                "torqueNm": 230,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2009-2-5l-gt-6mt-awd-285-hp",
+                "generationId": "subaru-legacy-legacy-2009",
+                "label": "2.5L GT 6MT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-wagon-2009",
+            "modelId": "subaru-legacy",
+            "name": "Legacy Wagon (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-wagon-2009-2-0d-6mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2009",
+                "label": "2.0D 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2009-2-0l-6mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2009",
+                "label": "2.0L 6MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 191,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2009-2-0l-cvt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2009",
+                "label": "2.0L CVT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 191,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2009-2-5l-cvt-awd-170-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2009",
+                "label": "2.5L CVT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 170,
+                "torqueNm": 229,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2009-2-5l-gt-6mt-awd-286-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2009",
+                "label": "2.5L GT 6MT AWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2008",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2008-2-0l-d-4at-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "2.0L D 4AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-2-0l-d-5mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "2.0L D 5MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-2-5i-4at-awd-173-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "2.5i 4AT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 227,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-2-5i-5mt-awd-173-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "2.5i 5MT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 227,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-2-5l-gt-5mt-awd-243-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "2.5L GT 5MT AWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 243,
+                "torqueNm": 327,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-2-5l-gt-6mt-awd-243-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "2.5L GT 6MT AWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 246,
+                "torqueNm": 327,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2008-3-0l-r-6mt-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-2008",
+                "label": "3.0L R 6MT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2006",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2006-2-0d-5mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.0d 5MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-2-0l-r-4at-awd-165-hp-2",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.0L R 4AT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 196,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-2-0l-r-5mt-awd-165-hp-2",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.0L R 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 150,
+                "torqueNm": 196,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-2-0l-r-4at-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.0L R 4AT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 165,
+                "torqueNm": 187,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-2-0l-r-5mt-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.0L R 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 165,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-2-5i-4at-awd-173-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.5i 4AT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 227,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-2-5i-5mt-awd-173-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "2.5i 5MT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 227,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2006-3-0l-r-6mt-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-2006",
+                "label": "3.0L R 6MT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-wagon-2006",
+            "modelId": "subaru-legacy",
+            "name": "Legacy Wagon (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-wagon-2006-2-0d-5mt-awd-150-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2006",
+                "label": "2.0d 5MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2006-2-0l-r-5mt-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2006",
+                "label": "2.0L R 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 165,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2006-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2006",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2006-3-0l-r-spec-b-6mt-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2006",
+                "label": "3.0L R Spec.B 6MT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2003",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2003-2-0i-5mt-awd-138-hp",
+                "generationId": "subaru-legacy-legacy-2003",
+                "label": "2.0i 5MT AWD (138 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 137,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2003-2-0l-r-5mt-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-2003",
+                "label": "2.0L R 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 165,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2003-2-5i-5mt-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-2003",
+                "label": "2.5i 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 165,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2003-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-2003",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2003-3-0l-r-spec-b-6mt-awd-265-hp",
+                "generationId": "subaru-legacy-legacy-2003",
+                "label": "3.0L R Spec.B 6MT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-wagon-2003",
+            "modelId": "subaru-legacy",
+            "name": "Legacy Wagon (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-2-0l-i-5mt-awd-138-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "2.0L i 5MT AWD (138 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 137,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-2-0l-r-5mt-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "2.0L R 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 165,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-2-0l-4at-awd-180-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "2.0L 4AT AWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 180,
+                "torqueNm": 196,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-gt-2-0l-4at-awd-260-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "GT 2.0L 4AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 260,
+                "torqueNm": 325,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-2-5l-i-5mt-awd-165-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "2.5L i 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2457,
+                "powerHp": 165,
+                "torqueNm": 226,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2003-3-0l-r-spec-b-6mt-awd-245-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2003",
+                "label": "3.0L R Spec.B 6MT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-2002",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-2002-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-legacy-legacy-2002",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-2002-2-5l-5mt-awd-156-hp",
+                "generationId": "subaru-legacy-legacy-2002",
+                "label": "2.5L 5MT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-wagon-2002",
+            "modelId": "subaru-legacy",
+            "name": "Legacy Wagon (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-wagon-2002-2-0l-4at-awd-125-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2002",
+                "label": "2.0L 4AT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2002-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2002",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2002-2-5l-4at-awd-156-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2002",
+                "label": "2.5L 4AT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-2002-2-5l-5mt-awd-156-hp",
+                "generationId": "subaru-legacy-legacy-wagon-2002",
+                "label": "2.5L 5MT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-1999",
+            "modelId": "subaru-legacy",
+            "name": "Legacy (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-1999-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-legacy-legacy-1999",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-1999-2-5l-5mt-awd-156-hp",
+                "generationId": "subaru-legacy-legacy-1999",
+                "label": "2.5L 5MT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-legacy-legacy-wagon-1998",
+            "modelId": "subaru-legacy",
+            "name": "Legacy Wagon (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "subaru-legacy-legacy-wagon-1998-2-0l-4at-awd-125-hp",
+                "generationId": "subaru-legacy-legacy-wagon-1998",
+                "label": "2.0L 4AT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-1998-2-0l-5mt-awd-125-hp",
+                "generationId": "subaru-legacy-legacy-wagon-1998",
+                "label": "2.0L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 125,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-1998-2-5l-4at-awd-156-hp",
+                "generationId": "subaru-legacy-legacy-wagon-1998",
+                "label": "2.5L 4AT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-legacy-legacy-wagon-1998-2-5l-5mt-awd-156-hp",
+                "generationId": "subaru-legacy-legacy-wagon-1998",
+                "label": "2.5L 5MT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-levorg",
+        "makeId": "subaru",
+        "name": "Levorg",
+        "yearStart": 2014,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "subaru-levorg-levorg-2014",
+            "modelId": "subaru-levorg",
+            "name": "Levorg (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "subaru-levorg-levorg-2014-1-6l-cvt-awd-170-hp",
+                "generationId": "subaru-levorg-levorg-2014",
+                "label": "1.6L CVT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "CVT (Lineartronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-levorg-levorg-2014-2-0l-cvt-awd-268-hp",
+                "generationId": "subaru-levorg-levorg-2014",
+                "label": "2.0L CVT AWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 268,
+                "torqueNm": 350,
+                "transmission": "CVT (Lineartronic)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-liberty",
+        "makeId": "subaru",
+        "name": "Liberty",
+        "yearStart": 2008,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "subaru-liberty-liberty-2008",
+            "modelId": "subaru-liberty",
+            "name": "Liberty (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "subaru-liberty-liberty-2008-2-5l-gt-5at-awd-265-hp",
+                "generationId": "subaru-liberty-liberty-2008",
+                "label": "2.5L GT 5AT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 265,
+                "torqueNm": 350,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-liberty-liberty-2008-2-5l-gt-6mt-awd-265-hp",
+                "generationId": "subaru-liberty-liberty-2008",
+                "label": "2.5L GT 6MT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 265,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-liberty-liberty-2008-2-5i-cvt-awd-170-hp",
+                "generationId": "subaru-liberty-liberty-2008",
+                "label": "2.5i CVT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 173,
+                "torqueNm": 235,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-liberty-liberty-2008-3-6l-5at-awd-260-hp",
+                "generationId": "subaru-liberty-liberty-2008",
+                "label": "3.6L 5AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 3630,
+                "powerHp": 260,
+                "torqueNm": 350,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-mini-jumbo",
+        "makeId": "subaru",
+        "name": "Mini Jumbo",
+        "yearStart": 1988,
+        "yearEnd": 1992,
+        "generations": [
+          {
+            "id": "subaru-mini-jumbo-mini-jumbo-1988",
+            "modelId": "subaru-mini-jumbo",
+            "name": "Mini Jumbo (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1991,
+            "engines": [
+              {
+                "id": "subaru-mini-jumbo-mini-jumbo-1988-0-7l-4mt-fwd-37-hp",
+                "generationId": "subaru-mini-jumbo-mini-jumbo-1988",
+                "label": "0.7L 4MT FWD (37 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 665,
+                "powerHp": 37,
+                "torqueNm": 54,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-mini-jumbo-mini-jumbo-1988-0-8l-5mt-fwd-42-hp",
+                "generationId": "subaru-mini-jumbo-mini-jumbo-1988",
+                "label": "0.8L 5MT FWD (42 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 758,
+                "powerHp": 42,
+                "torqueNm": 59,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-mini-jumbo-mini-jumbo-1988-2",
+            "modelId": "subaru-mini-jumbo",
+            "name": "Mini Jumbo (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "subaru-mini-jumbo-mini-jumbo-1988-2-0-7l-4mt-fwd-37-hp",
+                "generationId": "subaru-mini-jumbo-mini-jumbo-1988-2",
+                "label": "0.7L 4MT FWD (37 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 665,
+                "powerHp": 37,
+                "torqueNm": 54,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-mini-jumbo-mini-jumbo-1988-2-0-8l-5mt-fwd-42-hp",
+                "generationId": "subaru-mini-jumbo-mini-jumbo-1988-2",
+                "label": "0.8L 5MT FWD (42 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 758,
+                "powerHp": 42,
+                "torqueNm": 59,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-outback",
+        "makeId": "subaru",
+        "name": "Outback",
+        "yearStart": 1998,
+        "generations": [
+          {
+            "id": "subaru-outback-outback-2025",
+            "modelId": "subaru-outback",
+            "name": "Outback (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2025-2-4l-cvt-awd-263-hp",
+                "generationId": "subaru-outback-outback-2025",
+                "label": "2.4L CVT AWD (263 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2387,
+                "powerHp": 263.6,
+                "torqueNm": 376,
+                "transmission": "Lineartronic CVT includes 8-speed manual mode and steering wheel paddle shift switches",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2025-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-outback-outback-2025",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182,
+                "torqueNm": 241,
+                "transmission": "Lineartronic CVT includes 8-speed manual mode and steering wheel paddle shift switches",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2022",
+            "modelId": "subaru-outback",
+            "name": "Outback (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2022-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-outback-outback-2022",
+                "label": "2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2387,
+                "powerHp": 260,
+                "torqueNm": 376,
+                "transmission": "High-torque Lineartronic CVT includes 8-speed manual mode and steering wheel paddle shift switches",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2022-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-outback-outback-2022",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "Lineartronic CVT includes 8-speed manual mode and steering wheel paddle shift switches",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2019",
+            "modelId": "subaru-outback",
+            "name": "Outback (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2019-wilderness-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-outback-outback-2019",
+                "label": "Wilderness 2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2387,
+                "powerHp": 260,
+                "torqueNm": 376,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2019-xt-2-4l-cvt-awd-260-hp",
+                "generationId": "subaru-outback-outback-2019",
+                "label": "XT 2.4L CVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2387,
+                "powerHp": 260,
+                "torqueNm": 376,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2019-2-5l-cvt-awd-182-hp",
+                "generationId": "subaru-outback-outback-2019",
+                "label": "2.5L CVT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 182,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2014",
+            "modelId": "subaru-outback",
+            "name": "Outback (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2014-2-0d-awd-6mt-150-hp",
+                "generationId": "subaru-outback-outback-2014",
+                "label": "2.0D AWD 6MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2014-2-0d-awd-cvt-150-hp",
+                "generationId": "subaru-outback-outback-2014",
+                "label": "2.0D AWD CVT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2014-2-5i-awd-cvt-175-hp",
+                "generationId": "subaru-outback-outback-2014",
+                "label": "2.5i AWD CVT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 175,
+                "torqueNm": 235,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2014-3-6l-r-6at-hcvt-awd-260-hp",
+                "generationId": "subaru-outback-outback-2014",
+                "label": "3.6L R 6AT HCVT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3630,
+                "powerHp": 260,
+                "torqueNm": 335,
+                "transmission": "6AT HCVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2009",
+            "modelId": "subaru-outback",
+            "name": "Outback (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2009-2-0d-6mt-awd-150-hp",
+                "generationId": "subaru-outback-outback-2009",
+                "label": "2.0D 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2009-2-0d-cvt-awd-150-hp",
+                "generationId": "subaru-outback-outback-2009",
+                "label": "2.0D CVT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2009-2-5i-6at-awd-173-hp",
+                "generationId": "subaru-outback-outback-2009",
+                "label": "2.5i 6AT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 235,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2009-2-5i-6mt-awd-173-hp",
+                "generationId": "subaru-outback-outback-2009",
+                "label": "2.5i 6MT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 235,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2009-2-5i-cvt-awd-173-hp",
+                "generationId": "subaru-outback-outback-2009",
+                "label": "2.5i CVT AWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 173,
+                "torqueNm": 236,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2009-3-6r-5at-awd-260-hp",
+                "generationId": "subaru-outback-outback-2009",
+                "label": "3.6R 5AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3630,
+                "powerHp": 260,
+                "torqueNm": 335,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2005",
+            "modelId": "subaru-outback",
+            "name": "Outback (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2005-2-0d-5mt-awd-150-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "2.0D 5MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2005-2-5l-5mt-awd-165-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "2.5L 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 165,
+                "torqueNm": 226,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2005-2-5i-4at-awd-175-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "2.5i 4AT AWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 175,
+                "torqueNm": 229,
+                "transmission": "4 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2005-2-5i-5mt-awd-175-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "2.5i 5MT AWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 175,
+                "torqueNm": 229,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2005-2-5xt-5at-awd-243-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "2.5XT 5AT AWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 243,
+                "torqueNm": 327,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2005-2-5xt-5mt-awd-243-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "2.5XT 5MT AWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 243,
+                "torqueNm": 327,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2005-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-outback-outback-2005",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2003",
+            "modelId": "subaru-outback",
+            "name": "Outback (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2003-2-5l-5mt-awd-165-hp",
+                "generationId": "subaru-outback-outback-2003",
+                "label": "2.5L 5MT AWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 165,
+                "torqueNm": 226,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2003-3-0l-r-5at-awd-245-hp",
+                "generationId": "subaru-outback-outback-2003",
+                "label": "3.0L R 5AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 245,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-2002",
+            "modelId": "subaru-outback",
+            "name": "Outback (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-2002-2-5l-4at-awd-156-hp",
+                "generationId": "subaru-outback-outback-2002",
+                "label": "2.5L 4AT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2002-2-5l-5mt-awd-156-hp",
+                "generationId": "subaru-outback-outback-2002",
+                "label": "2.5L 5MT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-2002-3-0l-4at-109-hp",
+                "generationId": "subaru-outback-outback-2002",
+                "label": "3.0L 4AT (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 209,
+                "torqueNm": 282,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-outback-1998",
+            "modelId": "subaru-outback",
+            "name": "Outback (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "subaru-outback-outback-1998-2-5l-4at-awd-156-hp",
+                "generationId": "subaru-outback-outback-1998",
+                "label": "2.5L 4AT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-1998-2-5l-5mt-awd-156-hp",
+                "generationId": "subaru-outback-outback-1998",
+                "label": "2.5L 5MT AWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 156,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-outback-outback-1998-3-0l-4at-awd-209-hp",
+                "generationId": "subaru-outback-outback-1998",
+                "label": "3.0L 4AT AWD (209 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 209,
+                "torqueNm": 282,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-outback-wilderness",
+        "makeId": "subaru",
+        "name": "Outback Wilderness",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "subaru-outback-wilderness-outback-wilderness-2025",
+            "modelId": "subaru-outback-wilderness",
+            "name": "Outback Wilderness (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-outback-wilderness-outback-wilderness-2025-2-5l-cvt-awd-263-hp",
+                "generationId": "subaru-outback-wilderness-outback-wilderness-2025",
+                "label": "2.5L CVT AWD (263 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 263.6,
+                "torqueNm": 376,
+                "transmission": "Lineartronic CVT includes 8-speed manual mode and steering wheel paddle shift switches",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-outback-wilderness-outback-wilderness-2023",
+            "modelId": "subaru-outback-wilderness",
+            "name": "Outback Wilderness (2023)",
+            "yearStart": 2023,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "subaru-outback-wilderness-outback-wilderness-2023-2-5l-cvt-awd-185-hp",
+                "generationId": "subaru-outback-wilderness-outback-wilderness-2023",
+                "label": "2.5L CVT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 184.5,
+                "torqueNm": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-r1",
+        "makeId": "subaru",
+        "name": "R1",
+        "yearStart": 2005,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "subaru-r1-r1-2005",
+            "modelId": "subaru-r1",
+            "name": "R1 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "subaru-r1-r1-2005-0-7l-cvt-awd-45-hp",
+                "generationId": "subaru-r1-r1-2005",
+                "label": "0.7L CVT AWD (45 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 45,
+                "torqueNm": 58,
+                "transmission": "CVT Transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-r1-r1-2005-0-7l-cvt-fwd-45-hp",
+                "generationId": "subaru-r1-r1-2005",
+                "label": "0.7L CVT FWD (45 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 45,
+                "torqueNm": 58,
+                "transmission": "CVT Transmission",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-r2",
+        "makeId": "subaru",
+        "name": "R2",
+        "yearStart": 1969,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "subaru-r2-r2-2003",
+            "modelId": "subaru-r2",
+            "name": "R2 (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "subaru-r2-r2-2003-0-7l-8v-5mt-fwd-45-hp",
+                "generationId": "subaru-r2-r2-2003",
+                "label": "0.7L 8V 5MT FWD (45 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 45,
+                "torqueNm": 58,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-r2-r2-2003-0-7l-16v-5mt-fwd-53-hp",
+                "generationId": "subaru-r2-r2-2003",
+                "label": "0.7L 16V 5MT FWD (53 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 53,
+                "torqueNm": 62,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-r2-r2-2003-0-7l-16v-turbo-cvt-fwd-63-hp",
+                "generationId": "subaru-r2-r2-2003",
+                "label": "0.7L 16V Turbo CVT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 64,
+                "torqueNm": 103,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-r2-r2-1969",
+            "modelId": "subaru-r2",
+            "name": "R2 (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1972,
+            "engines": [
+              {
+                "id": "subaru-r2-r2-1969-0-4l-4mt-rwd-31-hp",
+                "generationId": "subaru-r2-r2-1969",
+                "label": "0.4L 4MT RWD (31 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 356,
+                "powerHp": 30,
+                "torqueNm": 37,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-solterra",
+        "makeId": "subaru",
+        "name": "Solterra",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "subaru-solterra-solterra-2025",
+            "modelId": "subaru-solterra",
+            "name": "Solterra (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-solterra-solterra-2025-74-7-kwh-awd-338-hp",
+                "generationId": "subaru-solterra-solterra-2025",
+                "label": "74.7 KWh AWD (338 HP)",
+                "fuelType": "Electric",
+                "powerHp": 338,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-solterra-solterra-2021",
+            "modelId": "subaru-solterra",
+            "name": "Solterra (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "subaru-solterra-solterra-2021-71-4-kwh-fwd-204-hp",
+                "generationId": "subaru-solterra-solterra-2021",
+                "label": "71.4 KWh FWD (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-solterra-solterra-2021-71-4-kwh-awd-218-hp",
+                "generationId": "subaru-solterra-solterra-2021",
+                "label": "71.4 KWh AWD (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-stella",
+        "makeId": "subaru",
+        "name": "Stella",
+        "yearStart": 2006,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "subaru-stella-stella-2006",
+            "modelId": "subaru-stella",
+            "name": "Stella (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "subaru-stella-stella-2006-0-7-cvt-54-hp",
+                "generationId": "subaru-stella-stella-2006",
+                "label": "0.7 CVT (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 54,
+                "torqueNm": 62,
+                "transmission": "CVT Transmission",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-stella-stella-2006-0-7-turbo-cvt-64-hp",
+                "generationId": "subaru-stella-stella-2006",
+                "label": "0.7 Turbo CVT (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 64,
+                "torqueNm": 94,
+                "transmission": "CVT Transmission",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-svx",
+        "makeId": "subaru",
+        "name": "SVX",
+        "yearStart": 1992,
+        "yearEnd": 1997,
+        "generations": [
+          {
+            "id": "subaru-svx-svx-1992",
+            "modelId": "subaru-svx",
+            "name": "SVX (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "subaru-svx-svx-1992-3-3l-4at-awd-220-hp",
+                "generationId": "subaru-svx-svx-1992",
+                "label": "3.3L 4AT AWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3319,
+                "powerHp": 220,
+                "torqueNm": 304,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-svx-svx-1992-3-3l-4at-awd-230-hp",
+                "generationId": "subaru-svx-svx-1992",
+                "label": "3.3L 4AT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3319,
+                "powerHp": 230,
+                "torqueNm": 309,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-svx-svx-1992-3-3l-4at-awd-250-hp",
+                "generationId": "subaru-svx-svx-1992",
+                "label": "3.3L 4AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3319,
+                "powerHp": 250,
+                "torqueNm": 294,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-trailseeker",
+        "makeId": "subaru",
+        "name": "Trailseeker",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "subaru-trailseeker-trailseeker-2026",
+            "modelId": "subaru-trailseeker",
+            "name": "Trailseeker (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "subaru-trailseeker-trailseeker-2026-74-7-kwh-awd-375-hp",
+                "generationId": "subaru-trailseeker-trailseeker-2026",
+                "label": "74.7 kWh AWD (375 HP)",
+                "fuelType": "Electric",
+                "powerHp": 375,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-trezia",
+        "makeId": "subaru",
+        "name": "Trezia",
+        "yearStart": 2010,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "subaru-trezia-trezia-2010",
+            "modelId": "subaru-trezia",
+            "name": "Trezia (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "subaru-trezia-trezia-2010-1-4d-6at-fwd-90-hp",
+                "generationId": "subaru-trezia-trezia-2010",
+                "label": "1.4D 6AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 205,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-trezia-trezia-2010-1-4d-6mt-fwd-90-hp",
+                "generationId": "subaru-trezia-trezia-2010",
+                "label": "1.4D 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 205,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-trezia-trezia-2010-1-3l-6mt-fwd-99-hp",
+                "generationId": "subaru-trezia-trezia-2010",
+                "label": "1.3L 6MT FWD (99 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1329,
+                "powerHp": 99,
+                "torqueNm": 125,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-tribeca",
+        "makeId": "subaru",
+        "name": "Tribeca",
+        "yearStart": 2005,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "subaru-tribeca-tribeca-2007",
+            "modelId": "subaru-tribeca",
+            "name": "Tribeca (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "subaru-tribeca-tribeca-2007-3-6l-5at-awd-260-hp",
+                "generationId": "subaru-tribeca-tribeca-2007",
+                "label": "3.6L 5AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3630,
+                "powerHp": 260,
+                "torqueNm": 350,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-tribeca-tribeca-2005",
+            "modelId": "subaru-tribeca",
+            "name": "Tribeca (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "subaru-tribeca-tribeca-2005-3-0l-5at-awd-250-hp",
+                "generationId": "subaru-tribeca-tribeca-2005",
+                "label": "3.0L 5AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 253,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-uncharted",
+        "makeId": "subaru",
+        "name": "Uncharted",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "subaru-uncharted-uncharted-2025",
+            "modelId": "subaru-uncharted",
+            "name": "Uncharted (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "subaru-uncharted-uncharted-2025-premium-74-7-kwh-fwd-224-hp",
+                "generationId": "subaru-uncharted-uncharted-2025",
+                "label": "Premium 74.7 kWh FWD (224 HP)",
+                "fuelType": "Electric",
+                "powerHp": 224,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "subaru-uncharted-uncharted-2025-sport-74-7-kwh-awd-343-hp",
+                "generationId": "subaru-uncharted-uncharted-2025",
+                "label": "Sport 74.7 KWh AWD (343 HP)",
+                "fuelType": "Electric",
+                "powerHp": 343,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-vivio",
+        "makeId": "subaru",
+        "name": "Vivio",
+        "yearStart": 1992,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "subaru-vivio-vivio-1992",
+            "modelId": "subaru-vivio",
+            "name": "Vivio (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "subaru-vivio-vivio-1992-0-7l-5mt-fwd-44-hp",
+                "generationId": "subaru-vivio-vivio-1992",
+                "label": "0.7L 5MT FWD (44 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 44,
+                "torqueNm": 53,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-vivio-vivio-1992-2",
+            "modelId": "subaru-vivio",
+            "name": "Vivio (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "subaru-vivio-vivio-1992-2-0-7l-5mt-fwd-44-hp",
+                "generationId": "subaru-vivio-vivio-1992-2",
+                "label": "0.7L 5MT FWD (44 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 658,
+                "powerHp": 44,
+                "torqueNm": 53,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-wrx",
+        "makeId": "subaru",
+        "name": "WRX",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "subaru-wrx-wrx-2021",
+            "modelId": "subaru-wrx",
+            "name": "WRX (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "subaru-wrx-wrx-2021-2-4l-6mt-awd-271-hp",
+                "generationId": "subaru-wrx-wrx-2021",
+                "label": "2.4L 6MT AWD (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 271,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-wrx-wrx-2018",
+            "modelId": "subaru-wrx",
+            "name": "WRX (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "subaru-wrx-wrx-2018-2-5l-6mt-awd-346-hp",
+                "generationId": "subaru-wrx-wrx-2018",
+                "label": "2.5L 6MT AWD (346 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 345.7,
+                "torqueNm": 447,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-wrx-wrx-2014",
+            "modelId": "subaru-wrx",
+            "name": "WRX (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "subaru-wrx-wrx-2014-2-0l-dohc-6at-268-hp",
+                "generationId": "subaru-wrx-wrx-2014",
+                "label": "2.0L DOHC 6AT (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 272,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-wrx-wrx-2014-2-0l-dohc-cvt-268-hp",
+                "generationId": "subaru-wrx-wrx-2014",
+                "label": "2.0L DOHC CVT (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 272,
+                "torqueNm": 350,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "subaru-wrx-wrx-2014-2",
+            "modelId": "subaru-wrx",
+            "name": "WRX (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "subaru-wrx-wrx-2014-2-2-5l-dohc-6mt-awd-309-hp",
+                "generationId": "subaru-wrx-wrx-2014-2",
+                "label": "2.5L DOHC 6MT AWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 309,
+                "torqueNm": 393,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "subaru-xv",
+        "makeId": "subaru",
+        "name": "XV",
+        "yearStart": 2012,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "subaru-xv-xv-2012",
+            "modelId": "subaru-xv",
+            "name": "XV (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "subaru-xv-xv-2012-2-0d-6mt-awd-145-hp",
+                "generationId": "subaru-xv-xv-2012",
+                "label": "2.0D 6MT AWD (145 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 147,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-xv-xv-2012-1-6i-5mt-awd-114-hp",
+                "generationId": "subaru-xv-xv-2012",
+                "label": "1.6i 5MT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-xv-xv-2012-1-6i-cvt-awd-114-hp",
+                "generationId": "subaru-xv-xv-2012",
+                "label": "1.6i CVT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1600,
+                "powerHp": 114,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-xv-xv-2012-2-0i-cvt-awd-147-hp",
+                "generationId": "subaru-xv-xv-2012",
+                "label": "2.0i CVT AWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 148,
+                "torqueNm": 197,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "subaru-xv-xv-2012-2-0i-6mt-awd-147-hp",
+                "generationId": "subaru-xv-xv-2012",
+                "label": "2.0i 6MT AWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 197,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

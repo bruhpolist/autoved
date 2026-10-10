@@ -1,0 +1,38 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "gaz",
+    "group": "gaz",
+    "name": "GAZ",
+    "models": [
+      {
+        "id": "gaz-gazelle",
+        "makeId": "gaz",
+        "name": "Gazelle",
+        "yearStart": 1994,
+        "generations": []
+      },
+      {
+        "id": "gaz-sobol",
+        "makeId": "gaz",
+        "name": "Sobol",
+        "yearStart": 1998,
+        "generations": []
+      },
+      {
+        "id": "gaz-volga",
+        "makeId": "gaz",
+        "name": "Volga",
+        "yearStart": 1956,
+        "yearEnd": 2010,
+        "generations": []
+      }
+    ]
+  }
+}

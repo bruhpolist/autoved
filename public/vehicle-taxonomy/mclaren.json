@@ -1,0 +1,793 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "mclaren",
+    "group": "mclaren",
+    "name": "McLaren",
+    "models": [
+      {
+        "id": "mclaren-12c-gt-sprint",
+        "makeId": "mclaren",
+        "name": "12C GT Sprint",
+        "yearStart": 2013,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "mclaren-12c-gt-sprint-12c-gt-sprint-2013",
+            "modelId": "mclaren-12c-gt-sprint",
+            "name": "12C GT Sprint (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "mclaren-12c-gt-sprint-12c-gt-sprint-2013-3-8l-7at-625-hp",
+                "generationId": "mclaren-12c-gt-sprint-12c-gt-sprint-2013",
+                "label": "3.8L 7AT (625 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 625,
+                "torqueNm": 601,
+                "transmission": "Seven-speed McLaren dual clutch Seamless-Shift gearbox (SSG) with Pre-Cog functionality",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-540c",
+        "makeId": "mclaren",
+        "name": "540C",
+        "yearStart": 2015,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "mclaren-540c-540c-2015",
+            "modelId": "mclaren-540c",
+            "name": "540C (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mclaren-540c-540c-2015-3-8-v8-7at-540-hp",
+                "generationId": "mclaren-540c-540c-2015",
+                "label": "3.8 V8 7AT (540 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 540,
+                "torqueNm": 540,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-570gt",
+        "makeId": "mclaren",
+        "name": "570GT",
+        "yearStart": 2016,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "mclaren-570gt-570gt-2016",
+            "modelId": "mclaren-570gt",
+            "name": "570GT (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mclaren-570gt-570gt-2016-3-8-v8-7at-570-hp",
+                "generationId": "mclaren-570gt-570gt-2016",
+                "label": "3.8 V8 7AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 570,
+                "torqueNm": 600,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-570s",
+        "makeId": "mclaren",
+        "name": "570S",
+        "yearStart": 2015,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "mclaren-570s-570s-spider-2017",
+            "modelId": "mclaren-570s",
+            "name": "570S Spider (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mclaren-570s-570s-spider-2017-3-8-v8-7at-570-hp",
+                "generationId": "mclaren-570s-570s-spider-2017",
+                "label": "3.8 V8 7AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 570,
+                "torqueNm": 600,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-570s-570s-2015",
+            "modelId": "mclaren-570s",
+            "name": "570S (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mclaren-570s-570s-2015-3-8-v8-7at-570-hp",
+                "generationId": "mclaren-570s-570s-2015",
+                "label": "3.8 V8 7AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 570,
+                "torqueNm": 601,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-600lt",
+        "makeId": "mclaren",
+        "name": "600LT",
+        "yearStart": 2018,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "mclaren-600lt-600lt-2018",
+            "modelId": "mclaren-600lt",
+            "name": "600LT (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mclaren-600lt-600lt-2018-3-8l-v8-7at-600-hp",
+                "generationId": "mclaren-600lt-600lt-2018",
+                "label": "3.8L V8 7AT (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 600,
+                "torqueNm": 620,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-620r",
+        "makeId": "mclaren",
+        "name": "620R",
+        "yearStart": 2019,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "mclaren-620r-620r-2019",
+            "modelId": "mclaren-620r",
+            "name": "620R (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mclaren-620r-620r-2019-3-8l-v8-7at-620-hp",
+                "generationId": "mclaren-620r-620r-2019",
+                "label": "3.8L V8 7AT (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 620,
+                "torqueNm": 620,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-650s",
+        "makeId": "mclaren",
+        "name": "650S",
+        "yearStart": 2014,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "mclaren-650s-650s-2014",
+            "modelId": "mclaren-650s",
+            "name": "650S (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mclaren-650s-650s-2014-3-8l-v8-7at-650-hp",
+                "generationId": "mclaren-650s-650s-2014",
+                "label": "3.8L V8 7AT (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3800,
+                "powerHp": 650,
+                "torqueNm": 678,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-650s-650s-spider-2014",
+            "modelId": "mclaren-650s",
+            "name": "650S Spider (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mclaren-650s-650s-spider-2014-3-8l-v8-7at-rwd-650-hp",
+                "generationId": "mclaren-650s-650s-spider-2014",
+                "label": "3.8L V8 7AT RWD (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 650,
+                "torqueNm": 678,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-675lt",
+        "makeId": "mclaren",
+        "name": "675LT",
+        "yearStart": 2015,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "mclaren-675lt-675lt-spider-2016",
+            "modelId": "mclaren-675lt",
+            "name": "675LT Spider (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mclaren-675lt-675lt-spider-2016-3-8l-v8-7at-rwd-675-hp",
+                "generationId": "mclaren-675lt-675lt-spider-2016",
+                "label": "3.8L V8 7AT RWD (675 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 675,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-675lt-675lt-2015",
+            "modelId": "mclaren-675lt",
+            "name": "675LT (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "mclaren-675lt-675lt-2015-3-8-v8-7at-675-hp",
+                "generationId": "mclaren-675lt-675lt-2015",
+                "label": "3.8 V8 7AT (675 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 675,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-720s",
+        "makeId": "mclaren",
+        "name": "720S",
+        "yearStart": 2017,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "mclaren-720s-720s-2018",
+            "modelId": "mclaren-720s",
+            "name": "720S (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mclaren-720s-720s-2018-4-0l-v8-7at-rwd-720-hp",
+                "generationId": "mclaren-720s-720s-2018",
+                "label": "4.0L V8 7AT RWD (720 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 720,
+                "torqueNm": 770,
+                "transmission": "7-speed automatic SSG",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-720s-720s-2017",
+            "modelId": "mclaren-720s",
+            "name": "720S (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mclaren-720s-720s-2017-4-0l-v8-7at-rwd-720-hp",
+                "generationId": "mclaren-720s-720s-2017",
+                "label": "4.0L V8 7AT RWD (720 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 720.1,
+                "torqueNm": 770,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-750s",
+        "makeId": "mclaren",
+        "name": "750S",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "mclaren-750s-750s-2023",
+            "modelId": "mclaren-750s",
+            "name": "750S (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mclaren-750s-750s-2023-4-0l-v8-7at-rwd-750-hp",
+                "generationId": "mclaren-750s-750s-2023",
+                "label": "4.0L V8 7AT RWD (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 750,
+                "torqueNm": 800,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-750s-750s-2023-2",
+            "modelId": "mclaren-750s",
+            "name": "750S (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mclaren-750s-750s-2023-2-4-0l-v8-rwd-7at-750-hp",
+                "generationId": "mclaren-750s-750s-2023-2",
+                "label": "4.0L V8 RWD 7AT (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 750,
+                "torqueNm": 800,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-765lt",
+        "makeId": "mclaren",
+        "name": "765LT",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "mclaren-765lt-765lt-2020",
+            "modelId": "mclaren-765lt",
+            "name": "765LT (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "mclaren-765lt-765lt-2020-4-0l-v8-7at-765-hp",
+                "generationId": "mclaren-765lt-765lt-2020",
+                "label": "4.0L V8 7AT (765 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 765,
+                "torqueNm": 800,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-artura",
+        "makeId": "mclaren",
+        "name": "Artura",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "mclaren-artura-artura-2024",
+            "modelId": "mclaren-artura",
+            "name": "Artura (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mclaren-artura-artura-2024-3-0l-v6-phev-8at-700-hp",
+                "generationId": "mclaren-artura-artura-2024",
+                "label": "3.0L V6 PHEV 8AT (700 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 605,
+                "torqueNm": 585,
+                "transmission": "8-Speed SSG (reverse using E-motor) with Electronic Differential (E-Diff). Electric, Comfort, Sport and Track modes"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-artura-artura-2021",
+            "modelId": "mclaren-artura",
+            "name": "Artura (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mclaren-artura-artura-2021-3-0l-v6-8at-680-hp",
+                "generationId": "mclaren-artura-artura-2021",
+                "label": "3.0L V6 8AT (680 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 585,
+                "torqueNm": 585,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-elva",
+        "makeId": "mclaren",
+        "name": "Elva",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "mclaren-elva-elva-2020",
+            "modelId": "mclaren-elva",
+            "name": "Elva (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "mclaren-elva-elva-2020-4-0l-v8-7at-815-hp",
+                "generationId": "mclaren-elva-elva-2020",
+                "label": "4.0L V8 7AT (815 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 815,
+                "transmission": "7-speed automatic"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-f1",
+        "makeId": "mclaren",
+        "name": "F1",
+        "yearStart": 1993,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "mclaren-f1-f1-1993",
+            "modelId": "mclaren-f1",
+            "name": "F1 (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "mclaren-f1-f1-1993-6-1-v12-6mt-622-hp",
+                "generationId": "mclaren-f1-f1-1993",
+                "label": "6.1 V12 6MT (622 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6064,
+                "powerHp": 627,
+                "torqueNm": 651,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-f1-gt",
+        "makeId": "mclaren",
+        "name": "F1 GT",
+        "generations": []
+      },
+      {
+        "id": "mclaren-f1-lm",
+        "makeId": "mclaren",
+        "name": "F1 LM",
+        "generations": []
+      },
+      {
+        "id": "mclaren-gt",
+        "makeId": "mclaren",
+        "name": "GT",
+        "yearStart": 2019,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "mclaren-gt-gt-2019",
+            "modelId": "mclaren-gt",
+            "name": "GT (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mclaren-gt-gt-2019-4-0l-v8-7at-rwd-620-hp",
+                "generationId": "mclaren-gt-gt-2019",
+                "label": "4.0L V8 7AT RWD (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 620,
+                "torqueNm": 630,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-gts",
+        "makeId": "mclaren",
+        "name": "GTS",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "mclaren-gts-gts-2023",
+            "modelId": "mclaren-gts",
+            "name": "GTS (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mclaren-gts-gts-2023-4-0l-v8-7at-rwd-635-hp",
+                "generationId": "mclaren-gts-gts-2023",
+                "label": "4.0L V8 7AT RWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 635,
+                "torqueNm": 630,
+                "transmission": "7-speed automatic+reverse SSG. Comfort, Sport and Track modes",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-mp4-12c",
+        "makeId": "mclaren",
+        "name": "MP4-12C",
+        "yearStart": 2011,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "mclaren-mp4-12c-mp4-12c-spider-2012",
+            "modelId": "mclaren-mp4-12c",
+            "name": "MP4-12C Spider (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "mclaren-mp4-12c-mp4-12c-spider-2012-3-8-v8-7at-625-hp",
+                "generationId": "mclaren-mp4-12c-mp4-12c-spider-2012",
+                "label": "3.8 v8 7AT (625 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 625,
+                "torqueNm": 601,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mclaren-mp4-12c-mp4-12c-2011",
+            "modelId": "mclaren-mp4-12c",
+            "name": "MP4-12C (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "mclaren-mp4-12c-mp4-12c-2011-3-8l-v8-7at-rwd-600-hp",
+                "generationId": "mclaren-mp4-12c-mp4-12c-2011",
+                "label": "3.8L V8 7AT RWD (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 600,
+                "torqueNm": 601,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mclaren-mp4-12c-mp4-12c-2011-3-8l-v8-7at-rwd-625-hp",
+                "generationId": "mclaren-mp4-12c-mp4-12c-2011",
+                "label": "3.8L V8 7AT RWD (625 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 625,
+                "torqueNm": 601,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-p1",
+        "makeId": "mclaren",
+        "name": "P1",
+        "yearStart": 2013,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "mclaren-p1-p1-2013",
+            "modelId": "mclaren-p1",
+            "name": "P1 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "mclaren-p1-p1-2013-3-8-v8-7at-737-hp",
+                "generationId": "mclaren-p1-p1-2013",
+                "label": "3.8 V8 7AT (737 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 737,
+                "torqueNm": 720,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-senna",
+        "makeId": "mclaren",
+        "name": "Senna",
+        "yearStart": 2018,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "mclaren-senna-senna-2018",
+            "modelId": "mclaren-senna",
+            "name": "Senna (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mclaren-senna-senna-2018-4-0-v8-800-hp",
+                "generationId": "mclaren-senna-senna-2018",
+                "label": "4.0 V8 (800 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3999,
+                "powerHp": 800,
+                "torqueNm": 800,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-speedtail",
+        "makeId": "mclaren",
+        "name": "Speedtail",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "mclaren-speedtail-speedtail-2018",
+            "modelId": "mclaren-speedtail",
+            "name": "Speedtail (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "mclaren-speedtail-speedtail-2018-4-0l-v8-8at-1050-hp",
+                "generationId": "mclaren-speedtail-speedtail-2018",
+                "label": "4.0L V8 8AT (1050 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3994,
+                "powerHp": 1050,
+                "transmission": "7-speed automatic (SSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mclaren-w1",
+        "makeId": "mclaren",
+        "name": "W1",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "mclaren-w1-w1-2026",
+            "modelId": "mclaren-w1",
+            "name": "W1 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "mclaren-w1-w1-2026-4-0l-v8-phev-8at-rwd-1275-hp",
+                "generationId": "mclaren-w1-w1-2026",
+                "label": "4.0L V8 PHEV 8AT RWD (1275 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3988,
+                "powerHp": 1275,
+                "transmission": "8-automatic speed DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,418 +1,874 @@
 "use client";
 
-import { useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react'
 import CustomSelect from '@/components/CustomSelect'
+import LeadModal from '@/components/leads/LeadModal'
+import SearchCombobox from '@/components/ui/SearchCombobox'
+import { useDebounce } from '@/hooks/useDebounce'
+import { createSellLeadSnapshot } from '@/lib/domain/leads/snapshots'
+import type { SellLeadSnapshot } from '@/lib/domain/leads/types'
+import { buildVehicleMarketQuery } from '@/lib/domain/market/query'
+import { createNoProviderMarketValuation } from '@/lib/domain/market/valuation'
+import { evaluateOfferReadiness } from '@/lib/domain/offers/readiness'
+import type { OfferReadinessResult } from '@/lib/domain/offers/types'
+import type { LeadMarketValuation } from '@/lib/domain/valuation/types'
+import { formatMileageKm, parseMileageKm } from '@/lib/domain/sell/formatters'
+import {
+  accidentHistoryOptions,
+  bodyConditionOptions,
+  documentsStatusOptions,
+  formatAccidentHistory,
+  formatBodyCondition,
+  formatDocumentsStatus,
+  formatMechanicalCondition,
+  formatSellerIntent,
+  mechanicalConditionOptions,
+  sellerIntentOptions,
+} from '@/lib/domain/sell/options'
+import {
+  resetSellerVehicleAfterGenerationChange,
+  resetSellerVehicleAfterMakeChange,
+  resetSellerVehicleAfterModelChange,
+  resetSellerVehicleAfterYearChange,
+} from '@/lib/domain/sell/state'
+import type {
+  SellerAccidentHistory,
+  SellerBodyCondition,
+  SellerDocumentsStatus,
+  SellerIntentType,
+  SellerMechanicalCondition,
+  SellerVehicleSelectionState,
+} from '@/lib/domain/sell/types'
+import { evaluateSellerValuationReadiness } from '@/lib/domain/valuation/evaluate'
+import {
+  findVehicleEngineVariant,
+  formatEngineVariant,
+  formatGenerationLabel,
+  getVehicleEngineVariants,
+  getVehicleGenerations,
+  getVehicleMake,
+  getVehicleModel,
+  getVehicleYears,
+  mapEngineDrivetrain,
+  searchVehicleEngineVariants,
+  searchVehicleMakes,
+  searchVehicleModels,
+} from '@/lib/domain/vehicles/taxonomy/repository'
+import type { VehicleMakeDetail } from '@/lib/domain/vehicles/taxonomy/types'
 
-type Step = 0 | 1 | 2 | 3 | 4
+const TAXONOMY_SEARCH_LIMIT = 5000
 
-const conditions = [
-  { value: 'excellent', label: 'Отличное', desc: 'Нет дефектов, полностью готов к продаже' },
-  { value: 'good', label: 'Хорошее', desc: 'Мелкие царапины или потёртости, всё исправно' },
-  { value: 'fair', label: 'Среднее', desc: 'Требует косметического ремонта или ТО' },
-  { value: 'poor', label: 'Удовлетворительное', desc: 'Есть механические или кузовные проблемы' },
+const manualFuelOptions = [
+  { value: '', label: 'Не указано' },
+  { value: 'gasoline', label: 'Бензин' },
+  { value: 'diesel', label: 'Дизель' },
+  { value: 'hybrid', label: 'Гибрид' },
+  { value: 'electric', label: 'Электро' },
 ]
 
-const yearOptions = [
-  { value: '', label: 'Выберите год' },
-  ...Array.from({ length: 20 }, (_, i) => {
-    const year = String(2024 - i)
-    return { value: year, label: year }
-  }),
+const manualVolumeOptions = [
+  { value: '', label: 'Не указано' },
+  { value: '1000', label: '1,0 л' },
+  { value: '1500', label: '1,5 л' },
+  { value: '1600', label: '1,6 л' },
+  { value: '2000', label: '2,0 л' },
+  { value: '2500', label: '2,5 л' },
+  { value: '3000', label: '3,0 л' },
 ]
 
-const stepHelp: {
-  heading: string
-  body?: string
-  note: string
-  checklist?: string[]
-}[] = [
-  {
-    heading: 'Как это работает',
-    body: 'Марка, модель и год выпуска помогают найти сопоставимые предложения на рынке и сформировать предварительный ориентир по цене.',
-    note: 'Предварительная оценка — без обязательств.',
-  },
-  {
-    heading: 'Что влияет на стоимость',
-    body: 'Пробег и тип двигателя — главные факторы оценки. При прочих равных дизель при большом пробеге ценится выше. Автоматическая КПП, как правило, дороже механики.',
-    note: 'VIN помогает уточнить реальный пробег.',
-  },
-  {
-    heading: 'Зачем нам это знать',
-    body: 'Честная оценка состояния помогает точнее рассчитать предварительную цену. Итоговое предложение формируется после осмотра или детального фотоотчёта.',
-    note: 'Завышенная самооценка не ускорит процесс.',
-  },
-  {
-    heading: 'Что полезно сфотографировать',
-    checklist: [
-      'Перед, зад, оба боку',
-      'Салон и приборная панель',
-      'Дефекты кузова крупным планом',
-      'Показания одометра',
-      'Подкапотное пространство',
-    ],
-    note: 'Этот шаг можно пропустить — фото можно прислать в Telegram позже.',
-  },
-  {
-    heading: 'Что происходит дальше',
-    body: 'После отправки заявки специалист свяжется с вами по указанному номеру. Это не коммерческий звонок — только уточнение деталей по вашему автомобилю.',
-    note: 'Предварительная оценка не обязывает вас к продаже.',
-  },
+const drivetrainOptions = [
+  { value: '', label: 'Не указано' },
+  { value: 'front', label: 'Передний' },
+  { value: 'rear', label: 'Задний' },
+  { value: 'all', label: 'Полный' },
+]
+
+const transmissionOptions = [
+  { value: '', label: 'Не указано' },
+  { value: 'automatic', label: 'Автомат' },
+  { value: 'manual', label: 'Механика' },
+  { value: 'robot', label: 'Робот' },
+  { value: 'cvt', label: 'Вариатор' },
 ]
 
 export default function SellCarPage() {
-  const [step, setStep] = useState<Step>(0)
-  const [submitted, setSubmitted] = useState(false)
-  const [form, setForm] = useState({
-    make: '', model: '', year: '', mileage: '',
-    engine: '', transmission: 'Автомат',
-    condition: '', vin: '', phone: '', name: '',
+  const [vehicleState, setVehicleState] = useState<SellerVehicleSelectionState>({
+    makeId: '',
+    makeQuery: '',
+    modelId: '',
+    modelQuery: '',
+    year: '',
+    generationId: '',
+    engineVariantId: '',
+    engineQuery: '',
+    manualVehicleConfiguration: false,
   })
+  const [makeDetail, setMakeDetail] = useState<VehicleMakeDetail | undefined>()
+  const [mileage, setMileage] = useState('')
+  const [mechanicalCondition, setMechanicalCondition] = useState<SellerMechanicalCondition | ''>('')
+  const [bodyCondition, setBodyCondition] = useState<SellerBodyCondition | ''>('')
+  const [seriousAccidentHistory, setSeriousAccidentHistory] = useState<SellerAccidentHistory | ''>('')
+  const [documentsStatus, setDocumentsStatus] = useState<SellerDocumentsStatus | ''>('')
+  const [sellerIntent, setSellerIntent] = useState<SellerIntentType>('sell')
+  const [desiredVehicleText, setDesiredVehicleText] = useState('')
+  const [comment, setComment] = useState('')
+  const [manualFuelType, setManualFuelType] = useState('')
+  const [manualEngineCapacityCc, setManualEngineCapacityCc] = useState('')
+  const [manualDrivetrain, setManualDrivetrain] = useState('')
+  const [manualTransmission, setManualTransmission] = useState('')
+  const [leadSnapshot, setLeadSnapshot] = useState<SellLeadSnapshot | undefined>()
+  const [marketState, setMarketState] = useState<
+    | { status: 'idle' }
+    | { status: 'loading' }
+    | { status: 'ready'; valuation: LeadMarketValuation }
+    | { status: 'error' }
+  >({ status: 'idle' })
+  const leadButtonRef = useRef<HTMLButtonElement>(null)
+  const marketRequestRef = useRef(0)
 
-  const update = (field: string, value: string) => setForm(prev => ({ ...prev, [field]: value }))
+  const selectedMake = getVehicleMake(vehicleState.makeId)
+  const selectedModel = getVehicleModel(makeDetail, vehicleState.modelId)
+  const selectedYear = Number(vehicleState.year) || undefined
+  const makeDetailLoading = Boolean(vehicleState.makeId && !makeDetail)
+  const debouncedMakeQuery = useDebounce(vehicleState.makeQuery, 250)
+  const debouncedModelQuery = useDebounce(vehicleState.modelQuery, 250)
+  const debouncedEngineQuery = useDebounce(vehicleState.engineQuery, 250)
 
-  const canNext = () => {
-    if (step === 0) return form.make !== '' && form.model !== '' && form.year !== ''
-    if (step === 1) return form.mileage !== '' && form.engine !== ''
-    if (step === 2) return form.condition !== ''
-    if (step === 3) return true
-    if (step === 4) return form.phone !== ''
-    return true
+  const makeOptions = searchVehicleMakes(debouncedMakeQuery, { limit: TAXONOMY_SEARCH_LIMIT }).map((make) => ({ value: make.id, label: make.name }))
+  const modelOptions = makeDetail
+    ? searchVehicleModels(makeDetail, debouncedModelQuery, { limit: TAXONOMY_SEARCH_LIMIT }).map((model) => ({ value: model.id, label: model.name }))
+    : []
+  const yearOptions = getVehicleYears(makeDetail, vehicleState.modelId).map((year) => ({ value: String(year), label: String(year) }))
+  const matchingGenerations = getVehicleGenerations(makeDetail, vehicleState.modelId, selectedYear)
+  const selectedGeneration = vehicleState.generationId
+    ? matchingGenerations.find((generation) => generation.id === vehicleState.generationId)
+    : matchingGenerations.length === 1 ? matchingGenerations[0] : undefined
+  const generationOptions = matchingGenerations.map((generation) => ({ value: generation.id, label: formatGenerationLabel(generation) }))
+  const engineVariants = getVehicleEngineVariants(makeDetail, vehicleState.modelId, selectedYear, selectedGeneration?.id)
+  const selectedEngineVariant = findVehicleEngineVariant(engineVariants, vehicleState.engineVariantId)
+  const engineOptions = searchVehicleEngineVariants(engineVariants, debouncedEngineQuery, { limit: TAXONOMY_SEARCH_LIMIT }).map((engine) => ({ value: engine.id, label: formatEngineVariant(engine) }))
+  const showGenerationSelect = Boolean(vehicleState.modelId && selectedYear && matchingGenerations.length > 1)
+  const showManualFields = vehicleState.manualVehicleConfiguration || Boolean(vehicleState.modelId && selectedYear && !engineVariants.length)
+  const mileageKm = parseMileageKm(mileage)
+
+  const sellerVehicle = {
+    makeId: selectedMake?.id,
+    makeName: selectedMake?.name,
+    modelId: selectedModel?.id,
+    modelName: selectedModel?.name,
+    vehicleYear: selectedYear,
+    generationId: selectedGeneration?.id,
+    generationName: selectedGeneration ? formatGenerationLabel(selectedGeneration) : undefined,
+    engineVariantId: selectedEngineVariant?.id,
+    engineLabel: selectedEngineVariant ? formatEngineVariant(selectedEngineVariant) : undefined,
+    fuelType: selectedEngineVariant?.fuelType ?? (manualFuelType || undefined),
+    engineCapacityCc: selectedEngineVariant?.displacementCc ?? (Number(manualEngineCapacityCc) || undefined),
+    powerHp: selectedEngineVariant?.powerHp,
+    drivetrain: selectedEngineVariant ? mapEngineDrivetrain(selectedEngineVariant.drivetrain) : manualDrivetrain || undefined,
+    transmission: selectedEngineVariant?.transmission ?? (manualTransmission || undefined),
+    manualVehicleConfiguration: showManualFields,
+    mileageKm,
+    comment: comment || undefined,
   }
 
-  const next = () => { if (step < 4) setStep((step + 1) as Step) }
-  const prev = () => { if (step > 0) setStep((step - 1) as Step) }
-
-  const stepLabels = ['Автомобиль', 'Пробег и двигатель', 'Состояние', 'Фотографии', 'Контакты']
-  const progress = (step / 4) * 100
-
-  if (submitted) {
-    return (
-      <>        <main className="pt-16 bg-sand min-h-screen">
-          <div className="max-w-[1320px] mx-auto px-5 md:px-8">
-            <div className="py-20 md:py-28 grid lg:grid-cols-[1fr_380px] gap-16 items-start">
-              <div>
-                <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-6">
-                  Заявка принята
-                </span>
-                <h1 className="text-4xl md:text-5xl font-extrabold text-ink tracking-tight leading-tight mb-5">
-                  {form.name ? `${form.name}, ` : ''}заявка<br />
-                  на {form.make} {form.model}<br />
-                  <span className="text-navy">получена.</span>
-                </h1>
-                <p className="text-stone leading-relaxed mb-8 max-w-lg text-[1.0625rem]">
-                  Свяжемся с вами по номеру {form.phone} —
-                  изучим информацию и расскажем о возможных вариантах.
-                  Оценка предварительная, без обязательств с вашей стороны.
-                </p>
-                <div className="flex flex-col sm:flex-row gap-3 mb-12">
-                  <a
-                    href="https://t.me/autoved"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="bg-navy text-sand px-6 py-3.5 text-sm font-bold hover:bg-navy-dark transition-colors flex items-center justify-center gap-2"
-                  >
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                    </svg>
-                    Написать в Telegram
-                  </a>
-                  <a
-                    href="tel:+375291234567"
-                    className="border border-slate text-ink px-6 py-3.5 text-sm font-bold hover:bg-mist transition-colors text-center"
-                  >
-                    +375 29 123-45-67
-                  </a>
-                </div>
-                <p className="text-xs text-stone leading-relaxed max-w-sm border-t border-slate pt-5">
-                  Пока ждёте — можно прислать дополнительные фото в Telegram. Это поможет сделать более точную предварительную оценку.
-                </p>
-              </div>
-
-              <div className="border border-slate">
-                <div className="px-6 py-5 border-b border-slate">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-stone">Ваша заявка</p>
-                </div>
-                {[
-                  { label: 'Автомобиль', value: `${form.make} ${form.model} ${form.year}` },
-                  { label: 'Пробег', value: `${Number(form.mileage).toLocaleString('ru')} км` },
-                  { label: 'Двигатель', value: form.engine || '—' },
-                  { label: 'КПП', value: form.transmission },
-                  { label: 'Состояние', value: conditions.find(c => c.value === form.condition)?.label ?? '—' },
-                  { label: 'Контакт', value: form.phone },
-                ].map(row => (
-                  <div key={row.label} className="flex justify-between items-center px-6 py-4 border-b border-slate last:border-0">
-                    <span className="text-xs font-semibold text-stone">{row.label}</span>
-                    <span className="text-sm font-semibold text-ink text-right">{row.value}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </main>      </>
-    )
+  const sellerCondition = {
+    mileageKm,
+    mechanicalCondition: mechanicalCondition || undefined,
+    bodyCondition: bodyCondition || undefined,
+    seriousAccidentHistory: seriousAccidentHistory || undefined,
+    documentsStatus: documentsStatus || undefined,
   }
 
-  const help = stepHelp[step]
+  const sellerIntentInput = {
+    type: sellerIntent,
+    desiredVehicleText: sellerIntent === 'trade_in' ? desiredVehicleText || undefined : undefined,
+  }
+
+  const marketQuery = buildVehicleMarketQuery(sellerVehicle, sellerCondition)
+  const marketRequestKey = canAttemptMarketRequest(marketQuery, mileageKm, valuationReadyFields(mechanicalCondition, bodyCondition))
+    ? JSON.stringify(marketQuery)
+    : ''
+  const debouncedMarketRequestKey = useDebounce(marketRequestKey, 650)
+  const valuation = {
+    ...evaluateSellerValuationReadiness({
+      vehicle: sellerVehicle,
+      condition: sellerCondition,
+      sellerIntent: sellerIntentInput,
+    }),
+    market: marketState.status === 'ready' ? marketState.valuation : marketQuery ? createNoProviderMarketValuation() : undefined,
+    offerReadiness: evaluateOfferReadiness({
+      vehicle: sellerVehicle,
+      condition: sellerCondition,
+      sellerIntent: sellerIntentInput,
+      marketValuation: marketState.status === 'ready' ? marketState.valuation : marketQuery ? createNoProviderMarketValuation() : undefined,
+    }),
+  }
+
+  const canSubmit = valuation.status === 'ready_for_review'
+
+  useEffect(() => {
+    if (!vehicleState.makeId) {
+      return
+    }
+
+    let cancelled = false
+    fetch(`/vehicle-taxonomy/${vehicleState.makeId}.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`Vehicle taxonomy chunk ${vehicleState.makeId} failed: ${response.status}`)
+        return response.json() as Promise<VehicleMakeDetail>
+      })
+      .then((detail) => {
+        if (!cancelled) setMakeDetail(detail)
+      })
+      .catch((error) => {
+        console.error(error)
+        if (!cancelled) setMakeDetail(undefined)
+      })
+
+    return () => {
+      cancelled = true
+    }
+  }, [vehicleState.makeId])
+
+  useEffect(() => {
+    const requestId = marketRequestRef.current + 1
+    marketRequestRef.current = requestId
+    if (!debouncedMarketRequestKey) {
+      const timer = window.setTimeout(() => setMarketState({ status: 'idle' }), 0)
+      return () => window.clearTimeout(timer)
+    }
+
+    const controller = new AbortController()
+    const loadingTimer = window.setTimeout(() => {
+      if (marketRequestRef.current === requestId) setMarketState({ status: 'loading' })
+    }, 0)
+
+    fetch('/api/market/valuation', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: debouncedMarketRequestKey,
+      signal: controller.signal,
+    })
+      .then((response) => {
+        if (!response.ok) throw new Error(`Market valuation request failed: ${response.status}`)
+        return response.json()
+      })
+      .then((payload) => {
+        if (controller.signal.aborted || marketRequestRef.current !== requestId) return
+        const valuation = parseMarketApiValuation(payload)
+        setMarketState(valuation ? { status: 'ready', valuation } : { status: 'idle' })
+      })
+      .catch(() => {
+        if (!controller.signal.aborted && marketRequestRef.current === requestId) {
+          setMarketState({ status: 'error' })
+        }
+      })
+
+    return () => {
+      window.clearTimeout(loadingTimer)
+      controller.abort()
+    }
+  }, [debouncedMarketRequestKey])
+
+  const openLeadModal = () => {
+    if (!canSubmit) return
+    setLeadSnapshot(createSellLeadSnapshot({
+      vehicle: sellerVehicle,
+      condition: sellerCondition,
+      sellerIntent: sellerIntentInput,
+      marketValuation: marketState.status === 'ready' ? marketState.valuation : undefined,
+    }))
+  }
 
   return (
-    <>      <main className="pt-16 bg-sand min-h-screen">
-        {/* Progress bar */}
-        <div className="bg-snow border-b border-slate">
-          <div className="h-0.5 bg-navy transition-all duration-500" style={{ width: `${progress}%` }} />
-          <div className="max-w-[1320px] mx-auto px-5 md:px-8">
-            <div className="flex overflow-x-auto py-4 gap-0">
-              {stepLabels.map((label, i) => (
-                <div key={i} className={`flex items-center gap-2 flex-shrink-0 pr-6 mr-6 border-r border-slate last:border-r-0 last:mr-0 ${i > step ? 'opacity-30' : ''}`}>
-                  <div className={`w-6 h-6 flex items-center justify-center text-xs font-bold flex-shrink-0 ${i < step ? 'bg-navy text-sand' : i === step ? 'bg-navy text-sand' : 'border border-slate text-stone'}`}>
-                    {i < step ? '✓' : i + 1}
-                  </div>
-                  <span className={`text-xs font-semibold whitespace-nowrap ${i === step ? 'text-ink' : 'text-stone'}`}>{label}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        {/* Form — two-column desktop */}
-        <div className="max-w-[1200px] mx-auto px-5 md:px-8 py-10 lg:py-16">
-          <div className="lg:grid lg:grid-cols-[1fr_280px] lg:gap-16 items-start">
-
-            {/* Form content */}
-            <div>
-              {step === 0 && (
-                <>
-                  <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-4">Продажа автомобиля</span>
-                  <h1 className="text-3xl md:text-4xl font-extrabold text-ink tracking-tight mb-2">Ваш автомобиль</h1>
-                  <p className="text-stone mb-8">Расскажите, что продаёте</p>
-                  <div className="space-y-5 max-w-lg">
-                    <div className="grid grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Марка</label>
-                        <input
-                          type="text"
-                          value={form.make}
-                          onChange={e => update('make', e.target.value)}
-                          placeholder="Toyota"
-                          className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium placeholder:text-stone/50"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Модель</label>
-                        <input
-                          type="text"
-                          value={form.model}
-                          onChange={e => update('model', e.target.value)}
-                          placeholder="RAV4"
-                          className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium placeholder:text-stone/50"
-                        />
-                      </div>
-                    </div>
-                    <CustomSelect
-                      label="Год выпуска"
-                      value={form.year}
-                      onChange={(value) => update('year', value)}
-                      options={yearOptions}
-                    />
-                  </div>
-                </>
-              )}
-
-              {step === 1 && (
-                <>
-                  <h1 className="text-3xl md:text-4xl font-extrabold text-ink tracking-tight mb-2">Пробег и двигатель</h1>
-                  <p className="text-stone mb-8">Характеристики вашего {form.make} {form.model}</p>
-                  <div className="space-y-5 max-w-lg">
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Пробег, км</label>
-                      <input
-                        type="text"
-                        value={form.mileage}
-                        onChange={e => update('mileage', e.target.value.replace(/\D/g, ''))}
-                        placeholder="87 000"
-                        className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium placeholder:text-stone/50"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Двигатель</label>
-                      <input
-                        type="text"
-                        value={form.engine}
-                        onChange={e => update('engine', e.target.value)}
-                        placeholder="2.0 TSI 150 л.с."
-                        className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium placeholder:text-stone/50"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Коробка передач</label>
-                      <div className="flex gap-2 flex-wrap">
-                        {['Автомат', 'Механика', 'Робот', 'Вариатор'].map(t => (
-                          <button
-                            key={t}
-                            onClick={() => update('transmission', t)}
-                            className={`px-4 py-2.5 text-sm font-semibold border transition-colors ${
-                              form.transmission === t ? 'bg-navy text-sand border-navy' : 'border-slate text-ink hover:border-ink bg-snow'
-                            }`}
-                          >
-                            {t}
-                          </button>
-                        ))}
-                      </div>
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">VIN (необязательно)</label>
-                      <input
-                        type="text"
-                        value={form.vin}
-                        onChange={e => update('vin', e.target.value.toUpperCase())}
-                        placeholder="WBA3A51030F123456"
-                        maxLength={17}
-                        className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium font-mono placeholder:text-stone/50 placeholder:font-sans"
-                      />
-                      <p className="text-xs text-stone mt-1.5">Помогает точнее оценить автомобиль</p>
-                    </div>
-                  </div>
-                </>
-              )}
-
-              {step === 2 && (
-                <>
-                  <h1 className="text-3xl md:text-4xl font-extrabold text-ink tracking-tight mb-2">Состояние</h1>
-                  <p className="text-stone mb-8">Оцените общее состояние {form.make} {form.model}</p>
-                  <div className="space-y-3 max-w-lg">
-                    {conditions.map(c => (
-                      <button
-                        key={c.value}
-                        onClick={() => update('condition', c.value)}
-                        className={`w-full text-left p-4 border-2 transition-colors ${
-                          form.condition === c.value ? 'border-navy bg-navy/5' : 'border-slate hover:border-ink bg-snow'
-                        }`}
-                      >
-                        <div className="flex items-center gap-3">
-                          <div className={`w-4 h-4 border-2 flex-shrink-0 flex items-center justify-center ${form.condition === c.value ? 'border-navy' : 'border-slate'}`}>
-                            {form.condition === c.value && <div className="w-2 h-2 bg-navy" />}
-                          </div>
-                          <div>
-                            <div className="font-semibold text-ink text-sm">{c.label}</div>
-                            <div className="text-xs text-stone">{c.desc}</div>
-                          </div>
-                        </div>
-                      </button>
-                    ))}
-                  </div>
-                </>
-              )}
-
-              {step === 3 && (
-                <>
-                  <h1 className="text-3xl md:text-4xl font-extrabold text-ink tracking-tight mb-2">Фотографии</h1>
-                  <p className="text-stone mb-8">Фото помогают сделать точную предварительную оценку</p>
-                  <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8 max-w-lg">
-                    {['Перед', 'Зад', 'Левый бок', 'Правый бок', 'Салон', 'Приборная панель'].map(angle => (
-                      <div
-                        key={angle}
-                        className="aspect-[4/3] border-2 border-dashed border-slate bg-mist flex flex-col items-center justify-center gap-2 cursor-pointer hover:border-navy hover:bg-navy/5 transition-colors"
-                      >
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="text-stone">
-                          <rect x="3" y="5" width="18" height="14" rx="2" />
-                          <circle cx="12" cy="12" r="3" />
-                          <path d="M9 5l1.5-2h3L15 5" />
-                        </svg>
-                        <span className="text-xs font-medium text-stone">{angle}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="bg-snow border border-slate p-4 text-sm text-stone max-w-lg">
-                    Если неудобно загружать сейчас — отправьте фото в Telegram после отправки заявки. Этот шаг необязателен.
-                  </div>
-                </>
-              )}
-
-              {step === 4 && (
-                <>
-                  <h1 className="text-3xl md:text-4xl font-extrabold text-ink tracking-tight mb-2">Контакты</h1>
-                  <p className="text-stone mb-8">Как с вами связаться?</p>
-                  <div className="space-y-5 max-w-lg">
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Ваше имя</label>
-                      <input
-                        type="text"
-                        value={form.name}
-                        onChange={e => update('name', e.target.value)}
-                        placeholder="Иван"
-                        className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium placeholder:text-stone/50"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Телефон <span className="text-navy">*</span></label>
-                      <input
-                        type="tel"
-                        value={form.phone}
-                        onChange={e => update('phone', e.target.value)}
-                        placeholder="+375 29 ..."
-                        className="w-full border border-slate bg-snow text-ink px-4 py-3 text-sm font-medium placeholder:text-stone/50"
-                      />
-                    </div>
-                    <p className="text-xs text-stone">
-                      Ваши данные используются только для связи по этой заявке.
-                    </p>
-                  </div>
-                </>
-              )}
-
-              {/* Navigation */}
-              <div className="flex gap-3 mt-10">
-                {step > 0 && (
-                  <button
-                    onClick={prev}
-                    className="border border-slate text-ink px-6 py-3 text-sm font-semibold hover:bg-mist transition-colors"
-                  >
-                    ← Назад
-                  </button>
-                )}
-                <button
-                  onClick={() => {
-                    if (step === 4 && canNext()) {
-                      setSubmitted(true)
-                    } else if (step === 3) {
-                      next()
-                    } else if (canNext()) {
-                      next()
-                    }
-                  }}
-                  disabled={!canNext() && step !== 3}
-                  className={`px-8 py-3 text-sm font-bold transition-colors ${
-                    canNext() || step === 3
-                      ? 'bg-navy text-sand hover:bg-navy-dark'
-                      : 'bg-mist text-stone cursor-not-allowed'
-                  }`}
-                >
-                  {step === 3 ? 'Пропустить →' : step === 4 ? 'Отправить заявку' : 'Далее →'}
-                </button>
+    <>
+      <main className="bg-sand pt-16">
+        <section className="border-b border-slate bg-snow">
+          <div className="mx-auto max-w-[1280px] px-5 py-12 md:px-8 md:py-16">
+            <span className="mb-4 block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">
+              Продажа автомобиля
+            </span>
+            <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-end">
+              <div>
+                <h1 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight text-ink md:text-5xl">
+                  Продать автомобиль
+                </h1>
+                <p className="mt-5 max-w-2xl text-base leading-relaxed text-stone">
+                  Получите предварительную оценку и предложение AutoVed. Укажите автомобиль и его состояние — остальное проверим сами.
+                </p>
+              </div>
+              <div className="border border-slate bg-sand p-5">
+                <p className="text-sm leading-relaxed text-stone">
+                  Точную стоимость определим после проверки автомобиля, комплектации, истории и текущего рынка. На этой странице мы не показываем выдуманную цену.
+                </p>
               </div>
             </div>
+          </div>
+        </section>
 
-            {/* Contextual right panel — desktop only */}
-            <div className="hidden lg:block border-l border-slate pl-10 pt-1">
-              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-stone mb-3">
-                {help.heading}
-              </p>
-              {help.body && (
-                <p className="text-sm text-stone leading-relaxed mb-5">{help.body}</p>
+        <section className="mx-auto grid max-w-[1280px] gap-8 px-5 py-10 md:px-8 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
+          <div className="space-y-8">
+            <FormSection eyebrow="Шаг 1" title="Автомобиль">
+              <div className="grid gap-5 md:grid-cols-2">
+                <SearchCombobox
+                  label="Марка"
+                  value={vehicleState.makeId}
+                  inputValue={vehicleState.makeQuery}
+                  options={makeOptions}
+                  onInputChange={(value) => {
+                    setVehicleState((state) => {
+                      const currentMakeName = state.makeId ? getVehicleMake(state.makeId)?.name : undefined
+                      if (state.makeId && currentMakeName !== value) {
+                        setMakeDetail(undefined)
+                        return resetSellerVehicleAfterMakeChange(state, { makeId: '', makeQuery: value })
+                      }
+                      return { ...state, makeQuery: value }
+                    })
+                  }}
+                  onChange={(value) => {
+                    const make = getVehicleMake(value)
+                    setMakeDetail(undefined)
+                    setVehicleState((state) => resetSellerVehicleAfterMakeChange(state, { makeId: value, makeQuery: make?.name ?? '' }))
+                  }}
+                  onClear={() => {
+                    setMakeDetail(undefined)
+                    setVehicleState((state) => resetSellerVehicleAfterMakeChange(state, { makeId: '', makeQuery: '' }))
+                  }}
+                  placeholder="Начните вводить марку"
+                  emptyText="Марка не найдена"
+                />
+                <SearchCombobox
+                  label="Модель"
+                  value={vehicleState.modelId}
+                  inputValue={vehicleState.modelQuery}
+                  options={modelOptions}
+                  disabled={!vehicleState.makeId || makeDetailLoading}
+                  onInputChange={(value) => {
+                    setVehicleState((state) => {
+                      const currentModelName = state.modelId ? getVehicleModel(makeDetail, state.modelId)?.name : undefined
+                      if (state.modelId && currentModelName !== value) {
+                        return resetSellerVehicleAfterModelChange(state, { modelId: '', modelQuery: value })
+                      }
+                      return { ...state, modelQuery: value }
+                    })
+                  }}
+                  onChange={(value) => {
+                    const model = getVehicleModel(makeDetail, value)
+                    const firstYear = getVehicleYears(makeDetail, value)[0]
+                    setVehicleState((state) => resetSellerVehicleAfterModelChange(state, {
+                      modelId: value,
+                      modelQuery: model?.name ?? '',
+                      year: firstYear ? String(firstYear) : '',
+                    }))
+                  }}
+                  onClear={() => setVehicleState((state) => resetSellerVehicleAfterModelChange(state, { modelId: '', modelQuery: '' }))}
+                  placeholder={makeDetailLoading ? 'Загружаем модели...' : vehicleState.makeId ? 'Начните вводить модель' : 'Сначала выберите марку'}
+                  emptyText="Модель не найдена"
+                />
+                <CustomSelect
+                  label="Год выпуска"
+                  value={vehicleState.year}
+                  onChange={(value) => setVehicleState((state) => resetSellerVehicleAfterYearChange(state, value))}
+                  options={yearOptions.length ? yearOptions : [{ value: '', label: 'Сначала выберите модель' }]}
+                />
+                {showGenerationSelect && (
+                  <CustomSelect
+                    label="Поколение"
+                    value={vehicleState.generationId}
+                    onChange={(value) => setVehicleState((state) => resetSellerVehicleAfterGenerationChange(state, value))}
+                    options={[{ value: '', label: 'Выберите поколение' }, ...generationOptions]}
+                  />
+                )}
+                {engineVariants.length > 0 && !vehicleState.manualVehicleConfiguration && (
+                  <div className="md:col-span-2">
+                    <SearchCombobox
+                      label="Двигатель"
+                      value={vehicleState.engineVariantId}
+                      inputValue={vehicleState.engineQuery}
+                      options={engineOptions}
+                      disabled={!vehicleState.modelId || !selectedYear || (showGenerationSelect && !vehicleState.generationId)}
+                      onInputChange={(value) => {
+                        setVehicleState((state) => {
+                          const currentEngine = findVehicleEngineVariant(engineVariants, state.engineVariantId)
+                          if (state.engineVariantId && currentEngine && formatEngineVariant(currentEngine) !== value) {
+                            return { ...state, engineVariantId: '', engineQuery: value }
+                          }
+                          return { ...state, engineQuery: value }
+                        })
+                      }}
+                      onChange={(value) => {
+                        const engine = findVehicleEngineVariant(engineVariants, value)
+                        setVehicleState((state) => ({ ...state, engineVariantId: value, engineQuery: engine ? formatEngineVariant(engine) : '' }))
+                      }}
+                      onClear={() => setVehicleState((state) => ({ ...state, engineVariantId: '', engineQuery: '' }))}
+                      placeholder="Выберите версию двигателя"
+                      emptyText="Двигатель не найден"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setVehicleState((state) => ({ ...state, engineVariantId: '', engineQuery: '', manualVehicleConfiguration: true }))}
+                      className="mt-3 text-sm font-bold text-navy hover:underline focus:outline-none focus:ring-2 focus:ring-navy/25"
+                    >
+                      Не нашли свой двигатель? Указать параметры вручную
+                    </button>
+                  </div>
+                )}
+                {showManualFields && (
+                  <div className="grid gap-5 md:col-span-2 md:grid-cols-2">
+                    <div className="md:col-span-2">
+                      <p className="text-sm leading-relaxed text-stone">Если точной версии нет в списке, параметры можно оставить частично пустыми — специалист уточнит их по документам.</p>
+                    </div>
+                    <CustomSelect label="Тип двигателя" value={manualFuelType} onChange={setManualFuelType} options={manualFuelOptions} />
+                    <CustomSelect label="Объём двигателя" value={manualEngineCapacityCc} onChange={setManualEngineCapacityCc} options={manualVolumeOptions} />
+                    <CustomSelect label="Привод" value={manualDrivetrain} onChange={setManualDrivetrain} options={drivetrainOptions} />
+                    <CustomSelect label="Коробка передач" value={manualTransmission} onChange={setManualTransmission} options={transmissionOptions} />
+                    {engineVariants.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => setVehicleState((state) => ({ ...state, manualVehicleConfiguration: false }))}
+                        className="text-left text-sm font-bold text-navy hover:underline focus:outline-none focus:ring-2 focus:ring-navy/25 md:col-span-2"
+                      >
+                        Вернуться к выбору двигателя из списка
+                      </button>
+                    )}
+                  </div>
+                )}
+              </div>
+            </FormSection>
+
+            <FormSection eyebrow="Шаг 2" title="Пробег и состояние">
+              <div className="grid gap-6">
+                <div>
+                  <label htmlFor="seller-mileage" className="mb-2 block text-xs font-semibold uppercase tracking-wide text-stone">Пробег, км</label>
+                  <input
+                    id="seller-mileage"
+                    type="text"
+                    inputMode="numeric"
+                    value={mileage}
+                    onChange={(event) => setMileage(event.target.value.replace(/\D/g, '').slice(0, 7))}
+                    placeholder="128 000"
+                    className="w-full border border-slate bg-snow px-4 py-3 text-sm font-semibold text-ink placeholder:text-stone/50 focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/10"
+                  />
+                  {mileageKm !== undefined && <p className="mt-2 text-xs text-stone">{formatMileageKm(mileageKm)}</p>}
+                </div>
+                <ChoiceGroup
+                  label="Техническое состояние"
+                  value={mechanicalCondition}
+                  options={mechanicalConditionOptions}
+                  onChange={(value) => setMechanicalCondition(value as SellerMechanicalCondition)}
+                />
+                <ChoiceGroup
+                  label="Кузов"
+                  value={bodyCondition}
+                  options={bodyConditionOptions}
+                  onChange={(value) => setBodyCondition(value as SellerBodyCondition)}
+                />
+                <Segmented
+                  label="Были серьёзные ДТП?"
+                  value={seriousAccidentHistory}
+                  options={accidentHistoryOptions}
+                  onChange={(value) => setSeriousAccidentHistory(value as SellerAccidentHistory)}
+                />
+                <Segmented
+                  label="Документы"
+                  value={documentsStatus}
+                  options={documentsStatusOptions}
+                  onChange={(value) => setDocumentsStatus(value as SellerDocumentsStatus)}
+                />
+              </div>
+            </FormSection>
+
+            <FormSection eyebrow="Шаг 3" title="Что хотите сделать">
+              <ChoiceGroup
+                label="Цель"
+                value={sellerIntent}
+                options={sellerIntentOptions}
+                onChange={(value) => setSellerIntent(value as SellerIntentType)}
+              />
+              {sellerIntent === 'trade_in' && (
+                <TextArea
+                  label="Какой автомобиль рассматриваете?"
+                  value={desiredVehicleText}
+                  onChange={setDesiredVehicleText}
+                  placeholder="Например: кроссовер до $30 000, 2021+, полный привод"
+                />
               )}
-              {help.checklist && (
-                <ul className="space-y-2.5 mb-5">
-                  {help.checklist.map(item => (
-                    <li key={item} className="flex items-start gap-2.5 text-sm text-stone">
-                      <span className="text-navy/40 mt-0.5 flex-shrink-0">—</span>
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <p className="text-xs text-stone/50 leading-relaxed">{help.note}</p>
+              <TextArea
+                label="Комментарий об автомобиле"
+                value={comment}
+                onChange={setComment}
+                placeholder="Например: есть второй комплект колёс, недавно сделано ТО, есть царапина на двери"
+              />
+            </FormSection>
+          </div>
+
+          <SellResultCard
+            vehicleTitle={[selectedMake?.name, selectedModel?.name, selectedYear].filter(Boolean).join(' · ')}
+            engineLabel={selectedEngineVariant ? formatEngineVariant(selectedEngineVariant) : undefined}
+            mileage={formatMileageKm(mileageKm)}
+            mechanicalCondition={formatMechanicalCondition(mechanicalCondition)}
+            bodyCondition={formatBodyCondition(bodyCondition)}
+            accidentHistory={formatAccidentHistory(seriousAccidentHistory)}
+            documentsStatus={formatDocumentsStatus(documentsStatus)}
+            sellerIntent={formatSellerIntent(sellerIntent)}
+            desiredVehicleText={sellerIntent === 'trade_in' ? desiredVehicleText : ''}
+            valuation={valuation}
+            marketLoading={marketState.status === 'loading'}
+            marketError={marketState.status === 'error'}
+            ctaLabel={sellerIntent === 'trade_in' ? 'Получить предложение по обмену' : 'Получить предложение AutoVed'}
+            canSubmit={canSubmit}
+            onSubmit={openLeadModal}
+            leadButtonRef={leadButtonRef}
+          />
+        </section>
+      </main>
+      <LeadModal
+        key={leadSnapshot?.capturedAt ?? 'closed'}
+        open={Boolean(leadSnapshot)}
+        snapshot={leadSnapshot}
+        initialComment={comment}
+        heading={sellerIntent === 'trade_in' ? 'Ваш запрос на обмен' : 'Ваш запрос на продажу'}
+        supportingCopy="Передадим специалисту данные автомобиля и свяжемся с вами по этому запросу."
+        onClose={() => {
+          setLeadSnapshot(undefined)
+          leadButtonRef.current?.focus()
+        }}
+      />
+    </>
+  )
+}
+
+function FormSection({ eyebrow, title, children }: { eyebrow: string; title: string; children: ReactNode }) {
+  return (
+    <section className="border border-slate bg-snow p-5 md:p-7">
+      <span className="mb-3 block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">{eyebrow}</span>
+      <h2 className="mb-6 text-2xl font-extrabold tracking-tight text-ink md:text-3xl">{title}</h2>
+      {children}
+    </section>
+  )
+}
+
+function ChoiceGroup({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string
+  value: string
+  options: Array<{ value: string; label: string; description?: string }>
+  onChange: (value: string) => void
+}) {
+  return (
+    <fieldset>
+      <legend className="mb-3 text-xs font-semibold uppercase tracking-wide text-stone">{label}</legend>
+      <div className="grid gap-2 sm:grid-cols-2">
+        {options.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            onClick={() => onChange(option.value)}
+            className={`min-h-[68px] border px-4 py-3 text-left transition-colors focus:outline-none focus:ring-2 focus:ring-navy/25 ${
+              value === option.value ? 'border-navy bg-navy text-sand' : 'border-slate bg-snow text-ink hover:border-ink'
+            }`}
+          >
+            <span className="block text-sm font-bold">{option.label}</span>
+            {option.description && <span className={`mt-1 block text-xs leading-relaxed ${value === option.value ? 'text-sand/70' : 'text-stone'}`}>{option.description}</span>}
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  )
+}
+
+function Segmented({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string
+  value: string
+  options: Array<{ value: string; label: string }>
+  onChange: (value: string) => void
+}) {
+  return (
+    <fieldset>
+      <legend className="mb-3 text-xs font-semibold uppercase tracking-wide text-stone">{label}</legend>
+      <div className="flex flex-wrap gap-2">
+        {options.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            onClick={() => onChange(option.value)}
+            className={`min-h-11 border px-4 py-2.5 text-sm font-bold transition-colors focus:outline-none focus:ring-2 focus:ring-navy/25 ${
+              value === option.value ? 'border-navy bg-navy text-sand' : 'border-slate bg-snow text-ink hover:border-ink'
+            }`}
+          >
+            {option.label}
+          </button>
+        ))}
+      </div>
+    </fieldset>
+  )
+}
+
+function TextArea({
+  label,
+  value,
+  onChange,
+  placeholder,
+}: {
+  label: string
+  value: string
+  onChange: (value: string) => void
+  placeholder: string
+}) {
+  return (
+    <div className="mt-6">
+      <label className="mb-2 block text-xs font-semibold uppercase tracking-wide text-stone">{label}</label>
+      <textarea
+        value={value}
+        onChange={(event) => onChange(event.target.value)}
+        placeholder={placeholder}
+        rows={4}
+        className="w-full resize-none border border-slate bg-snow px-4 py-3 text-sm font-medium text-ink placeholder:text-stone/50 focus:border-navy focus:outline-none focus:ring-2 focus:ring-navy/10"
+      />
+    </div>
+  )
+}
+
+function SellResultCard({
+  vehicleTitle,
+  engineLabel,
+  mileage,
+  mechanicalCondition,
+  bodyCondition,
+  accidentHistory,
+  documentsStatus,
+  sellerIntent,
+  desiredVehicleText,
+  valuation,
+  marketLoading,
+  marketError,
+  ctaLabel,
+  canSubmit,
+  onSubmit,
+  leadButtonRef,
+}: {
+  vehicleTitle: string
+  engineLabel?: string
+  mileage?: string
+  mechanicalCondition?: string
+  bodyCondition?: string
+  accidentHistory?: string
+  documentsStatus?: string
+  sellerIntent?: string
+  desiredVehicleText?: string
+  valuation: ReturnType<typeof evaluateSellerValuationReadiness> & { market?: LeadMarketValuation; offerReadiness?: OfferReadinessResult }
+  marketLoading: boolean
+  marketError: boolean
+  ctaLabel: string
+  canSubmit: boolean
+  onSubmit: () => void
+  leadButtonRef: RefObject<HTMLButtonElement | null>
+}) {
+  const rows = [
+    { label: 'Автомобиль', value: vehicleTitle },
+    { label: 'Двигатель', value: engineLabel },
+    { label: 'Пробег', value: mileage },
+    { label: 'Технически', value: mechanicalCondition },
+    { label: 'Кузов', value: bodyCondition },
+    { label: 'Серьёзные ДТП', value: accidentHistory },
+    { label: 'Документы', value: documentsStatus },
+    { label: 'Цель', value: sellerIntent },
+    { label: 'Рассматривает', value: desiredVehicleText },
+  ].filter((row) => row.value)
+
+  return (
+    <aside className="border border-slate bg-snow p-5 md:p-6 lg:sticky lg:top-24">
+      <p className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-stone">Предварительная оценка</p>
+      <div className="border-b border-slate pb-5">
+        <h2 className="text-2xl font-extrabold tracking-tight text-ink">
+          {vehicleTitle || 'Укажите автомобиль'}
+        </h2>
+        {engineLabel && <p className="mt-2 text-sm font-bold text-navy">{engineLabel}</p>}
+        <p className="mt-4 text-sm leading-relaxed text-stone">{valuation.explanation}</p>
+      </div>
+
+      {marketLoading && (
+        <div className="border-b border-slate py-5">
+          <p className="text-sm font-semibold text-ink">Сравниваем с рынком...</p>
+          <p className="mt-2 text-xs leading-relaxed text-stone">Проверяем сохранённые рыночные наблюдения по сопоставимым автомобилям.</p>
+        </div>
+      )}
+
+      {marketError && (
+        <div role="status" className="border-b border-slate py-5">
+          <p className="text-sm font-semibold text-ink">Рыночный ориентир временно не загрузился</p>
+          <p className="mt-2 text-xs leading-relaxed text-stone">Заявку можно отправить без него. Специалист проверит рынок вручную перед предложением.</p>
+        </div>
+      )}
+
+      {valuation.market?.status === 'available' && (
+        <div className="border-b border-slate py-5">
+          <p className="mb-2 text-xs font-bold uppercase tracking-wide text-stone">
+            {valuation.market.querySpecificity === 'broad' ? 'Ориентир по рынку модели' : 'Ориентир рынка'}
+          </p>
+          <p className="text-3xl font-extrabold text-navy">
+            ${valuation.market.range.low.toLocaleString('ru-RU')}–${valuation.market.range.high.toLocaleString('ru-RU')}
+          </p>
+          <p className="mt-2 text-sm text-stone">
+            {valuation.market.querySpecificity === 'broad'
+              ? `По ${valuation.market.comparableCount} автомобилям этой модели и близких лет`
+              : `По ${valuation.market.comparableCount} сопоставимым автомобилям`}
+          </p>
+          <div className="mt-4 space-y-2 text-sm">
+            <div className="flex justify-between gap-4">
+              <span className="text-stone">Медианная цена</span>
+              <span className="font-semibold text-ink">~${valuation.market.median.toLocaleString('ru-RU')}</span>
+            </div>
+            <div className="flex justify-between gap-4">
+              <span className="text-stone">Актуальность</span>
+              <span className="font-semibold text-ink">{formatFreshnessForCustomer(valuation.market.freshness)}</span>
+            </div>
+            <div className="flex justify-between gap-4">
+              <span className="text-stone">Основание</span>
+              <span className="font-semibold text-ink">{formatConfidenceForCustomer(valuation.market.confidence)}</span>
             </div>
           </div>
+          <p className="mt-4 text-xs leading-relaxed text-stone">
+            Диапазон рассчитан по ценам объявлений сопоставимых автомобилей. Фактическая цена сделки может отличаться.
+          </p>
         </div>
-      </main>    </>
+      )}
+
+      <div className="border-b border-slate py-5">
+        <p className="mb-2 text-xs font-bold uppercase tracking-wide text-stone">Предложение AutoVed</p>
+        <p className="text-sm leading-relaxed text-stone">
+          Рыночный ориентир помогает понять цены объявлений. Индивидуальное предложение подготовим после проверки состояния, комплектации и документов.
+        </p>
+        {valuation.offerReadiness?.customerRequirements.length ? (
+          <p className="mt-3 text-xs leading-relaxed text-stone">{valuation.offerReadiness.customerNextStep}</p>
+        ) : null}
+      </div>
+
+      {rows.length > 0 && (
+        <div className="space-y-3 border-b border-slate py-5">
+          {rows.map((row) => (
+            <div key={row.label} className="grid grid-cols-[120px_minmax(0,1fr)] gap-4 text-sm">
+              <span className="font-semibold text-stone">{row.label}</span>
+              <span className="font-semibold text-ink">{row.value}</span>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {valuation.missingFactors.length > 0 && (
+        <div className="border-b border-slate py-5">
+          <p className="mb-3 text-xs font-bold uppercase tracking-wide text-stone">Нужно уточнить</p>
+          <div className="flex flex-wrap gap-2">
+            {valuation.missingFactors.map((factor) => (
+              <span key={factor} className="border border-slate px-2.5 py-1 text-xs font-semibold text-stone">{factor}</span>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div className="border-b border-slate py-5">
+        <p className="mb-3 text-xs font-bold uppercase tracking-wide text-stone">Что будет дальше</p>
+        <ol className="space-y-2 text-sm leading-relaxed text-stone">
+          <li>1. Проверим комплектацию и рынок</li>
+          <li>2. Уточним состояние автомобиля</li>
+          <li>3. Предложим вариант выкупа или trade-in</li>
+        </ol>
+      </div>
+
+      <button
+        ref={leadButtonRef}
+        type="button"
+        disabled={!canSubmit}
+        onClick={onSubmit}
+        className={`mt-5 w-full px-5 py-3.5 text-sm font-bold transition-colors focus:outline-none focus:ring-2 focus:ring-navy/25 ${
+          canSubmit ? 'bg-navy text-sand hover:bg-navy-dark' : 'cursor-not-allowed bg-mist text-stone'
+        }`}
+      >
+        {ctaLabel}
+      </button>
+      <p className="mt-3 text-xs leading-relaxed text-stone">
+        Контакты укажете в следующем окне. На этом этапе мы не просим паспортные данные или VIN.
+      </p>
+    </aside>
   )
+}
+
+function canAttemptMarketRequest(
+  query: ReturnType<typeof buildVehicleMarketQuery>,
+  mileageKm: number | undefined,
+  conditionReady: boolean
+) {
+  return Boolean(query?.make && query.model && query.year && mileageKm !== undefined && conditionReady)
+}
+
+function valuationReadyFields(mechanicalCondition: string, bodyCondition: string) {
+  return Boolean(mechanicalCondition && bodyCondition)
+}
+
+function parseMarketApiValuation(payload: unknown): LeadMarketValuation | undefined {
+  if (!isRecord(payload) || payload.ok !== true || !isRecord(payload.valuation)) return undefined
+  const valuation = payload.valuation
+  if (valuation.status === 'available' && isRecord(valuation.range)) {
+    const low = numberValue(valuation.range.low)
+    const high = numberValue(valuation.range.high)
+    const median = numberValue(valuation.median)
+    const comparableCount = numberValue(valuation.comparableCount)
+    const confidence = typeof valuation.confidence === 'string' ? valuation.confidence : undefined
+    const freshness = typeof valuation.freshness === 'string' ? valuation.freshness : undefined
+    const querySpecificity = typeof valuation.querySpecificity === 'string' ? valuation.querySpecificity : undefined
+    const evaluatedAt = typeof valuation.evaluatedAt === 'string' ? valuation.evaluatedAt : new Date().toISOString()
+    if (low === undefined || high === undefined || median === undefined || comparableCount === undefined) return undefined
+    if (confidence !== 'high' && confidence !== 'medium' && confidence !== 'low') return undefined
+    if (freshness !== 'fresh' && freshness !== 'aging' && freshness !== 'stale') return undefined
+    return {
+      status: 'available',
+      range: { low, high, currency: 'USD' },
+      median,
+      comparableCount,
+      confidence,
+      querySpecificity: querySpecificity === 'broad' || querySpecificity === 'partially_configured' || querySpecificity === 'configured' || querySpecificity === 'highly_configured'
+        ? querySpecificity
+        : undefined,
+      freshness,
+      evaluatedAt,
+    }
+  }
+  if (valuation.status === 'insufficient_data') {
+    return {
+      status: 'insufficient_data',
+      reason: 'Недостаточно рыночных наблюдений',
+      evaluatedAt: typeof valuation.evaluatedAt === 'string' ? valuation.evaluatedAt : new Date().toISOString(),
+    }
+  }
+  return undefined
+}
+
+function formatConfidenceForCustomer(value: 'high' | 'medium' | 'low') {
+  if (value === 'high') return 'Много близких предложений'
+  if (value === 'medium') return 'Есть сопоставимые предложения'
+  return 'Мало близких предложений'
+}
+
+function formatFreshnessForCustomer(value: 'fresh' | 'aging' | 'stale') {
+  if (value === 'fresh') return 'Сегодня'
+  if (value === 'aging') return 'Последние дни'
+  return 'Устаревшие данные'
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null
+}
+
+function numberValue(value: unknown) {
+  const number = Number(value)
+  return Number.isFinite(number) ? number : undefined
 }

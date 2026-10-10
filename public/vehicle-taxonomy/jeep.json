@@ -1,0 +1,3446 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "jeep",
+    "group": "jeep",
+    "name": "Jeep",
+    "models": [
+      {
+        "id": "jeep-avenger",
+        "makeId": "jeep",
+        "name": "Avenger",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "jeep-avenger-avenger-2022",
+            "modelId": "jeep-avenger",
+            "name": "Avenger (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "jeep-avenger-avenger-2022-54-kwh-fwd-156-hp",
+                "generationId": "jeep-avenger-avenger-2022",
+                "label": "54 kWh FWD (156 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 156,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-cherokee",
+        "makeId": "jeep",
+        "name": "Cherokee",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "jeep-cherokee-cherokee-2025",
+            "modelId": "jeep-cherokee",
+            "name": "Cherokee (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "jeep-cherokee-cherokee-2025-1-6l-ecvt-awd-210-hp",
+                "generationId": "jeep-cherokee-cherokee-2025",
+                "label": "1.6L eCVT AWD (210 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 177,
+                "torqueNm": 300,
+                "transmission": "ECVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-cherokee-cherokee-2018",
+            "modelId": "jeep-cherokee",
+            "name": "Cherokee (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-2l-9at-awd-195-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.2L 9AT AWD (195 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2174,
+                "powerHp": 194,
+                "torqueNm": 450,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-2l-9at-awd-4x4-195-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.2L 9AT AWD 4x4 (195 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2174,
+                "powerHp": 194,
+                "torqueNm": 450,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-2l-9at-195-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.2L 9AT (195 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2174,
+                "powerHp": 194,
+                "torqueNm": 450,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-0l-turbo-9at-awd-270-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.0L Turbo 9AT AWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 274,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-0l-turbo-9at-270-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.0L Turbo 9AT (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 274,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-4l-9at-awd-180-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.4L 9AT AWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 182,
+                "torqueNm": 232,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-2-4l-9at-180-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "2.4L 9AT (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 182,
+                "torqueNm": 232,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-3-2l-v6-9at-awd-271-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "3.2L V6 9AT AWD (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3240,
+                "powerHp": 274.8,
+                "torqueNm": 324,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2018-3-2l-v6-9at-271-hp",
+                "generationId": "jeep-cherokee-cherokee-2018",
+                "label": "3.2L V6 9AT (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3240,
+                "powerHp": 275,
+                "torqueNm": 324,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-cherokee-cherokee-2013",
+            "modelId": "jeep-cherokee",
+            "name": "Cherokee (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "jeep-cherokee-cherokee-2013-2-0l-multijet-4x4-6mt-140-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "2.0L Multijet 4x4 6MT (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2013-2-0l-multijet-fwd-6mt-140-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "2.0L Multijet FWD 6MT (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2013-2-0l-multijet-4x4-9at-170-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "2.0L Multijet 4x4 9AT (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 170,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2013-2-4l-4x4-9at-186-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "2.4L 4x4 9AT (186 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 186,
+                "torqueNm": 232,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2013-2-4l-fwd-9at-186-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "2.4L FWD 9AT (186 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 186,
+                "torqueNm": 232,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2013-3-2l-v6-4x4-9at-271-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "3.2L V6 4x4 9AT (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3239,
+                "powerHp": 271,
+                "torqueNm": 316,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-cherokee-2013-3-2l-v6-fwd-9at-271-hp",
+                "generationId": "jeep-cherokee-cherokee-2013",
+                "label": "3.2L V6 FWD 9AT (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3239,
+                "powerHp": 271,
+                "torqueNm": 316,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-cherokee-liberty",
+        "makeId": "jeep",
+        "name": "Cherokee/Liberty",
+        "yearStart": 1984,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "jeep-cherokee-liberty-cherokee-liberty-2007",
+            "modelId": "jeep-cherokee-liberty",
+            "name": "Cherokee/Liberty (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2007-2-8l-5at-177-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2007",
+                "label": "2.8L 5AT (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2007-2-8l-6mt-177-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2007",
+                "label": "2.8L 6MT (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2007-3-7l-v6-4at-210-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2007",
+                "label": "3.7L V6 4AT (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3700,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2007-3-7l-v6-6mt-210-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2007",
+                "label": "3.7L V6 6MT (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3700,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-cherokee-liberty-cherokee-liberty-2004",
+            "modelId": "jeep-cherokee-liberty",
+            "name": "Cherokee/Liberty (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2004-2-8l-crd-5at-177-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2004",
+                "label": "2.8L CRD 5AT (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2004-2-4l-16v-6mt-147-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2004",
+                "label": "2.4L 16V 6MT (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 152,
+                "torqueNm": 216,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2004-3-7l-v6-4at-214-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2004",
+                "label": "3.7L V6 4AT (214 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3701,
+                "powerHp": 214,
+                "torqueNm": 319,
+                "transmission": "Automatic, 4-Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-cherokee-liberty-cherokee-liberty-2001",
+            "modelId": "jeep-cherokee-liberty",
+            "name": "Cherokee/Liberty (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2001-2-5l-crd-5mt-143-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2001",
+                "label": "2.5L CRD 5MT (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2500,
+                "powerHp": 141,
+                "torqueNm": 312,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2001-2-8l-crd-5at-150-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2001",
+                "label": "2.8L CRD 5AT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2755,
+                "powerHp": 150,
+                "torqueNm": 360,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2001-2-8l-crd-5at-162-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2001",
+                "label": "2.8L CRD 5AT (162 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2755,
+                "powerHp": 162,
+                "torqueNm": 360,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2001-2-4l-5mt-147-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2001",
+                "label": "2.4L 5MT (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 152,
+                "torqueNm": 224,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-2001-3-7l-v6-4at-211-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-2001",
+                "label": "3.7L V6 4AT (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3700,
+                "powerHp": 211,
+                "torqueNm": 319,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-cherokee-liberty-cherokee-liberty-1997",
+            "modelId": "jeep-cherokee-liberty",
+            "name": "Cherokee/Liberty (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-2-5l-5mt-awd-125-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "2.5L 5MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 127,
+                "torqueNm": 203,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-2-5l-5mt-rwd-125-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "2.5L 5MT RWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 127,
+                "torqueNm": 203,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-2-5l-5mt-awd-118-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "2.5L 5MT AWD (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2471,
+                "powerHp": 118,
+                "torqueNm": 198,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-4-0l-4at-awd-178-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "4.0L 4AT AWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3956,
+                "powerHp": 178,
+                "torqueNm": 301,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-4-0l-4at-awd-190-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "4.0L 4AT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3956,
+                "powerHp": 193,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-4-0l-5mt-awd-190-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "4.0L 5MT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3956,
+                "powerHp": 193,
+                "torqueNm": 305,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1997-4-0l-4at-rwd-190-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1997",
+                "label": "4.0L 4AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3956,
+                "powerHp": 193,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-cherokee-liberty-cherokee-liberty-1984",
+            "modelId": "jeep-cherokee-liberty",
+            "name": "Cherokee/Liberty (1984)",
+            "yearStart": 1984,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-1l-td-3at-awd-85-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.1L TD 3AT AWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2068,
+                "powerHp": 86,
+                "torqueNm": 180,
+                "transmission": "3-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-1l-td-5mt-awd-85-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.1L TD 5MT AWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2068,
+                "powerHp": 86,
+                "torqueNm": 180,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-3at-awd-105-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 3AT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 106,
+                "torqueNm": 179,
+                "transmission": "3-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-4mt-awd-105-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 4MT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 106,
+                "torqueNm": 179,
+                "transmission": "4-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-3at-rwd-105-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 3AT RWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 106,
+                "torqueNm": 179,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-4mt-rwd-105-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 4MT RWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 106,
+                "torqueNm": 179,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-3at-rwd-117-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 3AT RWD (117 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 119,
+                "torqueNm": 183,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-5mt-rwd-117-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 5MT RWD (117 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 119,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-4at-awd-121-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 4AT AWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 123,
+                "torqueNm": 191,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-5mt-awd-121-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 5MT AWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 123,
+                "torqueNm": 191,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-4at-rwd-121-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 4AT RWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 123,
+                "torqueNm": 191,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-5mt-rwd-121-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 5MT RWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 123,
+                "torqueNm": 191,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-3at-rwd-130-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 3AT RWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 132,
+                "torqueNm": 203,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-5l-5mt-rwd-130-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.5L 5MT RWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 132,
+                "torqueNm": 203,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-4-0l-4at-rwd-190-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "4.0L 4AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 193,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-4-0l-5mt-rwd-190-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "4.0L 5MT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 193,
+                "torqueNm": 305,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-8l-v6-3at-awd-110-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.8L V6 3AT AWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2838,
+                "powerHp": 111,
+                "torqueNm": 197,
+                "transmission": "3-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-2-8l-v6-5mt-awd-110-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "2.8L V6 5MT AWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2838,
+                "powerHp": 111,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-4-0l-4at-rwd-173-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "4.0L 4AT RWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 175,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-cherokee-liberty-cherokee-liberty-1984-4-0l-5mt-rwd-173-hp",
+                "generationId": "jeep-cherokee-liberty-cherokee-liberty-1984",
+                "label": "4.0L 5MT RWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 175,
+                "torqueNm": 298,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-commander",
+        "makeId": "jeep",
+        "name": "Commander",
+        "yearStart": 2005,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "jeep-commander-commander-2008",
+            "modelId": "jeep-commander",
+            "name": "Commander (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "jeep-commander-commander-2008-3-0l-v6-5at-awd-218-hp",
+                "generationId": "jeep-commander-commander-2008",
+                "label": "3.0L V6 5AT AWD (218 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2986,
+                "powerHp": 218,
+                "torqueNm": 510,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-commander-commander-2008-4-7l-v8-5at-awd-231-hp",
+                "generationId": "jeep-commander-commander-2008",
+                "label": "4.7L V8 5AT AWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 231,
+                "torqueNm": 409,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-commander-commander-2008-5-7l-v8-5at-awd-326-hp",
+                "generationId": "jeep-commander-commander-2008",
+                "label": "5.7L V8 5AT AWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 326,
+                "torqueNm": 500,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-commander-commander-2005",
+            "modelId": "jeep-commander",
+            "name": "Commander (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "jeep-commander-commander-2005-3-0l-crd-5at-awd-218-hp",
+                "generationId": "jeep-commander-commander-2005",
+                "label": "3.0L CRD 5AT AWD (218 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 218,
+                "torqueNm": 510,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-commander-commander-2005-4-7l-v8-5at-awd-231-hp",
+                "generationId": "jeep-commander-commander-2005",
+                "label": "4.7L V8 5AT AWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 231,
+                "torqueNm": 409,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-commander-commander-2005-5-7l-v8-5at-awd-326-hp",
+                "generationId": "jeep-commander-commander-2005",
+                "label": "5.7L V8 5AT AWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 326,
+                "torqueNm": 500,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-commander-commander-2005-limited-5-7l-v8-5at-awd-334-hp",
+                "generationId": "jeep-commander-commander-2005",
+                "label": "Limited 5.7L V8 5AT AWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 334,
+                "torqueNm": 509,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-compass",
+        "makeId": "jeep",
+        "name": "Compass",
+        "yearStart": 2006,
+        "generations": [
+          {
+            "id": "jeep-compass-compass-2025",
+            "modelId": "jeep-compass",
+            "name": "Compass (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "jeep-compass-compass-2025-74-kwh-fwd-213-hp",
+                "generationId": "jeep-compass-compass-2025",
+                "label": "74 KWh FWD (213 HP)",
+                "fuelType": "Electric",
+                "powerHp": 213,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2025-1-2l-mhev-6at-fwd-145-hp",
+                "generationId": "jeep-compass-compass-2025",
+                "label": "1.2L MHEV 6AT FWD (145 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 136,
+                "torqueNm": 230,
+                "transmission": "6-speed automatic eDCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2025-1-6l-phev-7at-fwd-225-hp",
+                "generationId": "jeep-compass-compass-2025",
+                "label": "1.6L PHEV 7AT FWD (225 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 150,
+                "torqueNm": 300,
+                "transmission": "7-speed automatic eDCT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-compass-compass-2021",
+            "modelId": "jeep-compass",
+            "name": "Compass (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "jeep-compass-compass-2021-1-6l-multijet-6mt-130-hp",
+                "generationId": "jeep-compass-compass-2021",
+                "label": "1.6L MultiJet 6MT (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "powerHp": 130,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2021-1-3l-gse-6mt-130-hp",
+                "generationId": "jeep-compass-compass-2021",
+                "label": "1.3L GSE 6MT (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 130,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2021-1-3l-gse-6at-150-hp",
+                "generationId": "jeep-compass-compass-2021",
+                "label": "1.3L GSE 6AT (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 150,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2021-2-4l-9at-awd-177-hp",
+                "generationId": "jeep-compass-compass-2021",
+                "label": "2.4L 9AT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 177,
+                "torqueNm": 233,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2021-1-3l-phev-6at-awd-190-hp",
+                "generationId": "jeep-compass-compass-2021",
+                "label": "1.3L PHEV 6AT AWD (190 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 130,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2021-1-3l-phev-6at-awd-240-hp",
+                "generationId": "jeep-compass-compass-2021",
+                "label": "1.3L PHEV 6AT AWD (240 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 190,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-compass-compass-2019",
+            "modelId": "jeep-compass",
+            "name": "Compass (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "jeep-compass-compass-2019-1-6l-multijet-6mt-fwd-120-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "1.6L MultiJet 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 320,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2019-2-0l-multijet-9at-awd-140-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "2.0L Multijet 9AT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2019-2-0l-multijet-9at-awd-170-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "2.0L MultiJet 9AT AWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 170,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2019-1-3l-6mt-fwd-130-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "1.3L 6MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 130,
+                "torqueNm": 270,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2019-1-3l-6at-fwd-150-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "1.3L 6AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 150,
+                "torqueNm": 270,
+                "transmission": "6-automatic speed DDCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2019-1-4l-multiair-6mt-fwd-140-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "1.4L MultiAir 6MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 140,
+                "torqueNm": 230,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2019-1-4l-multiair-9at-awd-170-hp",
+                "generationId": "jeep-compass-compass-2019",
+                "label": "1.4L Multiair 9AT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-compass-compass-2016",
+            "modelId": "jeep-compass",
+            "name": "Compass (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "jeep-compass-compass-2016-1-6l-multijet-6mt-fwd-120-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "1.6L MultiJet 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-0l-multijet-6mt-awd-140-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.0L MultiJet 6MT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-0l-multijet-9at-awd-140-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.0L MultiJet 9AT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-0l-multijet-9at-awd-170-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.0L MultiJet 9AT AWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 170,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-1-4l-multiair-6mt-fwd-140-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "1.4L MultiAir 6MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 140,
+                "torqueNm": 230,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-1-4l-multiair-9at-awd-170-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "1.4L MultiAir 9AT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-4l-6mt-awd-180-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.4L 6MT AWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 182,
+                "torqueNm": 237,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-4l-9at-awd-180-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.4L 9AT AWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 182,
+                "torqueNm": 237,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-4l-6at-fwd-180-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.4L 6AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 182,
+                "torqueNm": 237,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2016-2-4l-6mt-fwd-180-hp",
+                "generationId": "jeep-compass-compass-2016",
+                "label": "2.4L 6MT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 182,
+                "torqueNm": 237,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-compass-compass-2011",
+            "modelId": "jeep-compass",
+            "name": "Compass (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "jeep-compass-compass-2011-2-2l-crd-fwd-6mt-136-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.2L CRD FWD 6MT (136 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 136,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-2l-crd-4x4-6mt-163-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.2L CRD 4x4 6MT (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 163,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-0l-fwd-5mt-156-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.0L FWD 5MT (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 156,
+                "torqueNm": 190,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-0l-fwd-5mt-159-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.0L FWD 5MT (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-0l-fwd-6at-159-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.0L FWD 6AT (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-4x4-5mt-170-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L 4x4 5MT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-4x4-cvt-170-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L 4x4 CVT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-4x4-5mt-175-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L 4x4 5MT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "MANUAL MAGNA DRIVELINE T355 FIVE-SPEED",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-4x4-6at-175-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L 4x4 6AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-4x4-cvt-175-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L 4x4 CVT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "CVT Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-fwd-5mt-175-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L FWD 5MT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2011-2-4l-fwd-6at-175-hp",
+                "generationId": "jeep-compass-compass-2011",
+                "label": "2.4L FWD 6AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-compass-compass-2006",
+            "modelId": "jeep-compass",
+            "name": "Compass (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "jeep-compass-compass-2006-2-0l-crd-6mt-fwd-140-hp",
+                "generationId": "jeep-compass-compass-2006",
+                "label": "2.0L CRD 6MT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 136,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2006-2-2l-crd-fwd-6mt-fwd-136-hp",
+                "generationId": "jeep-compass-compass-2006",
+                "label": "2.2L CRD FWD 6MT FWD (136 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 136,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2006-2-2l-crd-4x4-6mt-awd-163-hp",
+                "generationId": "jeep-compass-compass-2006",
+                "label": "2.2L CRD 4x4 6MT AWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 163,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2006-2-0l-fwd-5mt-fwd-156-hp",
+                "generationId": "jeep-compass-compass-2006",
+                "label": "2.0L FWD 5MT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 156,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2006-2-4l-16v-4x4-5mt-awd-170-hp",
+                "generationId": "jeep-compass-compass-2006",
+                "label": "2.4L 16V 4x4 5MT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2359,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-compass-compass-2006-2-4l-16v-4x4-cvt-awd-170-hp",
+                "generationId": "jeep-compass-compass-2006",
+                "label": "2.4L 16V 4x4 CVT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2359,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-gladiator",
+        "makeId": "jeep",
+        "name": "Gladiator",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "jeep-gladiator-gladiator-2023",
+            "modelId": "jeep-gladiator",
+            "name": "Gladiator (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "jeep-gladiator-gladiator-2023-3-6l-pentastar-v6-6mt-289-hp",
+                "generationId": "jeep-gladiator-gladiator-2023",
+                "label": "3.6L Pentastar V6 6MT (289 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 289,
+                "torqueNm": 353,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-gladiator-gladiator-2020",
+            "modelId": "jeep-gladiator",
+            "name": "Gladiator (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "jeep-gladiator-gladiator-2020-3-0l-ecodisel-v6-star-and-stop-8at-4x4-260-hp",
+                "generationId": "jeep-gladiator-gladiator-2020",
+                "label": "3.0L EcoDisel V6 Star & Stop 8AT 4x4 (260 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 260,
+                "torqueNm": 599,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-gladiator-gladiator-2020-3-6l-v6-star-and-stop-6mt-4x4-285-hp",
+                "generationId": "jeep-gladiator-gladiator-2020",
+                "label": "3.6L V6 Star & Stop 6MT 4x4 (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 285,
+                "torqueNm": 353,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-gladiator-gladiator-2020-3-6l-v6-star-and-stop-8at-4x4-285-hp",
+                "generationId": "jeep-gladiator-gladiator-2020",
+                "label": "3.6L V6 Star & Stop 8AT 4x4 (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 285,
+                "torqueNm": 353,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-grand-cherokee",
+        "makeId": "jeep",
+        "name": "Grand Cherokee",
+        "yearStart": 1992,
+        "generations": [
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2021",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2021-3-6l-pentastar-v6-8at-4wd-293-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2021",
+                "label": "3.6L Pentastar V6 8AT 4WD (293 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 293,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2021-3-6l-pentastar-v6-8at-293-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2021",
+                "label": "3.6L Pentastar V6 8AT (293 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 293,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2021-5-7l-v8-4x4-8at-357-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2021",
+                "label": "5.7L V8 4x4 8AT (357 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 357,
+                "torqueNm": 520,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2021-2-0l-turbo-phev-1at-375-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2021",
+                "label": "2.0L Turbo PHEV 1AT (375 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 270,
+                "torqueNm": 400,
+                "transmission": "1-Speed automatic"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2020",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2020-3-6l-v6-4x4-290-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2020",
+                "label": "3.6L V6 4x4 (290 HP)",
+                "cylinders": 6,
+                "powerHp": 290,
+                "torqueNm": 348,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2020-5-7l-v8-4x4-8at-357-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2020",
+                "label": "5.7L V8 4x4 8AT (357 HP)",
+                "cylinders": 8,
+                "powerHp": 357,
+                "torqueNm": 529,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2018",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2018-6-2l-hemi-v8-8at-awd-719-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2018",
+                "label": "6.2L HEMI V8 8AT AWD (719 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 716.8,
+                "torqueNm": 875,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2013",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-6-4l-hemi-v8-8at-470-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013",
+                "label": "6.4L HEMI V8 8AT (470 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 477.2,
+                "torqueNm": 630,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2013-2",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-2-3-0l-v6-ecodiesel-4wd-8at-243-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013-2",
+                "label": "3.0L V6 EcoDiesel 4WD 8AT (243 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2988,
+                "powerHp": 243,
+                "torqueNm": 569,
+                "transmission": "8 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-2-3-0l-v6-ecodiesel-2wd-8at-243-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013-2",
+                "label": "3.0L V6 EcoDiesel 2WD 8AT (243 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2988,
+                "powerHp": 243,
+                "torqueNm": 569,
+                "transmission": "8 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-2-3-6l-v6-4wd-8at-284-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013-2",
+                "label": "3.6L V6 4WD 8AT (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 284,
+                "torqueNm": 353,
+                "transmission": "8 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-2-3-6l-v6-2wd-8at-284-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013-2",
+                "label": "3.6L V6 2WD 8AT (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 284,
+                "torqueNm": 353,
+                "transmission": "8 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-2-5-7l-v8-4wd-8at-364-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013-2",
+                "label": "5.7L V8 4WD 8AT (364 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 364,
+                "torqueNm": 529,
+                "transmission": "8 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2013-2-5-7l-v8-2wd-8at-364-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2013-2",
+                "label": "5.7L V8 2WD 8AT (364 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 364,
+                "torqueNm": 529,
+                "transmission": "8 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2012",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2012-6-4l-v8-5at-awd-461-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2012",
+                "label": "6.4L V8 5AT AWD (461 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6424,
+                "powerHp": 467,
+                "torqueNm": 630,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2010",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2010-3-0l-crd-5at-awd-190-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2010",
+                "label": "3.0L CRD 5AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 190,
+                "torqueNm": 441,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2010-3-0l-crd-5at-awd-241-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2010",
+                "label": "3.0L CRD 5AT AWD (241 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 241,
+                "torqueNm": 550,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2010-3-0l-ecodiesel-8at-awd-240-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2010",
+                "label": "3.0L EcoDiesel 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 243,
+                "torqueNm": 569,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2010-3-0l-ecodiesel-8at-fwd-240-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2010",
+                "label": "3.0L EcoDiesel 8AT FWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 243,
+                "torqueNm": 569,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2010-3-6l-v6-6at-awd-286-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2010",
+                "label": "3.6L V6 6AT AWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 286,
+                "torqueNm": 347,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2010-5-7l-v8-6at-awd-352-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2010",
+                "label": "5.7L V8 6AT AWD (352 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 352,
+                "torqueNm": 521,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2006",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2006-6-1l-v8-5at-425-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2006",
+                "label": "6.1L V8 5AT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 425,
+                "torqueNm": 570,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2005",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2005-3-0l-v6-crd-5at-awd-218-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2005",
+                "label": "3.0L V6 CRD 5AT AWD (218 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 218,
+                "torqueNm": 510,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2005-3-7l-v6-5at-awd-201-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2005",
+                "label": "3.7L V6 5AT AWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3701,
+                "powerHp": 201,
+                "torqueNm": 306,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2005-4-7l-v8-5at-awd-231-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2005",
+                "label": "4.7L V8 5AT AWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 231,
+                "torqueNm": 409,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2005-5-7l-v8-5at-awd-326-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2005",
+                "label": "5.7L V8 5AT AWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 326,
+                "torqueNm": 500,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-2003",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2003-2-7l-crd-5at-awd-163-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2003",
+                "label": "2.7L CRD 5AT AWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2685,
+                "powerHp": 163,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2003-4-0l-v6-4at-awd-190-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2003",
+                "label": "4.0L V6 4AT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 190,
+                "torqueNm": 295,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-2003-4-7l-v8-5at-awd-225-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-2003",
+                "label": "4.7L V8 5AT AWD (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 223,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-1999",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1999-2-7l-crd-5at-163-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1999",
+                "label": "2.7L CRD 5AT (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2685,
+                "powerHp": 163,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1999-3-1l-td-4at-150-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1999",
+                "label": "3.1L TD 4AT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 3125,
+                "powerHp": 152,
+                "torqueNm": 373,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1999-4-0l-4at-190-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1999",
+                "label": "4.0L 4AT (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 190,
+                "torqueNm": 295,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1999-4-0l-4at-195-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1999",
+                "label": "4.0L 4AT (195 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 197,
+                "torqueNm": 312,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1999-4-7l-v8-5at-225-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1999",
+                "label": "4.7L V8 5AT (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 223,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1999-4-7l-v8-4at-230-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1999",
+                "label": "4.7L V8 4AT (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 234,
+                "torqueNm": 400,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-grand-cherokee-grand-cherokee-1992",
+            "modelId": "jeep-grand-cherokee",
+            "name": "Grand Cherokee (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1992-2-5l-td-4at-awd-116-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1992",
+                "label": "2.5L TD 4AT AWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 116,
+                "torqueNm": 278,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1992-4-0l-i6-4at-awd-184-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1992",
+                "label": "4.0L I6 4AT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 184,
+                "torqueNm": 290,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1992-5-2l-v8-4at-awd-211-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1992",
+                "label": "5.2L V8 4AT AWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5216,
+                "powerHp": 211,
+                "torqueNm": 400,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-grand-cherokee-grand-cherokee-1992-5-9l-v8-4at-awd-237-hp",
+                "generationId": "jeep-grand-cherokee-grand-cherokee-1992",
+                "label": "5.9L V8 4AT AWD (237 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5899,
+                "powerHp": 241,
+                "torqueNm": 472,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-patriot",
+        "makeId": "jeep",
+        "name": "Patriot",
+        "yearStart": 2007,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "jeep-patriot-patriot-2007",
+            "modelId": "jeep-patriot",
+            "name": "Patriot (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jeep-patriot-patriot-2007-2-0l-crd-4x4-6mt-140-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.0L CRD 4x4 6MT (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-0l-16v-fwd-5mt-159-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.0L 16V FWD 5MT (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-0l-16v-fwd-6at-159-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.0L 16V FWD 6AT (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-0l-16v-fwd-cvt-159-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.0L 16V FWD CVT (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "CVT Gearbox",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-4x4-170-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V 4x4 (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 222,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-4x4-5mt-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V 4x4 5MT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-4x4-6at-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V 4x4 6AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "6-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-4x4-cvt-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V 4x4 CVT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-4x4-cvtl-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V 4x4 CVTL (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-fwd-5mt-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V FWD 5MT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-fwd-6at-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V FWD 6AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-patriot-patriot-2007-2-4l-16v-fwd-cvt-175-hp",
+                "generationId": "jeep-patriot-patriot-2007",
+                "label": "2.4L 16V FWD CVT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 224,
+                "transmission": "CVT2",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-recon",
+        "makeId": "jeep",
+        "name": "Recon",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "jeep-recon-recon-2025",
+            "modelId": "jeep-recon",
+            "name": "Recon (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "jeep-recon-recon-2025-100-5-kwh-awd-650-hp",
+                "generationId": "jeep-recon-recon-2025",
+                "label": "100.5 KWh AWD (650 HP)",
+                "fuelType": "Electric",
+                "powerHp": 650,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-renegade",
+        "makeId": "jeep",
+        "name": "Renegade",
+        "yearStart": 2014,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "jeep-renegade-renegade-2018",
+            "modelId": "jeep-renegade",
+            "name": "Renegade (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "jeep-renegade-renegade-2018-1-6l-multijet-6mt-awd-120-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "1.6L Multijet 6MT AWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 320,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-1-6l-multijet-ddct-6at-awd-120-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "1.6L Multijet DDCT 6AT AWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-2-0l-multijet-6mt-4x4-140-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "2.0L Multijet 6MT 4x4 (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-2-0l-multijet-9at-4x4-140-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "2.0L Multijet 9AT 4x4 (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-2-0l-multijet-9at-awd-140-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "2.0L Multijet 9AT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-1-3l-t4-16v-ddct-6at-awd-150-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "1.3L T4 16V DDCT 6AT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 150,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-4xe-1-3l-6at-awd-190-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "4xe 1.3L 6AT AWD (190 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 130,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2018-4xe-1-3l-6at-awd-240-hp",
+                "generationId": "jeep-renegade-renegade-2018",
+                "label": "4xe 1.3L 6AT AWD (240 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 180,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-renegade-renegade-2014",
+            "modelId": "jeep-renegade",
+            "name": "Renegade (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "jeep-renegade-renegade-2014-1-6l-multijet-6mt-120-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "1.6L MultiJet 6MT (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 236,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-2-0l-multijet-6mt-awd-140-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "2.0L MultiJet 6MT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 258,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-2-0l-multijet-9at-awd-140-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "2.0L MultiJet 9AT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 258,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-2-0l-multijet-trailhawk-9at-awd-140-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "2.0L MultiJet Trailhawk 9AT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 258,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-2-0l-multijet-9at-awd-170-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "2.0L MultiJet 9AT AWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 170,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-1-4l-multiair-6at-140-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "1.4L MultiAir 6AT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 140,
+                "torqueNm": 230,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-1-4l-multiair-6mt-140-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "1.4L MultiAir 6MT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 140,
+                "torqueNm": 230,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-1-4l-multiair-9at-170-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "1.4L MultiAir 9AT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 170,
+                "torqueNm": 249,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-1-6l-e-torque-5mt-110-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "1.6L e-Torque 5MT (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 110,
+                "torqueNm": 152,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-2-4l-multiair-9at-awd-183-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "2.4L MultiAir 9AT AWD (183 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 184,
+                "torqueNm": 237,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-renegade-renegade-2014-2-4l-multiair-9at-183-hp",
+                "generationId": "jeep-renegade-renegade-2014",
+                "label": "2.4L MultiAir 9AT (183 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 184,
+                "torqueNm": 237,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-wagoneer",
+        "makeId": "jeep",
+        "name": "Wagoneer",
+        "yearStart": 1962,
+        "generations": [
+          {
+            "id": "jeep-wagoneer-wagoneer-2025",
+            "modelId": "jeep-wagoneer",
+            "name": "Wagoneer (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "jeep-wagoneer-wagoneer-2025-3-0l-torqueflite-8at-rwd-426-hp",
+                "generationId": "jeep-wagoneer-wagoneer-2025",
+                "label": "3.0L TorqueFlite 8AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 425.8,
+                "torqueNm": 635,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jeep-wagoneer-wagoneer-2025-3-0l-torqueflite-8at-awd-426-hp",
+                "generationId": "jeep-wagoneer-wagoneer-2025",
+                "label": "3.0L TorqueFlite 8AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 426,
+                "torqueNm": 635,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wagoneer-wagoneer-2024",
+            "modelId": "jeep-wagoneer",
+            "name": "Wagoneer (2024)",
+            "yearStart": 2024,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "jeep-wagoneer-wagoneer-2024-100-kwh-600-hp",
+                "generationId": "jeep-wagoneer-wagoneer-2024",
+                "label": "100 KWh (600 HP)",
+                "fuelType": "Electric",
+                "powerHp": 600
+              }
+            ]
+          },
+          {
+            "id": "jeep-wagoneer-wagoneer-2021",
+            "modelId": "jeep-wagoneer",
+            "name": "Wagoneer (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "jeep-wagoneer-wagoneer-2021-5-7l-v8-hemi-8at-4wd-392-hp",
+                "generationId": "jeep-wagoneer-wagoneer-2021",
+                "label": "5.7L V8 HEMI 8AT 4WD (392 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 392,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wagoneer-wagoneer-2021-5-7l-v8-hemi-8at-rwd-392-hp",
+                "generationId": "jeep-wagoneer-wagoneer-2021",
+                "label": "5.7L V8 HEMI 8AT RWD (392 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 392,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wagoneer-wagoneer-2021-2",
+            "modelId": "jeep-wagoneer",
+            "name": "Wagoneer (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "jeep-wagoneer-wagoneer-2021-2-6-4l-v8-8at-4wd-471-hp",
+                "generationId": "jeep-wagoneer-wagoneer-2021-2",
+                "label": "6.4L V8 8AT 4WD (471 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 471,
+                "torqueNm": 617,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wagoneer-wagoneer-1962",
+            "modelId": "jeep-wagoneer",
+            "name": "Wagoneer (1962)",
+            "yearStart": 1962,
+            "yearEnd": 1991,
+            "engines": [
+              {
+                "id": "jeep-wagoneer-wagoneer-1962-5-9l-v8-4at-awd-299-hp",
+                "generationId": "jeep-wagoneer-wagoneer-1962",
+                "label": "5.9L V8 4AT AWD (299 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 299.1,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wagoneer-wagoneer-1962-3-8l-3mt-awd-147-hp",
+                "generationId": "jeep-wagoneer-wagoneer-1962",
+                "label": "3.8L 3MT AWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3801,
+                "powerHp": 147,
+                "torqueNm": 292,
+                "transmission": "3-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-wrangler",
+        "makeId": "jeep",
+        "name": "Wrangler",
+        "yearStart": 1986,
+        "generations": [
+          {
+            "id": "jeep-wrangler-wrangler-2023",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2023-2-0l-awd-270-hp",
+                "generationId": "jeep-wrangler-wrangler-2023",
+                "label": "2.0L AWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 270,
+                "torqueNm": 400,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2023-3-6l-v6-awd-285-hp",
+                "generationId": "jeep-wrangler-wrangler-2023",
+                "label": "3.6L V6 AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 285,
+                "torqueNm": 353,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-2023-2",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2023-2-3-6l-v6-6mt-awd-285-hp",
+                "generationId": "jeep-wrangler-wrangler-2023-2",
+                "label": "3.6L V6 6MT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 285,
+                "torqueNm": 353,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-2023-3",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2023-3-2-0l-phev-6mt-awd-375-hp",
+                "generationId": "jeep-wrangler-wrangler-2023-3",
+                "label": "2.0L PHEV 6MT AWD (375 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "powerHp": 375,
+                "torqueNm": 637,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-2021",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2021-2-0l-phev-8at-awd-380-hp",
+                "generationId": "jeep-wrangler-wrangler-2021",
+                "label": "2.0L PHEV 8AT AWD (380 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-2018",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2018-3-6l-v6-6mt-awd-285-hp",
+                "generationId": "jeep-wrangler-wrangler-2018",
+                "label": "3.6L V6 6MT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 289,
+                "torqueNm": 353,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2018-3-6l-v6-8at-awd-285-hp",
+                "generationId": "jeep-wrangler-wrangler-2018",
+                "label": "3.6L V6 8AT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 289,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-2006",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-8l-crd-5at-awd-177-hp",
+                "generationId": "jeep-wrangler-wrangler-2006",
+                "label": "2.8L CRD 5AT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 409,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-8l-crd-6mt-awd-177-hp",
+                "generationId": "jeep-wrangler-wrangler-2006",
+                "label": "2.8L CRD 6MT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 409,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-3-8l-v6-4at-awd-198-hp",
+                "generationId": "jeep-wrangler-wrangler-2006",
+                "label": "3.8L V6 4AT AWD (198 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 198,
+                "torqueNm": 315,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-3-8l-v6-6mt-awd-198-hp",
+                "generationId": "jeep-wrangler-wrangler-2006",
+                "label": "3.8L V6 6MT AWD (198 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 198,
+                "torqueNm": 315,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-2006-2",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-2-8l-crd-5at-awd-177-hp",
+                "generationId": "jeep-wrangler-wrangler-2006-2",
+                "label": "2.8L CRD 5AT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-2-8l-crd-6mt-awd-177-hp",
+                "generationId": "jeep-wrangler-wrangler-2006-2",
+                "label": "2.8L CRD 6MT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-2-8l-crd-5at-awd-200-hp",
+                "generationId": "jeep-wrangler-wrangler-2006-2",
+                "label": "2.8L CRD 5AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 200,
+                "torqueNm": 410,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-2-8l-crd-6mt-200-hp",
+                "generationId": "jeep-wrangler-wrangler-2006-2",
+                "label": "2.8L CRD 6MT (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 200,
+                "torqueNm": 410,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-3-6l-v6-5at-awd-284-hp",
+                "generationId": "jeep-wrangler-wrangler-2006-2",
+                "label": "3.6L V6 5AT AWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 284,
+                "torqueNm": 342,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-2006-2-3-8l-4at-awd-198-hp",
+                "generationId": "jeep-wrangler-wrangler-2006-2",
+                "label": "3.8L 4AT AWD (198 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 196,
+                "torqueNm": 315,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-1996",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-1996-2-4l-5mt-awd-143-hp",
+                "generationId": "jeep-wrangler-wrangler-1996",
+                "label": "2.4L 5MT AWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 143,
+                "torqueNm": 216,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1996-2-5l-5mt-awd-118-hp",
+                "generationId": "jeep-wrangler-wrangler-1996",
+                "label": "2.5L 5MT AWD (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 118,
+                "torqueNm": 186,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1996-4-0l-3at-awd-177-hp",
+                "generationId": "jeep-wrangler-wrangler-1996",
+                "label": "4.0L 3AT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 177,
+                "torqueNm": 305,
+                "transmission": "3-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1996-4-0l-5mt-awd-177-hp",
+                "generationId": "jeep-wrangler-wrangler-1996",
+                "label": "4.0L 5MT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 177,
+                "torqueNm": 305,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-wrangler-1986",
+            "modelId": "jeep-wrangler",
+            "name": "Wrangler (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "jeep-wrangler-wrangler-1986-2-5l-5mt-awd-119-hp",
+                "generationId": "jeep-wrangler-wrangler-1986",
+                "label": "2.5L 5MT AWD (119 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2464,
+                "powerHp": 119,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1986-4-0l-3at-awd-184-hp",
+                "generationId": "jeep-wrangler-wrangler-1986",
+                "label": "4.0L 3AT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 184,
+                "torqueNm": 290,
+                "transmission": "3-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1986-4-0l-5mt-awd-184-hp",
+                "generationId": "jeep-wrangler-wrangler-1986",
+                "label": "4.0L 5MT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 184,
+                "torqueNm": 290,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1986-4-2l-3at-awd-114-hp",
+                "generationId": "jeep-wrangler-wrangler-1986",
+                "label": "4.2L 3AT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4235,
+                "powerHp": 114,
+                "torqueNm": 285,
+                "transmission": "3-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-wrangler-1986-4-2l-5mt-awd-114-hp",
+                "generationId": "jeep-wrangler-wrangler-1986",
+                "label": "4.2L 5MT AWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4235,
+                "powerHp": 114,
+                "torqueNm": 285,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-wrangler-rubicon",
+        "makeId": "jeep",
+        "name": "Wrangler Rubicon",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "jeep-wrangler-rubicon-wrangler-rubicon-2023",
+            "modelId": "jeep-wrangler-rubicon",
+            "name": "Wrangler Rubicon (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "jeep-wrangler-rubicon-wrangler-rubicon-2023-6-4l-v8-phev-8at-awd-470-hp",
+                "generationId": "jeep-wrangler-rubicon-wrangler-rubicon-2023",
+                "label": "6.4L V8 PHEV 8AT AWD (470 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "powerHp": 470,
+                "torqueNm": 637,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jeep-wrangler-unlimited",
+        "makeId": "jeep",
+        "name": "Wrangler Unlimited",
+        "yearStart": 2004,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "jeep-wrangler-unlimited-wrangler-unlimited-2017",
+            "modelId": "jeep-wrangler-unlimited",
+            "name": "Wrangler Unlimited (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2017-3-0l-ecodiesel-v6-8at-awd-260-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2017",
+                "label": "3.0L EcoDiesel V6 8AT AWD (260 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 260,
+                "torqueNm": 599,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2017-2-2l-crd-8at-awd-200-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2017",
+                "label": "2.2L CRD 8AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 200,
+                "torqueNm": 420,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2017-3-6l-v6-6mt-awd-285-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2017",
+                "label": "3.6L V6 6MT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 289,
+                "torqueNm": 353,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2017-3-6l-v6-8at-awd-285-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2017",
+                "label": "3.6L V6 8AT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 289,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-unlimited-wrangler-unlimited-2011",
+            "modelId": "jeep-wrangler-unlimited",
+            "name": "Wrangler Unlimited (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2011-2-8l-crd-5at-awd-200-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2011",
+                "label": "2.8L CRD 5AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 200,
+                "torqueNm": 410,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2011-2-8l-crd-6mt-awd-200-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2011",
+                "label": "2.8L CRD 6MT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 200,
+                "torqueNm": 410,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2011-3-6l-v6-5at-awd-285-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2011",
+                "label": "3.6L V6 5AT AWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 285,
+                "torqueNm": 342,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2011-3-8l-v6-4at-awd-198-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2011",
+                "label": "3.8L V6 4AT AWD (198 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 198,
+                "torqueNm": 315,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2011-3-8l-v6-4at-awd-199-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2011",
+                "label": "3.8L V6 4AT AWD (199 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 199,
+                "torqueNm": 315,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+            "modelId": "jeep-wrangler-unlimited",
+            "name": "Wrangler Unlimited (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-8l-crdi-5at-awd-200-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "2.8L CRDi 5AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 200,
+                "torqueNm": 460,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-8l-crdi-6mt-awd-200-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "2.8L CRDi 6MT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 200,
+                "torqueNm": 460,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-8l-crd-5at-awd-177-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "2.8L CRD 5AT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 409,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-8l-crdi-6mt-awd-177-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "2.8L CRDi 6MT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 409,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-3-6l-v6-5at-awd-284-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "3.6L V6 5AT AWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 284,
+                "torqueNm": 353,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-3-8l-v6-4at-awd-199-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "3.8L V6 4AT AWD (199 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 199,
+                "torqueNm": 315,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-3-8l-v6-6mt-awd-199-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006",
+                "label": "3.8L V6 6MT AWD (199 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 199,
+                "torqueNm": 315,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2",
+            "modelId": "jeep-wrangler-unlimited",
+            "name": "Wrangler Unlimited (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-2-8l-crd-5at-awd-177-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2",
+                "label": "2.8L CRD 5AT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-2-8l-crd-6mt-awd-177-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2",
+                "label": "2.8L CRD 6MT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2777,
+                "powerHp": 177,
+                "torqueNm": 410,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2-3-8l-v6-4at-awd-198-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2006-2",
+                "label": "3.8L V6 4AT AWD (198 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 198,
+                "torqueNm": 315,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jeep-wrangler-unlimited-wrangler-unlimited-2004",
+            "modelId": "jeep-wrangler-unlimited",
+            "name": "Wrangler Unlimited (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2004-4-0l-4at-awd-193-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2004",
+                "label": "4.0L 4AT AWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 193,
+                "torqueNm": 343,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jeep-wrangler-unlimited-wrangler-unlimited-2004-4-0l-6mt-awd-193-hp",
+                "generationId": "jeep-wrangler-unlimited-wrangler-unlimited-2004",
+                "label": "4.0L 6MT AWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3960,
+                "powerHp": 193,
+                "torqueNm": 343,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

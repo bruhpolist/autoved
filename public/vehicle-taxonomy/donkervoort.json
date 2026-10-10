@@ -1,0 +1,133 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "donkervoort",
+    "group": "donkervoort",
+    "name": "Donkervoort",
+    "models": [
+      {
+        "id": "donkervoort-d8",
+        "makeId": "donkervoort",
+        "name": "D8",
+        "yearStart": 1993,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "donkervoort-d8-d8-1993",
+            "modelId": "donkervoort-d8",
+            "name": "D8 (1993)",
+            "yearStart": 1993,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "donkervoort-d8-d8-1993-1-8l-turbo-5mt-rwd-150-hp",
+                "generationId": "donkervoort-d8-d8-1993",
+                "label": "1.8L Turbo 5MT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1781,
+                "powerHp": 150,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "donkervoort-d8-d8-1993-1-8l-turbo-5mt-rwd-180-hp",
+                "generationId": "donkervoort-d8-d8-1993",
+                "label": "1.8L Turbo 5MT RWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1781,
+                "powerHp": 180,
+                "torqueNm": 235,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "donkervoort-d8-d8-1993-1-8l-turbo-5mt-rwd-210-hp",
+                "generationId": "donkervoort-d8-d8-1993",
+                "label": "1.8L Turbo 5MT RWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1781,
+                "powerHp": 210,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "donkervoort-d8-d8-1993-1-8l-turbo-5mt-rwd-270-rs",
+                "generationId": "donkervoort-d8-d8-1993",
+                "label": "1.8L Turbo 5MT RWD (270 RS)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1781,
+                "powerHp": 270,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "donkervoort-d8-d8-1993-1-8l-zetec-5mt-rwd-140-hp",
+                "generationId": "donkervoort-d8-d8-1993",
+                "label": "1.8L Zetec 5MT RWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "donkervoort-d8-d8-1993-2-0l-cosworth-5mt-rwd-215-hp",
+                "generationId": "donkervoort-d8-d8-1993",
+                "label": "2.0L Cosworth 5MT RWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 215,
+                "torqueNm": 290,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "donkervoort-p24",
+        "makeId": "donkervoort",
+        "name": "P24",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "donkervoort-p24-p24-2026",
+            "modelId": "donkervoort-p24",
+            "name": "P24 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "donkervoort-p24-p24-2026-3-5l-v6-rwd-5mt-600-hp",
+                "generationId": "donkervoort-p24-p24-2026",
+                "label": "3.5L V6 RWD 5MT (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3496,
+                "powerHp": 600,
+                "torqueNm": 800,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

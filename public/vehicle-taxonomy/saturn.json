@@ -1,0 +1,485 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "saturn",
+    "group": "saturn",
+    "name": "Saturn",
+    "models": [
+      {
+        "id": "saturn-astra",
+        "makeId": "saturn",
+        "name": "Astra",
+        "yearStart": 2007,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "saturn-astra-astra-2008",
+            "modelId": "saturn-astra",
+            "name": "Astra (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "saturn-astra-astra-2008-1-8l-5mt-fwd-140-hp",
+                "generationId": "saturn-astra-astra-2008",
+                "label": "1.8L 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "saturn-astra-astra-2007",
+            "modelId": "saturn-astra",
+            "name": "Astra (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "saturn-astra-astra-2007-1-8l-4at-fwd-140-hp",
+                "generationId": "saturn-astra-astra-2007",
+                "label": "1.8L 4AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 170,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-astra-astra-2007-1-8l-5mt-fwd-140-hp",
+                "generationId": "saturn-astra-astra-2007",
+                "label": "1.8L 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-aura",
+        "makeId": "saturn",
+        "name": "Aura",
+        "yearStart": 2006,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "saturn-aura-aura-2006",
+            "modelId": "saturn-aura",
+            "name": "Aura (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "saturn-aura-aura-2006-2-4l-4at-fwd-169-hp",
+                "generationId": "saturn-aura-aura-2006",
+                "label": "2.4L 4AT FWD (169 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 171,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-aura-aura-2006-3-5l-v6-4at-fwd-224-hp",
+                "generationId": "saturn-aura-aura-2006",
+                "label": "3.5L V6 4AT FWD (224 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3510,
+                "powerHp": 227,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-aura-aura-2006-3-6l-v6-6at-fwd-252-hp",
+                "generationId": "saturn-aura-aura-2006",
+                "label": "3.6L V6 6AT FWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 255,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-aura-aura-2006-2-4l-hybrid-4at-fwd-164-hp",
+                "generationId": "saturn-aura-aura-2006",
+                "label": "2.4L Hybrid 4AT FWD (164 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2393,
+                "powerHp": 166,
+                "torqueNm": 216,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-ion",
+        "makeId": "saturn",
+        "name": "Ion",
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "saturn-ion-ion-sedan-2003",
+            "modelId": "saturn-ion",
+            "name": "Ion Sedan (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "saturn-ion-ion-sedan-2003-2-2l-5mt-fwd-141-hp",
+                "generationId": "saturn-ion-ion-sedan-2003",
+                "label": "2.2L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 141.9,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-ion-ion-sedan-2003-2-2l-5at-fwd-141-hp",
+                "generationId": "saturn-ion-ion-sedan-2003",
+                "label": "2.2L 5AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 171,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-ion-ion-sedan-2003-2-4l-5mt-fwd-171-hp",
+                "generationId": "saturn-ion-ion-sedan-2003",
+                "label": "2.4L 5MT FWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 171,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-ion-quad",
+        "makeId": "saturn",
+        "name": "Ion Quad",
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "saturn-ion-quad-ion-quad-coupe-2003",
+            "modelId": "saturn-ion-quad",
+            "name": "Ion Quad Coupe (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "saturn-ion-quad-ion-quad-coupe-2003-2-0l-red-line-5mt-fwd-208-hp",
+                "generationId": "saturn-ion-quad-ion-quad-coupe-2003",
+                "label": "2.0L Red Line 5MT FWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 208,
+                "torqueNm": 271,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-ion-quad-ion-quad-coupe-2003-2-2l-5mt-fwd-141-hp",
+                "generationId": "saturn-ion-quad-ion-quad-coupe-2003",
+                "label": "2.2L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 141,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-ion-quad-ion-quad-coupe-2003-2-4l-5mt-fwd-171-hp",
+                "generationId": "saturn-ion-quad-ion-quad-coupe-2003",
+                "label": "2.4L 5MT FWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 171,
+                "torqueNm": 161,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-outlook",
+        "makeId": "saturn",
+        "name": "Outlook",
+        "yearStart": 2006,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "saturn-outlook-outlook-2006",
+            "modelId": "saturn-outlook",
+            "name": "Outlook (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "saturn-outlook-outlook-2006-3-6-v6",
+                "generationId": "saturn-outlook-outlook-2006",
+                "label": "3.6 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 270,
+                "torqueNm": 336,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-relay",
+        "makeId": "saturn",
+        "name": "Relay",
+        "yearStart": 2004,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "saturn-relay-relay-2004",
+            "modelId": "saturn-relay",
+            "name": "Relay (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "saturn-relay-relay-2004-3-5l-v6-4at-fwd-201-hp",
+                "generationId": "saturn-relay-relay-2004",
+                "label": "3.5L V6 4AT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 204,
+                "torqueNm": 293,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-relay-relay-2004-3-9l-v6-4at-fwd-240-hp",
+                "generationId": "saturn-relay-relay-2004",
+                "label": "3.9L V6 4AT FWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3880,
+                "powerHp": 240,
+                "torqueNm": 325,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-sky",
+        "makeId": "saturn",
+        "name": "Sky",
+        "yearStart": 2006,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "saturn-sky-sky-2006",
+            "modelId": "saturn-sky",
+            "name": "Sky (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "saturn-sky-sky-2006-2-0l-turbo-5mt-rwd-264-hp",
+                "generationId": "saturn-sky-sky-2006",
+                "label": "2.0L Turbo 5MT RWD (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 264,
+                "torqueNm": 350,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "saturn-sky-sky-2006-2-4l-5mt-rwd-172-hp",
+                "generationId": "saturn-sky-sky-2006",
+                "label": "2.4L 5MT RWD (172 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 172,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saturn-vue",
+        "makeId": "saturn",
+        "name": "Vue",
+        "yearStart": 2001,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "saturn-vue-vue-2007",
+            "modelId": "saturn-vue",
+            "name": "Vue (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "saturn-vue-vue-2007-2-4l-4at-fwd-170-hp",
+                "generationId": "saturn-vue-vue-2007",
+                "label": "2.4L 4AT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-vue-vue-2007-3-5l-v6-5at-fwd-222-hp",
+                "generationId": "saturn-vue-vue-2007",
+                "label": "3.5L V6 5AT FWD (222 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3510,
+                "powerHp": 226,
+                "torqueNm": 300,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-vue-vue-2007-3-6l-v6-5at-fwd-257-hp",
+                "generationId": "saturn-vue-vue-2007",
+                "label": "3.6L V6 5AT FWD (257 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 261,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "saturn-vue-vue-2005",
+            "modelId": "saturn-vue",
+            "name": "Vue (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "saturn-vue-vue-2005-2-2l-5mt-fwd-143-hp",
+                "generationId": "saturn-vue-vue-2005",
+                "label": "2.2L 5MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 144,
+                "torqueNm": 206,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-vue-vue-2005-3-5l-v6-5at-fwd-250-hp",
+                "generationId": "saturn-vue-vue-2005",
+                "label": "3.5L V6 5AT FWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 250,
+                "torqueNm": 328,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "saturn-vue-vue-2001",
+            "modelId": "saturn-vue",
+            "name": "Vue (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "saturn-vue-vue-2001-2-2l-5mt-fwd-143-hp",
+                "generationId": "saturn-vue-vue-2001",
+                "label": "2.2L 5MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 144,
+                "torqueNm": 206,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "saturn-vue-vue-2001-3-0l-v6-5at-fwd-181-hp",
+                "generationId": "saturn-vue-vue-2001",
+                "label": "3.0L V6 5AT FWD (181 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2962,
+                "powerHp": 184,
+                "torqueNm": 264,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

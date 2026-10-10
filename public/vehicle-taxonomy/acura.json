@@ -1,0 +1,2120 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "acura",
+    "group": "acura",
+    "name": "Acura",
+    "models": [
+      {
+        "id": "acura-adx",
+        "makeId": "acura",
+        "name": "ADX",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "acura-adx-adx-2024",
+            "modelId": "acura-adx",
+            "name": "ADX (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "acura-adx-adx-2024-1-5l-vtec-cvt-awd-190-hp",
+                "generationId": "acura-adx-adx-2024",
+                "label": "1.5L VTEC CVT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 190,
+                "torqueNm": 243,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-cl",
+        "makeId": "acura",
+        "name": "CL",
+        "yearStart": 1997,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "acura-cl-cl-2001",
+            "modelId": "acura-cl",
+            "name": "CL (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "acura-cl-cl-2001-3-2l-5at-fwd-225-hp",
+                "generationId": "acura-cl-cl-2001",
+                "label": "3.2L 5AT FWD (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 228,
+                "torqueNm": 294,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-cl-cl-2001-type-s-3-2l-v6-5at-fwd-263-hp",
+                "generationId": "acura-cl-cl-2001",
+                "label": "Type S 3.2L V6 5AT FWD (263 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 260,
+                "torqueNm": 315,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-cl-cl-2001-type-s-3-2l-v6-6mt-fwd-263-hp",
+                "generationId": "acura-cl-cl-2001",
+                "label": "Type S 3.2L V6 6MT FWD (263 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 260,
+                "torqueNm": 315,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-cl-cl-1997",
+            "modelId": "acura-cl",
+            "name": "CL (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "acura-cl-cl-1997-2-2l-5mt-145-hp",
+                "generationId": "acura-cl-cl-1997",
+                "label": "2.2L 5MT (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2156,
+                "powerHp": 145,
+                "torqueNm": 199,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-cl-cl-1997-3-0l-v6-4at-200-hp",
+                "generationId": "acura-cl-cl-1997",
+                "label": "3.0L V6 4AT (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 200,
+                "torqueNm": 264,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-csx",
+        "makeId": "acura",
+        "name": "CSX",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "acura-csx-csx-2009",
+            "modelId": "acura-csx",
+            "name": "CSX (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "acura-csx-csx-2009-2-0l-16v-5at-157-hp",
+                "generationId": "acura-csx-csx-2009",
+                "label": "2.0L 16V 5AT (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 157,
+                "torqueNm": 188,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-csx-csx-2009-2-0l-16v-5mt-157-hp",
+                "generationId": "acura-csx-csx-2009",
+                "label": "2.0L 16V 5MT (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 157,
+                "torqueNm": 188,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-csx-csx-2005",
+            "modelId": "acura-csx",
+            "name": "CSX (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "acura-csx-csx-2005-2-0i-16v-5mt-157-hp",
+                "generationId": "acura-csx-csx-2005",
+                "label": "2.0i 16V 5MT (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 157,
+                "torqueNm": 188,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-csx-csx-2005-type-s-2-0l-6mt-157-hp",
+                "generationId": "acura-csx-csx-2005",
+                "label": "Type S 2.0L 6MT (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 157,
+                "torqueNm": 188,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-el",
+        "makeId": "acura",
+        "name": "EL",
+        "yearStart": 1997,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "acura-el-el-1997",
+            "modelId": "acura-el",
+            "name": "EL (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "acura-el-el-1997-1-6l-16v-5mt-107-hp",
+                "generationId": "acura-el-el-1997",
+                "label": "1.6L 16V 5MT (107 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 107,
+                "torqueNm": 139,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-ilx",
+        "makeId": "acura",
+        "name": "ILX",
+        "yearStart": 2012,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "acura-ilx-ilx-2018",
+            "modelId": "acura-ilx",
+            "name": "ILX (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "acura-ilx-ilx-2018-2-4l-16v-i-vtec-8at-fwd-201-hp",
+                "generationId": "acura-ilx-ilx-2018",
+                "label": "2.4L 16V i-VTEC 8AT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 201,
+                "torqueNm": 244,
+                "transmission": "8-Speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-ilx-ilx-2016",
+            "modelId": "acura-ilx",
+            "name": "ILX (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "acura-ilx-ilx-2016-2-4l-8at-fwd-201-hp",
+                "generationId": "acura-ilx-ilx-2016",
+                "label": "2.4L 8AT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 201,
+                "torqueNm": 244,
+                "transmission": "8-Speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-ilx-ilx-2014",
+            "modelId": "acura-ilx",
+            "name": "ILX (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "acura-ilx-ilx-2014-2-0l-5at-150-hp",
+                "generationId": "acura-ilx-ilx-2014",
+                "label": "2.0L 5AT (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 152,
+                "torqueNm": 190,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-ilx-ilx-2014-2-4l-6mt-201-hp",
+                "generationId": "acura-ilx-ilx-2014",
+                "label": "2.4L 6MT (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 204,
+                "torqueNm": 230,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-ilx-ilx-2012",
+            "modelId": "acura-ilx",
+            "name": "ILX (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "acura-ilx-ilx-2012-2-0l-5at-fwd-150-hp",
+                "generationId": "acura-ilx-ilx-2012",
+                "label": "2.0L 5AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 152,
+                "torqueNm": 190,
+                "transmission": "5-speed automatic transmission with Sequential SportShift",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-ilx-ilx-2012-2-4l-6mt-fwd-201-hp",
+                "generationId": "acura-ilx-ilx-2012",
+                "label": "2.4L 6MT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 201,
+                "torqueNm": 230,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-ilx-ilx-2012-1-5l-hybrid-cvt-fwd-111-hp",
+                "generationId": "acura-ilx-ilx-2012",
+                "label": "1.5L Hybrid CVT FWD (111 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 113,
+                "torqueNm": 172,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-integra",
+        "makeId": "acura",
+        "name": "Integra",
+        "yearStart": 1986,
+        "generations": [
+          {
+            "id": "acura-integra-integra-sedan-2023",
+            "modelId": "acura-integra",
+            "name": "Integra Sedan (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "acura-integra-integra-sedan-2023-2-0l-vtec-6mt-fwd-324-hp",
+                "generationId": "acura-integra-integra-sedan-2023",
+                "label": "2.0L VTEC 6MT FWD (324 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 324,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-sedan-2022",
+            "modelId": "acura-integra",
+            "name": "Integra Sedan (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "acura-integra-integra-sedan-2022-1-5l-vtec-cvt-200-hp",
+                "generationId": "acura-integra-integra-sedan-2022",
+                "label": "1.5L VTEC CVT (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 200,
+                "torqueNm": 260,
+                "transmission": "CVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-coupe-1994",
+            "modelId": "acura-integra",
+            "name": "Integra Coupe (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "acura-integra-integra-coupe-1994-1-8l-gs-r-4at-fwd-170-hp",
+                "generationId": "acura-integra-integra-coupe-1994",
+                "label": "1.8L GS-R 4AT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1797,
+                "powerHp": 170,
+                "torqueNm": 174,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-coupe-1994-1-8l-gs-r-5mt-fwd-170-hp",
+                "generationId": "acura-integra-integra-coupe-1994",
+                "label": "1.8L GS-R 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1797,
+                "powerHp": 171,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-coupe-1994-1-8l-5mt-fwd-196-hp",
+                "generationId": "acura-integra-integra-coupe-1994",
+                "label": "1.8L 5MT FWD (196 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1797,
+                "powerHp": 196,
+                "torqueNm": 178,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-coupe-1994-1-8l-rs-4at-fwd-141-hp",
+                "generationId": "acura-integra-integra-coupe-1994",
+                "label": "1.8L RS 4AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 141,
+                "torqueNm": 172,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-coupe-1994-1-8l-rs-5mt-fwd-141-hp",
+                "generationId": "acura-integra-integra-coupe-1994",
+                "label": "1.8L RS 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 141,
+                "torqueNm": 172,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-sedan-1994",
+            "modelId": "acura-integra",
+            "name": "Integra Sedan (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "acura-integra-integra-sedan-1994-1-8l-5mt-fwd-170-hp",
+                "generationId": "acura-integra-integra-sedan-1994",
+                "label": "1.8L 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1797,
+                "powerHp": 170,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-sedan-1994-1-8l-5mt-fwd-196-hp",
+                "generationId": "acura-integra-integra-sedan-1994",
+                "label": "1.8L 5MT FWD (196 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1797,
+                "powerHp": 196,
+                "torqueNm": 178,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-sedan-1994-1-8l-4at-fwd-141-hp",
+                "generationId": "acura-integra-integra-sedan-1994",
+                "label": "1.8L 4AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 141,
+                "torqueNm": 172,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-integra-integra-sedan-1994-1-8l-5mt-fwd-141-hp",
+                "generationId": "acura-integra-integra-sedan-1994",
+                "label": "1.8L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 141,
+                "torqueNm": 172,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-coupe-1989",
+            "modelId": "acura-integra",
+            "name": "Integra Coupe (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "acura-integra-integra-coupe-1989-1-8l-5mt-140-hp",
+                "generationId": "acura-integra-integra-coupe-1989",
+                "label": "1.8L 5MT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 140,
+                "torqueNm": 171,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-sedan-1989",
+            "modelId": "acura-integra",
+            "name": "Integra Sedan (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "acura-integra-integra-sedan-1989-1-8l-5mt-fwd-140-hp",
+                "generationId": "acura-integra-integra-sedan-1989",
+                "label": "1.8L 5MT FWD 140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 140,
+                "torqueNm": 171,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-coupe-1986",
+            "modelId": "acura-integra",
+            "name": "Integra Coupe (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "acura-integra-integra-coupe-1986-1-6l-5mt-113-hp",
+                "generationId": "acura-integra-integra-coupe-1986",
+                "label": "1.6L 5MT (113 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 113,
+                "torqueNm": 134,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-integra-integra-sedan-1986",
+            "modelId": "acura-integra",
+            "name": "Integra Sedan (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "acura-integra-integra-sedan-1986-1-6l-5mt-113-hp",
+                "generationId": "acura-integra-integra-sedan-1986",
+                "label": "1.6L 5MT (113 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 113,
+                "torqueNm": 134,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-legend",
+        "makeId": "acura",
+        "name": "Legend",
+        "yearStart": 1986,
+        "yearEnd": 1996,
+        "generations": [
+          {
+            "id": "acura-legend-legend-1990",
+            "modelId": "acura-legend",
+            "name": "Legend (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "acura-legend-legend-1990-3-2l-v6-5mt-202-hp",
+                "generationId": "acura-legend-legend-1990",
+                "label": "3.2L V6 5MT (202 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3206,
+                "powerHp": 202,
+                "torqueNm": 285,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-legend-legend-coupe-1990",
+            "modelId": "acura-legend",
+            "name": "Legend Coupe (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "acura-legend-legend-coupe-1990-3-2-v6",
+                "generationId": "acura-legend-legend-coupe-1990",
+                "label": "3.2 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3206,
+                "powerHp": 202,
+                "torqueNm": 285,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-legend-legend-coupe-1987",
+            "modelId": "acura-legend",
+            "name": "Legend Coupe (1987)",
+            "yearStart": 1987,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "acura-legend-legend-coupe-1987-2-7l-v6-5mt-fwd-161-hp",
+                "generationId": "acura-legend-legend-coupe-1987",
+                "label": "2.7L V6 5MT FWD (161 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2675,
+                "powerHp": 161,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-legend-legend-coupe-1987-2-7l-v6-5at-fwd-161-hp",
+                "generationId": "acura-legend-legend-coupe-1987",
+                "label": "2.7L V6 5AT FWD (161 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2675,
+                "powerHp": 163,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-legend-legend-1986",
+            "modelId": "acura-legend",
+            "name": "Legend (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1991,
+            "engines": [
+              {
+                "id": "acura-legend-legend-1986-2-5l-v6-5at-fwd-151-hp",
+                "generationId": "acura-legend-legend-1986",
+                "label": "2.5L V6 5AT FWD (151 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 152,
+                "torqueNm": 209,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-legend-legend-1986-2-5l-v6-5mt-fwd-151-hp",
+                "generationId": "acura-legend-legend-1986",
+                "label": "2.5L V6 5MT FWD (151 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 152,
+                "torqueNm": 209,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-legend-legend-1986-2-7l-v6-5at-fwd-161-hp",
+                "generationId": "acura-legend-legend-1986",
+                "label": "2.7L V6 5AT FWD (161 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 163,
+                "torqueNm": 209,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-legend-legend-1986-2-7l-v6-5mt-fwd-161-hp",
+                "generationId": "acura-legend-legend-1986",
+                "label": "2.7L V6 5MT FWD (161 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 163,
+                "torqueNm": 209,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-mdx",
+        "makeId": "acura",
+        "name": "MDX",
+        "yearStart": 2001,
+        "generations": [
+          {
+            "id": "acura-mdx-mdx-2024",
+            "modelId": "acura-mdx",
+            "name": "MDX (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2024-3-0l-v6-10-at-awd-355-hp",
+                "generationId": "acura-mdx-mdx-2024",
+                "label": "3.0L V6 10 AT AWD (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 355,
+                "torqueNm": 480,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2021",
+            "modelId": "acura-mdx",
+            "name": "MDX (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2021-3-5l-v6-10at-awd-290-hp",
+                "generationId": "acura-mdx-mdx-2021",
+                "label": "3.5L V6 10AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 290,
+                "torqueNm": 362,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2021-3-5l-v6-10at-fwd-290-hp",
+                "generationId": "acura-mdx-mdx-2021",
+                "label": "3.5L V6 10AT FWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 290,
+                "torqueNm": 362,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2018",
+            "modelId": "acura-mdx",
+            "name": "MDX (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2018-3-5l-v6-9at-awd-290-hp",
+                "generationId": "acura-mdx-mdx-2018",
+                "label": "3.5L V6 9AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 290,
+                "torqueNm": 362,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2018-3-5l-v6-9at-fwd-290-hp",
+                "generationId": "acura-mdx-mdx-2018",
+                "label": "3.5L V6 9AT FWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 290,
+                "torqueNm": 362,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2018-3-5l-v6-9at-awd-321-hp",
+                "generationId": "acura-mdx-mdx-2018",
+                "label": "3.5L V6 9AT AWD (321 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 260,
+                "torqueNm": 296,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2016",
+            "modelId": "acura-mdx",
+            "name": "MDX (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2016-3-5l-v6-9at-awd-290-hp",
+                "generationId": "acura-mdx-mdx-2016",
+                "label": "3.5L V6 9AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 294,
+                "torqueNm": 362,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2016-3-5l-v6-9at-fwd-290-hp",
+                "generationId": "acura-mdx-mdx-2016",
+                "label": "3.5L V6 9AT FWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 294,
+                "torqueNm": 362,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2016-3-5l-v6-9at-awd-321-hp",
+                "generationId": "acura-mdx-mdx-2016",
+                "label": "3.5L V6 9AT AWD (321 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 260.6,
+                "torqueNm": 296,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2013",
+            "modelId": "acura-mdx",
+            "name": "MDX (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2013-3-5l-v6-awd-6at-294-hp",
+                "generationId": "acura-mdx-mdx-2013",
+                "label": "3.5L V6 AWD 6AT (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 294,
+                "torqueNm": 362,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2013-3-5l-v6-6at-fwd-294-hp",
+                "generationId": "acura-mdx-mdx-2013",
+                "label": "3.5L V6 6AT FWD (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 294,
+                "torqueNm": 362,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2010",
+            "modelId": "acura-mdx",
+            "name": "MDX (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2010-3-7l-v6-awd-6at-300-hp",
+                "generationId": "acura-mdx-mdx-2010",
+                "label": "3.7L V6 AWD 6AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 305,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2006",
+            "modelId": "acura-mdx",
+            "name": "MDX (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2006-3-7l-v6-5at-awd-300-hp",
+                "generationId": "acura-mdx-mdx-2006",
+                "label": "3.7L V6 5AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 305,
+                "torqueNm": 373,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2004",
+            "modelId": "acura-mdx",
+            "name": "MDX (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2004-3-5l-v6-5at-awd-265-hp",
+                "generationId": "acura-mdx-mdx-2004",
+                "label": "3.5L V6 5AT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 264,
+                "torqueNm": 343,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-mdx-mdx-2001",
+            "modelId": "acura-mdx",
+            "name": "MDX (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "acura-mdx-mdx-2001-3-5l-v6-5at-awd-240-hp",
+                "generationId": "acura-mdx-mdx-2001",
+                "label": "3.5L V6 5AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 243,
+                "torqueNm": 332,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-mdx-mdx-2001-3-5l-v6-5at-awd-260-hp",
+                "generationId": "acura-mdx-mdx-2001",
+                "label": "3.5L V6 5AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 260,
+                "torqueNm": 332,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-nsx",
+        "makeId": "acura",
+        "name": "NSX",
+        "yearStart": 1991,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "acura-nsx-nsx-2016",
+            "modelId": "acura-nsx",
+            "name": "NSX (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "acura-nsx-nsx-2016-3-5l-v6-9at-awd-573-hp",
+                "generationId": "acura-nsx-nsx-2016",
+                "label": "3.5L V6 9AT AWD (573 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3493,
+                "powerHp": 506.9,
+                "torqueNm": 550,
+                "transmission": "9-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-nsx-nsx-2001",
+            "modelId": "acura-nsx",
+            "name": "NSX (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "acura-nsx-nsx-2001-3-0l-v6-4at-252-hp",
+                "generationId": "acura-nsx-nsx-2001",
+                "label": "3.0L V6 4AT (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2977,
+                "powerHp": 252,
+                "torqueNm": 285,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "acura-nsx-nsx-2001-3-2l-v6-6mt-240-hp",
+                "generationId": "acura-nsx-nsx-2001",
+                "label": "3.2L V6 6MT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3179,
+                "powerHp": 290,
+                "torqueNm": 304,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-nsx-nsx-2001-2",
+            "modelId": "acura-nsx",
+            "name": "NSX (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "acura-nsx-nsx-2001-2-3-0l-v6-4at-rwd-252-hp",
+                "generationId": "acura-nsx-nsx-2001-2",
+                "label": "3.0L V6 4AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2977,
+                "powerHp": 252,
+                "torqueNm": 285,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "acura-nsx-nsx-2001-2-3-2l-v6-6mt-rwd-290-hp",
+                "generationId": "acura-nsx-nsx-2001-2",
+                "label": "3.2L V6 6MT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3179,
+                "powerHp": 290,
+                "torqueNm": 304,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-nsx-nsx-1991",
+            "modelId": "acura-nsx",
+            "name": "NSX (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "acura-nsx-nsx-1991-3-0l-v6-5mt-rwd-270-hp",
+                "generationId": "acura-nsx-nsx-1991",
+                "label": "3.0L V6 5MT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2977,
+                "powerHp": 270,
+                "torqueNm": 285,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-rdx",
+        "makeId": "acura",
+        "name": "RDX",
+        "yearStart": 2006,
+        "generations": [
+          {
+            "id": "acura-rdx-rdx-2021",
+            "modelId": "acura-rdx",
+            "name": "RDX (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "acura-rdx-rdx-2021-2-0l-vtec-10at-awd-272-hp",
+                "generationId": "acura-rdx-rdx-2021",
+                "label": "2.0L VTEC 10AT AWD (272 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 272,
+                "torqueNm": 380,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-rdx-rdx-2021-2-0l-vtec-10at-272-hp",
+                "generationId": "acura-rdx-rdx-2021",
+                "label": "2.0L VTEC 10AT (272 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 272,
+                "torqueNm": 380,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rdx-rdx-2018",
+            "modelId": "acura-rdx",
+            "name": "RDX (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "acura-rdx-rdx-2018-2-0l-10at-275-hp",
+                "generationId": "acura-rdx-rdx-2018",
+                "label": "2.0L 10AT (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 210,
+                "torqueNm": 380,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rdx-rdx-2015",
+            "modelId": "acura-rdx",
+            "name": "RDX (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "acura-rdx-rdx-2015-3-5l-v6-6at-awd-279-hp",
+                "generationId": "acura-rdx-rdx-2015",
+                "label": "3.5L V6 6AT AWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 283,
+                "torqueNm": 342,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-rdx-rdx-2015-3-5l-v6-6at-279-hp",
+                "generationId": "acura-rdx-rdx-2015",
+                "label": "3.5L V6 6AT (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 283,
+                "torqueNm": 342,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rdx-rdx-2012",
+            "modelId": "acura-rdx",
+            "name": "RDX (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "acura-rdx-rdx-2012-3-5l-v6-awd-6at-273-hp",
+                "generationId": "acura-rdx-rdx-2012",
+                "label": "3.5L V6 AWD 6AT (273 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 273,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-rdx-rdx-2012-3-5l-v6-fwd-6at-273-hp",
+                "generationId": "acura-rdx-rdx-2012",
+                "label": "3.5L V6 FWD 6AT (273 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 273,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rdx-rdx-2006",
+            "modelId": "acura-rdx",
+            "name": "RDX (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "acura-rdx-rdx-2006-2-3l-turbo-awd-5at-240-hp",
+                "generationId": "acura-rdx-rdx-2006",
+                "label": "2.3L Turbo AWD 5AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2300,
+                "powerHp": 239,
+                "torqueNm": 353,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-rdx-rdx-2006-2-3l-turbo-fwd-5at-240-hp",
+                "generationId": "acura-rdx-rdx-2006",
+                "label": "2.3L Turbo FWD 5AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2300,
+                "powerHp": 239,
+                "torqueNm": 353,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-rl",
+        "makeId": "acura",
+        "name": "RL",
+        "yearStart": 2004,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "acura-rl-rl-2008",
+            "modelId": "acura-rl",
+            "name": "RL (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "acura-rl-rl-2008-3-7l-v6-vtec-awd-5at-300-hp",
+                "generationId": "acura-rl-rl-2008",
+                "label": "3.7L V6 VTEC AWD 5AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 305,
+                "torqueNm": 367,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-rl-rl-2008-3-7l-v6-vtec-awd-6at-300-hp",
+                "generationId": "acura-rl-rl-2008",
+                "label": "3.7L V6 VTEC AWD 6AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 305,
+                "torqueNm": 367,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rl-rl-2004",
+            "modelId": "acura-rl",
+            "name": "RL (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "acura-rl-rl-2004-3-5l-v6-5at-awd-300-hp",
+                "generationId": "acura-rl-rl-2004",
+                "label": "3.5L V6 5AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 300,
+                "torqueNm": 353,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-rlx",
+        "makeId": "acura",
+        "name": "RLX",
+        "yearStart": 2013,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "acura-rlx-rlx-2017",
+            "modelId": "acura-rlx",
+            "name": "RLX (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "acura-rlx-rlx-2017-3-5l-v6-10at-310-hp",
+                "generationId": "acura-rlx-rlx-2017",
+                "label": "3.5L V6 10AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 314,
+                "torqueNm": 369,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-rlx-rlx-2017-3-5l-v6-sport-hybrid-7at-377-hp",
+                "generationId": "acura-rlx-rlx-2017",
+                "label": "3.5L V6 Sport Hybrid 7AT (377 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 310,
+                "torqueNm": 369,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rlx-rlx-2013",
+            "modelId": "acura-rlx",
+            "name": "RLX (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "acura-rlx-rlx-2013-3-5l-v6-fwd-310-hp",
+                "generationId": "acura-rlx-rlx-2013",
+                "label": "3.5L V6 FWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 350,
+                "torqueNm": 369,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-rlx-rlx-2013-3-5l-v6-awd-377-hp",
+                "generationId": "acura-rlx-rlx-2013",
+                "label": "3.5L V6 AWD (377 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 314,
+                "torqueNm": 370,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-rsx",
+        "makeId": "acura",
+        "name": "RSX",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "acura-rsx-rsx-2005",
+            "modelId": "acura-rsx",
+            "name": "RSX (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "acura-rsx-rsx-2005-2-0l-5at-160-hp",
+                "generationId": "acura-rsx-rsx-2005",
+                "label": "2.0L 5AT (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 160,
+                "torqueNm": 191,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rsx-rsx-2002",
+            "modelId": "acura-rsx",
+            "name": "RSX (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "acura-rsx-rsx-2002-2-0l-5at-fwd-160-hp",
+                "generationId": "acura-rsx-rsx-2002",
+                "label": "2.0L 5AT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 160,
+                "torqueNm": 191,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-rsx-rsx-2002-2-0l-6mt-fwd-200-hp",
+                "generationId": "acura-rsx-rsx-2002",
+                "label": "2.0L 6MT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 200,
+                "torqueNm": 196,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-rsx-rsx-2002-2",
+            "modelId": "acura-rsx",
+            "name": "RSX (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "acura-rsx-rsx-2002-2-2-0l-5at-160-hp",
+                "generationId": "acura-rsx-rsx-2002-2",
+                "label": "2.0L 5AT (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 160,
+                "torqueNm": 191,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-rsx-type-s",
+        "makeId": "acura",
+        "name": "RSX TYPE-S",
+        "yearStart": 2005,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "acura-rsx-type-s-rsx-type-s-2005",
+            "modelId": "acura-rsx-type-s",
+            "name": "RSX TYPE-S (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "acura-rsx-type-s-rsx-type-s-2005-2-0l-5at-fwd-160-hp",
+                "generationId": "acura-rsx-type-s-rsx-type-s-2005",
+                "label": "2.0L 5AT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 160,
+                "torqueNm": 191,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-rsx-type-s-rsx-type-s-2005-2-0l-6mt-fwd-210-hp",
+                "generationId": "acura-rsx-type-s-rsx-type-s-2005",
+                "label": "2.0L 6MT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 210,
+                "torqueNm": 194,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-slx",
+        "makeId": "acura",
+        "name": "SLX",
+        "yearStart": 1996,
+        "yearEnd": 1999,
+        "generations": [
+          {
+            "id": "acura-slx-slx-1997",
+            "modelId": "acura-slx",
+            "name": "SLX (1997)",
+            "yearStart": 1997,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "acura-slx-slx-1997-3-5l-v6-4at-awd-216-hp",
+                "generationId": "acura-slx-slx-1997",
+                "label": "3.5L V6 4AT AWD (216 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3493,
+                "powerHp": 216,
+                "torqueNm": 312,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-slx-slx-1996",
+            "modelId": "acura-slx",
+            "name": "SLX (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "acura-slx-slx-1996-3-2l-v6-4at-awd-190-hp",
+                "generationId": "acura-slx-slx-1996",
+                "label": "3.2L V6 4AT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3165,
+                "powerHp": 190,
+                "torqueNm": 255,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-tl",
+        "makeId": "acura",
+        "name": "TL",
+        "yearStart": 1995,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "acura-tl-tl-2008",
+            "modelId": "acura-tl",
+            "name": "TL (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "acura-tl-tl-2008-3-5l-v6-vtec-fwd-5at-280-hp",
+                "generationId": "acura-tl-tl-2008",
+                "label": "3.5L V6 VTEC FWD 5AT (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 284,
+                "torqueNm": 344,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2008-3-5l-v6-vtec-fwd-6at-280-hp",
+                "generationId": "acura-tl-tl-2008",
+                "label": "3.5L V6 VTEC FWD 6AT (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 284,
+                "torqueNm": 344,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2008-3-7l-v6-vtec-awd-5at-305-hp",
+                "generationId": "acura-tl-tl-2008",
+                "label": "3.7L V6 VTEC AWD 5AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 309,
+                "torqueNm": 370,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2008-3-7l-v6-vtec-awd-6at-305-hp",
+                "generationId": "acura-tl-tl-2008",
+                "label": "3.7L V6 VTEC AWD 6AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 309,
+                "torqueNm": 370,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2008-3-7l-v6-vtec-awd-6mt-305-hp",
+                "generationId": "acura-tl-tl-2008",
+                "label": "3.7L V6 VTEC AWD 6MT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 309,
+                "torqueNm": 370,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-tl-tl-2003",
+            "modelId": "acura-tl",
+            "name": "TL (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "acura-tl-tl-2003-3-2l-24v-v6-5at-fwd-261-hp",
+                "generationId": "acura-tl-tl-2003",
+                "label": "3.2L 24V V6 5AT FWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 261,
+                "torqueNm": 316,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2003-3-2l-24v-v6-6mt-fwd-261-hp",
+                "generationId": "acura-tl-tl-2003",
+                "label": "3.2L 24V V6 6MT FWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 261,
+                "torqueNm": 316,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2003-3-2l-v6-5at-fwd-270-hp",
+                "generationId": "acura-tl-tl-2003",
+                "label": "3.2L V6 5AT FWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 273,
+                "torqueNm": 316,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-2003-3-2l-v6-6mt-fwd-273-hp",
+                "generationId": "acura-tl-tl-2003",
+                "label": "3.2L V6 6MT FWD (273 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 273,
+                "torqueNm": 323,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-tl-tl-1999",
+            "modelId": "acura-tl",
+            "name": "TL (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "acura-tl-tl-1999-2-3l-4at-fwd-176-hp",
+                "generationId": "acura-tl-tl-1999",
+                "label": "2.3L 4AT FWD (176 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 2451,
+                "powerHp": 176,
+                "torqueNm": 230,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-1999-3-2l-v6-4at-fwd-203-hp",
+                "generationId": "acura-tl-tl-1999",
+                "label": "3.2L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3206,
+                "powerHp": 203,
+                "torqueNm": 293,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-1999-3-2l-v6-4at-fwd-228-hp",
+                "generationId": "acura-tl-tl-1999",
+                "label": "3.2L V6 4AT FWD (228 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3206,
+                "powerHp": 228,
+                "torqueNm": 293,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-1999-type-s-3-2l-v6-5at-fwd-263-hp",
+                "generationId": "acura-tl-tl-1999",
+                "label": "Type S 3.2L V6 5AT FWD (263 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3210,
+                "powerHp": 263,
+                "torqueNm": 314,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-tl-tl-1995",
+            "modelId": "acura-tl",
+            "name": "TL (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "acura-tl-tl-1995-2-5l-4at-fwd-176-hp",
+                "generationId": "acura-tl-tl-1995",
+                "label": "2.5L 4AT FWD (176 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 2500,
+                "powerHp": 177,
+                "torqueNm": 230,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tl-tl-1995-3-2l-v6-4at-fwd-200-hp",
+                "generationId": "acura-tl-tl-1995",
+                "label": "3.2L V6 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3206,
+                "powerHp": 200,
+                "torqueNm": 285,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-tlx",
+        "makeId": "acura",
+        "name": "TLX",
+        "yearStart": 2015,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "acura-tlx-tlx-2020",
+            "modelId": "acura-tlx",
+            "name": "TLX (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "acura-tlx-tlx-2020-3-0l-10at",
+                "generationId": "acura-tlx-tlx-2020",
+                "label": "3.0L 10AT",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "acura-tlx-tlx-2020-2-4l-8at-fwd-206-hp",
+                "generationId": "acura-tlx-tlx-2020",
+                "label": "2.4L 8AT FWD (206 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 206,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "acura-tlx-tlx-2020-2-0l-10at-fwd-272-hp",
+                "generationId": "acura-tlx-tlx-2020",
+                "label": "2.0L 10AT FWD (272 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 272,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "acura-tlx-tlx-2020-3-5l-v6-9at-awd-290-hp",
+                "generationId": "acura-tlx-tlx-2020",
+                "label": "3.5L V6 9AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 290,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-tlx-tlx-2015",
+            "modelId": "acura-tlx",
+            "name": "TLX (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "acura-tlx-tlx-2015-2-4l-8at-fwd-209-hp",
+                "generationId": "acura-tlx-tlx-2015",
+                "label": "2.4L 8AT FWD (209 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 209,
+                "torqueNm": 247,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tlx-tlx-2015-3-5l-v6-9at-awd-294-hp",
+                "generationId": "acura-tlx-tlx-2015",
+                "label": "3.5L V6 9AT AWD (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 294,
+                "torqueNm": 362,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-tlx-tlx-2015-3-5l-v6-9at-fwd-294-hp",
+                "generationId": "acura-tlx-tlx-2015",
+                "label": "3.5L V6 9AT FWD (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 294,
+                "torqueNm": 362,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-tsx",
+        "makeId": "acura",
+        "name": "TSX",
+        "yearStart": 2003,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "acura-tsx-tsx-2010",
+            "modelId": "acura-tsx",
+            "name": "TSX (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "acura-tsx-tsx-2010-2-4l-5at-201-hp",
+                "generationId": "acura-tsx-tsx-2010",
+                "label": "2.4L 5AT (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 201,
+                "torqueNm": 230,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-tsx-tsx-2008",
+            "modelId": "acura-tsx",
+            "name": "TSX (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "acura-tsx-tsx-2008-2-4l-i-vtec-5at-fwd-201-hp",
+                "generationId": "acura-tsx-tsx-2008",
+                "label": "2.4L i-VTEC 5AT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 204,
+                "torqueNm": 233,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tsx-tsx-2008-2-4l-i-vtec-6mt-fwd-201-hp",
+                "generationId": "acura-tsx-tsx-2008",
+                "label": "2.4L i-VTEC 6MT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 204,
+                "torqueNm": 233,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tsx-tsx-2008-3-5l-v6-vtec-5at-fwd-280-hp",
+                "generationId": "acura-tsx-tsx-2008",
+                "label": "3.5L V6 VTEC 5AT FWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3471,
+                "powerHp": 284,
+                "torqueNm": 344,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-tsx-tsx-2003",
+            "modelId": "acura-tsx",
+            "name": "TSX (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "acura-tsx-tsx-2003-2-4l-16v-5at-fwd-203-hp",
+                "generationId": "acura-tsx-tsx-2003",
+                "label": "2.4L 16V 5AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 203,
+                "torqueNm": 225,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "acura-tsx-tsx-2003-2-4l-16v-6mt-fwd-203-hp",
+                "generationId": "acura-tsx-tsx-2003",
+                "label": "2.4L 16V 6MT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 203,
+                "torqueNm": 225,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "acura-zdx",
+        "makeId": "acura",
+        "name": "ZDX",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "acura-zdx-zdx-2023",
+            "modelId": "acura-zdx",
+            "name": "ZDX (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "acura-zdx-zdx-2023-a-spec-102-kwh-340-hp",
+                "generationId": "acura-zdx-zdx-2023",
+                "label": "A-Spec 102 KWh (340 HP)",
+                "fuelType": "Electric",
+                "powerHp": 340,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "acura-zdx-zdx-2023-type-s-dual-motor-102-kwh-500-hp",
+                "generationId": "acura-zdx-zdx-2023",
+                "label": "Type S Dual motor 102 KWh (500 HP)",
+                "fuelType": "Electric",
+                "powerHp": 500,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "acura-zdx-zdx-2009",
+            "modelId": "acura-zdx",
+            "name": "ZDX (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "acura-zdx-zdx-2009-3-7l-v6-vtec-6at-awd-300-hp",
+                "generationId": "acura-zdx-zdx-2009",
+                "label": "3.7L V6 VTEC 6AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3664,
+                "powerHp": 300,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

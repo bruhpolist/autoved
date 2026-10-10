@@ -1,0 +1,124 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "bufori",
+    "group": "bufori",
+    "name": "Bufori",
+    "models": [
+      {
+        "id": "bufori-cs8",
+        "makeId": "bufori",
+        "name": "CS8",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "bufori-cs8-cs8-2025",
+            "modelId": "bufori-cs8",
+            "name": "CS8 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "bufori-cs8-cs8-2025-3-6l-v6-8at-rwd-324-hp",
+                "generationId": "bufori-cs8-cs8-2025",
+                "label": "3.6L V6 8AT RWD (324 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 324,
+                "torqueNm": 352,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bufori-cs8-cs8-2025-6-4l-v8-8at-rwd-482-hp",
+                "generationId": "bufori-cs8-cs8-2025",
+                "label": "6.4L V8 8AT RWD (482 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 481.6,
+                "torqueNm": 640,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bufori-cs8-cs8-2025-6-4l-supercharged-v8-8at-rwd-821-hp",
+                "generationId": "bufori-cs8-cs8-2025",
+                "label": "6.4L Supercharged V8 8AT RWD (821 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 821.2,
+                "torqueNm": 973,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bufori-geneva",
+        "makeId": "bufori",
+        "name": "Geneva",
+        "yearStart": 2010,
+        "generations": [
+          {
+            "id": "bufori-geneva-geneva-2010",
+            "modelId": "bufori-geneva",
+            "name": "Geneva (2010)",
+            "yearStart": 2010,
+            "engines": [
+              {
+                "id": "bufori-geneva-geneva-2010-6-4i-v8-5at-rwd-477-hp",
+                "generationId": "bufori-geneva-geneva-2010",
+                "label": "6.4i V8 5AT RWD (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6424,
+                "powerHp": 477,
+                "torqueNm": 630,
+                "transmission": "5 speed automatic Sequential Shift Transmission",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bufori-la-joya",
+        "makeId": "bufori",
+        "name": "La Joya",
+        "yearStart": 2004,
+        "generations": [
+          {
+            "id": "bufori-la-joya-la-joya-2004",
+            "modelId": "bufori-la-joya",
+            "name": "La Joya (2004)",
+            "yearStart": 2004,
+            "engines": [
+              {
+                "id": "bufori-la-joya-la-joya-2004-2-7l-v6-4mt-rwd-173-hp",
+                "generationId": "bufori-la-joya-la-joya-2004",
+                "label": "2.7L V6 4MT RWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2656,
+                "powerHp": 173,
+                "torqueNm": 245,
+                "transmission": "4-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "uaz",
+    "group": "uaz",
+    "name": "UAZ",
+    "models": [
+      {
+        "id": "uaz-452",
+        "makeId": "uaz",
+        "name": "452",
+        "yearStart": 1965,
+        "generations": []
+      },
+      {
+        "id": "uaz-469",
+        "makeId": "uaz",
+        "name": "469",
+        "yearStart": 1972,
+        "yearEnd": 2011,
+        "generations": []
+      },
+      {
+        "id": "uaz-hunter",
+        "makeId": "uaz",
+        "name": "Hunter",
+        "yearStart": 2003,
+        "generations": []
+      },
+      {
+        "id": "uaz-patriot",
+        "makeId": "uaz",
+        "name": "Patriot",
+        "yearStart": 2005,
+        "generations": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,3603 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "mini",
+    "group": "mini",
+    "name": "MINI",
+    "models": [
+      {
+        "id": "mini-aceman",
+        "makeId": "mini",
+        "name": "Aceman",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "mini-aceman-aceman-2024",
+            "modelId": "mini-aceman",
+            "name": "Aceman (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mini-aceman-aceman-2024-e-38-5-kwh-fwd-184-hp",
+                "generationId": "mini-aceman-aceman-2024",
+                "label": "E 38.5 kWh FWD (184 HP)",
+                "fuelType": "Electric",
+                "powerHp": 184,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-aceman-aceman-2024-se-49-2-kwh-fwd-218-hp",
+                "generationId": "mini-aceman-aceman-2024",
+                "label": "SE 49.2 kWh FWD (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-classic",
+        "makeId": "mini",
+        "name": "Classic",
+        "yearStart": 1997,
+        "generations": [
+          {
+            "id": "mini-classic-classic-2024",
+            "modelId": "mini-classic",
+            "name": "Classic (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mini-classic-classic-2024-156-hp",
+                "generationId": "mini-classic-classic-2024",
+                "label": "156 HP",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 156,
+                "torqueNm": 230,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-classic-classic-2024-204-hp",
+                "generationId": "mini-classic-classic-2024",
+                "label": "204 HP",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 204,
+                "torqueNm": 300,
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-classic-classic-2021",
+            "modelId": "mini-classic",
+            "name": "Classic (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mini-classic-classic-2021-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-classic-classic-2021",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 136,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-classic-classic-2021-cooper-s-2-0l-6mt-fwd-178-hp",
+                "generationId": "mini-classic-classic-2021",
+                "label": "Cooper S 2.0L 6MT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 178,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-classic-classic-1997",
+            "modelId": "mini-classic",
+            "name": "Classic (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "mini-classic-classic-1997-1-3l-4mt-63-hp",
+                "generationId": "mini-classic-classic-1997",
+                "label": "1.3L 4MT (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1275,
+                "powerHp": 63,
+                "torqueNm": 95,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-clubman",
+        "makeId": "mini",
+        "name": "Clubman",
+        "yearStart": 2007,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "mini-clubman-clubman-2019",
+            "modelId": "mini-clubman",
+            "name": "Clubman (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mini-clubman-clubman-2019-one-d-1-5l-7at-fwd-116-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "One D 1.5L 7AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-cooper-d-2-0l-7at-fwd-150-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "Cooper D 2.0L 7AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 329,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-cooper-sd-all4-2-0l-7at-awd-190-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "Cooper SD ALL4 2.0L 7AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-cooper-sd-2-0l-7at-fwd-190-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "Cooper SD 2.0L 7AT FWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-one-1-5l-7at-fwd-102-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "One 1.5L 7AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-cooper-1-5l-7at-fwd-136-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "Cooper 1.5L 7AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-cooper-s-all4-2-0l-7at-awd-192-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "Cooper S ALL4 2.0L 7AT AWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-cooper-s-2-0l-7at-fwd-192-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "Cooper S 2.0L 7AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-john-cooper-works-2-0l-6mt-fwd-231-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "John Cooper Works 2.0L 6MT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-john-cooper-works-2-0l-8at-fwd-231-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "John Cooper Works 2.0L 8AT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2019-john-cooper-works-2-0l-8at-fwd-306-hp",
+                "generationId": "mini-clubman-clubman-2019",
+                "label": "John Cooper Works 2.0L 8AT FWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 306,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-clubman-clubman-2015",
+            "modelId": "mini-clubman",
+            "name": "Clubman (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mini-clubman-clubman-2015-one-d-1-5l-6at-fwd-116-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "One D 1.5L 6AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-one-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "One D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-d-2-0l-6mt-fwd-150-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper D 2.0L 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 329,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-d-2-0l-8at-fwd-150-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper D 2.0L 8AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 329,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-sd-all4-8at-awd-190-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper SD ALL4 8AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-sd-2-0l-6mt-fwd-190-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper SD 2.0L 6MT FWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-sd-2-0l-8at-fwd-190-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper SD 2.0L 8AT FWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-one-1-5-6at-fwd-102-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "One 1.5 6AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-one-1-5-6mt-fwd-102-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "One 1.5 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-s-all4-6mt-awd-192-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper S ALL4 6MT AWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-s-all4-8at-awd-192-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper S ALL4 8AT AWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-s-2-0l-6mt-fwd-192-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper S 2.0L 6MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2015-cooper-s-2-0l-8at-fwd-192-hp",
+                "generationId": "mini-clubman-clubman-2015",
+                "label": "Cooper S 2.0L 8AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-clubman-clubman-2007",
+            "modelId": "mini-clubman",
+            "name": "Clubman (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "mini-clubman-clubman-2007-cooper-d-1-6l-6at-fwd-110-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper D 1.6L 6AT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 109,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-d-1-6l-6mt-fwd-110-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper D 1.6L 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 109,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-one-d-1-6l-6mt-fwd-90-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "One D 1.6L 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 90,
+                "torqueNm": 216,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-d-1-6l-6at-fwd-112-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper D 1.6L 6AT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-d-1-6l-6mt-fwd-112-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper D 1.6L 6MT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-john-cooper-works-1-6l-6mt-fwd-211-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "John Cooper Works 1.6L 6MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 211,
+                "torqueNm": 259,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-one-1-6l-6at-fwd-98-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "One 1.6L 6AT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-one-1-6l-6mt-fwd-98-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "One 1.6L 6MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-1-6l-6at-fwd-120-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper 1.6L 6AT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-1-6l-6mt-fwd-120-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper 1.6L 6MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-1-6l-6at-fwd-122-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper 1.6L 6AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-s-1-6l-6at-fwd-175-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper S 1.6L 6AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 174,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-s-1-6l-6mt-fwd-175-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper S 1.6L 6MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 174,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-s-1-6l-6at-fwd-184-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper S 1.6L 6AT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubman-clubman-2007-cooper-s-1-6l-6mt-fwd-184-hp",
+                "generationId": "mini-clubman-clubman-2007",
+                "label": "Cooper S 1.6L 6MT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-clubvan",
+        "makeId": "mini",
+        "name": "Clubvan",
+        "yearStart": 2012,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "mini-clubvan-clubvan-2012",
+            "modelId": "mini-clubvan",
+            "name": "Clubvan (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "mini-clubvan-clubvan-2012-cooper-d-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-clubvan-clubvan-2012",
+                "label": "Cooper D 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubvan-clubvan-2012-one-1-4l-6mt-fwd-98-hp",
+                "generationId": "mini-clubvan-clubvan-2012",
+                "label": "One 1.4L 6MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-clubvan-clubvan-2012-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-clubvan-clubvan-2012",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-convertible",
+        "makeId": "mini",
+        "name": "Convertible",
+        "yearStart": 2004,
+        "generations": [
+          {
+            "id": "mini-convertible-convertible-2022",
+            "modelId": "mini-convertible",
+            "name": "Convertible (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mini-convertible-convertible-2022-32-6-kwh-184-hp",
+                "generationId": "mini-convertible-convertible-2022",
+                "label": "32.6 KWh (184 HP)",
+                "fuelType": "Electric",
+                "powerHp": 184,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-convertible-convertible-2021",
+            "modelId": "mini-convertible",
+            "name": "Convertible (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mini-convertible-convertible-2021-john-cooper-works-8at-fwd-102-hp",
+                "generationId": "mini-convertible-convertible-2021",
+                "label": "John Cooper Works 8AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 102,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2021-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-convertible-convertible-2021",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 136,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2021-cooper-s-2-0l-6mt-fwd-178-hp",
+                "generationId": "mini-convertible-convertible-2021",
+                "label": "Cooper S 2.0L 6MT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 178,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2021-john-cooper-works-8at-fwd-178-hp",
+                "generationId": "mini-convertible-convertible-2021",
+                "label": "John Cooper Works 8AT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 178,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2021-john-cooper-works-8at-fwd-231-hp",
+                "generationId": "mini-convertible-convertible-2021",
+                "label": "John Cooper Works 8AT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 231,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-convertible-convertible-2018",
+            "modelId": "mini-convertible",
+            "name": "Convertible (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mini-convertible-convertible-2018-cooper-d-1-5l-6mt-116-hp",
+                "generationId": "mini-convertible-convertible-2018",
+                "label": "Cooper D 1.5L 6MT (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2018-cooper-d-1-5l-7at-116-hp",
+                "generationId": "mini-convertible-convertible-2018",
+                "label": "Cooper D 1.5L 7AT (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "7-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2018-cooper-1-5l-6mt-136-hp",
+                "generationId": "mini-convertible-convertible-2018",
+                "label": "Cooper 1.5L 6MT (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2018-cooper-1-5l-7at-136-hp",
+                "generationId": "mini-convertible-convertible-2018",
+                "label": "Cooper 1.5L 7AT (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "7-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2018-2-0l-7at-190-hp",
+                "generationId": "mini-convertible-convertible-2018",
+                "label": "2.0L 7AT (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 191.7,
+                "torqueNm": 280,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-convertible-convertible-2015",
+            "modelId": "mini-convertible",
+            "name": "Convertible (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mini-convertible-convertible-2015-cooper-d-1-5l-6at-fwd-116-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "Cooper D 1.5L 6AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-cooper-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "Cooper D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-cooper-s-2-0l-6at-fwd-192-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "Cooper S 2.0L 6AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-cooper-s-2-0l-6mt-fwd-192-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "Cooper S 2.0L 6MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-john-cooper-works-2-0l-6at-fwd-231-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "John Cooper Works 2.0L 6AT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2015-john-cooper-works-2-0l-6mt-fwd-231-hp",
+                "generationId": "mini-convertible-convertible-2015",
+                "label": "John Cooper Works 2.0L 6MT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-convertible-convertible-2009",
+            "modelId": "mini-convertible",
+            "name": "Convertible (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "mini-convertible-convertible-2009-cooper-d-1-6l-6at-fwd-112-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper D 1.6L 6AT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-d-1-6l-6mt-fwd-112-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper D 1.6L 6MT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-one-1-6l-6at-fwd-98-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "One 1.6L 6AT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-one-1-6l-6mt-fwd-98-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "One 1.6L 6MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-1-6l-6at-fwd-120-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper 1.6L 6AT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-1-6l-6mt-fwd-120-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper 1.6L 6MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-s-1-6l-6at-fwd-175-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper S 1.6L 6AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 175,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-s-1-6l-6mt-fwd-175-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper S 1.6L 6MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 175,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-s-1-6l-6at-fwd-184-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper S 1.6L 6AT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-cooper-s-1-6l-6mt-fwd-184-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "Cooper S 1.6L 6MT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2009-john-cooper-works-1-6l-6mt-fwd-211-hp",
+                "generationId": "mini-convertible-convertible-2009",
+                "label": "John Cooper Works 1.6L 6MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 211,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-convertible-convertible-2004",
+            "modelId": "mini-convertible",
+            "name": "Convertible (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "mini-convertible-convertible-2004-one-1-6l-5mt-fwd-90-hp",
+                "generationId": "mini-convertible-convertible-2004",
+                "label": "One 1.6L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2004-cooper-1-6l-5mt-fwd-115-hp",
+                "generationId": "mini-convertible-convertible-2004",
+                "label": "Cooper 1.6L 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2004-cooper-1-6l-cvt-fwd-115-hp",
+                "generationId": "mini-convertible-convertible-2004",
+                "label": "Cooper 1.6L CVT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 150,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2004-cooper-s-1-6l-6at-fwd-170-hp",
+                "generationId": "mini-convertible-convertible-2004",
+                "label": "Cooper S 1.6L 6AT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-convertible-convertible-2004-cooper-s-1-6l-6mt-fwd-170-hp",
+                "generationId": "mini-convertible-convertible-2004",
+                "label": "Cooper S 1.6L 6MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-countryman",
+        "makeId": "mini",
+        "name": "Countryman",
+        "yearStart": 2010,
+        "generations": [
+          {
+            "id": "mini-countryman-countryman-2023",
+            "modelId": "mini-countryman",
+            "name": "Countryman (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mini-countryman-countryman-2023-66-45-kwh-awd-313-hp",
+                "generationId": "mini-countryman-countryman-2023",
+                "label": "66.45 KWh AWD (313 HP)",
+                "fuelType": "Electric",
+                "powerHp": 313,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2023-john-cooper-works-countryman-all4-2-0l-awd-312-hp",
+                "generationId": "mini-countryman-countryman-2023",
+                "label": "John Cooper Works Countryman ALL4 2.0L AWD (312 HP)",
+                "fuelType": "Electric",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 312,
+                "torqueNm": 400,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-countryman-countryman-2023-2",
+            "modelId": "mini-countryman",
+            "name": "Countryman (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mini-countryman-countryman-2023-2-170-hp",
+                "generationId": "mini-countryman-countryman-2023-2",
+                "label": "(170 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "powerHp": 170,
+                "torqueNm": 280
+              }
+            ]
+          },
+          {
+            "id": "mini-countryman-countryman-2020",
+            "modelId": "mini-countryman",
+            "name": "Countryman (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "mini-countryman-countryman-2020-one-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "One D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-one-d-1-5l-7at-fwd-116-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "One D 1.5L 7AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "7-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-d-all4-2-0l-8at-awd-150-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper D ALL4 2.0L 8AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-d-2-0l-6mt-fwd-150-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper D 2.0L 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-d-2-0l-8at-fwd-150-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper D 2.0L 8AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-sd-all4-2-0l-8at-awd-190-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper SD ALL4 2.0L 8AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-sd-2-0l-8at-fwd-190-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper SD 2.0L 8AT FWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-all4-1-5l-8at-awd-136-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper ALL4 1.5L 8AT AWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-1-5l-7at-fwd-136-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper 1.5L 7AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "7-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-john-cooper-works-2-0l-8at-fwd-306-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "John Cooper Works 2.0L 8AT FWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 306,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-s-all4-2-0l-8at-awd-178-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper S ALL4 2.0L 8AT AWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 178,
+                "torqueNm": 280,
+                "transmission": "8-speed automatic Steptronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-s-2-0l-6mt-fwd-178-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper S 2.0L 6MT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 178,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-s-2-0l-7at-fwd-178-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper S 2.0L 7AT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 178,
+                "torqueNm": 280,
+                "transmission": "7-speed automatic Steptronic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2020-cooper-se-all4-1-5l-6at-awd-220-hp",
+                "generationId": "mini-countryman-countryman-2020",
+                "label": "Cooper SE ALL4 1.5L 6AT AWD (220 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 125,
+                "torqueNm": 200,
+                "transmission": "6-speed automatic Steptronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-countryman-countryman-2016",
+            "modelId": "mini-countryman",
+            "name": "Countryman (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mini-countryman-countryman-2016-cooper-d-all4-2-0l-6mt-awd-150-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper D ALL4 2.0L 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 330,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-d-all4-2-0l-8at-awd-150-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper D ALL4 2.0L 8AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 330,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-d-2-0l-6mt-fwd-150-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper D 2.0L 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 330,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-d-2-0l-8at-fwd-150-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper D 2.0L 8AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 150,
+                "torqueNm": 330,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-sd-all4-2-0l-8at-awd-190-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper SD ALL4 2.0L 8AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-sd-2-0l-8at-fwd-190-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper SD 2.0L 8AT FWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 190,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-all4-1-5l-6mt-awd-136-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper ALL4 1.5L 6MT AWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-all4-1-5l-8at-awd-136-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper ALL4 1.5L 8AT AWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-s-all4-2-0l-6mt-awd-192-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper S ALL4 2.0L 6MT AWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-s-all4-2-0l-8at-awd-192-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper S ALL4 2.0L 8AT AWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-s-2-0l-6mt-fwd-192-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper S 2.0L 6MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-s-2-0l-8at-fwd-192-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper S 2.0L 8AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-john-cooper-works-2-0l-6mt-awd-231-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "John Cooper Works 2.0L 6MT AWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-john-cooper-works-2-0l-8at-awd-231-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "John Cooper Works 2.0L 8AT AWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-john-cooper-works-2-0l-8at-awd-306-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "John Cooper Works 2.0L 8AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 306,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2016-cooper-se-all4-1-5l-6mt-awd-224-hp",
+                "generationId": "mini-countryman-countryman-2016",
+                "label": "Cooper SE ALL4 1.5L 6MT AWD (224 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 224,
+                "torqueNm": 385,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-countryman-countryman-2014",
+            "modelId": "mini-countryman",
+            "name": "Countryman (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "mini-countryman-countryman-2014-one-d-1-6l-6mt-fwd-90-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "One D 1.6L 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 90,
+                "torqueNm": 216,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-d-all4-1-6l-6at-fwd-112-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper D ALL4 1.6L 6AT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-d-all4-1-6l-6mt-fwd-112-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper D ALL4 1.6L 6MT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-d-1-6l-6at-fwd-112-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper D 1.6L 6AT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-d-1-6l-6mt-fwd-112-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper D 1.6L 6MT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-sd-all-4-2-0l-6mt-awd-143-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper SD ALL 4 2.0L 6MT AWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-sd-all4-2-0l-6at-awd-143-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper SD ALL4 2.0L 6AT AWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-one-1-6l-6at-fwd-98-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "One 1.6L 6AT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-one-1-6l-6mt-fwd-98-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "One 1.6L 6MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-all-4-1-6l-6at-awd-122-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper ALL 4 1.6L 6AT AWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-all-4-1-6l-6mt-awd-122-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper ALL 4 1.6L 6MT AWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-1-6l-6at-fwd-122-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper 1.6L 6AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-s-all-4-1-6-6at-awd-190-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper S ALL 4 1.6 6AT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 190,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-s-all-4-1-6l-6mt-awd-190-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper S ALL 4 1.6L 6MT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 190,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-s-1-6l-6at-fwd-190-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper S 1.6L 6AT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 190,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-cooper-s-1-6l-6mt-fwd-190-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "Cooper S 1.6L 6MT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 190,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-john-cooper-works-1-6l-6at-217-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "John Cooper Works 1.6L 6AT (217 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 218,
+                "torqueNm": 281,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2014-john-cooper-works-1-6l-6mt-awd-217-hp",
+                "generationId": "mini-countryman-countryman-2014",
+                "label": "John Cooper Works 1.6L 6MT AWD (217 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 218,
+                "torqueNm": 281,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-countryman-countryman-2010",
+            "modelId": "mini-countryman",
+            "name": "Countryman (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "mini-countryman-countryman-2010-one-d-1-6l-6mt-fwd-90-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "One D 1.6L 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 90,
+                "torqueNm": 216,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-d-all4-1-6l-6at-awd-111-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper D ALL4 1.6L 6AT AWD (111 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-d-all4-1-6l-6mt-awd-111-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper D ALL4 1.6L 6MT AWD (111 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-d-1-6l-6at-fwd-111-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper D 1.6L 6AT FWD (111 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-d-1-6l-6mt-fwd-111-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper D 1.6L 6MT FWD (111 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-sd-all4-2-0l-6at-awd-143-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper SD ALL4 2.0L 6AT AWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-sd-all4-2-0l-6mt-awd-143-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper SD ALL4 2.0L 6MT AWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-one-1-6l-6at-fwd-98-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "One 1.6L 6AT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-one-1-6l-6mt-fwd-98-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "One 1.6L 6MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 98,
+                "torqueNm": 153,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-1-6l-6at-fwd-5mt-fwd-122-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper 1.6L 6AT FWD 5MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-s-all4-1-6l-6at-awd-184-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper S ALL4 1.6L 6AT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-s-all4-1-6l-6mt-awd-184-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper S ALL4 1.6L 6MT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-s-1-6l-6at-fwd-184-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper S 1.6L 6AT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-cooper-s-1-6l-6mt-fwd-184-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "Cooper S 1.6L 6MT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-john-cooper-works-1-6l-6at-awd-218-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "John Cooper Works 1.6L 6AT AWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 218,
+                "torqueNm": 407,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-countryman-countryman-2010-john-cooper-works-1-6l-6mt-awd-218-hp",
+                "generationId": "mini-countryman-countryman-2010",
+                "label": "John Cooper Works 1.6L 6MT AWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 218,
+                "torqueNm": 407,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-coupe",
+        "makeId": "mini",
+        "name": "Coupe",
+        "yearStart": 2011,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "mini-coupe-coupe-2011",
+            "modelId": "mini-coupe",
+            "name": "Coupe (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "mini-coupe-coupe-2011-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 346,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 346,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-cooper-1-6l-6at-fwd-122-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "Cooper 1.6L 6AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-cooper-s-1-6l-6at-fwd-c-184-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "Cooper S 1.6L 6AT FWD C(184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 240,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-cooper-s-1-6l-6mt-fwd-184-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "Cooper S 1.6L 6MT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-john-cooper-works-1-6l-6at-fwd-211-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "John Cooper Works 1.6L 6AT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 211,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-coupe-coupe-2011-john-cooper-works-1-6l-6mt-fwd-211-hp",
+                "generationId": "mini-coupe-coupe-2011",
+                "label": "John Cooper Works 1.6L 6MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 211,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-hatch",
+        "makeId": "mini",
+        "name": "Hatch",
+        "yearStart": 1997,
+        "generations": [
+          {
+            "id": "mini-hatch-hatch-2023",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2023-54-2-kwh-218-hp",
+                "generationId": "mini-hatch-hatch-2023",
+                "label": "54.2 KWh (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2021",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2021-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2021",
+                "label": "1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 136,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2021-cooper-s-1-5l-6mt-fwd-178-hp",
+                "generationId": "mini-hatch-hatch-2021",
+                "label": "Cooper S 1.5L 6MT FWD (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 136,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2021-john-cooper-works-2-0l-6mt-fwd-231-hp",
+                "generationId": "mini-hatch-hatch-2021",
+                "label": "John Cooper Works 2.0L 6MT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2021-john-cooper-works-2-0l-8at-fwd-231-hp",
+                "generationId": "mini-hatch-hatch-2021",
+                "label": "John Cooper Works 2.0L 8AT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2021-john-cooper-works-gp-8at-fwd-306-hp",
+                "generationId": "mini-hatch-hatch-2021",
+                "label": "John Cooper Works GP 8AT FWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 306,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2021-cooper-one-1-5l-6mt-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2021",
+                "label": "Cooper One 1.5L 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 75,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2019",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2019-2-0l-8at-fwd-306-hp",
+                "generationId": "mini-hatch-hatch-2019",
+                "label": "2.0L 8AT FWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 306,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2018",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2018-one-d-1-5l-6mt-fwd-95-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "One D 1.5L 6MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 95,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-d-1-5l-6at-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper D 1.5L 6AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-sd-2-0l-6mt-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper SD 2.0L 6MT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 172,
+                "torqueNm": 360,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-sd-2-0l-8at-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper SD 2.0L 8AT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 172.4,
+                "torqueNm": 360,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-se-135-kw-184-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper SE 135 Kw (184 HP)",
+                "fuelType": "Electric",
+                "powerHp": 184,
+                "torqueNm": 270,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-one-first-1-2l-6mt-fwd-75-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "One First 1.2L 6MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 75,
+                "torqueNm": 150,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-one-1-2l-6at-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "One 1.2L 6AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-one-1-2l-6mt-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "One 1.2L 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-s-2-0l-6mt-fwd-192-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper S 2.0L 6MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-cooper-s-2-0l-8at-fwd-192-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "Cooper S 2.0L 8AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-john-cooper-works-2-0l-8at-fwd-231-hp",
+                "generationId": "mini-hatch-hatch-2018",
+                "label": "John Cooper Works 2.0L 8AT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2018-2",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2018-2-one-d-1-5l-6mt-fwd-95-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "One D 1.5L 6MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 95,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-d-1-5l-6at-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper D 1.5L 6AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-sd-2-0l-6mt-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper SD 2.0L 6MT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 170,
+                "torqueNm": 360,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-sd-2-0l-8at-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper SD 2.0L 8AT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 170,
+                "torqueNm": 360,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-one-first-1-2l-6mt-75-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "One First 1.2L 6MT (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 75,
+                "torqueNm": 150,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-one-1-2l-6at-102-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "One 1.2L 6AT (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-one-1-2l-6mt-102-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "One 1.2L 6MT (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-s-2-0l-6mt-fwd-192-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper S 2.0L 6MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2018-2-cooper-s-2-0l-8at-192-hp",
+                "generationId": "mini-hatch-hatch-2018-2",
+                "label": "Cooper S 2.0L 8AT (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 280,
+                "transmission": "8-speed automatic (Steptronic)",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2014",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2014-one-d-1-5l-6mt-fwd-95-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "One D 1.5L 6MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 95,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-d-1-5l-6at-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper D 1.5L 6AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-sd-2-0l-6at-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper SD 2.0L 6AT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 170,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-sd-2-0l-6mt-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper SD 2.0L 6MT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 170,
+                "torqueNm": 361,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-one-1-2l-6at-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "One 1.2L 6AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-one-1-2l-6mt-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "One 1.2L 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-s-2-0l-6at-fwd-192-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper S 2.0L 6AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-cooper-s-2-0l-6mt-192-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "Cooper S 2.0L 6MT (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-john-cooper-works-2-0l-6at-fwd-231-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "John Cooper Works 2.0L 6AT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-john-cooper-works-2-0l-6mt-fwd-231-hp",
+                "generationId": "mini-hatch-hatch-2014",
+                "label": "John Cooper Works 2.0L 6MT FWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 231,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2014-2",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2014-2-one-d-1-5l-6mt-fwd-95-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "One D 1.5L 6MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 95,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-d-1-5l-6at-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper D 1.5L 6AT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-d-1-5l-6mt-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper D 1.5L 6MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1496,
+                "powerHp": 116,
+                "torqueNm": 270,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-sd-2-0l-6at-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper SD 2.0L 6AT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 170,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-sd-2-0l-6mt-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper SD 2.0L 6MT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 170,
+                "torqueNm": 361,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-one-1-2l-6at-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "One 1.2L 6AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-one-1-2l-6mt-fwd-102-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "One 1.2L 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 180,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-1-5l-6at-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper 1.5L 6AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-1-5l-6mt-fwd-136-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper 1.5L 6MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 136,
+                "torqueNm": 220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-s-2-0l-6at-fwd-192-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper S 2.0L 6AT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2014-2-cooper-s-2-0l-6mt-fwd-192-hp",
+                "generationId": "mini-hatch-hatch-2014-2",
+                "label": "Cooper S 2.0L 6MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 281,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2006",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2006-cooper-d-1-6l-6mt-fwd-110-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "Cooper D 1.6L 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 109,
+                "torqueNm": 240,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-one-1-4l-6mt-fwd-75-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "One 1.4L 6MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 75,
+                "torqueNm": 119,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-one-1-4l-6mt-fwd-95-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "One 1.4L 6MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 95,
+                "torqueNm": 140,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-cooper-s-1-6l-6mt-fwd-1745-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "Cooper S 1.6L 6MT FWD (1745 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 174,
+                "torqueNm": 240,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-cooper-1-6i-6mt-fwd-120-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "Cooper 1.6i 6MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2006-cooper-1-6l-6mt-fwd-120-hp",
+                "generationId": "mini-hatch-hatch-2006",
+                "label": "Cooper 1.6L 6MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-2001",
+            "modelId": "mini-hatch",
+            "name": "Hatch (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-2001-one-1-4l-6mt-fwd-75-hp",
+                "generationId": "mini-hatch-hatch-2001",
+                "label": "One 1.4L 6MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 75,
+                "torqueNm": 180,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2001-one-1-4l-6mt-fwd-88-hp",
+                "generationId": "mini-hatch-hatch-2001",
+                "label": "One 1.4L 6MT FWD (88 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 88,
+                "torqueNm": 190,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2001-one-1-6l-5mt-fwd-90-hp",
+                "generationId": "mini-hatch-hatch-2001",
+                "label": "One 1.6L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2001-cooper-1-6l-5mt-fwd-116-hp",
+                "generationId": "mini-hatch-hatch-2001",
+                "label": "Cooper 1.6L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2001-cooper-s-1-6l-turbo-5mt-fwd-163-hp",
+                "generationId": "mini-hatch-hatch-2001",
+                "label": "Cooper S 1.6L Turbo 5MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 163,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-2001-cooper-s-1-6l-turbo-5mt-fwd-170-hp",
+                "generationId": "mini-hatch-hatch-2001",
+                "label": "Cooper S 1.6L Turbo 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mini-hatch-hatch-1997",
+            "modelId": "mini-hatch",
+            "name": "Hatch (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "mini-hatch-hatch-1997-cooper-1-3l-4mt-fwd-63-hp",
+                "generationId": "mini-hatch-hatch-1997",
+                "label": "Cooper 1.3L 4MT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1275,
+                "powerHp": 63,
+                "torqueNm": 95,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-hatch-hatch-1997-cooper-s-1-3l-4mt-fwd-63-hp",
+                "generationId": "mini-hatch-hatch-1997",
+                "label": "Cooper S 1.3L 4MT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1275,
+                "powerHp": 63,
+                "torqueNm": 95,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-paceman",
+        "makeId": "mini",
+        "name": "Paceman",
+        "yearStart": 2013,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "mini-paceman-paceman-2013",
+            "modelId": "mini-paceman",
+            "name": "Paceman (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "mini-paceman-paceman-2013-cooper-d-all-4-1-6d-6at-awd-112-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper D ALL 4 1.6D 6AT AWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-d-all-4-1-6d-6mt-awd-112-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper D ALL 4 1.6D 6MT AWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6 speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-d-1-6d-6at-fwd-112-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper D 1.6D 6AT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-d-1-6d-6mt-fwd-112-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper D 1.6D 6MT FWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 111,
+                "torqueNm": 270,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-sd-all4-2-0d-6at-awd-143-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper SD ALL4 2.0D 6AT AWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-sd-all4-2-0d-6mt-awd-143-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper SD ALL4 2.0D 6MT AWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-sd-2-0d-6at-fwd-143-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper SD 2.0D 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-sd-2-0d-6mt-fwd-143-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper SD 2.0D 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-1-6l-6at-fwd-122-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper 1.6L 6AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-s-all-4-1-6l-6mt-awd-184-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper S ALL 4 1.6L 6MT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6 speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-s-all4-1-6l-6at-awd-184-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper S ALL4 1.6L 6AT AWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-s-1-6l-6at-fwd-184-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper S 1.6L 6AT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-cooper-s-1-6l-6mt-fwd-184-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "Cooper S 1.6L 6MT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-john-cooper-works-1-6l-6at-fwd-218-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "John Cooper Works 1.6L 6AT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 218,
+                "torqueNm": 300,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-paceman-paceman-2013-john-cooper-works-1-6l-6mt-fwd-218-hp",
+                "generationId": "mini-paceman-paceman-2013",
+                "label": "John Cooper Works 1.6L 6MT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 218,
+                "torqueNm": 300,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mini-roadster",
+        "makeId": "mini",
+        "name": "Roadster",
+        "yearStart": 2011,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "mini-roadster-roadster-2011",
+            "modelId": "mini-roadster",
+            "name": "Roadster (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "mini-roadster-roadster-2011-cooper-sd-2-0l-6at-fwd-143-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "Cooper SD 2.0L 6AT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-roadster-roadster-2011-cooper-sd-2-0l-6mt-fwd-143-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "Cooper SD 2.0L 6MT FWD (143 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 143,
+                "torqueNm": 305,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-roadster-roadster-2011-cooper-1-6l-6at-fwd-122-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "Cooper 1.6L 6AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-roadster-roadster-2011-cooper-1-6l-6mt-fwd-122-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "Cooper 1.6L 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 122,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-roadster-roadster-2011-cooper-s-1-6l-6at-fwd-184-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "Cooper S 1.6L 6AT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-roadster-roadster-2011-cooper-s-1-6l-6mt-fwd-184-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "Cooper S 1.6L 6MT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 184,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mini-roadster-roadster-2011-john-cooper-works-1-6l-6mt-fwd-211-hp",
+                "generationId": "mini-roadster-roadster-2011",
+                "label": "John Cooper Works 1.6L 6MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 211,
+                "torqueNm": 353,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

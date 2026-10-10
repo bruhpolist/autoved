@@ -1,0 +1,59 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "iran-khodro",
+    "group": "iran-khodro",
+    "name": "Iran Khodro",
+    "models": [
+      {
+        "id": "iran-khodro-dena",
+        "makeId": "iran-khodro",
+        "name": "Dena",
+        "yearStart": 2014,
+        "generations": []
+      },
+      {
+        "id": "iran-khodro-paykan",
+        "makeId": "iran-khodro",
+        "name": "Paykan",
+        "yearStart": 1967,
+        "yearEnd": 2005,
+        "generations": []
+      },
+      {
+        "id": "iran-khodro-runna",
+        "makeId": "iran-khodro",
+        "name": "Runna",
+        "yearStart": 2011,
+        "generations": []
+      },
+      {
+        "id": "iran-khodro-samand",
+        "makeId": "iran-khodro",
+        "name": "Samand",
+        "yearStart": 2002,
+        "generations": []
+      },
+      {
+        "id": "iran-khodro-soren",
+        "makeId": "iran-khodro",
+        "name": "Soren",
+        "yearStart": 2007,
+        "generations": []
+      },
+      {
+        "id": "iran-khodro-tara",
+        "makeId": "iran-khodro",
+        "name": "Tara",
+        "yearStart": 2020,
+        "generations": []
+      }
+    ]
+  }
+}

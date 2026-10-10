@@ -1,0 +1,659 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "tvr",
+    "group": "tvr",
+    "name": "TVR",
+    "models": [
+      {
+        "id": "tvr-wedge-series",
+        "makeId": "tvr",
+        "name": "\"Wedge Series\"",
+        "yearStart": 1983,
+        "yearEnd": 1987,
+        "generations": [
+          {
+            "id": "tvr-wedge-series-wedge-series-1983",
+            "modelId": "tvr-wedge-series",
+            "name": "\"Wedge Series\" (1983)",
+            "yearStart": 1983,
+            "yearEnd": 1987,
+            "engines": [
+              {
+                "id": "tvr-wedge-series-wedge-series-1983-280i-v6-5mt-rwd-160-hp",
+                "generationId": "tvr-wedge-series-wedge-series-1983",
+                "label": "280i V6 5MT RWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2792,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-wedge-series-wedge-series-1983-350i-v8-5mt-rwd-200-hp",
+                "generationId": "tvr-wedge-series-wedge-series-1983",
+                "label": "350i V8 5MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3532,
+                "powerHp": 200,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-cerbera",
+        "makeId": "tvr",
+        "name": "Cerbera",
+        "yearStart": 1996,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "tvr-cerbera-cerbera-2000",
+            "modelId": "tvr-cerbera",
+            "name": "Cerbera (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "tvr-cerbera-cerbera-2000-4-0l-speed-six-5mt-350-hp",
+                "generationId": "tvr-cerbera-cerbera-2000",
+                "label": "4.0L Speed Six 5MT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 350,
+                "torqueNm": 448,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-cerbera-cerbera-2000-4-2l-speed-eight-5mt-360-hp",
+                "generationId": "tvr-cerbera-cerbera-2000",
+                "label": "4.2L SPeed Eight 5MT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4185,
+                "powerHp": 360,
+                "torqueNm": 435,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-cerbera-cerbera-2000-4-5l-speed-eight-5mt-420-hp",
+                "generationId": "tvr-cerbera-cerbera-2000",
+                "label": "4.5L Speed Eight 5MT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4475,
+                "powerHp": 420,
+                "torqueNm": 515,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-cerbera-cerbera-2000-4-5l-red-rose-5mt-440-hp",
+                "generationId": "tvr-cerbera-cerbera-2000",
+                "label": "4.5L Red Rose 5MT (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4475,
+                "powerHp": 440,
+                "torqueNm": 545,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tvr-cerbera-cerbera-1996",
+            "modelId": "tvr-cerbera",
+            "name": "Cerbera (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "tvr-cerbera-cerbera-1996-4-0l-speed-six-5mt-fwd-350-hp",
+                "generationId": "tvr-cerbera-cerbera-1996",
+                "label": "4.0L Speed Six 5MT FWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 350,
+                "torqueNm": 448,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-cerbera-cerbera-1996-4-2l-speed-eight-5mt-fwd-360-hp",
+                "generationId": "tvr-cerbera-cerbera-1996",
+                "label": "4.2L Speed Eight 5MT FWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4185,
+                "powerHp": 360,
+                "torqueNm": 435,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-cerbera-cerbera-1996-4-5l-speed-eight-5mt-420-hp",
+                "generationId": "tvr-cerbera-cerbera-1996",
+                "label": "4.5L Speed Eight 5MT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4475,
+                "powerHp": 420,
+                "torqueNm": 515,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-cerbera-cerbera-1996-4-5l-red-rose-5mt-440-hp",
+                "generationId": "tvr-cerbera-cerbera-1996",
+                "label": "4.5L Red Rose 5MT (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4475,
+                "powerHp": 440,
+                "torqueNm": 545,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-chimaera",
+        "makeId": "tvr",
+        "name": "Chimaera",
+        "yearStart": 1992,
+        "yearEnd": 2001,
+        "generations": [
+          {
+            "id": "tvr-chimaera-chimaera-1992",
+            "modelId": "tvr-chimaera",
+            "name": "Chimaera (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "tvr-chimaera-chimaera-1992-4-0l-400-v8-5mt-243-hp",
+                "generationId": "tvr-chimaera-chimaera-1992",
+                "label": "4.0L 400 V8 5MT (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 243,
+                "torqueNm": 366,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-chimaera-chimaera-1992-4-0l-hc-400-v8-5mt-279-hp",
+                "generationId": "tvr-chimaera-chimaera-1992",
+                "label": "4.0L HC 400 V8 5MT (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 279,
+                "torqueNm": 414,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-chimaera-chimaera-1992-430-v8-5mt-284-hp",
+                "generationId": "tvr-chimaera-chimaera-1992",
+                "label": "430 V8 5MT (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4250,
+                "powerHp": 284,
+                "torqueNm": 414,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-chimaera-chimaera-1992-450-v8-5mt-289-hp",
+                "generationId": "tvr-chimaera-chimaera-1992",
+                "label": "450 V8 5MT (289 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4546,
+                "powerHp": 289,
+                "torqueNm": 420,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-chimaera-chimaera-1992-500-v8-5mt-245-hp",
+                "generationId": "tvr-chimaera-chimaera-1992",
+                "label": "500 V8 5MT (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4988,
+                "powerHp": 345,
+                "torqueNm": 434,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-griffith",
+        "makeId": "tvr",
+        "name": "Griffith",
+        "yearStart": 1992,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "tvr-griffith-griffith-2017",
+            "modelId": "tvr-griffith",
+            "name": "Griffith (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "tvr-griffith-griffith-2017-5-0-v8-6mt",
+                "generationId": "tvr-griffith-griffith-2017",
+                "label": "5.0 V8 6MT",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4951,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tvr-griffith-griffith-1992",
+            "modelId": "tvr-griffith",
+            "name": "Griffith (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "tvr-griffith-griffith-1992-4-0l-v8-5mt-rwd-240-hp",
+                "generationId": "tvr-griffith-griffith-1992",
+                "label": "4.0L V8 5MT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3948,
+                "powerHp": 241,
+                "torqueNm": 366,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-griffith-griffith-1992-4-3l-v8-5mt-rwd-280-hp",
+                "generationId": "tvr-griffith-griffith-1992",
+                "label": "4.3L V8 5MT RWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4280,
+                "powerHp": 280,
+                "torqueNm": 414,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-griffith-griffith-1992-5-0l-v8-5mt-rwd-326-hp",
+                "generationId": "tvr-griffith-griffith-1992",
+                "label": "5.0L V8 5MT RWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4997,
+                "powerHp": 326,
+                "torqueNm": 434,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-griffith-griffith-1992-500-v8-5mt-rwd-340-hp",
+                "generationId": "tvr-griffith-griffith-1992",
+                "label": "500 V8 5MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4997,
+                "powerHp": 340,
+                "torqueNm": 475,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-sagaris",
+        "makeId": "tvr",
+        "name": "Sagaris",
+        "yearStart": 2004,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "tvr-sagaris-sagaris-2004",
+            "modelId": "tvr-sagaris",
+            "name": "Sagaris (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-sagaris-sagaris-2004-4-0",
+                "generationId": "tvr-sagaris-sagaris-2004",
+                "label": "4.0",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 380,
+                "torqueNm": 473,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-t350",
+        "makeId": "tvr",
+        "name": "T350",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "tvr-t350-t350-2002",
+            "modelId": "tvr-t350",
+            "name": "T350 (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-t350-t350-2002-3-6",
+                "generationId": "tvr-t350-t350-2002",
+                "label": "3.6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 350,
+                "torqueNm": 391,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-t350-t350-2002-3-6-s",
+                "generationId": "tvr-t350-t350-2002",
+                "label": "3.6 S",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 380,
+                "torqueNm": 396,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tvr-t350-t350-2002-2",
+            "modelId": "tvr-t350",
+            "name": "T350 (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-t350-t350-2002-2-3-6l-5mt-350-hp",
+                "generationId": "tvr-t350-t350-2002-2",
+                "label": "3.6L 5MT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 350,
+                "torqueNm": 391,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-t350-t350-2002-2-3-6l-s-5mt-380-hp",
+                "generationId": "tvr-t350-t350-2002-2",
+                "label": "3.6L S 5MT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 380,
+                "torqueNm": 396,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-tamora",
+        "makeId": "tvr",
+        "name": "Tamora",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "tvr-tamora-tamora-2002",
+            "modelId": "tvr-tamora",
+            "name": "Tamora (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-tamora-tamora-2002-3-6l-v6-5mt-350-hp",
+                "generationId": "tvr-tamora-tamora-2002",
+                "label": "3.6L V6 5MT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 350,
+                "torqueNm": 393,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-tuscan",
+        "makeId": "tvr",
+        "name": "Tuscan",
+        "yearStart": 2001,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "tvr-tuscan-tuscan-2001",
+            "modelId": "tvr-tuscan",
+            "name": "Tuscan (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "tvr-tuscan-tuscan-2001-3-6l-5mt-350-hp",
+                "generationId": "tvr-tuscan-tuscan-2001",
+                "label": "3.6L 5MT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 350,
+                "torqueNm": 389,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-tuscan-r-t-440r-t-400r-typhon",
+        "makeId": "tvr",
+        "name": "Tuscan R/ T 440R/T 400R/ Typhon",
+        "yearStart": 2000,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "tvr-tuscan-r-t-440r-t-400r-typhon-tuscan-r-t-440r-t-400r-typhon-2000",
+            "modelId": "tvr-tuscan-r-t-440r-t-400r-typhon",
+            "name": "Tuscan R/ T 440R/T 400R/ Typhon (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-tuscan-r-t-440r-t-400r-typhon-tuscan-r-t-440r-t-400r-typhon-2000-4-0l-5mt-rwd-400-hp",
+                "generationId": "tvr-tuscan-r-t-440r-t-400r-typhon-tuscan-r-t-440r-t-400r-typhon-2000",
+                "label": "4.0L 5MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 400,
+                "torqueNm": 451,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-tuscan-r-t-440r-t-400r-typhon-tuscan-r-t-440r-t-400r-typhon-2000-4-2l-6mt-rwd-440-hp",
+                "generationId": "tvr-tuscan-r-t-440r-t-400r-typhon-tuscan-r-t-440r-t-400r-typhon-2000",
+                "label": "4.2L 6MT RWD (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4200,
+                "powerHp": 440,
+                "torqueNm": 475,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tvr-tuscan-s",
+        "makeId": "tvr",
+        "name": "Tuscan S",
+        "yearStart": 2001,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "tvr-tuscan-s-tuscan-s-2005",
+            "modelId": "tvr-tuscan-s",
+            "name": "Tuscan S (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-tuscan-s-tuscan-s-2005-4-0",
+                "generationId": "tvr-tuscan-s-tuscan-s-2005",
+                "label": "4.0",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 400,
+                "torqueNm": 451,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tvr-tuscan-s-tuscan-s-convertible-2005",
+            "modelId": "tvr-tuscan-s",
+            "name": "Tuscan S Convertible (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "tvr-tuscan-s-tuscan-s-convertible-2005-4-0l-5mt-rwd-360-hp",
+                "generationId": "tvr-tuscan-s-tuscan-s-convertible-2005",
+                "label": "4.0L 5MT RWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 360,
+                "torqueNm": 420,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-tuscan-s-tuscan-s-convertible-2005-4-0l-5mt-rwd-380-hp",
+                "generationId": "tvr-tuscan-s-tuscan-s-convertible-2005",
+                "label": "4.0L 5MT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 380,
+                "torqueNm": 420,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-tuscan-s-tuscan-s-convertible-2005-4-0l-5mt-rwd-394-hp",
+                "generationId": "tvr-tuscan-s-tuscan-s-convertible-2005",
+                "label": "4.0L 5MT RWD (394 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 394,
+                "torqueNm": 451,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tvr-tuscan-s-tuscan-s-convertible-2005-4-0l-5mt-rwd-400-hp",
+                "generationId": "tvr-tuscan-s-tuscan-s-convertible-2005",
+                "label": "4.0L 5MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 400,
+                "torqueNm": 427,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tvr-tuscan-s-tuscan-s-2001",
+            "modelId": "tvr-tuscan-s",
+            "name": "Tuscan S (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "tvr-tuscan-s-tuscan-s-2001-4-0l-5mt-394-hp",
+                "generationId": "tvr-tuscan-s-tuscan-s-2001",
+                "label": "4.0L 5MT (394 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3996,
+                "powerHp": 394,
+                "torqueNm": 420,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

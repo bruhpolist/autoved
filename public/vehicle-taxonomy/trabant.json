@@ -1,0 +1,32 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "trabant",
+    "group": "trabant",
+    "name": "Trabant",
+    "models": [
+      {
+        "id": "trabant-1-1",
+        "makeId": "trabant",
+        "name": "1.1",
+        "yearStart": 1990,
+        "yearEnd": 1991,
+        "generations": []
+      },
+      {
+        "id": "trabant-601",
+        "makeId": "trabant",
+        "name": "601",
+        "yearStart": 1963,
+        "yearEnd": 1990,
+        "generations": []
+      }
+    ]
+  }
+}

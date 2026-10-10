@@ -1,0 +1,304 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "hummer",
+    "group": "hummer",
+    "name": "Hummer",
+    "models": [
+      {
+        "id": "hummer-h1-2-door-hardtop",
+        "makeId": "hummer",
+        "name": "H1 2 Door Hardtop",
+        "yearStart": 1992,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "hummer-h1-2-door-hardtop-h1-2-door-hardtop-1992",
+            "modelId": "hummer-h1-2-door-hardtop",
+            "name": "H1 2 Door Hardtop (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "hummer-h1-2-door-hardtop-h1-2-door-hardtop-1992-6-5l-v8-4at-awd-197-hp",
+                "generationId": "hummer-h1-2-door-hardtop-h1-2-door-hardtop-1992",
+                "label": "6.5L V8 4AT AWD (197 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6489,
+                "powerHp": 197,
+                "torqueNm": 583,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h1-4-door",
+        "makeId": "hummer",
+        "name": "H1 4 Door",
+        "yearStart": 1992,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "hummer-h1-4-door-h1-4-door-wagon-1992",
+            "modelId": "hummer-h1-4-door",
+            "name": "H1 4 Door Wagon (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "hummer-h1-4-door-h1-4-door-wagon-1992-6-5l-v8-4at-awd-197-hp",
+                "generationId": "hummer-h1-4-door-h1-4-door-wagon-1992",
+                "label": "6.5L V8 4AT AWD (197 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6489,
+                "powerHp": 197,
+                "torqueNm": 583,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "hummer-h1-4-door-h1-4-door-wagon-1992-6-5l-v8-4at-awd-207-hp",
+                "generationId": "hummer-h1-4-door-h1-4-door-wagon-1992",
+                "label": "6.5L V8 4AT AWD (207 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6489,
+                "powerHp": 207,
+                "torqueNm": 597,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h1-4-door-hardtop",
+        "makeId": "hummer",
+        "name": "H1 4 Door Hardtop",
+        "yearStart": 1992,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "hummer-h1-4-door-hardtop-h1-4-door-hardtop-1992",
+            "modelId": "hummer-h1-4-door-hardtop",
+            "name": "H1 4 Door Hardtop (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "hummer-h1-4-door-hardtop-h1-4-door-hardtop-1992-6-5l-v8-4at-awd-197-hp",
+                "generationId": "hummer-h1-4-door-hardtop-h1-4-door-hardtop-1992",
+                "label": "6.5L V8 4AT AWD (197 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6489,
+                "powerHp": 197,
+                "torqueNm": 583,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h1-4-door-opentop",
+        "makeId": "hummer",
+        "name": "H1 4 Door Opentop",
+        "yearStart": 1992,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "hummer-h1-4-door-opentop-h1-4-door-opentop-1992",
+            "modelId": "hummer-h1-4-door-opentop",
+            "name": "H1 4 Door Opentop (1992)",
+            "yearStart": 1992,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "hummer-h1-4-door-opentop-h1-4-door-opentop-1992-6-5l-v8-4at-awd-197-hp",
+                "generationId": "hummer-h1-4-door-opentop-h1-4-door-opentop-1992",
+                "label": "6.5L V8 4AT AWD (197 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6489,
+                "powerHp": 197,
+                "torqueNm": 583,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "hummer-h1-4-door-opentop-h1-4-door-opentop-1992-6-5l-v8-4at-awd-207-hp",
+                "generationId": "hummer-h1-4-door-opentop-h1-4-door-opentop-1992",
+                "label": "6.5L V8 4AT AWD (207 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6489,
+                "powerHp": 207,
+                "torqueNm": 597,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h2",
+        "makeId": "hummer",
+        "name": "H2",
+        "yearStart": 2002,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "hummer-h2-h2-2002",
+            "modelId": "hummer-h2",
+            "name": "H2 (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "hummer-h2-h2-2002-6-0l-v8-4at-322-hp",
+                "generationId": "hummer-h2-h2-2002",
+                "label": "6.0L V8 4AT (322 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 322,
+                "torqueNm": 488,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "hummer-h2-h2-2002-6-0l-v8-4at-329-hp",
+                "generationId": "hummer-h2-h2-2002",
+                "label": "6.0L V8 4AT (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 329,
+                "torqueNm": 495,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h2-sut",
+        "makeId": "hummer",
+        "name": "H2 SUT",
+        "yearStart": 2004,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "hummer-h2-sut-h2-sut-2004",
+            "modelId": "hummer-h2-sut",
+            "name": "H2 SUT (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "hummer-h2-sut-h2-sut-2004-6-0l-v8-4at-329-hp",
+                "generationId": "hummer-h2-sut-h2-sut-2004",
+                "label": "6.0L V8 4AT (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 329,
+                "torqueNm": 495,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h3",
+        "makeId": "hummer",
+        "name": "H3",
+        "yearStart": 2005,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "hummer-h3-h3-2005",
+            "modelId": "hummer-h3",
+            "name": "H3 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "hummer-h3-h3-2005-3-5l-5mt-awd-223-hp",
+                "generationId": "hummer-h3-h3-2005",
+                "label": "3.5L 5MT AWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3460,
+                "powerHp": 223,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "hummer-h3-h3-2005-3-7l-5mt-awd-245-hp",
+                "generationId": "hummer-h3-h3-2005",
+                "label": "3.7L 5MT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3653,
+                "powerHp": 245,
+                "torqueNm": 328,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hummer-h3-alpha",
+        "makeId": "hummer",
+        "name": "H3 Alpha",
+        "yearStart": 2007,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "hummer-h3-alpha-h3-alpha-2007",
+            "modelId": "hummer-h3-alpha",
+            "name": "H3 Alpha (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "hummer-h3-alpha-h3-alpha-2007-5-3l-v8-4at-305-hp",
+                "generationId": "hummer-h3-alpha-h3-alpha-2007",
+                "label": "5.3L V8 4AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 305,
+                "torqueNm": 434,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

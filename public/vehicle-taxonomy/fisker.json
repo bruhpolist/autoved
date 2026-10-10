@@ -1,0 +1,86 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "fisker",
+    "group": "fisker",
+    "name": "Fisker",
+    "models": [
+      {
+        "id": "fisker-karma",
+        "makeId": "fisker",
+        "name": "Karma",
+        "yearStart": 2011,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "fisker-karma-karma-2011",
+            "modelId": "fisker-karma",
+            "name": "Karma (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "fisker-karma-karma-2011-2-0l-1speed-400-hp",
+                "generationId": "fisker-karma-karma-2011",
+                "label": "2.0L 1Speed (400 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2000,
+                "powerHp": 263.6,
+                "torqueNm": 353,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fisker-ocean",
+        "makeId": "fisker",
+        "name": "Ocean",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "fisker-ocean-ocean-2021",
+            "modelId": "fisker-ocean",
+            "name": "Ocean (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "fisker-ocean-ocean-2021-single-motor-fwd-275-hp",
+                "generationId": "fisker-ocean-ocean-2021",
+                "label": "Single Motor FWD (275 HP)",
+                "fuelType": "Electric",
+                "powerHp": 275,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "fisker-ocean-ocean-2021-dual-motor-awd-540-hp",
+                "generationId": "fisker-ocean-ocean-2021",
+                "label": "Dual Motor AWD (540 HP)",
+                "fuelType": "Electric",
+                "powerHp": 540,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "fisker-ocean-ocean-2021-dual-motor-awd-550-hp",
+                "generationId": "fisker-ocean-ocean-2021",
+                "label": "Dual Motor AWD (550 HP)",
+                "fuelType": "Electric",
+                "powerHp": 550,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "cupra",
+    "group": "cupra",
+    "name": "Cupra",
+    "models": [
+      {
+        "id": "cupra-ateca",
+        "makeId": "cupra",
+        "name": "Ateca",
+        "yearStart": 2018,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "cupra-ateca-ateca-2018",
+            "modelId": "cupra-ateca",
+            "name": "Ateca (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "cupra-ateca-ateca-2018-2-0l-tsi-7at-awd-300-hp",
+                "generationId": "cupra-ateca-ateca-2018",
+                "label": "2.0L TSI 7AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-Speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-born",
+        "makeId": "cupra",
+        "name": "Born",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "cupra-born-born-2026",
+            "modelId": "cupra-born",
+            "name": "Born (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "cupra-born-born-2026-61-kwh-rwd-190-hp",
+                "generationId": "cupra-born-born-2026",
+                "label": "61 kWh RWD (190 HP)",
+                "fuelType": "Electric",
+                "powerHp": 190,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cupra-born-born-2026-84-kwh-rwd-231-hp",
+                "generationId": "cupra-born-born-2026",
+                "label": "84 kWh RWD (231 HP)",
+                "fuelType": "Electric",
+                "powerHp": 231,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cupra-born-born-2026-vz-84-kwh-rwd-326-hp",
+                "generationId": "cupra-born-born-2026",
+                "label": "VZ 84 kWh RWD (326 HP)",
+                "fuelType": "Electric",
+                "powerHp": 326,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cupra-born-born-2021",
+            "modelId": "cupra-born",
+            "name": "Born (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "cupra-born-born-2021-45kwh-awd-148-hp",
+                "generationId": "cupra-born-born-2021",
+                "label": "45KWh AWD (148 HP)",
+                "fuelType": "Electric",
+                "powerHp": 148,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-born-born-2021-58-kwh-awd-201-hp",
+                "generationId": "cupra-born-born-2021",
+                "label": "58 KWh AWD (201 HP)",
+                "fuelType": "Electric",
+                "powerHp": 201,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-born-born-2021-58-kwh-awd-228-hp",
+                "generationId": "cupra-born-born-2021",
+                "label": "58 KWh AWD (228 HP)",
+                "fuelType": "Electric",
+                "powerHp": 228,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-born-born-2021-77-kwh-awd-228-hp",
+                "generationId": "cupra-born-born-2021",
+                "label": "77 KWh AWD (228 HP)",
+                "fuelType": "Electric",
+                "powerHp": 228,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-formentor",
+        "makeId": "cupra",
+        "name": "Formentor",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "cupra-formentor-formentor-2024",
+            "modelId": "cupra-formentor",
+            "name": "Formentor (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cupra-formentor-formentor-2024-2-0l-tdi-7at-fwd-150-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "2.0L TDI 7AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 360,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2024-1-5l-tsi-6mt-fwd-150-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "1.5L TSI 6MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2024-2-0l-tsi-7at-fwd-265-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "2.0L TSI 7AT FWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 265,
+                "torqueNm": 370,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2024-2-0l-tsi-7at-awd-333-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "2.0L TSI 7AT AWD (333 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 333,
+                "torqueNm": 420,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2024-1-5l-etsi-mhev-7at-fwd-150-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "1.5L eTSI MHEV 7AT FWD (150 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2024-1-5l-tsi-phev-6at-fwd-204-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (204 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2024-1-5l-tsi-phev-6at-fwd-272-hp",
+                "generationId": "cupra-formentor-formentor-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (272 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 177,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cupra-formentor-formentor-2020",
+            "modelId": "cupra-formentor",
+            "name": "Formentor (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cupra-formentor-formentor-2020-2-0l-tdi-evo-7at-awd-150-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "2.0L TDI EVO 7AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 360,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-2-0l-tdi-evo-6mt-fwd-150-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "2.0L TDI EVO 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 340,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-1-5l-tsi-6mt-fwd-150-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "1.5L TSI 6MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-1-5l-tsi-7at-fwd-150-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "1.5L TSI 7AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-2-0l-tsi-7at-awd-190-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "2.0L TSI 7AT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 190,
+                "torqueNm": 320,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-2-0l-tsi-7at-fwd-245-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "2.0L TSI 7AT FWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 245,
+                "torqueNm": 370,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-vz-2-0l-tsi-7at-4drive-310-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "VZ 2.0L TSI 7AT 4DRIVE (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 310,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-vz5-2-5l-tsi-7at-awd-390-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "VZ5 2.5L TSI 7AT AWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 2480,
+                "powerHp": 310,
+                "torqueNm": 480,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-1-4l-tsi-6at-fwd-204-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "1.4L TSI 6AT FWD (204 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1395,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-formentor-formentor-2020-1-4l-tsi-6at-fwd-245-hp",
+                "generationId": "cupra-formentor-formentor-2020",
+                "label": "1.4L TSI 6AT FWD (245 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1395,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-leon",
+        "makeId": "cupra",
+        "name": "Leon",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "cupra-leon-leon-2024",
+            "modelId": "cupra-leon",
+            "name": "Leon (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cupra-leon-leon-2024-2-0l-tdi-7at-fwd-150-hp",
+                "generationId": "cupra-leon-leon-2024",
+                "label": "2.0L TDI 7AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 360,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2024-1-5l-tsi-6mt-fwd-150-hp",
+                "generationId": "cupra-leon-leon-2024",
+                "label": "1.5L TSI 6MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2024-2-0l-tsi-7at-fwd-300-hp",
+                "generationId": "cupra-leon-leon-2024",
+                "label": "2.0L TSI 7AT FWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2024-1-5l-mhev-7at-fwd-150-hp",
+                "generationId": "cupra-leon-leon-2024",
+                "label": "1.5L MHEV 7AT FWD (150 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2024-1-5l-tsi-phev-6at-fwd-204-hp",
+                "generationId": "cupra-leon-leon-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (204 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2024-1-5l-tsi-phev-6at-fwd-272-hp",
+                "generationId": "cupra-leon-leon-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (272 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 177,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cupra-leon-leon-2020",
+            "modelId": "cupra-leon",
+            "name": "Leon (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cupra-leon-leon-2020-2-0l-tsi-fwd-245-hp",
+                "generationId": "cupra-leon-leon-2020",
+                "label": "2.0L TSI FWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 245,
+                "torqueNm": 370,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2020-2-0l-tsi-fwd-300-hp",
+                "generationId": "cupra-leon-leon-2020",
+                "label": "2.0L TSI FWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-leon-2020-1-4l-tsi-phev-fwd-245-hp",
+                "generationId": "cupra-leon-leon-2020",
+                "label": "1.4L TSI PHEV FWD (245 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1395,
+                "powerHp": 245,
+                "torqueNm": 400,
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-leon-sportstourer",
+        "makeId": "cupra",
+        "name": "Leon Sportstourer",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "cupra-leon-sportstourer-leon-sportstourer-2024",
+            "modelId": "cupra-leon-sportstourer",
+            "name": "Leon Sportstourer (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2024-2-0l-tdi-7at-fwd-150-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2024",
+                "label": "2.0L TDI 7AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 360,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2024-2-0l-tsi-4drive-7at-awd-333-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2024",
+                "label": "2.0L TSI 4Drive 7AT AWD (333 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 333,
+                "torqueNm": 420,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2024-1-5l-tsi-phev-6at-fwd-204-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (204 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2024-1-5l-tsi-phev-6at-fwd-272-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (272 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 177,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "cupra-leon-sportstourer-leon-sportstourer-2020",
+            "modelId": "cupra-leon-sportstourer",
+            "name": "Leon Sportstourer (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-1-6l-tdi-5mt-start-and-stop-fwd-115-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "1.6L TDI 5MT Start & Stop FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 115,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-2-0l-tdi-cr-6mt-start-and-stop-fwd-150-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "2.0L TDI CR 6MT Start & Stop FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 340,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-2-0l-tdi-cr-7at-start-and-stop-fwd-150-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "2.0L TDI CR 7AT Start & Stop FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 150,
+                "torqueNm": 340,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-1-0l-ecotsi-6mt-start-and-stop-fwd-115-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "1.0L EcoTSi 6MT Start & Stop FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 115,
+                "torqueNm": 200,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-1-5l-ecotsi-evo-6mt-start-and-stop-fwd-130-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "1.5L EcoTSI Evo 6MT Start & Stop FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 130,
+                "torqueNm": 200,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-1-5l-ecotsi-evo-6mt-start-and-stop-fwd-150-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "1.5L EcoTSI Evo 6MT Start & Stop FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 200,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-leon-sportstourer-leon-sportstourer-2020-1-5l-ecotsi-evo-7at-start-and-stop-fwd-150-hp",
+                "generationId": "cupra-leon-sportstourer-leon-sportstourer-2020",
+                "label": "1.5L EcoTSI Evo 7AT Start & Stop FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 200,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-raval",
+        "makeId": "cupra",
+        "name": "Raval",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "cupra-raval-raval-2026",
+            "modelId": "cupra-raval",
+            "name": "Raval (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "cupra-raval-raval-2026-37-kwh-fwd-115-hp",
+                "generationId": "cupra-raval-raval-2026",
+                "label": "37 KWh FWD (115 HP)",
+                "fuelType": "Electric",
+                "powerHp": 115
+              },
+              {
+                "id": "cupra-raval-raval-2026-37-kwh-fwd-135-hp",
+                "generationId": "cupra-raval-raval-2026",
+                "label": "37 KWh FWD (135 HP)",
+                "fuelType": "Electric",
+                "powerHp": 135
+              },
+              {
+                "id": "cupra-raval-raval-2026-52-kwh-210-hp",
+                "generationId": "cupra-raval-raval-2026",
+                "label": "52 KWh (210 HP)",
+                "fuelType": "Electric",
+                "powerHp": 210,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-raval-raval-2026-52-kwh-225-hp",
+                "generationId": "cupra-raval-raval-2026",
+                "label": "52 KWh (225 HP)",
+                "fuelType": "Electric",
+                "powerHp": 225,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-tavascan",
+        "makeId": "cupra",
+        "name": "Tavascan",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "cupra-tavascan-tavascan-2023",
+            "modelId": "cupra-tavascan",
+            "name": "Tavascan (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "cupra-tavascan-tavascan-2023-single-motor-82-kwh-rwd-286-hp",
+                "generationId": "cupra-tavascan-tavascan-2023",
+                "label": "Single motor 82 KWh RWD (286 HP)",
+                "fuelType": "Electric",
+                "powerHp": 286,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "cupra-tavascan-tavascan-2023-dual-motor-82-kwh-awd-340-hp",
+                "generationId": "cupra-tavascan-tavascan-2023",
+                "label": "Dual motor 82 KWh AWD (340 HP)",
+                "fuelType": "Electric",
+                "powerHp": 340,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cupra-terramar",
+        "makeId": "cupra",
+        "name": "Terramar",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "cupra-terramar-terramar-2024",
+            "modelId": "cupra-terramar",
+            "name": "Terramar (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "cupra-terramar-terramar-2024-1-5l-etsi-mhev-7at-fwd-150-hp",
+                "generationId": "cupra-terramar-terramar-2024",
+                "label": "1.5L eTSI MHEV 7AT FWD (150 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-terramar-terramar-2024-1-5l-tsi-phev-6at-fwd-272-hp",
+                "generationId": "cupra-terramar-terramar-2024",
+                "label": "1.5L TSI PHEV 6AT FWD (272 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 177,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "cupra-terramar-terramar-2024-2-0l-tsi-7at-awd-265-hp",
+                "generationId": "cupra-terramar-terramar-2024",
+                "label": "2.0L TSI 7AT AWD (265 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1984,
+                "powerHp": 265,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

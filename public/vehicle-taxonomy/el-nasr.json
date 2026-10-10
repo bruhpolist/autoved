@@ -1,0 +1,88 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "el-nasr",
+    "group": "el-nasr",
+    "name": "El Nasr",
+    "models": [
+      {
+        "id": "el-nasr-128",
+        "makeId": "el-nasr",
+        "name": "128",
+        "yearStart": 1974,
+        "yearEnd": 2009,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-1300",
+        "makeId": "el-nasr",
+        "name": "1300",
+        "yearStart": 1971,
+        "yearEnd": 1985,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-133",
+        "makeId": "el-nasr",
+        "name": "133",
+        "yearStart": 1977,
+        "yearEnd": 1990,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-1500",
+        "makeId": "el-nasr",
+        "name": "1500",
+        "yearStart": 1971,
+        "yearEnd": 1985,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-dogan",
+        "makeId": "el-nasr",
+        "name": "Dogan",
+        "yearStart": 1992,
+        "yearEnd": 2007,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-florida",
+        "makeId": "el-nasr",
+        "name": "Florida",
+        "yearStart": 1990,
+        "yearEnd": 2009,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-nasr-jeep",
+        "makeId": "el-nasr",
+        "name": "Nasr Jeep",
+        "yearStart": 1980,
+        "yearEnd": 2010,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-polonez",
+        "makeId": "el-nasr",
+        "name": "Polonez",
+        "yearStart": 1986,
+        "yearEnd": 2002,
+        "generations": []
+      },
+      {
+        "id": "el-nasr-shahin",
+        "makeId": "el-nasr",
+        "name": "Shahin",
+        "yearStart": 1985,
+        "yearEnd": 2000,
+        "generations": []
+      }
+    ]
+  }
+}

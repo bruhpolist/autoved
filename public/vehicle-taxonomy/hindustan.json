@@ -1,0 +1,178 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "hindustan",
+    "group": "hindustan",
+    "name": "Hindustan",
+    "models": [
+      {
+        "id": "hindustan-ambassador",
+        "makeId": "hindustan",
+        "name": "Ambassador",
+        "yearStart": 1959,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "hindustan-ambassador-ambassador-1959",
+            "modelId": "hindustan-ambassador",
+            "name": "Ambassador (1959)",
+            "yearStart": 1959,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "hindustan-ambassador-ambassador-1959-1-5l-d-4mt-rwd-37-hp",
+                "generationId": "hindustan-ambassador-ambassador-1959",
+                "label": "1.5L D 4MT RWD (37 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1489,
+                "powerHp": 37,
+                "torqueNm": 83,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "hindustan-ambassador-ambassador-1959-2-0l-d-5mt-rwd-51-hp",
+                "generationId": "hindustan-ambassador-ambassador-1959",
+                "label": "2.0L D 5MT RWD (51 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 52,
+                "torqueNm": 106,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "hindustan-ambassador-ambassador-1959-1-8l-5mt-rwd-75-hp",
+                "generationId": "hindustan-ambassador-ambassador-1959",
+                "label": "1.8L 5MT RWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1817,
+                "powerHp": 75,
+                "torqueNm": 135,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "hindustan-ambassador-ambassador-1959-1-5l-cng-lpg-4mt-rwd-39-hp",
+                "generationId": "hindustan-ambassador-ambassador-1959",
+                "label": "1.5L CNG/LPG 4MT RWD (39 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1489,
+                "powerHp": 39,
+                "torqueNm": 82,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "hindustan-ambassador-ambassador-1959-1-8l-cng-lpg-5mt-rwd-75-hp",
+                "generationId": "hindustan-ambassador-ambassador-1959",
+                "label": "1.8L CNG/LPG 5MT RWD (75 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1817,
+                "powerHp": 75,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hindustan-pushpak-trekker",
+        "makeId": "hindustan",
+        "name": "Pushpak/Trekker",
+        "yearStart": 1999,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "hindustan-pushpak-trekker-pushpak-trekker-1999",
+            "modelId": "hindustan-pushpak-trekker",
+            "name": "Pushpak/Trekker (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "hindustan-pushpak-trekker-pushpak-trekker-1999-1-5-d",
+                "generationId": "hindustan-pushpak-trekker-pushpak-trekker-1999",
+                "label": "1.5 D",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1489,
+                "powerHp": 38,
+                "torqueNm": 80,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "hindustan-pushpak-trekker-pushpak-trekker-1999-2-0-d",
+                "generationId": "hindustan-pushpak-trekker-pushpak-trekker-1999",
+                "label": "2.0 D",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 51,
+                "torqueNm": 106,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hindustan-rtv-ranger",
+        "makeId": "hindustan",
+        "name": "RTV/Ranger",
+        "yearStart": 1998,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "hindustan-rtv-ranger-rtv-ranger-1998",
+            "modelId": "hindustan-rtv-ranger",
+            "name": "RTV/Ranger (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "hindustan-rtv-ranger-rtv-ranger-1998-2-0-d",
+                "generationId": "hindustan-rtv-ranger-rtv-ranger-1998",
+                "label": "2.0 D",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 54,
+                "torqueNm": 108,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "hindustan-rtv-ranger-rtv-ranger-1998-1-8-cng",
+                "generationId": "hindustan-rtv-ranger-rtv-ranger-1998",
+                "label": "1.8 CNG",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1817,
+                "powerHp": 73,
+                "torqueNm": 135,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

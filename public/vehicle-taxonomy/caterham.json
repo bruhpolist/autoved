@@ -1,0 +1,305 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "caterham",
+    "group": "caterham",
+    "name": "Caterham",
+    "models": [
+      {
+        "id": "caterham-classic",
+        "makeId": "caterham",
+        "name": "Classic",
+        "yearStart": 2000,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "caterham-classic-classic-2000",
+            "modelId": "caterham-classic",
+            "name": "Classic (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "caterham-classic-classic-2000-1-4-5mt-105-hp",
+                "generationId": "caterham-classic-classic-2000",
+                "label": "1.4 5MT (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1400,
+                "powerHp": 105,
+                "torqueNm": 129,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-csr",
+        "makeId": "caterham",
+        "name": "CSR",
+        "yearStart": 2005,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "caterham-csr-csr-2005",
+            "modelId": "caterham-csr",
+            "name": "CSR (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "caterham-csr-csr-2005-2-3-5mt-200-hp",
+                "generationId": "caterham-csr-csr-2005",
+                "label": "2.3 5MT (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 203,
+                "torqueNm": 224,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "caterham-csr-csr-2005-2-3-6mt-260-hp",
+                "generationId": "caterham-csr-csr-2005",
+                "label": "2.3 6MT (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 264,
+                "torqueNm": 271,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-roadsport",
+        "makeId": "caterham",
+        "name": "Roadsport",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "caterham-roadsport-roadsport-2007",
+            "modelId": "caterham-roadsport",
+            "name": "Roadsport (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "caterham-roadsport-roadsport-2007-1-6l-5mt-rwd-127-hp",
+                "generationId": "caterham-roadsport-roadsport-2007",
+                "label": "1.6L 5MT RWD (127 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1595,
+                "powerHp": 126,
+                "torqueNm": 163,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "caterham-roadsport-roadsport-2007-1-6l-5mt-rwd-142-hp",
+                "generationId": "caterham-roadsport-roadsport-2007",
+                "label": "1.6L 5MT RWD (142 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1595,
+                "powerHp": 141,
+                "torqueNm": 163,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "caterham-roadsport-roadsport-2007-2-0l-5mt-duratec-rwd-177-hp",
+                "generationId": "caterham-roadsport-roadsport-2007",
+                "label": "2.0L 5MT Duratec RWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 177,
+                "torqueNm": 188,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-seven-160",
+        "makeId": "caterham",
+        "name": "Seven 160",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "caterham-seven-160-seven-160-2013",
+            "modelId": "caterham-seven-160",
+            "name": "Seven 160 (2013)",
+            "yearStart": 2013,
+            "engines": [
+              {
+                "id": "caterham-seven-160-seven-160-2013-0-66-80-hp",
+                "generationId": "caterham-seven-160-seven-160-2013",
+                "label": "0.66 (80 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 660,
+                "powerHp": 81,
+                "torqueNm": 107,
+                "transmission": "5-speed, manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-seven-620",
+        "makeId": "caterham",
+        "name": "Seven 620",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "caterham-seven-620-seven-620-2013",
+            "modelId": "caterham-seven-620",
+            "name": "Seven 620 (2013)",
+            "yearStart": 2013,
+            "engines": [
+              {
+                "id": "caterham-seven-620-seven-620-2013-r-2-0-duratec-314-hp",
+                "generationId": "caterham-seven-620-seven-620-2013",
+                "label": "R 2.0 Duratec (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 314,
+                "torqueNm": 297,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-superlight",
+        "makeId": "caterham",
+        "name": "Superlight",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "caterham-superlight-superlight-2013",
+            "modelId": "caterham-superlight",
+            "name": "Superlight (2013)",
+            "yearStart": 2013,
+            "engines": [
+              {
+                "id": "caterham-superlight-superlight-2013-r400-2-0-duratec-213-hp",
+                "generationId": "caterham-superlight-superlight-2013",
+                "label": "R400 2.0 Duratec (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 213,
+                "torqueNm": 203,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "caterham-superlight-superlight-2013-r500-2-0-duratec-266-hp",
+                "generationId": "caterham-superlight-superlight-2013",
+                "label": "R500 2.0 Duratec (266 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 267,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-supersport",
+        "makeId": "caterham",
+        "name": "Supersport",
+        "yearStart": 2012,
+        "generations": [
+          {
+            "id": "caterham-supersport-supersport-2012",
+            "modelId": "caterham-supersport",
+            "name": "Supersport (2012)",
+            "yearStart": 2012,
+            "engines": [
+              {
+                "id": "caterham-supersport-supersport-2012-1-6-142-hp",
+                "generationId": "caterham-supersport-supersport-2012",
+                "label": "1.6 (142 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 142,
+                "torqueNm": 163,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "caterham-supersport-supersport-2012-r-2-0-duratec-182-hp",
+                "generationId": "caterham-supersport-supersport-2012",
+                "label": "R 2.0 Duratec (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 182,
+                "torqueNm": 194,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caterham-the-super-seven-1600",
+        "makeId": "caterham",
+        "name": "The Super Seven 1600",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "caterham-the-super-seven-1600-the-super-seven-1600-2020",
+            "modelId": "caterham-the-super-seven-1600",
+            "name": "The Super Seven 1600 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "caterham-the-super-seven-1600-the-super-seven-1600-2020-1-6l-5mt-135-hp",
+                "generationId": "caterham-the-super-seven-1600-the-super-seven-1600-2020",
+                "label": "1.6L 5MT (135 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 136.9,
+                "torqueNm": 165,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

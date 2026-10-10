@@ -1,0 +1,37 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "foton",
+    "group": "foton",
+    "name": "Foton",
+    "models": [
+      {
+        "id": "foton-sauvana",
+        "makeId": "foton",
+        "name": "Sauvana",
+        "yearStart": 2015,
+        "generations": []
+      },
+      {
+        "id": "foton-tunland",
+        "makeId": "foton",
+        "name": "Tunland",
+        "yearStart": 2012,
+        "generations": []
+      },
+      {
+        "id": "foton-view",
+        "makeId": "foton",
+        "name": "View",
+        "yearStart": 2008,
+        "generations": []
+      }
+    ]
+  }
+}

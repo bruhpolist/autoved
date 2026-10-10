@@ -1,0 +1,44 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "jetour",
+    "group": "jetour",
+    "name": "Jetour",
+    "models": [
+      {
+        "id": "jetour-dashing",
+        "makeId": "jetour",
+        "name": "Dashing",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "jetour-t2",
+        "makeId": "jetour",
+        "name": "T2",
+        "yearStart": 2023,
+        "generations": []
+      },
+      {
+        "id": "jetour-x70",
+        "makeId": "jetour",
+        "name": "X70",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "jetour-x90",
+        "makeId": "jetour",
+        "name": "X90",
+        "yearStart": 2019,
+        "generations": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "vinfast",
+    "group": "vinfast",
+    "name": "VinFast",
+    "models": [
+      {
+        "id": "vinfast-vf-8",
+        "makeId": "vinfast",
+        "name": "VF 8",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "vinfast-vf-8-vf-8-2022",
+            "modelId": "vinfast-vf-8",
+            "name": "VF 8 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "vinfast-vf-8-vf-8-2022-enhanced-range-87-7-kwh-awd-348-hp",
+                "generationId": "vinfast-vf-8-vf-8-2022",
+                "label": "Enhanced Range 87.7 kWh AWD (348 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 348,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "vinfast-vf-8-vf-8-2022-standard-range-82-kwh-awd-348-hp",
+                "generationId": "vinfast-vf-8-vf-8-2022",
+                "label": "Standard Range 82 kWh AWD (348 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 348,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "vinfast-vf-8-vf-8-2022-enhanced-range-87-7-kwh-402-hp",
+                "generationId": "vinfast-vf-8-vf-8-2022",
+                "label": "Enhanced Range 87.7 kWh (402 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 402,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "vinfast-vf-8-vf-8-2022-standard-range-82-kwh-awd-402-hp",
+                "generationId": "vinfast-vf-8-vf-8-2022",
+                "label": "Standard Range 82 kWh AWD (402 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 402,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vinfast-vf-9",
+        "makeId": "vinfast",
+        "name": "VF 9",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "vinfast-vf-9-vf-9-2022",
+            "modelId": "vinfast-vf-9",
+            "name": "VF 9 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "vinfast-vf-9-vf-9-2022-enhanced-range-123-kwh-awd-402-hp",
+                "generationId": "vinfast-vf-9-vf-9-2022",
+                "label": "Enhanced Range 123 kWh AWD (402 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 402,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "vinfast-vf-9-vf-9-2022-standard-range-92-kwh-awd-402-hp",
+                "generationId": "vinfast-vf-9-vf-9-2022",
+                "label": "Standard Range 92 kWh AWD (402 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 402,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

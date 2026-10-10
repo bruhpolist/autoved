@@ -1,0 +1,62 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "rover",
+    "group": "rover",
+    "name": "Rover",
+    "models": [
+      {
+        "id": "rover-100-cabrio",
+        "makeId": "rover",
+        "name": "100 Cabrio",
+        "yearStart": 1994,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "rover-100-cabrio-100-cabrio-1994",
+            "modelId": "rover-100-cabrio",
+            "name": "100 Cabrio (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "rover-100-cabrio-100-cabrio-1994-114-1-4l-fwd-102-hp",
+                "generationId": "rover-100-cabrio-100-cabrio-1994",
+                "label": "114 1.4L FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 12,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "rover-100-cabrio-100-cabrio-1994-111-fwd-60-hp",
+                "generationId": "rover-100-cabrio-100-cabrio-1994",
+                "label": "111 FWD (60 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 60,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "rover-100-cabrio-100-cabrio-1994-114-1-4l-5mt-fwd-75-hp",
+                "generationId": "rover-100-cabrio-100-cabrio-1994",
+                "label": "114 1.4L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 75,
+                "torqueNm": 117,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

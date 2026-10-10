@@ -1,0 +1,1013 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "rolls-royce",
+    "group": "rolls-royce",
+    "name": "Rolls-Royce",
+    "models": [
+      {
+        "id": "rolls-royce-arcadia",
+        "makeId": "rolls-royce",
+        "name": "Arcadia",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "rolls-royce-arcadia-arcadia-2024",
+            "modelId": "rolls-royce-arcadia",
+            "name": "Arcadia (2024)",
+            "yearStart": 2024,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-camargue",
+        "makeId": "rolls-royce",
+        "name": "Camargue",
+        "yearStart": 1975,
+        "yearEnd": 1986,
+        "generations": [
+          {
+            "id": "rolls-royce-camargue-camargue-1975",
+            "modelId": "rolls-royce-camargue",
+            "name": "Camargue (1975)",
+            "yearStart": 1975,
+            "yearEnd": 1986,
+            "engines": [
+              {
+                "id": "rolls-royce-camargue-camargue-1975-6-75l-v8-3at-192-hp",
+                "generationId": "rolls-royce-camargue-camargue-1975",
+                "label": "6.75L V8 3AT (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 192,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-corniche",
+        "makeId": "rolls-royce",
+        "name": "Corniche",
+        "yearStart": 1971,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "rolls-royce-corniche-corniche-2000",
+            "modelId": "rolls-royce-corniche",
+            "name": "Corniche (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "rolls-royce-corniche-corniche-2000-6-75l-v8-4at-rwd-325-hp",
+                "generationId": "rolls-royce-corniche-corniche-2000",
+                "label": "6.75L V8 4AT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 325,
+                "torqueNm": 738,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-corniche-corniche-1971",
+            "modelId": "rolls-royce-corniche",
+            "name": "Corniche (1971)",
+            "yearStart": 1971,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "rolls-royce-corniche-corniche-1971-6-75l-v8-3at-rwd-218-hp",
+                "generationId": "rolls-royce-corniche-corniche-1971",
+                "label": "6.75L V8 3AT RWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 218,
+                "torqueNm": 440,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-cullinan",
+        "makeId": "rolls-royce",
+        "name": "Cullinan",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "rolls-royce-cullinan-cullinan-2024",
+            "modelId": "rolls-royce-cullinan",
+            "name": "Cullinan (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "rolls-royce-cullinan-cullinan-2024-6-75l-v12-8at-awd-571-hp",
+                "generationId": "rolls-royce-cullinan-cullinan-2024",
+                "label": "6.75L V12 8AT AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6751,
+                "powerHp": 570.8,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-cullinan-cullinan-2018",
+            "modelId": "rolls-royce-cullinan",
+            "name": "Cullinan (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "rolls-royce-cullinan-cullinan-2018-6-75l-v12-8at-awd-571-hp",
+                "generationId": "rolls-royce-cullinan-cullinan-2018",
+                "label": "6.75L V12 8AT AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6751,
+                "powerHp": 570.8,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-dawn",
+        "makeId": "rolls-royce",
+        "name": "Dawn",
+        "yearStart": 2016,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "rolls-royce-dawn-dawn-2016",
+            "modelId": "rolls-royce-dawn",
+            "name": "Dawn (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "rolls-royce-dawn-dawn-2016-6-6l-v12-8at-rwd-571-hp",
+                "generationId": "rolls-royce-dawn-dawn-2016",
+                "label": "6.6L V12 8AT RWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 571,
+                "torqueNm": 820,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-dawn-dawn-2016-6-6l-v12-8at-rwd-601-hp",
+                "generationId": "rolls-royce-dawn-dawn-2016",
+                "label": "6.6L V12 8AT RWD (601 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 601,
+                "torqueNm": 840,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-flying-spur",
+        "makeId": "rolls-royce",
+        "name": "Flying Spur",
+        "yearStart": 1994,
+        "yearEnd": 1995,
+        "generations": [
+          {
+            "id": "rolls-royce-flying-spur-flying-spur-1994",
+            "modelId": "rolls-royce-flying-spur",
+            "name": "Flying Spur (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "rolls-royce-flying-spur-flying-spur-1994-6-75-v8",
+                "generationId": "rolls-royce-flying-spur-flying-spur-1994",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 304,
+                "torqueNm": 601,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-ghost",
+        "makeId": "rolls-royce",
+        "name": "Ghost",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "rolls-royce-ghost-ghost-2020",
+            "modelId": "rolls-royce-ghost",
+            "name": "Ghost (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "rolls-royce-ghost-ghost-2020-6-75l-v12-8at-awd-571-hp",
+                "generationId": "rolls-royce-ghost-ghost-2020",
+                "label": "6.75L V12 8AT AWD (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 571,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-ghost-ghost-2020-6-75l-v12-8at-awd-ewb-571-hp",
+                "generationId": "rolls-royce-ghost-ghost-2020",
+                "label": "6.75L V12 8AT AWD EWB (571 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 571,
+                "torqueNm": 850,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-ghost-ghost-2020-black-badge-6-75l-v12-8at-awd-600-hp",
+                "generationId": "rolls-royce-ghost-ghost-2020",
+                "label": "Black Badge 6.75L V12 8AT AWD (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 600,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-ghost-ghost-2014",
+            "modelId": "rolls-royce-ghost",
+            "name": "Ghost (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "rolls-royce-ghost-ghost-2014-6-6l-v12-twinturbo-8at-570-hp",
+                "generationId": "rolls-royce-ghost-ghost-2014",
+                "label": "6.6L V12 TwinTurbo 8AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 570,
+                "torqueNm": 782,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-ghost-ghost-2014-6-6l-v12-twinturbo-8at-612-hp",
+                "generationId": "rolls-royce-ghost-ghost-2014",
+                "label": "6.6L V12 TwinTurbo 8AT (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 612,
+                "torqueNm": 840,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-ghost-ghost-2009",
+            "modelId": "rolls-royce-ghost",
+            "name": "Ghost (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "rolls-royce-ghost-ghost-2009-6-6l-v12-8at-rwd-563-hp",
+                "generationId": "rolls-royce-ghost-ghost-2009",
+                "label": "6.6L V12 8AT RWD (563 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 571,
+                "torqueNm": 780,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-ghost-ghost-2009-6-6l-v12-vspec-8at-rwd-593-hp",
+                "generationId": "rolls-royce-ghost-ghost-2009",
+                "label": "6.6L V12 Vspec 8AT RWD (593 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 593,
+                "torqueNm": 780,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-la-rose-noire",
+        "makeId": "rolls-royce",
+        "name": "La Rose Noire",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "rolls-royce-la-rose-noire-la-rose-noire-2023",
+            "modelId": "rolls-royce-la-rose-noire",
+            "name": "La Rose Noire (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "rolls-royce-la-rose-noire-la-rose-noire-2023-6-75l-v12-awd-593-hp",
+                "generationId": "rolls-royce-la-rose-noire-la-rose-noire-2023",
+                "label": "6.75L V12 AWD (593 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 593,
+                "torqueNm": 840,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-park-ward",
+        "makeId": "rolls-royce",
+        "name": "Park Ward",
+        "yearStart": 1995,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "rolls-royce-park-ward-park-ward-2000",
+            "modelId": "rolls-royce-park-ward",
+            "name": "Park Ward (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "rolls-royce-park-ward-park-ward-2000-5-4-v12",
+                "generationId": "rolls-royce-park-ward-park-ward-2000",
+                "label": "5.4 V12",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5379,
+                "powerHp": 326,
+                "torqueNm": 489,
+                "transmission": "Automatic, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-park-ward-park-ward-1995",
+            "modelId": "rolls-royce-park-ward",
+            "name": "Park Ward (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "rolls-royce-park-ward-park-ward-1995-6-75l-v8",
+                "generationId": "rolls-royce-park-ward-park-ward-1995",
+                "label": "6.75L V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-phantom",
+        "makeId": "rolls-royce",
+        "name": "Phantom",
+        "yearStart": 1925,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "rolls-royce-phantom-phantom-2017",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2017-6-75-v12-8at-563-hp",
+                "generationId": "rolls-royce-phantom-phantom-2017",
+                "label": "6.75 V12 8AT (563 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6752,
+                "powerHp": 571,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2012",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2012-6-75l-v12-6at-rwd-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2012",
+                "label": "6.75L V12 6AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6752,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2012-2",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2012-2-6-75-v12-8at-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2012-2",
+                "label": "6.75 V12 8AT (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6749,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2009",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2009-6-75l-v12-6at-rwd-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2009",
+                "label": "6.75L V12 6AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6752,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2008",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2008-6-75-v12-6at-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2008",
+                "label": "6.75 V12 6AT (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6749,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2007",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2007-6-75-v12-6at-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2007",
+                "label": "6.75 V12 6AT (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6749,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2005",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2005-6-75-v12-6at-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2005",
+                "label": "6.75 V12 6AT (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6749,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-2003",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-2003-6-75-v12-6at-460-hp",
+                "generationId": "rolls-royce-phantom-phantom-2003",
+                "label": "6.75 V12 6AT (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6749,
+                "powerHp": 460,
+                "torqueNm": 720,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-1936",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (1936)",
+            "yearStart": 1936,
+            "yearEnd": 1939,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-1936-7-3-v12",
+                "generationId": "rolls-royce-phantom-phantom-1936",
+                "label": "7.3 V12",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7340,
+                "powerHp": 165,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-1930",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (1930)",
+            "yearStart": 1930,
+            "yearEnd": 1936,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-1930-7-7",
+                "generationId": "rolls-royce-phantom-phantom-1930",
+                "label": "7.7",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 7668,
+                "powerHp": 120,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-1929",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (1929)",
+            "yearStart": 1929,
+            "yearEnd": 1936,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-1929-7-7",
+                "generationId": "rolls-royce-phantom-phantom-1929",
+                "label": "7.7",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 7668,
+                "powerHp": 120,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-1929-2",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (1929)",
+            "yearStart": 1929,
+            "yearEnd": 1936,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-1929-2-7-7",
+                "generationId": "rolls-royce-phantom-phantom-1929-2",
+                "label": "7.7",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 7668,
+                "powerHp": 120,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-phantom-phantom-1925",
+            "modelId": "rolls-royce-phantom",
+            "name": "Phantom (1925)",
+            "yearStart": 1925,
+            "yearEnd": 1931,
+            "engines": [
+              {
+                "id": "rolls-royce-phantom-phantom-1925-7-7",
+                "generationId": "rolls-royce-phantom-phantom-1925",
+                "label": "7.7",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 7668,
+                "powerHp": 95,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-silver-dawn",
+        "makeId": "rolls-royce",
+        "name": "Silver Dawn",
+        "yearStart": 1949,
+        "yearEnd": 1999,
+        "generations": [
+          {
+            "id": "rolls-royce-silver-dawn-silver-dawn-1996",
+            "modelId": "rolls-royce-silver-dawn",
+            "name": "Silver Dawn (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-dawn-silver-dawn-1996-6-75-v8",
+                "generationId": "rolls-royce-silver-dawn-silver-dawn-1996",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-silver-dawn-silver-dawn-1949",
+            "modelId": "rolls-royce-silver-dawn",
+            "name": "Silver Dawn (1949)",
+            "yearStart": 1949,
+            "yearEnd": 1955,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-dawn-silver-dawn-1949-4-2l-4mt",
+                "generationId": "rolls-royce-silver-dawn-silver-dawn-1949",
+                "label": "4.2L 4MT",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4260,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-silver-dawn-silver-dawn-1949-4-6l-4mt",
+                "generationId": "rolls-royce-silver-dawn-silver-dawn-1949",
+                "label": "4.6L 4MT",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4566,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-silver-seraph",
+        "makeId": "rolls-royce",
+        "name": "Silver Seraph",
+        "yearStart": 1998,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "rolls-royce-silver-seraph-silver-seraph-1998",
+            "modelId": "rolls-royce-silver-seraph",
+            "name": "Silver Seraph (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-seraph-silver-seraph-1998-5-4l-v12-5at-326-hp",
+                "generationId": "rolls-royce-silver-seraph-silver-seraph-1998",
+                "label": "5.4L V12 5AT (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5379,
+                "powerHp": 326,
+                "torqueNm": 489,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-silver-shadow",
+        "makeId": "rolls-royce",
+        "name": "Silver Shadow",
+        "yearStart": 1965,
+        "yearEnd": 1982,
+        "generations": [
+          {
+            "id": "rolls-royce-silver-shadow-silver-shadow-coupe-1977",
+            "modelId": "rolls-royce-silver-shadow",
+            "name": "Silver Shadow Coupe (1977)",
+            "yearStart": 1977,
+            "yearEnd": 1982,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-shadow-silver-shadow-coupe-1977-6-75-v8",
+                "generationId": "rolls-royce-silver-shadow-silver-shadow-coupe-1977",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-silver-shadow-silver-shadow-1965",
+            "modelId": "rolls-royce-silver-shadow",
+            "name": "Silver Shadow (1965)",
+            "yearStart": 1965,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-shadow-silver-shadow-1965-6-2-v8",
+                "generationId": "rolls-royce-silver-shadow-silver-shadow-1965",
+                "label": "6.2 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6223,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "rolls-royce-silver-shadow-silver-shadow-1965-6-75-v8",
+                "generationId": "rolls-royce-silver-shadow-silver-shadow-1965",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-silver-spirit",
+        "makeId": "rolls-royce",
+        "name": "Silver Spirit",
+        "yearStart": 1980,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "rolls-royce-silver-spirit-silver-spirit-1993",
+            "modelId": "rolls-royce-silver-spirit",
+            "name": "Silver Spirit (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-spirit-silver-spirit-1993-6-75l-v8-4at-304-hp",
+                "generationId": "rolls-royce-silver-spirit-silver-spirit-1993",
+                "label": "6.75L V8 4AT (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 304,
+                "torqueNm": 400,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-silver-spirit-silver-spirit-1989",
+            "modelId": "rolls-royce-silver-spirit",
+            "name": "Silver Spirit (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-spirit-silver-spirit-1989-6-75l-v8-3at-210-hp",
+                "generationId": "rolls-royce-silver-spirit-silver-spirit-1989",
+                "label": "6.75L V8 3AT (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 210,
+                "torqueNm": 400,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-silver-spirit-silver-spirit-1980",
+            "modelId": "rolls-royce-silver-spirit",
+            "name": "Silver Spirit (1980)",
+            "yearStart": 1980,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-spirit-silver-spirit-1980-6-75-v8",
+                "generationId": "rolls-royce-silver-spirit-silver-spirit-1980",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-silver-spur",
+        "makeId": "rolls-royce",
+        "name": "Silver Spur",
+        "yearStart": 1995,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "rolls-royce-silver-spur-silver-spur-1995",
+            "modelId": "rolls-royce-silver-spur",
+            "name": "Silver Spur (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "rolls-royce-silver-spur-silver-spur-1995-6-75-v8",
+                "generationId": "rolls-royce-silver-spur-silver-spur-1995",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 304,
+                "torqueNm": 400,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-spectre",
+        "makeId": "rolls-royce",
+        "name": "Spectre",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "rolls-royce-spectre-spectre-2025",
+            "modelId": "rolls-royce-spectre",
+            "name": "Spectre (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "rolls-royce-spectre-spectre-2025-dual-motor-120-kwh-awd-650-hp",
+                "generationId": "rolls-royce-spectre-spectre-2025",
+                "label": "Dual Motor 120 KWh AWD (650 HP)",
+                "fuelType": "Electric",
+                "powerHp": 650,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "rolls-royce-spectre-spectre-2022",
+            "modelId": "rolls-royce-spectre",
+            "name": "Spectre (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "rolls-royce-spectre-spectre-2022-563-hp",
+                "generationId": "rolls-royce-spectre-spectre-2022",
+                "label": "563 HP",
+                "fuelType": "Electric",
+                "powerHp": 585,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rolls-royce-wraith",
+        "makeId": "rolls-royce",
+        "name": "Wraith",
+        "yearStart": 2013,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "rolls-royce-wraith-wraith-2013",
+            "modelId": "rolls-royce-wraith",
+            "name": "Wraith (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "rolls-royce-wraith-wraith-2013-6-6l-v12-8at-rwd-632-hp",
+                "generationId": "rolls-royce-wraith-wraith-2013",
+                "label": "6.6L V12 8AT RWD (632 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6592,
+                "powerHp": 632,
+                "torqueNm": 800,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

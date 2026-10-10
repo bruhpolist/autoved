@@ -1,0 +1,616 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "lada",
+    "group": "lada",
+    "name": "Lada",
+    "models": [
+      {
+        "id": "lada-110",
+        "makeId": "lada",
+        "name": "110",
+        "yearStart": 1998,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "lada-110-110-1998",
+            "modelId": "lada-110",
+            "name": "110 (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lada-110-110-1998-1-5l-8v-5mt-fwd-70-hp",
+                "generationId": "lada-110-110-1998",
+                "label": "1.5L 8V 5MT FWD (70 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 70,
+                "torqueNm": 115,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-110-110-1998-1-5l-16v-5mt-fwd-94-hp",
+                "generationId": "lada-110-110-1998",
+                "label": "1.5L 16V 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 94,
+                "torqueNm": 130,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-110-110-1998-1-6l-8v-5mt-fwd-81-hp",
+                "generationId": "lada-110-110-1998",
+                "label": "1.6L 8V 5MT FWD (81 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 81,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-110-110-1998-1-6l-16v-5mt-fwd-90-hp",
+                "generationId": "lada-110-110-1998",
+                "label": "1.6L 16V 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 90,
+                "torqueNm": 131,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-111",
+        "makeId": "lada",
+        "name": "111",
+        "yearStart": 1998,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "lada-111-111-1998",
+            "modelId": "lada-111",
+            "name": "111 (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lada-111-111-1998-1-5l-8v-5mt-fwd-70-hp",
+                "generationId": "lada-111-111-1998",
+                "label": "1.5L 8V 5MT FWD (70 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 70,
+                "torqueNm": 115,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-111-111-1998-1-5l-16v-5mt-fwd-94-hp",
+                "generationId": "lada-111-111-1998",
+                "label": "1.5L 16V 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 94,
+                "torqueNm": 130,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-111-111-1998-1-6l-8v-5mt-fwd-81-hp",
+                "generationId": "lada-111-111-1998",
+                "label": "1.6L 8V 5MT FWD (81 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 81,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-111-111-1998-1-6l-16v-5mt-fwd-90-hp",
+                "generationId": "lada-111-111-1998",
+                "label": "1.6L 16V 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 90,
+                "torqueNm": 131,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-112",
+        "makeId": "lada",
+        "name": "112",
+        "yearStart": 1999,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "lada-112-112-1999",
+            "modelId": "lada-112",
+            "name": "112 (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lada-112-112-1999-1-5l-8v-5mt-fwd-70-hp",
+                "generationId": "lada-112-112-1999",
+                "label": "1.5L 8V 5MT FWD (70 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 70,
+                "torqueNm": 115,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-112-112-1999-1-5l-16v-5mt-fwd-94-hp",
+                "generationId": "lada-112-112-1999",
+                "label": "1.5L 16V 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 94,
+                "torqueNm": 130,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-112-112-1999-1-6l-8v-5mt-fwd-81-hp",
+                "generationId": "lada-112-112-1999",
+                "label": "1.6L 8V 5MT FWD (81 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 81,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-112-112-1999-1-6l-16v-5mt-fwd-90-hp",
+                "generationId": "lada-112-112-1999",
+                "label": "1.6L 16V 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 90,
+                "torqueNm": 131,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-kalina",
+        "makeId": "lada",
+        "name": "Kalina",
+        "yearStart": 2006,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "lada-kalina-kalina-hatchback-2007",
+            "modelId": "lada-kalina",
+            "name": "Kalina Hatchback (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lada-kalina-kalina-hatchback-2007-1-4l-tdi-5mt-fwd-70-hp",
+                "generationId": "lada-kalina-kalina-hatchback-2007",
+                "label": "1.4L TDI 5MT FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 70,
+                "torqueNm": 122,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-kalina-kalina-hatchback-2007-1-6l-tdci-5mt-fwd-90-hp",
+                "generationId": "lada-kalina-kalina-hatchback-2007",
+                "label": "1.6L TDCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 90,
+                "torqueNm": 122,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-kalina-kalina-hatchback-2007-1-6i-5mt-fwd-81-hp",
+                "generationId": "lada-kalina-kalina-hatchback-2007",
+                "label": "1.6i 5MT FWD (81 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 81,
+                "torqueNm": 122,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lada-kalina-kalina-sedan-2006",
+            "modelId": "lada-kalina",
+            "name": "Kalina Sedan (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lada-kalina-kalina-sedan-2006-1-6i-5mt-fwd-81-hp",
+                "generationId": "lada-kalina-kalina-sedan-2006",
+                "label": "1.6i 5MT FWD (81 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 81,
+                "torqueNm": 122,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-niva",
+        "makeId": "lada",
+        "name": "Niva",
+        "yearStart": 1976,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "lada-niva-niva-1976",
+            "modelId": "lada-niva",
+            "name": "Niva (1976)",
+            "yearStart": 1976,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "lada-niva-niva-1976-1-9l-d-5mt-awd-65-hp",
+                "generationId": "lada-niva-niva-1976",
+                "label": "1.9L D 5MT AWD (65 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1905,
+                "powerHp": 65,
+                "torqueNm": 122,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lada-niva-niva-1976-1-6l-5mt-awd-77-hp",
+                "generationId": "lada-niva-niva-1976",
+                "label": "1.6L 5MT AWD (77 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1568,
+                "powerHp": 77,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lada-niva-niva-1976-1-7i-5mt-awd-80-hp",
+                "generationId": "lada-niva-niva-1976",
+                "label": "1.7i 5MT AWD (80 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1690,
+                "powerHp": 80,
+                "torqueNm": 133,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lada-niva-niva-1976-1-7i-5mt-awd-84-hp",
+                "generationId": "lada-niva-niva-1976",
+                "label": "1.7i 5MT AWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1690,
+                "powerHp": 84,
+                "torqueNm": 137,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-nova",
+        "makeId": "lada",
+        "name": "Nova",
+        "yearStart": 1981,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "lada-nova-nova-1981",
+            "modelId": "lada-nova",
+            "name": "Nova (1981)",
+            "yearStart": 1981,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "lada-nova-nova-1981-1-2l-4mt-rwd-60-hp",
+                "generationId": "lada-nova-nova-1981",
+                "label": "1.2L 4MT RWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1189,
+                "powerHp": 60,
+                "torqueNm": 87,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lada-nova-nova-1981-1-3l-4mt-rwd-65-hp",
+                "generationId": "lada-nova-nova-1981",
+                "label": "1.3L 4MT RWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1294,
+                "powerHp": 65,
+                "torqueNm": 96,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lada-nova-nova-1981-1-5l-4mt-rwd-75-hp",
+                "generationId": "lada-nova-nova-1981",
+                "label": "1.5L 4MT RWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1452,
+                "powerHp": 75,
+                "torqueNm": 108,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-nova-combi",
+        "makeId": "lada",
+        "name": "Nova Combi",
+        "yearStart": 1985,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "lada-nova-combi-nova-combi-1985",
+            "modelId": "lada-nova-combi",
+            "name": "Nova Combi (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "lada-nova-combi-nova-combi-1985-1-3l-4mt-rwd-65-hp",
+                "generationId": "lada-nova-combi-nova-combi-1985",
+                "label": "1.3L 4MT RWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1285,
+                "powerHp": 65,
+                "torqueNm": 99,
+                "transmission": "4-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lada-nova-combi-nova-combi-1985-1-5l-4mt-rwd-75-hp",
+                "generationId": "lada-nova-combi-nova-combi-1985",
+                "label": "1.5L 4MT RWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1451,
+                "powerHp": 75,
+                "torqueNm": 117,
+                "transmission": "4-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-priora",
+        "makeId": "lada",
+        "name": "Priora",
+        "yearStart": 2008,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "lada-priora-priora-2008",
+            "modelId": "lada-priora",
+            "name": "Priora (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "lada-priora-priora-2008-1-6l-5mt-fwd-87-hp",
+                "generationId": "lada-priora-priora-2008",
+                "label": "1.6L 5MT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 87,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-priora-priora-2008-1-6l-5mt-fwd-98-hp",
+                "generationId": "lada-priora-priora-2008",
+                "label": "1.6L 5MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 98,
+                "torqueNm": 145,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-priora-priora-2008-1-6l-5mt-fwd-106-hp",
+                "generationId": "lada-priora-priora-2008",
+                "label": "1.6L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 106,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lada-samara",
+        "makeId": "lada",
+        "name": "Samara",
+        "yearStart": 1984,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "lada-samara-samara-3-doors-1986",
+            "modelId": "lada-samara",
+            "name": "Samara 3 Doors (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "lada-samara-samara-3-doors-1986-1-1l-4mt-fwd-53-hp",
+                "generationId": "lada-samara-samara-3-doors-1986",
+                "label": "1.1L 4MT FWD (53 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1099,
+                "powerHp": 53,
+                "torqueNm": 79,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-samara-samara-3-doors-1986-1-3l-4mt-fwd-65-hp",
+                "generationId": "lada-samara-samara-3-doors-1986",
+                "label": "1.3L 4MT FWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1288,
+                "powerHp": 65,
+                "torqueNm": 92,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-samara-samara-3-doors-1986-1-3i-5mt-fwd-68-hp",
+                "generationId": "lada-samara-samara-3-doors-1986",
+                "label": "1.3i 5MT FWD (68 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1288,
+                "powerHp": 68,
+                "torqueNm": 97,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-samara-samara-3-doors-1986-1-5i-5mt-fwd-72-hp",
+                "generationId": "lada-samara-samara-3-doors-1986",
+                "label": "1.5i 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 72,
+                "torqueNm": 118,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lada-samara-samara-sedan-1984",
+            "modelId": "lada-samara",
+            "name": "Samara Sedan (1984)",
+            "yearStart": 1984,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "lada-samara-samara-sedan-1984-1-3l-4mt-fwd-65-hp",
+                "generationId": "lada-samara-samara-sedan-1984",
+                "label": "1.3L 4MT FWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1288,
+                "powerHp": 65,
+                "torqueNm": 92,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-samara-samara-sedan-1984-1-5i-5mt-fwd-72-hp",
+                "generationId": "lada-samara-samara-sedan-1984",
+                "label": "1.5i 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 71,
+                "torqueNm": 118,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lada-samara-samara-sedan-1984-1-5l-5mt-fwd-72-hp",
+                "generationId": "lada-samara-samara-sedan-1984",
+                "label": "1.5L 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 72,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

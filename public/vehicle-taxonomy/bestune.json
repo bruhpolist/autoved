@@ -1,0 +1,44 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "bestune",
+    "group": "bestune",
+    "name": "Bestune",
+    "models": [
+      {
+        "id": "bestune-b70",
+        "makeId": "bestune",
+        "name": "B70",
+        "yearStart": 2006,
+        "generations": []
+      },
+      {
+        "id": "bestune-t55",
+        "makeId": "bestune",
+        "name": "T55",
+        "yearStart": 2021,
+        "generations": []
+      },
+      {
+        "id": "bestune-t77",
+        "makeId": "bestune",
+        "name": "T77",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "bestune-t99",
+        "makeId": "bestune",
+        "name": "T99",
+        "yearStart": 2019,
+        "generations": []
+      }
+    ]
+  }
+}

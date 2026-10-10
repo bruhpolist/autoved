@@ -1,0 +1,124 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "marussia",
+    "group": "marussia",
+    "name": "Marussia",
+    "models": [
+      {
+        "id": "marussia-b1",
+        "makeId": "marussia",
+        "name": "B1",
+        "yearStart": 2010,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "marussia-b1-b1-2010",
+            "modelId": "marussia-b1",
+            "name": "B1 (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "marussia-b1-b1-2010-3-5l-6at-300-hp",
+                "generationId": "marussia-b1-b1-2010",
+                "label": "3.5L 6AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2800,
+                "powerHp": 300,
+                "torqueNm": 409,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "marussia-b1-b1-2010-2-8l-turbo-360-hp",
+                "generationId": "marussia-b1-b1-2010",
+                "label": "2.8L Turbo (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2800,
+                "powerHp": 360,
+                "torqueNm": 521,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "marussia-b1-b1-2010-2-8l-turbo-420-hp",
+                "generationId": "marussia-b1-b1-2010",
+                "label": "2.8L Turbo (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2800,
+                "powerHp": 420,
+                "torqueNm": 601,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "marussia-b2",
+        "makeId": "marussia",
+        "name": "B2",
+        "yearStart": 2010,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "marussia-b2-b2-2010",
+            "modelId": "marussia-b2",
+            "name": "B2 (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "marussia-b2-b2-2010-2-8l-turbo-6at-rwd-360-hp",
+                "generationId": "marussia-b2-b2-2010",
+                "label": "2.8L Turbo 6AT RWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2800,
+                "powerHp": 366,
+                "torqueNm": 521,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "marussia-b2-b2-2010-3-5l-6at-rwd-400-hp",
+                "generationId": "marussia-b2-b2-2010",
+                "label": "3.5L 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2800,
+                "powerHp": 400,
+                "torqueNm": 409,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "marussia-b2-b2-2010-2-8l-turbo-6at-rwd-420-hp",
+                "generationId": "marussia-b2-b2-2010",
+                "label": "2.8L Turbo 6AT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2800,
+                "powerHp": 426,
+                "torqueNm": 601,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

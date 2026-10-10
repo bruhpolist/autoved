@@ -1,0 +1,72 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "jac",
+    "group": "jac",
+    "name": "JAC",
+    "models": [
+      {
+        "id": "jac-j7",
+        "makeId": "jac",
+        "name": "J7",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "jac-s2",
+        "makeId": "jac",
+        "name": "S2",
+        "yearStart": 2015,
+        "generations": []
+      },
+      {
+        "id": "jac-s3",
+        "makeId": "jac",
+        "name": "S3",
+        "yearStart": 2014,
+        "generations": []
+      },
+      {
+        "id": "jac-s4",
+        "makeId": "jac",
+        "name": "S4",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "jac-s7",
+        "makeId": "jac",
+        "name": "S7",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "jac-sunray",
+        "makeId": "jac",
+        "name": "Sunray",
+        "yearStart": 2016,
+        "generations": []
+      },
+      {
+        "id": "jac-t6",
+        "makeId": "jac",
+        "name": "T6",
+        "yearStart": 2015,
+        "generations": []
+      },
+      {
+        "id": "jac-t8",
+        "makeId": "jac",
+        "name": "T8",
+        "yearStart": 2018,
+        "generations": []
+      }
+    ]
+  }
+}

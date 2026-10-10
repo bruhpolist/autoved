@@ -1,0 +1,80 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "speranza",
+    "group": "speranza",
+    "name": "Speranza",
+    "models": [
+      {
+        "id": "speranza-a113",
+        "makeId": "speranza",
+        "name": "A113",
+        "yearStart": 2007,
+        "yearEnd": 2015,
+        "generations": []
+      },
+      {
+        "id": "speranza-a213",
+        "makeId": "speranza",
+        "name": "A213",
+        "yearStart": 2009,
+        "yearEnd": 2017,
+        "generations": []
+      },
+      {
+        "id": "speranza-a516",
+        "makeId": "speranza",
+        "name": "A516",
+        "yearStart": 2008,
+        "yearEnd": 2017,
+        "generations": []
+      },
+      {
+        "id": "speranza-a620",
+        "makeId": "speranza",
+        "name": "A620",
+        "yearStart": 2009,
+        "yearEnd": 2016,
+        "generations": []
+      },
+      {
+        "id": "speranza-envy",
+        "makeId": "speranza",
+        "name": "Envy",
+        "yearStart": 2014,
+        "yearEnd": 2018,
+        "generations": []
+      },
+      {
+        "id": "speranza-m11",
+        "makeId": "speranza",
+        "name": "M11",
+        "yearStart": 2010,
+        "yearEnd": 2017,
+        "generations": []
+      },
+      {
+        "id": "speranza-m12",
+        "makeId": "speranza",
+        "name": "M12",
+        "yearStart": 2010,
+        "yearEnd": 2016,
+        "generations": []
+      },
+      {
+        "id": "speranza-tiggo",
+        "makeId": "speranza",
+        "name": "Tiggo",
+        "yearStart": 2008,
+        "yearEnd": 2017,
+        "generations": []
+      }
+    ]
+  }
+}

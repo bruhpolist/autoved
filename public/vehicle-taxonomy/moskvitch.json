@@ -1,0 +1,47 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "moskvitch",
+    "group": "moskvitch",
+    "name": "Moskvitch",
+    "models": [
+      {
+        "id": "moskvitch-2140",
+        "makeId": "moskvitch",
+        "name": "2140",
+        "yearStart": 1976,
+        "yearEnd": 1988,
+        "generations": []
+      },
+      {
+        "id": "moskvitch-2141",
+        "makeId": "moskvitch",
+        "name": "2141",
+        "yearStart": 1986,
+        "yearEnd": 2003,
+        "generations": []
+      },
+      {
+        "id": "moskvitch-3",
+        "makeId": "moskvitch",
+        "name": "3",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "moskvitch-412",
+        "makeId": "moskvitch",
+        "name": "412",
+        "yearStart": 1967,
+        "yearEnd": 1998,
+        "generations": []
+      }
+    ]
+  }
+}

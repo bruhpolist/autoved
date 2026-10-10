@@ -1,0 +1,56 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ineos",
+    "group": "ineos",
+    "name": "Ineos",
+    "models": [
+      {
+        "id": "ineos-grenadier",
+        "makeId": "ineos",
+        "name": "Grenadier",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "ineos-grenadier-grenadier-2022",
+            "modelId": "ineos-grenadier",
+            "name": "Grenadier (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "ineos-grenadier-grenadier-2022-3-0i-turbo-8at-awd-249-hp",
+                "generationId": "ineos-grenadier-grenadier-2022",
+                "label": "3.0i Turbo 8AT AWD (249 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 249,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ineos-grenadier-grenadier-2022-3-0i-turbo-8at-awd-286-hp",
+                "generationId": "ineos-grenadier-grenadier-2022",
+                "label": "3.0i Turbo 8AT AWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2998,
+                "powerHp": 286,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "oldsmobile",
+    "group": "oldsmobile",
+    "name": "Oldsmobile",
+    "models": [
+      {
+        "id": "oldsmobile-442",
+        "makeId": "oldsmobile",
+        "name": "442",
+        "yearStart": 1970,
+        "yearEnd": 1971,
+        "generations": [
+          {
+            "id": "oldsmobile-442-442-convertible-1970",
+            "modelId": "oldsmobile-442",
+            "name": "442 Convertible (1970)",
+            "yearStart": 1970,
+            "yearEnd": 1971,
+            "engines": [
+              {
+                "id": "oldsmobile-442-442-convertible-1970-7-5l-4mt-365-hp",
+                "generationId": "oldsmobile-442-442-convertible-1970",
+                "label": "7.5L 4MT (365 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7456,
+                "powerHp": 365,
+                "torqueNm": 678,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oldsmobile-alero",
+        "makeId": "oldsmobile",
+        "name": "Alero",
+        "yearStart": 1999,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "oldsmobile-alero-alero-coupe-1999",
+            "modelId": "oldsmobile-alero",
+            "name": "Alero coupe (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "oldsmobile-alero-alero-coupe-1999-2-2l-dohc-4at-140-hp",
+                "generationId": "oldsmobile-alero-alero-coupe-1999",
+                "label": "2.2L DOHC 4AT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 140,
+                "torqueNm": 203,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-alero-alero-coupe-1999-3-4l-v6-4at-170-hp",
+                "generationId": "oldsmobile-alero-alero-coupe-1999",
+                "label": "3.4L V6 4AT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 170,
+                "torqueNm": 271,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "oldsmobile-alero-alero-sedan-1999",
+            "modelId": "oldsmobile-alero",
+            "name": "Alero sedan (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "oldsmobile-alero-alero-sedan-1999-2-2l-dohc-4at-fwd-140-hp",
+                "generationId": "oldsmobile-alero-alero-sedan-1999",
+                "label": "2.2L DOHC 4AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 141,
+                "torqueNm": 203,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-alero-alero-sedan-1999-3-4l-v6-4at-fwd-170-hp",
+                "generationId": "oldsmobile-alero-alero-sedan-1999",
+                "label": "3.4L V6 4AT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 171,
+                "torqueNm": 271,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oldsmobile-aurora",
+        "makeId": "oldsmobile",
+        "name": "Aurora",
+        "yearStart": 1994,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "oldsmobile-aurora-aurora-2000",
+            "modelId": "oldsmobile-aurora",
+            "name": "Aurora (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "oldsmobile-aurora-aurora-2000-3-5l-v6-4at-fwd-215-hp",
+                "generationId": "oldsmobile-aurora-aurora-2000",
+                "label": "3.5L V6 4AT FWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3473,
+                "powerHp": 218,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-aurora-aurora-2000-4-0l-v8-4at-fwd-250-hp",
+                "generationId": "oldsmobile-aurora-aurora-2000",
+                "label": "4.0L V8 4AT FWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3995,
+                "powerHp": 253,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "oldsmobile-aurora-aurora-1994",
+            "modelId": "oldsmobile-aurora",
+            "name": "Aurora (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "oldsmobile-aurora-aurora-1994-4-0l-v8-4at-250-hp",
+                "generationId": "oldsmobile-aurora-aurora-1994",
+                "label": "4.0L V8 4AT (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3995,
+                "powerHp": 253.5,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oldsmobile-bravada",
+        "makeId": "oldsmobile",
+        "name": "Bravada",
+        "yearStart": 2001,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "oldsmobile-bravada-bravada-2001",
+            "modelId": "oldsmobile-bravada",
+            "name": "Bravada (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "oldsmobile-bravada-bravada-2001-4-2l-4at-awd-270-hp",
+                "generationId": "oldsmobile-bravada-bravada-2001",
+                "label": "4.2L 4AT AWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4195,
+                "powerHp": 275,
+                "torqueNm": 373,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-bravada-bravada-2001-4-2l-4at-rwd-270-hp",
+                "generationId": "oldsmobile-bravada-bravada-2001",
+                "label": "4.2L 4AT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4195,
+                "powerHp": 275,
+                "torqueNm": 373,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oldsmobile-intrigue",
+        "makeId": "oldsmobile",
+        "name": "Intrigue",
+        "yearStart": 1997,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "oldsmobile-intrigue-intrigue-1997",
+            "modelId": "oldsmobile-intrigue",
+            "name": "Intrigue (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "oldsmobile-intrigue-intrigue-1997-3-5l-v6-4at-fwd-218-hp",
+                "generationId": "oldsmobile-intrigue-intrigue-1997",
+                "label": "3.5L V6 4AT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3473,
+                "powerHp": 218,
+                "torqueNm": 312,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-intrigue-intrigue-1997-3-8l-v6-4at-fwd-197-hp",
+                "generationId": "oldsmobile-intrigue-intrigue-1997",
+                "label": "3.8L V6 4AT FWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 197,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oldsmobile-silhouette",
+        "makeId": "oldsmobile",
+        "name": "Silhouette",
+        "yearStart": 1996,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "oldsmobile-silhouette-silhouette-1996",
+            "modelId": "oldsmobile-silhouette",
+            "name": "Silhouette (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "oldsmobile-silhouette-silhouette-1996-3-4l-v6-4at-185-hp",
+                "generationId": "oldsmobile-silhouette-silhouette-1996",
+                "label": "3.4L V6 4AT (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 185,
+                "torqueNm": 210,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "oldsmobile-toronado",
+        "makeId": "oldsmobile",
+        "name": "Toronado",
+        "yearStart": 1966,
+        "yearEnd": 1992,
+        "generations": [
+          {
+            "id": "oldsmobile-toronado-toronado-1985",
+            "modelId": "oldsmobile-toronado",
+            "name": "Toronado (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "oldsmobile-toronado-toronado-1985-3-8",
+                "generationId": "oldsmobile-toronado-toronado-1985",
+                "label": "3.8",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3785,
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "oldsmobile-toronado-toronado-1979",
+            "modelId": "oldsmobile-toronado",
+            "name": "Toronado (1979)",
+            "yearStart": 1979,
+            "yearEnd": 1985,
+            "engines": [
+              {
+                "id": "oldsmobile-toronado-toronado-1979-4-1l-v6-4at-126-hp",
+                "generationId": "oldsmobile-toronado-toronado-1979",
+                "label": "4.1L V6 4AT (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4121,
+                "powerHp": 126,
+                "torqueNm": 283,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-toronado-toronado-1979-5-0l-v8-4at-141-hp",
+                "generationId": "oldsmobile-toronado-toronado-1979",
+                "label": "5.0L V8 4AT (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5026,
+                "powerHp": 141,
+                "torqueNm": 324,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "oldsmobile-toronado-toronado-1979-5-7l-v8-4at-167-hp",
+                "generationId": "oldsmobile-toronado-toronado-1979",
+                "label": "5.7L V8 4AT (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5736,
+                "powerHp": 167,
+                "torqueNm": 373,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "oldsmobile-toronado-toronado-1971",
+            "modelId": "oldsmobile-toronado",
+            "name": "Toronado (1971)",
+            "yearStart": 1971,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "oldsmobile-toronado-toronado-1971-7-5",
+                "generationId": "oldsmobile-toronado-toronado-1971",
+                "label": "7.5",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7467,
+                "powerHp": 269,
+                "torqueNm": 508,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "oldsmobile-toronado-toronado-1966",
+            "modelId": "oldsmobile-toronado",
+            "name": "Toronado (1966)",
+            "yearStart": 1966,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "oldsmobile-toronado-toronado-1966-7-0l-v8-3at-390-hp",
+                "generationId": "oldsmobile-toronado-toronado-1966",
+                "label": "7.0L V8 3AT (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6970,
+                "powerHp": 390,
+                "torqueNm": 644,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

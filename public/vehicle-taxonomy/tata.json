@@ -1,0 +1,728 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "tata",
+    "group": "tata",
+    "name": "Tata",
+    "models": [
+      {
+        "id": "tata-motors-altroz",
+        "makeId": "tata",
+        "name": "MOTORS Altroz",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "tata-motors-altroz-motors-altroz-2019",
+            "modelId": "tata-motors-altroz",
+            "name": "MOTORS Altroz (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "tata-motors-altroz-motors-altroz-2019-1-2l-6mt-fwd-102-hp",
+                "generationId": "tata-motors-altroz-motors-altroz-2019",
+                "label": "1.2L 6MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1198,
+                "powerHp": 102,
+                "torqueNm": 140,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-aria",
+        "makeId": "tata",
+        "name": "MOTORS Aria",
+        "yearStart": 2010,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "tata-motors-aria-motors-aria-2010",
+            "modelId": "tata-motors-aria",
+            "name": "MOTORS Aria (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "tata-motors-aria-motors-aria-2010-2-2-dicor-4x4-5mt-140-hp",
+                "generationId": "tata-motors-aria-motors-aria-2010",
+                "label": "2.2 Dicor 4x4 5MT (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 140,
+                "torqueNm": 320,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tata-motors-aria-motors-aria-2010-2-2-dicor-4x2-5mt-140-hp",
+                "generationId": "tata-motors-aria-motors-aria-2010",
+                "label": "2.2 Dicor 4x2 5MT (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 140,
+                "torqueNm": 320,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-harrier",
+        "makeId": "tata",
+        "name": "MOTORS Harrier",
+        "yearStart": 2018,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "tata-motors-harrier-motors-harrier-2018",
+            "modelId": "tata-motors-harrier",
+            "name": "MOTORS Harrier (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "tata-motors-harrier-motors-harrier-2018-2-0l-turbo-6mt-rwd-140-hp",
+                "generationId": "tata-motors-harrier-motors-harrier-2018",
+                "label": "2.0L Turbo 6MT RWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 140,
+                "torqueNm": 350,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-indica",
+        "makeId": "tata",
+        "name": "MOTORS Indica",
+        "yearStart": 1998,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "tata-motors-indica-motors-indica-2008",
+            "modelId": "tata-motors-indica",
+            "name": "MOTORS Indica (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "tata-motors-indica-motors-indica-2008-1-3l-quadrajet-5mt-fwd-75-hp",
+                "generationId": "tata-motors-indica-motors-indica-2008",
+                "label": "1.3L QuadraJet 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 75,
+                "torqueNm": 190,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-2008-1-3l-quadrajet-5mt-fwd-90-hp",
+                "generationId": "tata-motors-indica-motors-indica-2008",
+                "label": "1.3L QuadraJet 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 200,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-2008-1-4-tdi-5mt-fwd-54-hp",
+                "generationId": "tata-motors-indica-motors-indica-2008",
+                "label": "1.4 TDI 5MT FWD (54 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 54,
+                "torqueNm": 85,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-2008-1-4-tdi-5mt-fwd-70-hp",
+                "generationId": "tata-motors-indica-motors-indica-2008",
+                "label": "1.4 TDI 5MT FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 71,
+                "torqueNm": 136,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-2008-1-2l-mpi-5mt-fwd-65-hp",
+                "generationId": "tata-motors-indica-motors-indica-2008",
+                "label": "1.2L MPI 5MT FWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1172,
+                "powerHp": 65,
+                "torqueNm": 96,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-2008-1-4l-mpi-5mt-fwd-90-hp",
+                "generationId": "tata-motors-indica-motors-indica-2008",
+                "label": "1.4L MPI 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 90,
+                "torqueNm": 117,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tata-motors-indica-motors-indica-1998",
+            "modelId": "tata-motors-indica",
+            "name": "MOTORS Indica (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-d-5mt-fwd-60-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L D 5MT FWD (60 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 60,
+                "torqueNm": 85,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-td-5mt-fwd-63-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L TD 5MT FWD (63 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 63,
+                "torqueNm": 122,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-td-5mt-fwd-71-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L TD 5MT FWD (71 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 71,
+                "torqueNm": 125,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-5mt-fwd-75-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 75,
+                "torqueNm": 122,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-5mt-fwd-60-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L 5MT FWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 60,
+                "torqueNm": 105,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-5mt-fwd-67-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L 5MT FWD (67 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 67,
+                "torqueNm": 100,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indica-motors-indica-1998-1-4l-5mt-fwd-86-hp",
+                "generationId": "tata-motors-indica-motors-indica-1998",
+                "label": "1.4L 5MT FWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 86,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-indigo",
+        "makeId": "tata",
+        "name": "MOTORS Indigo",
+        "yearStart": 2002,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "tata-motors-indigo-motors-indigo-2009",
+            "modelId": "tata-motors-indigo",
+            "name": "MOTORS Indigo (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "tata-motors-indigo-motors-indigo-2009-1-3l-quadrajet-5mt-fwd-90-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2009",
+                "label": "1.3L QuadraJet 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 199,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2009-1-4l-safire-5mt-fwd-90-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2009",
+                "label": "1.4L Safire 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 90,
+                "torqueNm": 115,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tata-motors-indigo-motors-indigo-2008",
+            "modelId": "tata-motors-indigo",
+            "name": "MOTORS Indigo (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "tata-motors-indigo-motors-indigo-2008-1-4l-cr4-5mt-70-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2008",
+                "label": "1.4L CR4 5MT (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 70,
+                "torqueNm": 140,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2008-1-4l-tdi-5mt-70-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2008",
+                "label": "1.4L TDI 5MT (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 70,
+                "torqueNm": 136,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2008-1-2l-mpi-5mt-65-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2008",
+                "label": "1.2L MPI 5MT (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1193,
+                "powerHp": 65,
+                "torqueNm": 100,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tata-motors-indigo-motors-indigo-2002",
+            "modelId": "tata-motors-indigo",
+            "name": "MOTORS Indigo (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "tata-motors-indigo-motors-indigo-2002-1-4l-d-5mt-fwd-60-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2002",
+                "label": "1.4L D 5MT FWD (60 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 60,
+                "torqueNm": 85,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2002-1-4l-td-5mt-fwd-71-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2002",
+                "label": "1.4L TD 5MT FWD (71 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 71,
+                "torqueNm": 125,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2002-1-4l-5mt-fwd-60-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2002",
+                "label": "1.4L 5MT FWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 60,
+                "torqueNm": 105,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2002-1-4l-5mt-fwd-75-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2002",
+                "label": "1.4L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 75,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-motors-indigo-2002-1-4l-5mt-fwd-86-hp",
+                "generationId": "tata-motors-indigo-motors-indigo-2002",
+                "label": "1.4L 5MT FWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 86,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-indigo-sw",
+        "makeId": "tata",
+        "name": "MOTORS Indigo SW",
+        "yearStart": 2004,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "tata-motors-indigo-sw-motors-indigo-sw-2004",
+            "modelId": "tata-motors-indigo-sw",
+            "name": "MOTORS Indigo SW (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "tata-motors-indigo-sw-motors-indigo-sw-2004-1-4l-td-5mt-fwd-75-hp",
+                "generationId": "tata-motors-indigo-sw-motors-indigo-sw-2004",
+                "label": "1.4L TD 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 75,
+                "torqueNm": 125,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-indigo-sw-motors-indigo-sw-2004-1-4l-5mt-fwd-88-hp",
+                "generationId": "tata-motors-indigo-sw-motors-indigo-sw-2004",
+                "label": "1.4L 5MT FWD (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1405,
+                "powerHp": 88,
+                "torqueNm": 110,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-nano",
+        "makeId": "tata",
+        "name": "MOTORS Nano",
+        "yearStart": 2008,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "tata-motors-nano-motors-nano-2008",
+            "modelId": "tata-motors-nano",
+            "name": "MOTORS Nano (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "tata-motors-nano-motors-nano-2008-0-6l-4mt-rwd-38-hp",
+                "generationId": "tata-motors-nano-motors-nano-2008",
+                "label": "0.6L 4MT RWD (38 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 624,
+                "powerHp": 38,
+                "torqueNm": 52,
+                "transmission": "4-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-nexon",
+        "makeId": "tata",
+        "name": "MOTORS Nexon",
+        "yearStart": 2017,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "tata-motors-nexon-motors-nexon-2017",
+            "modelId": "tata-motors-nexon",
+            "name": "MOTORS Nexon (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "tata-motors-nexon-motors-nexon-2017-1-5l-turbo-6mt-fwd-110-hp",
+                "generationId": "tata-motors-nexon-motors-nexon-2017",
+                "label": "1.5L Turbo 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 110,
+                "torqueNm": 260,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "tata-motors-nexon-motors-nexon-2017-1-2l-turbo-6mt-fwd-110-hp",
+                "generationId": "tata-motors-nexon-motors-nexon-2017",
+                "label": "1.2L Turbo 6MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 110,
+                "torqueNm": 260,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-safari",
+        "makeId": "tata",
+        "name": "MOTORS Safari",
+        "yearStart": 2005,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "tata-motors-safari-motors-safari-2012",
+            "modelId": "tata-motors-safari",
+            "name": "MOTORS Safari (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "tata-motors-safari-motors-safari-2012-2-2l-varicor-5mt-awd-140-hp",
+                "generationId": "tata-motors-safari-motors-safari-2012",
+                "label": "2.2L VariCOR 5MT AWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 140,
+                "torqueNm": 320,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tata-motors-safari-motors-safari-2012-2-2l-varicor-5mt-rwd-140-hp",
+                "generationId": "tata-motors-safari-motors-safari-2012",
+                "label": "2.2L VariCOR 5MT RWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 140,
+                "torqueNm": 320,
+                "transmission": "5-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tata-motors-safari-motors-safari-2005",
+            "modelId": "tata-motors-safari",
+            "name": "MOTORS Safari (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "tata-motors-safari-motors-safari-2005-1-9l-tdi-5mt-rwd-87-hp",
+                "generationId": "tata-motors-safari-motors-safari-2005",
+                "label": "1.9L TDI 5MT RWD (87 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1948,
+                "powerHp": 87,
+                "torqueNm": 190,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tata-motors-safari-motors-safari-2005-3-0l-crd-5mt-rwd-116-hp",
+                "generationId": "tata-motors-safari-motors-safari-2005",
+                "label": "3.0L CRD 5MT RWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2956,
+                "powerHp": 116,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tata-motors-safari-motors-safari-2005-2-1l-5mt-rwd-126-hp",
+                "generationId": "tata-motors-safari-motors-safari-2005",
+                "label": "2.1L 5MT RWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2092,
+                "powerHp": 126,
+                "torqueNm": 198,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-sumo",
+        "makeId": "tata",
+        "name": "MOTORS Sumo",
+        "yearStart": 2008,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "tata-motors-sumo-motors-sumo-2008",
+            "modelId": "tata-motors-sumo",
+            "name": "MOTORS Sumo (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "tata-motors-sumo-motors-sumo-2008-3-0-tdi-5mt-70-hp",
+                "generationId": "tata-motors-sumo-motors-sumo-2008",
+                "label": "3.0 TDI 5MT (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2956,
+                "powerHp": 71,
+                "torqueNm": 222,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tata-motors-sumo-motors-sumo-2008-3-0-cr4-5mt-85-hp",
+                "generationId": "tata-motors-sumo-motors-sumo-2008",
+                "label": "3.0 CR4 5MT (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2956,
+                "powerHp": 84,
+                "torqueNm": 249,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tata-motors-telcoline",
+        "makeId": "tata",
+        "name": "MOTORS Telcoline",
+        "yearStart": 1988,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "tata-motors-telcoline-motors-telcoline-double-cab-1988",
+            "modelId": "tata-motors-telcoline",
+            "name": "MOTORS Telcoline Double Cab (1988)",
+            "yearStart": 1988,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "tata-motors-telcoline-motors-telcoline-double-cab-1988-1-9l-tdi-5mt-92-hp",
+                "generationId": "tata-motors-telcoline-motors-telcoline-double-cab-1988",
+                "label": "1.9L TDI 5MT (92 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1948,
+                "powerHp": 92,
+                "torqueNm": 186,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

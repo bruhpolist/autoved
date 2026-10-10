@@ -1,0 +1,51 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "hongqi",
+    "group": "hongqi",
+    "name": "Hongqi",
+    "models": [
+      {
+        "id": "hongqi-e-hs9",
+        "makeId": "hongqi",
+        "name": "E-HS9",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "hongqi-h5",
+        "makeId": "hongqi",
+        "name": "H5",
+        "yearStart": 2017,
+        "generations": []
+      },
+      {
+        "id": "hongqi-h9",
+        "makeId": "hongqi",
+        "name": "H9",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "hongqi-hs5",
+        "makeId": "hongqi",
+        "name": "HS5",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "hongqi-hs7",
+        "makeId": "hongqi",
+        "name": "HS7",
+        "yearStart": 2019,
+        "generations": []
+      }
+    ]
+  }
+}
