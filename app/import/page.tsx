@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import CustomSelect from '@/components/CustomSelect'
 import { calculateImport, deliveredCars } from '@/lib/cars'
 
 const faqs = [
@@ -46,11 +47,27 @@ const reasons = [
   },
 ]
 
+const yearOptions = [2018, 2019, 2020, 2021, 2022, 2023, 2024].map((year) => ({
+  value: String(year),
+  label: String(year),
+}))
+
+const engineOptions = [998, 1197, 1390, 1498, 1598, 1984, 2000, 2497, 2967].map((cc) => ({
+  value: String(cc),
+  label: `${cc} cc (${(cc / 1000).toFixed(1)}л)`,
+}))
+
+const countryOptions = ['Германия', 'Польша', 'Нидерланды', 'Бельгия', 'Франция', 'Австрия'].map((country) => ({
+  value: country,
+  label: country,
+}))
+
 export default function ImportPage() {
   const [source, setSource] = useState<'eu' | 'russia'>('eu')
   const [carValue, setCarValue] = useState(15000)
   const [year, setYear] = useState(2021)
   const [engineCC, setEngineCC] = useState(1998)
+  const [country, setCountry] = useState('Германия')
   const [openFaq, setOpenFaq] = useState<number | null>(null)
 
   const result = calculateImport(carValue, year, engineCC, source)
@@ -184,40 +201,29 @@ export default function ImportPage() {
                     </div>
                   </div>
                   <div className="grid grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Год выпуска</label>
-                      <select
-                        value={year}
-                        onChange={e => setYear(Number(e.target.value))}
-                        className="w-full border border-slate bg-sand text-ink px-3 py-2.5 text-sm font-medium focus:border-navy"
-                      >
-                        {[2018, 2019, 2020, 2021, 2022, 2023, 2024].map(y => (
-                          <option key={y} value={y}>{y}</option>
-                        ))}
-                      </select>
-                    </div>
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Объём двигателя</label>
-                      <select
-                        value={engineCC}
-                        onChange={e => setEngineCC(Number(e.target.value))}
-                        className="w-full border border-slate bg-sand text-ink px-3 py-2.5 text-sm font-medium focus:border-navy"
-                      >
-                        {[998, 1197, 1390, 1498, 1598, 1984, 2000, 2497, 2967].map(cc => (
-                          <option key={cc} value={cc}>{cc} cc ({(cc / 1000).toFixed(1)}л)</option>
-                        ))}
-                      </select>
-                    </div>
+                    <CustomSelect
+                      label="Год выпуска"
+                      value={String(year)}
+                      onChange={(value) => setYear(Number(value))}
+                      options={yearOptions}
+                      buttonClassName="bg-sand"
+                    />
+                    <CustomSelect
+                      label="Объём двигателя"
+                      value={String(engineCC)}
+                      onChange={(value) => setEngineCC(Number(value))}
+                      options={engineOptions}
+                      buttonClassName="bg-sand"
+                    />
                   </div>
                   {source === 'eu' && (
-                    <div>
-                      <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">Страна покупки</label>
-                      <select className="w-full border border-slate bg-sand text-ink px-3 py-2.5 text-sm font-medium">
-                        {['Германия', 'Польша', 'Нидерланды', 'Бельгия', 'Франция', 'Австрия'].map(c => (
-                          <option key={c}>{c}</option>
-                        ))}
-                      </select>
-                    </div>
+                    <CustomSelect
+                      label="Страна покупки"
+                      value={country}
+                      onChange={setCountry}
+                      options={countryOptions}
+                      buttonClassName="bg-sand"
+                    />
                   )}
                 </div>
               </div>
@@ -262,35 +268,26 @@ export default function ImportPage() {
               <h2 className="text-3xl font-extrabold text-ink tracking-tight">Как всё устроено</h2>
             </div>
 
-            <div className="overflow-x-auto -mx-5 md:-mx-8 pb-2">
-              <div className="flex px-5 md:px-8" style={{ minWidth: 'max-content' }}>
-                {[
-                  { n: '01', t: 'Заявка', d: 'Рассказываете, что нужно. Называете бюджет «под ключ».' },
-                  { n: '02', t: 'Поиск', d: 'Ищем по аукционам, дилерам и частным продавцам.' },
-                  { n: '03', t: 'Проверка', d: 'VIN, история, осмотр у эксперта при необходимости.' },
-                  { n: '04', t: 'Согласование', d: 'Показываем варианты. Вы принимаете решение.' },
-                  { n: '05', t: 'Покупка', d: 'После подтверждения — оформляем и оплачиваем.' },
-                  { n: '06', t: 'Доставка', d: 'Организуем логистику. Отслеживаем вместе с вами.' },
-                  { n: '07', t: 'Оформление', d: 'Таможня и все документы — на нашей стороне.' },
-                  { n: '08', t: 'Передача', d: 'Передаём автомобиль с полным пакетом документов.' },
-                ].map((step, i, arr) => (
-                  <div key={step.n} className="flex items-start">
-                    <div className="w-36 lg:w-40">
-                      <div className="text-[11px] font-bold text-navy uppercase tracking-widest mb-2">{step.n}</div>
-                      <div className="w-full h-px bg-navy/20 mb-4" />
-                      <h3 className="text-sm font-bold text-ink mb-2">{step.t}</h3>
-                      <p className="text-xs text-stone leading-relaxed pr-4">{step.d}</p>
-                    </div>
-                    {i < arr.length - 1 && (
-                      <div className="flex-shrink-0 flex items-start px-3 mt-2.5">
-                        <svg width="24" height="10" viewBox="0 0 24 10" fill="none">
-                          <path d="M0 5h18M14 1l4 4-4 4" stroke="#DDD9CF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-                        </svg>
-                      </div>
-                    )}
+            <div className="grid gap-px border border-slate bg-slate sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { n: '01', t: 'Заявка', d: 'Рассказываете, что нужно. Называете бюджет «под ключ».' },
+                { n: '02', t: 'Поиск', d: 'Ищем по аукционам, дилерам и частным продавцам.' },
+                { n: '03', t: 'Проверка', d: 'VIN, история, осмотр у эксперта при необходимости.' },
+                { n: '04', t: 'Согласование', d: 'Показываем варианты. Вы принимаете решение.' },
+                { n: '05', t: 'Покупка', d: 'После подтверждения — оформляем и оплачиваем.' },
+                { n: '06', t: 'Доставка', d: 'Организуем логистику. Отслеживаем вместе с вами.' },
+                { n: '07', t: 'Оформление', d: 'Таможня и все документы — на нашей стороне.' },
+                { n: '08', t: 'Передача', d: 'Передаём автомобиль с полным пакетом документов.' },
+              ].map((step) => (
+                <div key={step.n} className="bg-mist p-5 md:p-6">
+                  <div className="mb-5 flex items-center justify-between gap-4">
+                    <span className="text-[11px] font-bold uppercase tracking-widest text-navy">{step.n}</span>
+                    <span className="h-px flex-1 bg-navy/20" />
                   </div>
-                ))}
-              </div>
+                  <h3 className="mb-2 text-sm font-extrabold text-ink">{step.t}</h3>
+                  <p className="text-xs leading-relaxed text-stone">{step.d}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>

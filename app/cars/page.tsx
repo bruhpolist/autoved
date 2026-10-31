@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo } from 'react'
 import Link from 'next/link'
+import CustomSelect from '@/components/CustomSelect'
 import { stockCars, Car } from '@/lib/cars'
 
 // ── Types ──────────────────────────────────────────────────────────────────────
@@ -29,6 +30,38 @@ const QUICK_FILTERS = [
 
 const EU_COUNTRIES = ['Германия', 'Польша', 'Швеция', 'Нидерланды', 'Австрия', 'Франция', 'Бельгия']
 const FAMILY_MODELS = ['Toyota RAV4', 'Volkswagen Tiguan', 'Skoda Kodiaq', 'Volvo XC60', 'BMW X3 xDrive20d']
+
+const priceOptions = [
+  { value: '', label: 'Цена' },
+  { value: '20000', label: 'до $20 000' },
+  { value: '25000', label: 'до $25 000' },
+  { value: '30000', label: 'до $30 000' },
+  { value: '35000', label: 'до $35 000' },
+  { value: '40000', label: 'до $40 000' },
+]
+
+const yearOptions = [
+  { value: '', label: 'Год' },
+  { value: '2022', label: 'с 2022' },
+  { value: '2021', label: 'с 2021' },
+  { value: '2020', label: 'с 2020' },
+  { value: '2019', label: 'с 2019' },
+]
+
+const fuelOptions = [
+  { value: '', label: 'Топливо' },
+  { value: 'gasoline', label: 'Бензин' },
+  { value: 'diesel', label: 'Дизель' },
+  { value: 'hybrid', label: 'Гибрид' },
+]
+
+const sortOptions = [
+  { value: 'recommended', label: 'Рекомендуемые' },
+  { value: 'price_asc', label: 'Сначала дешевле' },
+  { value: 'price_desc', label: 'Сначала дороже' },
+  { value: 'year_desc', label: 'Новее' },
+  { value: 'mileage_asc', label: 'Меньше пробег' },
+]
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
@@ -158,6 +191,157 @@ function CarCard({
   )
 }
 
+function fuelLabel(fuel: Car['fuel']) {
+  return ({ gasoline: 'Бензин', diesel: 'Дизель', hybrid: 'Гибрид' } as Record<Car['fuel'], string>)[fuel]
+}
+
+function CompareTable({
+  cars,
+  onRemove,
+}: {
+  cars: Car[]
+  onRemove: (id: string) => void
+}) {
+  if (cars.length < 2) {
+    return null
+  }
+
+  const cheapestPrice = Math.min(...cars.map((car) => car.price))
+  const newestYear = Math.max(...cars.map((car) => car.year))
+  const lowestMileage = Math.min(...cars.map((car) => car.mileage))
+
+  const rows = [
+    {
+      label: 'Цена',
+      getValue: (car: Car) => `$${car.price.toLocaleString('ru-RU')}`,
+      isBest: (car: Car) => car.price === cheapestPrice,
+    },
+    {
+      label: 'Год',
+      getValue: (car: Car) => String(car.year),
+      isBest: (car: Car) => car.year === newestYear,
+    },
+    {
+      label: 'Пробег',
+      getValue: (car: Car) => `${car.mileage.toLocaleString('ru-RU')} км`,
+      isBest: (car: Car) => car.mileage === lowestMileage,
+    },
+    {
+      label: 'Двигатель',
+      getValue: (car: Car) => car.engine,
+    },
+    {
+      label: 'Топливо',
+      getValue: (car: Car) => fuelLabel(car.fuel),
+    },
+    {
+      label: 'Привод',
+      getValue: (car: Car) => car.drivetrain ?? 'Передний',
+    },
+    {
+      label: 'КПП',
+      getValue: (car: Car) => car.transmission ?? 'Автомат',
+    },
+    {
+      label: 'Происхождение',
+      getValue: (car: Car) => car.country,
+    },
+    {
+      label: 'Проверка',
+      getValue: (car: Car) => car.trustBadge,
+    },
+  ]
+
+  return (
+    <section id="compare" className="border-t border-slate bg-snow py-12">
+      <div className="max-w-[1320px] mx-auto px-5 md:px-8">
+        <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+          <div>
+            <span className="mb-3 block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">
+              Сравнение
+            </span>
+            <h2 className="text-2xl font-extrabold tracking-tight text-ink md:text-3xl">
+              Сравнение выбранных автомобилей
+            </h2>
+          </div>
+          <p className="max-w-md text-sm leading-relaxed text-stone md:text-right">
+            Выделены лучшие значения по цене, году и пробегу среди выбранных вариантов.
+          </p>
+        </div>
+
+        <div className="-mx-5 overflow-x-auto md:mx-0">
+          <div className="min-w-[720px] px-5 md:px-0">
+            <div
+              className="border border-slate bg-snow"
+              style={{ gridTemplateColumns: `180px repeat(${cars.length}, minmax(180px, 1fr))` }}
+            >
+              <div
+                className="grid border-b border-slate bg-sand/50"
+                style={{ gridTemplateColumns: `180px repeat(${cars.length}, minmax(180px, 1fr))` }}
+              >
+                <div className="flex items-end border-r border-slate p-5">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-stone">
+                    Параметр
+                  </span>
+                </div>
+                {cars.map((car) => (
+                  <div key={car.id} className="border-r border-slate last:border-r-0">
+                    <div className="aspect-[16/10] overflow-hidden bg-mist">
+                      <img src={car.image} alt={`${car.make} ${car.model}`} className="h-full w-full object-cover" />
+                    </div>
+                    <div className="p-5">
+                      <div className="flex items-start justify-between gap-3">
+                        <div>
+                          <p className="text-base font-extrabold leading-tight text-ink">
+                            {car.make} {car.model}
+                          </p>
+                          <p className="mt-1 text-xs text-stone">
+                            {car.year} · {car.bodyType ?? 'Автомобиль'}
+                          </p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => onRemove(car.id)}
+                          className="text-lg leading-none text-stone hover:text-ink"
+                          aria-label={`Убрать ${car.make} ${car.model} из сравнения`}
+                        >
+                          ×
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {rows.map((row, index) => (
+                <div
+                  key={row.label}
+                  className={`grid border-b border-slate last:border-b-0 ${index % 2 === 0 ? 'bg-snow' : 'bg-sand/25'}`}
+                  style={{ gridTemplateColumns: `180px repeat(${cars.length}, minmax(180px, 1fr))` }}
+                >
+                  <div className="flex items-center border-r border-slate px-5 py-4">
+                    <span className="text-sm font-bold text-stone">{row.label}</span>
+                  </div>
+                  {cars.map((car) => {
+                    const best = row.isBest?.(car)
+                    return (
+                      <div key={car.id} className="flex min-h-16 items-center border-r border-slate px-5 py-4 last:border-r-0">
+                        <span className={`text-sm ${best ? 'bg-navy/8 px-2.5 py-1 font-extrabold text-navy' : 'font-semibold text-ink'}`}>
+                          {row.getValue(car)}
+                        </span>
+                      </div>
+                    )
+                  })}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 // ── Main page ─────────────────────────────────────────────────────────────────
 
 export default function CarsPage() {
@@ -206,6 +390,18 @@ export default function CarsPage() {
   const bodyTypes = useMemo(
     () => [...new Set(stockCars.map(c => c.bodyType).filter(Boolean) as string[])].sort(),
     []
+  )
+  const selectedCompareCars = useMemo(
+    () => compareIds.map(id => stockCars.find(car => car.id === id)).filter(Boolean) as Car[],
+    [compareIds]
+  )
+  const makeOptions = useMemo(
+    () => [{ value: '', label: 'Марка' }, ...makes.map((make) => ({ value: make, label: make }))],
+    [makes]
+  )
+  const bodyTypeOptions = useMemo(
+    () => [{ value: '', label: 'Тип кузова' }, ...bodyTypes.map((bodyType) => ({ value: bodyType, label: bodyType }))],
+    [bodyTypes]
   )
 
   const activeFilters = [
@@ -298,59 +494,50 @@ export default function CarsPage() {
 
               {/* Desktop filters */}
               <div className="hidden md:flex items-center gap-2 flex-shrink-0">
-                <select
+                <CustomSelect
                   value={filters.make}
-                  onChange={e => updateFilter('make', e.target.value)}
-                  className={`text-xs font-semibold border px-3 py-2 bg-snow cursor-pointer outline-none transition-colors ${filters.make ? 'border-navy text-navy' : 'border-slate text-ink'}`}
-                >
-                  <option value="">Марка</option>
-                  {makes.map(m => <option key={m} value={m}>{m}</option>)}
-                </select>
+                  onChange={(value) => updateFilter('make', value)}
+                  options={makeOptions}
+                  variant="compact"
+                  className="w-36"
+                  buttonClassName={filters.make ? 'border-navy text-navy' : ''}
+                />
 
-                <select
-                  value={filters.priceMax ?? ''}
-                  onChange={e => updateFilter('priceMax', e.target.value ? Number(e.target.value) : null)}
-                  className={`text-xs font-semibold border px-3 py-2 bg-snow cursor-pointer outline-none transition-colors ${filters.priceMax ? 'border-navy text-navy' : 'border-slate text-ink'}`}
-                >
-                  <option value="">Цена</option>
-                  <option value="20000">до $20 000</option>
-                  <option value="25000">до $25 000</option>
-                  <option value="30000">до $30 000</option>
-                  <option value="35000">до $35 000</option>
-                  <option value="40000">до $40 000</option>
-                </select>
+                <CustomSelect
+                  value={filters.priceMax ? String(filters.priceMax) : ''}
+                  onChange={(value) => updateFilter('priceMax', value ? Number(value) : null)}
+                  options={priceOptions}
+                  variant="compact"
+                  className="w-36"
+                  buttonClassName={filters.priceMax ? 'border-navy text-navy' : ''}
+                />
 
-                <select
-                  value={filters.yearMin ?? ''}
-                  onChange={e => updateFilter('yearMin', e.target.value ? Number(e.target.value) : null)}
-                  className={`text-xs font-semibold border px-3 py-2 bg-snow cursor-pointer outline-none transition-colors ${filters.yearMin ? 'border-navy text-navy' : 'border-slate text-ink'}`}
-                >
-                  <option value="">Год</option>
-                  <option value="2022">с 2022</option>
-                  <option value="2021">с 2021</option>
-                  <option value="2020">с 2020</option>
-                  <option value="2019">с 2019</option>
-                </select>
+                <CustomSelect
+                  value={filters.yearMin ? String(filters.yearMin) : ''}
+                  onChange={(value) => updateFilter('yearMin', value ? Number(value) : null)}
+                  options={yearOptions}
+                  variant="compact"
+                  className="w-32"
+                  buttonClassName={filters.yearMin ? 'border-navy text-navy' : ''}
+                />
 
-                <select
+                <CustomSelect
                   value={filters.bodyType}
-                  onChange={e => updateFilter('bodyType', e.target.value)}
-                  className={`text-xs font-semibold border px-3 py-2 bg-snow cursor-pointer outline-none transition-colors ${filters.bodyType ? 'border-navy text-navy' : 'border-slate text-ink'}`}
-                >
-                  <option value="">Тип кузова</option>
-                  {bodyTypes.map(b => <option key={b} value={b}>{b}</option>)}
-                </select>
+                  onChange={(value) => updateFilter('bodyType', value)}
+                  options={bodyTypeOptions}
+                  variant="compact"
+                  className="w-40"
+                  buttonClassName={filters.bodyType ? 'border-navy text-navy' : ''}
+                />
 
-                <select
+                <CustomSelect
                   value={filters.fuel}
-                  onChange={e => updateFilter('fuel', e.target.value)}
-                  className={`text-xs font-semibold border px-3 py-2 bg-snow cursor-pointer outline-none transition-colors ${filters.fuel ? 'border-navy text-navy' : 'border-slate text-ink'}`}
-                >
-                  <option value="">Топливо</option>
-                  <option value="gasoline">Бензин</option>
-                  <option value="diesel">Дизель</option>
-                  <option value="hybrid">Гибрид</option>
-                </select>
+                  onChange={(value) => updateFilter('fuel', value)}
+                  options={fuelOptions}
+                  variant="compact"
+                  className="w-36"
+                  buttonClassName={filters.fuel ? 'border-navy text-navy' : ''}
+                />
               </div>
 
               {/* Mobile filter trigger */}
@@ -412,17 +599,13 @@ export default function CarsPage() {
               )}
             </p>
             {filtered.length > 0 && (
-              <select
+              <CustomSelect
                 value={sort}
-                onChange={e => setSort(e.target.value)}
-                className="text-xs font-semibold border border-slate px-3 py-2 bg-snow text-ink cursor-pointer outline-none"
-              >
-                <option value="recommended">Рекомендуемые</option>
-                <option value="price_asc">Сначала дешевле</option>
-                <option value="price_desc">Сначала дороже</option>
-                <option value="year_desc">Новее</option>
-                <option value="mileage_asc">Меньше пробег</option>
-              </select>
+                onChange={setSort}
+                options={sortOptions}
+                variant="compact"
+                className="w-48"
+              />
             )}
           </div>
 
@@ -525,6 +708,10 @@ export default function CarsPage() {
             </div>
           </div>
         </section>
+        <CompareTable
+          cars={selectedCompareCars}
+          onRemove={(id) => setCompareIds((current) => current.filter((item) => item !== id))}
+        />
       </main>
       {/* Sticky comparison tray */}
       {compareIds.length >= 2 && (
@@ -546,12 +733,12 @@ export default function CarsPage() {
               </div>
             </div>
             <div className="flex items-center gap-3 flex-shrink-0">
-              <Link
-                href="/select"
+              <a
+                href="#compare"
                 className="bg-navy text-sand px-5 py-2.5 text-xs font-bold hover:bg-navy-light transition-colors whitespace-nowrap"
               >
                 Сравнить автомобили
-              </Link>
+              </a>
               <button
                 onClick={() => setCompareIds([])}
                 className="text-xs font-semibold text-sand/50 hover:text-sand transition-colors whitespace-nowrap"
@@ -581,31 +768,21 @@ export default function CarsPage() {
 
             <div className="space-y-7">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.15em] text-stone mb-3">Марка</p>
-                <select
+                <CustomSelect
+                  label="Марка"
                   value={filters.make}
-                  onChange={e => updateFilter('make', e.target.value)}
-                  className="w-full border border-slate bg-snow text-ink px-4 py-3.5 text-sm font-medium outline-none"
-                >
-                  <option value="">Все марки</option>
-                  {makes.map(m => <option key={m} value={m}>{m}</option>)}
-                </select>
+                  onChange={(value) => updateFilter('make', value)}
+                  options={[{ value: '', label: 'Все марки' }, ...makes.map((make) => ({ value: make, label: make }))]}
+                />
               </div>
 
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.15em] text-stone mb-3">Максимальная цена</p>
-                <select
-                  value={filters.priceMax ?? ''}
-                  onChange={e => updateFilter('priceMax', e.target.value ? Number(e.target.value) : null)}
-                  className="w-full border border-slate bg-snow text-ink px-4 py-3.5 text-sm font-medium outline-none"
-                >
-                  <option value="">Без ограничения</option>
-                  <option value="20000">до $20 000</option>
-                  <option value="25000">до $25 000</option>
-                  <option value="30000">до $30 000</option>
-                  <option value="35000">до $35 000</option>
-                  <option value="40000">до $40 000</option>
-                </select>
+                <CustomSelect
+                  label="Максимальная цена"
+                  value={filters.priceMax ? String(filters.priceMax) : ''}
+                  onChange={(value) => updateFilter('priceMax', value ? Number(value) : null)}
+                  options={[{ value: '', label: 'Без ограничения' }, ...priceOptions.slice(1)]}
+                />
               </div>
 
               <div>
