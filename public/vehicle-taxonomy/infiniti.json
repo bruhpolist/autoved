@@ -1,0 +1,2844 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "infiniti",
+    "group": "infiniti",
+    "name": "Infiniti",
+    "models": [
+      {
+        "id": "infiniti-ex",
+        "makeId": "infiniti",
+        "name": "EX",
+        "yearStart": 2007,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "infiniti-ex-ex-2013",
+            "modelId": "infiniti-ex",
+            "name": "EX (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "infiniti-ex-ex-2013-3-7l-v6-7at-awd-325-hp",
+                "generationId": "infiniti-ex-ex-2013",
+                "label": "3.7L V6 7AT AWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 325,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-ex-ex-2013-3-7l-v6-7at-rwd-325-hp",
+                "generationId": "infiniti-ex-ex-2013",
+                "label": "3.7L V6 7AT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 325,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-ex-ex-2007",
+            "modelId": "infiniti-ex",
+            "name": "EX (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-ex-ex-2007-3-0d-7at-awd-238-hp",
+                "generationId": "infiniti-ex-ex-2007",
+                "label": "3.0d 7AT AWD (238 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 238,
+                "torqueNm": 550,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-ex-ex-2007-3-5l-v6-awd-5at-297-hp",
+                "generationId": "infiniti-ex-ex-2007",
+                "label": "3.5L V6 AWD 5AT (297 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 300,
+                "torqueNm": 254,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-ex-ex-2007-3-5l-v6-awd-7at-297-hp",
+                "generationId": "infiniti-ex-ex-2007",
+                "label": "3.5L V6 AWD 7AT (297 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 300,
+                "torqueNm": 235,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-ex-ex-2007-3-5l-v6-5at-rwd-297-hp",
+                "generationId": "infiniti-ex-ex-2007",
+                "label": "3.5L V6 5AT RWD (297 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 300,
+                "torqueNm": 254,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-ex-ex-2007-3-5l-v6-7at-rwd-297-hp",
+                "generationId": "infiniti-ex-ex-2007",
+                "label": "3.5L V6 7AT RWD (297 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 300,
+                "torqueNm": 235,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-ex-ex-2007-3-7l-v6-7at-awd-320-hp",
+                "generationId": "infiniti-ex-ex-2007",
+                "label": "3.7L V6 7AT AWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 320,
+                "torqueNm": 361,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-fx",
+        "makeId": "infiniti",
+        "name": "FX",
+        "yearStart": 2002,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "infiniti-fx-fx-2008",
+            "modelId": "infiniti-fx",
+            "name": "FX (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-fx-fx-2008-30d-awd-7at-238-hp",
+                "generationId": "infiniti-fx-fx-2008",
+                "label": "30d AWD 7AT (238 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 238,
+                "torqueNm": 549,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-fx-fx-2008-35-awd-7at-303-hp",
+                "generationId": "infiniti-fx-fx-2008",
+                "label": "35 AWD 7AT (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 303,
+                "torqueNm": 355,
+                "transmission": "7-speed, automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-fx-fx-2008-35-rwd-7at-303-hp",
+                "generationId": "infiniti-fx-fx-2008",
+                "label": "35 RWD 7AT (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 303,
+                "torqueNm": 355,
+                "transmission": "7-speed, automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-fx-fx-2008-37-awd-7at-320-hp",
+                "generationId": "infiniti-fx-fx-2008",
+                "label": "37 AWD 7AT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 320,
+                "torqueNm": 361,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-fx-fx-2008-37-rwd-7at-320-hp",
+                "generationId": "infiniti-fx-fx-2008",
+                "label": "37 RWD 7AT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 325,
+                "torqueNm": 362,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-fx-fx-2008-50-awd-7at-390-hp",
+                "generationId": "infiniti-fx-fx-2008",
+                "label": "50 AWD 7AT (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5026,
+                "powerHp": 390,
+                "torqueNm": 500,
+                "transmission": "7-speed, automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-fx-fx-2002",
+            "modelId": "infiniti-fx",
+            "name": "FX (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "infiniti-fx-fx-2002-fx35-3-5l-v6-5at-rwd-281-hp",
+                "generationId": "infiniti-fx-fx-2002",
+                "label": "FX35 3.5L V6 5AT RWD (281 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 281,
+                "torqueNm": 366,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-fx-fx-2002-fx45-4-5l-v8-5at-315-hp",
+                "generationId": "infiniti-fx-fx-2002",
+                "label": "FX45 4.5L V8 5AT (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4494,
+                "powerHp": 315,
+                "torqueNm": 446,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-g",
+        "makeId": "infiniti",
+        "name": "G",
+        "yearStart": 2008,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "infiniti-g-g-sedan-2013",
+            "modelId": "infiniti-g",
+            "name": "G Sedan (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "infiniti-g-g-sedan-2013-3-6l-v6-7at-awd-328-hp",
+                "generationId": "infiniti-g-g-sedan-2013",
+                "label": "3.6L V6 7AT AWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 332,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-sedan-2013-3-7l-v6-7at-rwd-328-hp",
+                "generationId": "infiniti-g-g-sedan-2013",
+                "label": "3.7L V6 7AT RWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 332.5,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g-g-convertible-2012",
+            "modelId": "infiniti-g",
+            "name": "G Convertible (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-g-g-convertible-2012-3-7l-v6-7at-343-hp",
+                "generationId": "infiniti-g-g-convertible-2012",
+                "label": "3.7L V6 7AT (343 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 348,
+                "torqueNm": 370,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g-g-coupe-2011",
+            "modelId": "infiniti-g",
+            "name": "G Coupe (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-g-g-coupe-2011-3-7l-v6-6mt-348-hp",
+                "generationId": "infiniti-g-g-coupe-2011",
+                "label": "3.7L V6 6MT (348 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 348,
+                "torqueNm": 374,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-coupe-2011-3-7l-v6-7at-348-hp",
+                "generationId": "infiniti-g-g-coupe-2011",
+                "label": "3.7L V6 7AT (348 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 348,
+                "torqueNm": 374,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g-g-sedan-2011",
+            "modelId": "infiniti-g",
+            "name": "G Sedan (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-g-g-sedan-2011-2-5l-v6-awd-218-hp",
+                "generationId": "infiniti-g-g-sedan-2011",
+                "label": "2.5L V6 AWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2496,
+                "powerHp": 218,
+                "torqueNm": 254,
+                "transmission": "7-speed automatic w/DS mode and Downshift Rev Matching",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-sedan-2011-2-5l-rwd-v6-218-hp",
+                "generationId": "infiniti-g-g-sedan-2011",
+                "label": "2.5L RWD V6 (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2496,
+                "powerHp": 218,
+                "torqueNm": 254,
+                "transmission": "7-speed automatic w/DS mode and Downshift Rev Matching",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g-g-convertible-2009",
+            "modelId": "infiniti-g",
+            "name": "G Convertible (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-g-g-convertible-2009-3-7l-v6-6mt-rwd-320-hp",
+                "generationId": "infiniti-g-g-convertible-2009",
+                "label": "3.7L V6 6MT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 324,
+                "torqueNm": 359,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-convertible-2009-3-7l-v6-7at-rwd-320-hp",
+                "generationId": "infiniti-g-g-convertible-2009",
+                "label": "3.7L V6 7AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 324,
+                "torqueNm": 359,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g-g-coupe-2008",
+            "modelId": "infiniti-g",
+            "name": "G Coupe (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-g-g-coupe-2008-3-7l-v6-7at-rwd-320-hp",
+                "generationId": "infiniti-g-g-coupe-2008",
+                "label": "3.7L V6 7AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 320,
+                "torqueNm": 359,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-coupe-2008-3-7l-v6-6mt-rwd-333-hp",
+                "generationId": "infiniti-g-g-coupe-2008",
+                "label": "3.7L V6 6MT RWD (333 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 359,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g-g-sedan-2008",
+            "modelId": "infiniti-g",
+            "name": "G Sedan (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "infiniti-g-g-sedan-2008-3-7l-v6-7at-awd-328-hp",
+                "generationId": "infiniti-g-g-sedan-2008",
+                "label": "3.7L V6 7AT AWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-sedan-2008-3-7l-v6-6mt-rwd-328-hp",
+                "generationId": "infiniti-g-g-sedan-2008",
+                "label": "3.7L V6 6MT RWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 365,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g-g-sedan-2008-3-7l-v6-7at-rwd-328-hp",
+                "generationId": "infiniti-g-g-sedan-2008",
+                "label": "3.7L V6 7AT RWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-g20",
+        "makeId": "infiniti",
+        "name": "G20",
+        "yearStart": 1991,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "infiniti-g20-g20-1999",
+            "modelId": "infiniti-g20",
+            "name": "G20 (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "infiniti-g20-g20-1999-2-0l-4at-fwd-145-hp",
+                "generationId": "infiniti-g20-g20-1999",
+                "label": "2.0L 4AT FWD (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 145,
+                "torqueNm": 185,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-g20-g20-1999-2-0l-5mt-fwd-145-hp",
+                "generationId": "infiniti-g20-g20-1999",
+                "label": "2.0L 5MT FWD (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 145,
+                "torqueNm": 185,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g20-g20-1991",
+            "modelId": "infiniti-g20",
+            "name": "G20 (1991)",
+            "yearStart": 1991,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "infiniti-g20-g20-1991-2-0l-4at-fwd-140-hp",
+                "generationId": "infiniti-g20-g20-1991",
+                "label": "2.0L 4AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 140,
+                "torqueNm": 185,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-g20-g20-1991-2-0l-5mt-fwd-140-hp",
+                "generationId": "infiniti-g20-g20-1991",
+                "label": "2.0L 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 140,
+                "torqueNm": 185,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-g35",
+        "makeId": "infiniti",
+        "name": "G35",
+        "yearStart": 2001,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "infiniti-g35-g35-2006",
+            "modelId": "infiniti-g35",
+            "name": "G35 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "infiniti-g35-g35-2006-3-5l-v6-5at-awd-309-hp",
+                "generationId": "infiniti-g35-g35-2006",
+                "label": "3.5L V6 5AT AWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-g35-g35-2006-3-5l-v6-5at-rwd-309-hp",
+                "generationId": "infiniti-g35-g35-2006",
+                "label": "3.5L V6 5AT RWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g35-g35-2006-3-5l-v6-6mt-rwd-309-hp",
+                "generationId": "infiniti-g35-g35-2006",
+                "label": "3.5L V6 6MT RWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g35-g35-2006-3-5l-v6-5at-awd-315-hp",
+                "generationId": "infiniti-g35-g35-2006",
+                "label": "3.5L V6 5AT AWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 315,
+                "torqueNm": 358,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g35-g35-coupe-2002",
+            "modelId": "infiniti-g35",
+            "name": "G35 Coupe (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "infiniti-g35-g35-coupe-2002-3-5l-v6-5at-rwd-284-hp",
+                "generationId": "infiniti-g35-g35-coupe-2002",
+                "label": "3.5L V6 5AT RWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 284,
+                "torqueNm": 366,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g35-g35-coupe-2002-3-5l-v6-6mt-rwd-284-hp",
+                "generationId": "infiniti-g35-g35-coupe-2002",
+                "label": "3.5L V6 6MT RWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 286,
+                "torqueNm": 366,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-g35-g35-2001",
+            "modelId": "infiniti-g35",
+            "name": "G35 (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "infiniti-g35-g35-2001-3-5l-v6-6mt-rwd-260-hp",
+                "generationId": "infiniti-g35-g35-2001",
+                "label": "3.5L V6 6MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 265,
+                "torqueNm": 353,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-g35-g35-2001-3-5l-v6-5at-rwd-298-hp",
+                "generationId": "infiniti-g35-g35-2001",
+                "label": "3.5L V6 5AT RWD (298 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 302,
+                "torqueNm": 353,
+                "transmission": "5-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-i",
+        "makeId": "infiniti",
+        "name": "I",
+        "yearStart": 1995,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "infiniti-i-i-1999",
+            "modelId": "infiniti-i",
+            "name": "I (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "infiniti-i-i-1999-3-0l-v6-4at-fwd-227-hp",
+                "generationId": "infiniti-i-i-1999",
+                "label": "3.0L V6 4AT FWD (227 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2988,
+                "powerHp": 227,
+                "torqueNm": 295,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-i-i-1999-3-0l-v6-5mt-fwd-227-hp",
+                "generationId": "infiniti-i-i-1999",
+                "label": "3.0L V6 5MT FWD (227 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2988,
+                "powerHp": 227,
+                "torqueNm": 295,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-i-i-1999-3-5l-v6-4at-fwd-258-hp",
+                "generationId": "infiniti-i-i-1999",
+                "label": "3.5L V6 4AT FWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3490,
+                "powerHp": 258,
+                "torqueNm": 330,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-i-i-1995",
+            "modelId": "infiniti-i",
+            "name": "I (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "infiniti-i-i-1995-3-0l-v6-4at-fwd-190-hp",
+                "generationId": "infiniti-i-i-1995",
+                "label": "3.0L V6 4AT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2988,
+                "powerHp": 192,
+                "torqueNm": 278,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-i-i-1995-3-0l-v6-5mt-fwd-190-hp",
+                "generationId": "infiniti-i-i-1995",
+                "label": "3.0L V6 5MT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2988,
+                "powerHp": 192,
+                "torqueNm": 278,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-j",
+        "makeId": "infiniti",
+        "name": "J",
+        "yearStart": 1993,
+        "yearEnd": 1997,
+        "generations": [
+          {
+            "id": "infiniti-j-j-1993",
+            "modelId": "infiniti-j",
+            "name": "J (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "infiniti-j-j-1993-3-0l-v6-4at-213-hp",
+                "generationId": "infiniti-j-j-1993",
+                "label": "3.0L V6 4AT (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2960,
+                "powerHp": 213,
+                "torqueNm": 262,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-jx",
+        "makeId": "infiniti",
+        "name": "JX",
+        "yearStart": 2012,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "infiniti-jx-jx-2012",
+            "modelId": "infiniti-jx",
+            "name": "JX (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "infiniti-jx-jx-2012-3-5l-v6-cvt-265-hp",
+                "generationId": "infiniti-jx-jx-2012",
+                "label": "3.5L V6 CVT (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 269,
+                "torqueNm": 336,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-m",
+        "makeId": "infiniti",
+        "name": "M",
+        "yearStart": 1990,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "infiniti-m-m-sedan-2010",
+            "modelId": "infiniti-m",
+            "name": "M Sedan (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "infiniti-m-m-sedan-2010-30d-v6-7at-rwd-238-hp",
+                "generationId": "infiniti-m-m-sedan-2010",
+                "label": "30d V6 7AT RWD (238 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 238,
+                "torqueNm": 549,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2010-37-v6-7at-rwd-320-hp",
+                "generationId": "infiniti-m-m-sedan-2010",
+                "label": "37 V6 7AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 324,
+                "torqueNm": 488,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2010-37-v6-7at-awd-334-hp",
+                "generationId": "infiniti-m-m-sedan-2010",
+                "label": "37 V6 7AT AWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 334,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2010-m56-v8-7at-awd-426-hp",
+                "generationId": "infiniti-m-m-sedan-2010",
+                "label": "M56 V8 7AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 426,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2010-m56-v8-7at-rwd-426-hp",
+                "generationId": "infiniti-m-m-sedan-2010",
+                "label": "M56 V8 7AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 426,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2010-35h-v6-7at-rwd-364-hp",
+                "generationId": "infiniti-m-m-sedan-2010",
+                "label": "35h V6 7AT RWD (364 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 306,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-m-m-sedan-2005",
+            "modelId": "infiniti-m",
+            "name": "M Sedan (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "infiniti-m-m-sedan-2005-m35-3-5i-v6-5at-awd-280-hp",
+                "generationId": "infiniti-m-m-sedan-2005",
+                "label": "M35 3.5i V6 5AT AWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 280,
+                "torqueNm": 363,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2005-m35-3-5i-v6-5at-rwd-280-hp",
+                "generationId": "infiniti-m-m-sedan-2005",
+                "label": "M35 3.5i V6 5AT RWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 280,
+                "torqueNm": 363,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-m-m-sedan-2005-m45-4-5i-v8-5at-rwd-340-hp",
+                "generationId": "infiniti-m-m-sedan-2005",
+                "label": "M45 4.5i V8 5AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4494,
+                "powerHp": 334,
+                "torqueNm": 455,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-m-m-sedan-2003",
+            "modelId": "infiniti-m",
+            "name": "M Sedan (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "infiniti-m-m-sedan-2003-4-5l-v8-5at-rwd-345-hp",
+                "generationId": "infiniti-m-m-sedan-2003",
+                "label": "4.5L V8 5AT RWD 345 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4494,
+                "powerHp": 344,
+                "torqueNm": 451,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-m-m-convertible-1990",
+            "modelId": "infiniti-m",
+            "name": "M Convertible (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "infiniti-m-m-convertible-1990-3-0l-v6-4at-rwd-164-hp",
+                "generationId": "infiniti-m-m-convertible-1990",
+                "label": "3.0L V6 4AT RWD (164 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2966,
+                "powerHp": 164,
+                "torqueNm": 244,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-m-m-coupe-1990",
+            "modelId": "infiniti-m",
+            "name": "M Coupe (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "infiniti-m-m-coupe-1990-3-0l-v6-4at-rwd-162-hp",
+                "generationId": "infiniti-m-m-coupe-1990",
+                "label": "3.0L V6 4AT RWD (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2966,
+                "powerHp": 162,
+                "torqueNm": 244,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-q",
+        "makeId": "infiniti",
+        "name": "Q",
+        "yearStart": 1989,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "infiniti-q-q-2001",
+            "modelId": "infiniti-q",
+            "name": "Q (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "infiniti-q-q-2001-4-5l-v8-5at-fwd-280-hp",
+                "generationId": "infiniti-q-q-2001",
+                "label": "4.5L V8 5AT FWD (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4494,
+                "powerHp": 280,
+                "torqueNm": 451,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-q-q-2001-4-5l-v8-5at-fwd-340-hp",
+                "generationId": "infiniti-q-q-2001",
+                "label": "4.5L V8 5AT FWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4494,
+                "powerHp": 340,
+                "torqueNm": 446,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q-q-1996",
+            "modelId": "infiniti-q",
+            "name": "Q (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "infiniti-q-q-1996-4-1l-4at-270-hp",
+                "generationId": "infiniti-q-q-1996",
+                "label": "4.1L 4AT (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4130,
+                "powerHp": 269,
+                "torqueNm": 377,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q-q-1989",
+            "modelId": "infiniti-q",
+            "name": "Q (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "infiniti-q-q-1989-4-5l-v8-4at-178-hp",
+                "generationId": "infiniti-q-q-1989",
+                "label": "4.5L V8 4AT (178 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4494,
+                "powerHp": 278,
+                "torqueNm": 396,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-q40",
+        "makeId": "infiniti",
+        "name": "Q40",
+        "yearStart": 2014,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "infiniti-q40-q40-2014",
+            "modelId": "infiniti-q40",
+            "name": "Q40 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "infiniti-q40-q40-2014-3-7l-v6-7at-awd-328-hp",
+                "generationId": "infiniti-q40-q40-2014",
+                "label": "3.7L V6 7AT AWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 332.5,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q40-q40-2014-3-7l-v6-7at-rwd-328-hp",
+                "generationId": "infiniti-q40-q40-2014",
+                "label": "3.7L V6 7AT RWD (328 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 332.5,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-q50",
+        "makeId": "infiniti",
+        "name": "Q50",
+        "yearStart": 2013,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "infiniti-q50-q50-2018",
+            "modelId": "infiniti-q50",
+            "name": "Q50 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "infiniti-q50-q50-2018-2-0l-7at-awd-208-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "2.0L 7AT AWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 208,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-2-0l-7at-rwd-208-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "2.0L 7AT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 208,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-0l-7at-awd-300-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.0L 7AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-0l-7at-rwd-300-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.0L 7AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-0l-sport-7at-rwd-300-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.0L Sport 7AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-0l-7at-awd-400-hp-2",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.0L 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 400,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-0l-7at-awd-400-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.0L 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 400,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-0l-7at-rwd-400-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.0L 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 400,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-5l-v6-7at-awd-360-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.5L V6 7AT AWD (360 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 360,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2018-3-5l-v6-7at-fwd-360-hp",
+                "generationId": "infiniti-q50-q50-2018",
+                "label": "3.5L V6 7AT FWD (360 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 360,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q50-q50-2016",
+            "modelId": "infiniti-q50",
+            "name": "Q50 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "infiniti-q50-q50-2016-2-2d-6mt-rwd-170-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "2.2d 6MT RWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 170,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-2-2d-7at-rwd-170-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "2.2d 7AT RWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 170,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-2-0l-7at-awd-208-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "2.0L 7AT AWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 211,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-2-0l-7at-rwd-208-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "2.0L 7AT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 211,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-3-0l-v6-7at-awd-400-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "3.0L V6 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 400,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-3-0l-v6-7at-rwd-400-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "3.0L V6 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 406,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-3-5l-v6-7at-awd-360-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "3.5L V6 7AT AWD (360 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 360,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2016-3-5l-v6-7at-rwd-360-hp",
+                "generationId": "infiniti-q50-q50-2016",
+                "label": "3.5L V6 7AT RWD (360 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 360,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q50-q50-2013",
+            "modelId": "infiniti-q50",
+            "name": "Q50 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "infiniti-q50-q50-2013-2-2d-6mt-rwd-170-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "2.2d 6MT RWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 170,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2013-2-2d-7at-rwd-170-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "2.2d 7AT RWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 170,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2013-2-0l-t-7at-rwd-211-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "2.0L T 7AT RWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 211,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2013-3-7l-v6-7at-awd-332-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "3.7L V6 7AT AWD (332 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 332,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2013-3-7l-v6-7at-rwd-332-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "3.7L V6 7AT RWD (332 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 332,
+                "torqueNm": 365,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2013-3-5l-v6-hybrid-7at-awd-365-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "3.5L V6 Hybrid 7AT AWD (365 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 306,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q50-q50-2013-3-5l-v6-hybrid-7at-rwd-365-hp",
+                "generationId": "infiniti-q50-q50-2013",
+                "label": "3.5L V6 Hybrid 7AT RWD (365 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 306,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-q60",
+        "makeId": "infiniti",
+        "name": "Q60",
+        "yearStart": 2013,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "infiniti-q60-q60-2018",
+            "modelId": "infiniti-q60",
+            "name": "Q60 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "infiniti-q60-q60-2018-2-0l-7at-awd-208-hp",
+                "generationId": "infiniti-q60-q60-2018",
+                "label": "2.0L 7AT AWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 208,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2018-2-0l-7at-rwd-208-hp",
+                "generationId": "infiniti-q60-q60-2018",
+                "label": "2.0L 7AT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 208,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2018-3-0t-v6-7at-awd-300-hp",
+                "generationId": "infiniti-q60-q60-2018",
+                "label": "3.0t V6 7AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2018-3-0t-v6-7at-rwd-300-hp",
+                "generationId": "infiniti-q60-q60-2018",
+                "label": "3.0t V6 7AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2018-3-0t-v6-7at-awd-400-hp",
+                "generationId": "infiniti-q60-q60-2018",
+                "label": "3.0t V6 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 400,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2018-3-0t-v6-7at-rwd-400-hp",
+                "generationId": "infiniti-q60-q60-2018",
+                "label": "3.0t V6 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 400,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q60-q60-2016",
+            "modelId": "infiniti-q60",
+            "name": "Q60 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "infiniti-q60-q60-2016-2-0l-7at-awd-208-hp",
+                "generationId": "infiniti-q60-q60-2016",
+                "label": "2.0L 7AT AWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 211,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2016-2-0l-7at-rwd-208-hp",
+                "generationId": "infiniti-q60-q60-2016",
+                "label": "2.0L 7AT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 211,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2016-3-0l-v6-7at-rwd-300-hp",
+                "generationId": "infiniti-q60-q60-2016",
+                "label": "3.0L V6 7AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 304,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2016-3-0l-v6-7at-awd-300-hp",
+                "generationId": "infiniti-q60-q60-2016",
+                "label": "3.0L V6 7AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 304.2,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2016-3-0l-v6-7at-awd-400-hp",
+                "generationId": "infiniti-q60-q60-2016",
+                "label": "3.0L V6 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 406,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2016-3-0l-v6-7at-rwd-400-hp",
+                "generationId": "infiniti-q60-q60-2016",
+                "label": "3.0L V6 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 406,
+                "torqueNm": 475,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q60-q60-2014",
+            "modelId": "infiniti-q60",
+            "name": "Q60 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "infiniti-q60-q60-2014-3-7l-v6-vvel-7at-awd-334-hp",
+                "generationId": "infiniti-q60-q60-2014",
+                "label": "3.7L V6 VVEL 7AT AWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2014-3-7l-v6-vvel-6mt-rwd-334-hp",
+                "generationId": "infiniti-q60-q60-2014",
+                "label": "3.7L V6 VVEL 6MT RWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 366,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2014-3-7l-v6-vvel-7at-rwd-334-hp",
+                "generationId": "infiniti-q60-q60-2014",
+                "label": "3.7L V6 VVEL 7AT RWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q60-q60-2013",
+            "modelId": "infiniti-q60",
+            "name": "Q60 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "infiniti-q60-q60-2013-3-7l-v6-vvel-7at-rwd-352-hp",
+                "generationId": "infiniti-q60-q60-2013",
+                "label": "3.7L V6 VVEL 7AT RWD (352 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 334,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-2013-3-7l-v6-vvel-6mt-rwd-352-hp",
+                "generationId": "infiniti-q60-q60-2013",
+                "label": "3.7L V6 VVEL 6MT RWD (352 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 352,
+                "torqueNm": 374,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q60-q60-convertible-2013",
+            "modelId": "infiniti-q60",
+            "name": "Q60 Convertible (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "infiniti-q60-q60-convertible-2013-3-7l-v6-vvel-6mt-rwd-329-hp",
+                "generationId": "infiniti-q60-q60-convertible-2013",
+                "label": "3.7L V6 VVEL 6MT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 329,
+                "torqueNm": 362,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q60-q60-convertible-2013-3-7l-v6-vvel-7at-rwd-329-hp",
+                "generationId": "infiniti-q60-q60-convertible-2013",
+                "label": "3.7L V6 VVEL 7AT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 329,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q60-q60-convertible-2013-2",
+            "modelId": "infiniti-q60",
+            "name": "Q60 Convertible (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "infiniti-q60-q60-convertible-2013-2-3-7-v6-vvel-7at-348-hp",
+                "generationId": "infiniti-q60-q60-convertible-2013-2",
+                "label": "3.7 V6 VVEL 7AT (348 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 348,
+                "torqueNm": 370,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-q70",
+        "makeId": "infiniti",
+        "name": "Q70",
+        "yearStart": 2013,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "infiniti-q70-q70-2018",
+            "modelId": "infiniti-q70",
+            "name": "Q70 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "infiniti-q70-q70-2018-3-7l-v6-7at-awd-330-hp",
+                "generationId": "infiniti-q70-q70-2018",
+                "label": "3.7L V6 7AT AWD (330 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 330,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2018-3-7l-v6-7at-fwd-330-hp",
+                "generationId": "infiniti-q70-q70-2018",
+                "label": "3.7L V6 7AT FWD (330 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 330,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2018-5-6l-v8-7at-awd-420-hp",
+                "generationId": "infiniti-q70-q70-2018",
+                "label": "5.6L V8 7AT AWD (420 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 420,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-q70-q70-2013",
+            "modelId": "infiniti-q70",
+            "name": "Q70 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "infiniti-q70-q70-2013-2-2d-7at-rwd-168-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "2.2d 7AT RWD (168 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 168,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2013-3-0d-v6-7at-rwd-235-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "3.0d V6 7AT RWD (235 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 335,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2013-3-7l-v6-7at-awd-334-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "3.7L V6 7AT AWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2013-3-7l-v6-7at-rwd-334-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "3.7L V6 7AT RWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 366,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2013-5-6l-v8-7at-awd-426-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "5.6L V8 7AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 426,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2013-5-6l-v8-7at-rwd-426-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "5.6L V8 7AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 426,
+                "torqueNm": 565,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-q70-q70-2013-3-5l-v6-drh-7at-rwd-365-hp",
+                "generationId": "infiniti-q70-q70-2013",
+                "label": "3.5L V6 DRH 7AT RWD (365 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 364,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx",
+        "makeId": "infiniti",
+        "name": "QX",
+        "yearStart": 1997,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "infiniti-qx-qx-2010",
+            "modelId": "infiniti-qx",
+            "name": "QX (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "infiniti-qx-qx-2010-5-6l-v8-4wd-400-hp",
+                "generationId": "infiniti-qx-qx-2010",
+                "label": "5.6L V8 4WD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 400,
+                "torqueNm": 560,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx-qx-2010-5-6l-v8-2wd-400-hp",
+                "generationId": "infiniti-qx-qx-2010",
+                "label": "5.6L V8 2WD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 400,
+                "torqueNm": 560,
+                "transmission": "7-speed, Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx-qx-2004",
+            "modelId": "infiniti-qx",
+            "name": "QX (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "infiniti-qx-qx-2004-5-6l-v8-5at-awd-315-hp",
+                "generationId": "infiniti-qx-qx-2004",
+                "label": "5.6L V8 5AT AWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 315,
+                "torqueNm": 390,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx-qx-2004-5-6l-v8-5at-rwd-315-hp",
+                "generationId": "infiniti-qx-qx-2004",
+                "label": "5.6L V8 5AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 315,
+                "torqueNm": 390,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx-qx-2001",
+            "modelId": "infiniti-qx",
+            "name": "QX (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "infiniti-qx-qx-2001-3-5l-v6-4at-awd-243-hp",
+                "generationId": "infiniti-qx-qx-2001",
+                "label": "3.5L V6 4AT AWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3507,
+                "powerHp": 243,
+                "torqueNm": 3559,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx-qx-1997",
+            "modelId": "infiniti-qx",
+            "name": "QX (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "infiniti-qx-qx-1997-3-3l-v6-4at-awd-170-hp",
+                "generationId": "infiniti-qx-qx-1997",
+                "label": "3.3L V6 4AT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3294,
+                "powerHp": 170,
+                "torqueNm": 266,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx-qx-1997-3-5l-v6-4at-awd-243-hp",
+                "generationId": "infiniti-qx-qx-1997",
+                "label": "3.5L V6 4AT AWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 243,
+                "torqueNm": 359,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx30",
+        "makeId": "infiniti",
+        "name": "QX30",
+        "yearStart": 2015,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "infiniti-qx30-qx30-2017",
+            "modelId": "infiniti-qx30",
+            "name": "QX30 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "infiniti-qx30-qx30-2017-2-0l-7at-awd-208-hp",
+                "generationId": "infiniti-qx30-qx30-2017",
+                "label": "2.0L 7AT AWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 208,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2017-2-0l-7at-rwd-208-hp",
+                "generationId": "infiniti-qx30-qx30-2017",
+                "label": "2.0L 7AT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 208,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx30-qx30-2015",
+            "modelId": "infiniti-qx30",
+            "name": "QX30 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "infiniti-qx30-qx30-2015-1-5d-6mt-fwd-109-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "1.5d 6MT FWD (109 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 109,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2015-1-5d-7at-fwd-109-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "1.5d 7AT FWD (109 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 109,
+                "torqueNm": 260,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2015-2-2d-7at-awd-170-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "2.2d 7AT AWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 170,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2015-2-2d-7at-fwd-170-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "2.2d 7AT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 170,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2015-1-6-t-6mt-fwd-122-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "1.6 t 6MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1595,
+                "powerHp": 122,
+                "torqueNm": 200,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2015-1-6-t-7at-fwd-122-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "1.6 t 7AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1595,
+                "powerHp": 122,
+                "torqueNm": 200,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx30-qx30-2015-2-0-t-7at-fwd-211-hp",
+                "generationId": "infiniti-qx30-qx30-2015",
+                "label": "2.0 t 7AT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 211,
+                "torqueNm": 350,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx50",
+        "makeId": "infiniti",
+        "name": "QX50",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "infiniti-qx50-qx50-2020",
+            "modelId": "infiniti-qx50",
+            "name": "QX50 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "infiniti-qx50-qx50-2020-2-0l-cvt-awd-268-hp",
+                "generationId": "infiniti-qx50-qx50-2020",
+                "label": "2.0L CVT AWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 268,
+                "torqueNm": 280,
+                "transmission": "CVT Xtronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx50-qx50-2020-2-0l-cvt-fwd-268-hp",
+                "generationId": "infiniti-qx50-qx50-2020",
+                "label": "2.0L CVT FWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 268,
+                "torqueNm": 280,
+                "transmission": "CVT Xtronic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx50-qx50-2018",
+            "modelId": "infiniti-qx50",
+            "name": "QX50 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "infiniti-qx50-qx50-2018-2-0l-cvt-awd-268-hp",
+                "generationId": "infiniti-qx50-qx50-2018",
+                "label": "2.0L CVT AWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 268,
+                "torqueNm": 380,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx50-qx50-2018-2-0l-cvt-fwd-268-hp",
+                "generationId": "infiniti-qx50-qx50-2018",
+                "label": "2.0L CVT FWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 268,
+                "torqueNm": 380,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx50-qx50-2016",
+            "modelId": "infiniti-qx50",
+            "name": "QX50 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "infiniti-qx50-qx50-2016-3-7l-v6-7at-awd-325-hp",
+                "generationId": "infiniti-qx50-qx50-2016",
+                "label": "3.7L V6 7AT AWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 330,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx50-qx50-2016-3-7l-v6-7at-rwd-325-hp",
+                "generationId": "infiniti-qx50-qx50-2016",
+                "label": "3.7L V6 7AT RWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 330,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx50-qx50-2013",
+            "modelId": "infiniti-qx50",
+            "name": "QX50 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "infiniti-qx50-qx50-2013-2-5l-v6-7at-awd-222-hp",
+                "generationId": "infiniti-qx50-qx50-2013",
+                "label": "2.5L V6 7AT AWD (222 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2496,
+                "powerHp": 222,
+                "torqueNm": 252,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx50-qx50-2013-3-7l-v6-7at-awd-334-hp",
+                "generationId": "infiniti-qx50-qx50-2013",
+                "label": "3.7L V6 7AT AWD (334 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 333,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx55",
+        "makeId": "infiniti",
+        "name": "QX55",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "infiniti-qx55-qx55-2021",
+            "modelId": "infiniti-qx55",
+            "name": "QX55 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "infiniti-qx55-qx55-2021-2-0l-cvt-268-hp",
+                "generationId": "infiniti-qx55-qx55-2021",
+                "label": "2.0L CVT (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 268,
+                "torqueNm": 380,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx60",
+        "makeId": "infiniti",
+        "name": "QX60",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "infiniti-qx60-qx60-2025",
+            "modelId": "infiniti-qx60",
+            "name": "QX60 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "infiniti-qx60-qx60-2025-2-0l-9at-fwd-271-hp",
+                "generationId": "infiniti-qx60-qx60-2025",
+                "label": "2.0L 9AT FWD (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 271.7,
+                "torqueNm": 388,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2025-2-0l-9at-awd-271-hp",
+                "generationId": "infiniti-qx60-qx60-2025",
+                "label": "2.0L 9AT AWD (271 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 272,
+                "torqueNm": 388,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx60-qx60-2021",
+            "modelId": "infiniti-qx60",
+            "name": "QX60 (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "infiniti-qx60-qx60-2021-2-0t-9at-awd-252-hp",
+                "generationId": "infiniti-qx60-qx60-2021",
+                "label": "2.0T 9AT AWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 252,
+                "torqueNm": 376,
+                "transmission": "9-speed Automatic Transmission with Paddle Shifters and Shift by Wire gear selector",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2021-2-0t-9at-fwd-252-hp",
+                "generationId": "infiniti-qx60-qx60-2021",
+                "label": "2.0T 9AT FWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 252,
+                "torqueNm": 376,
+                "transmission": "9-speed Automatic Transmission with Paddle Shifters and Shift by Wire gear selector",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2021-3-5l-v6-9at-iawd-295-hp",
+                "generationId": "infiniti-qx60-qx60-2021",
+                "label": "3.5L V6 9AT iAWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 295,
+                "torqueNm": 366,
+                "transmission": "9-speed Automatic Transmission with Paddle Shifters and Shift by Wire gear selector",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2021-3-5l-v6-9at-fwd-295-hp",
+                "generationId": "infiniti-qx60-qx60-2021",
+                "label": "3.5L V6 9AT FWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 295,
+                "torqueNm": 366,
+                "transmission": "9-speed Automatic Transmission with Paddle Shifters and Shift by Wire gear selector",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx60-qx60-2016",
+            "modelId": "infiniti-qx60",
+            "name": "QX60 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "infiniti-qx60-qx60-2016-3-5l-v6-cvt-awd-265-hp",
+                "generationId": "infiniti-qx60-qx60-2016",
+                "label": "3.5L V6 CVT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 265,
+                "torqueNm": 336,
+                "transmission": "CVT D-Step Logic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2016-3-5l-v6-cvt-fwd-265-hp",
+                "generationId": "infiniti-qx60-qx60-2016",
+                "label": "3.5L V6 CVT FWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 265,
+                "torqueNm": 336,
+                "transmission": "CVT D-Step Logic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2016-2-5l-eccv-awd-250-hp",
+                "generationId": "infiniti-qx60-qx60-2016",
+                "label": "2.5L ECCV AWD (250 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 250,
+                "torqueNm": 336,
+                "transmission": "Electronically Controlled Continuously Variable",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2016-2-5l-eccv-fwd-250-hp",
+                "generationId": "infiniti-qx60-qx60-2016",
+                "label": "2.5L ECCV FWD (250 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 250,
+                "torqueNm": 336,
+                "transmission": "Electronically Controlled Continuously Variable",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx60-qx60-2013",
+            "modelId": "infiniti-qx60",
+            "name": "QX60 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "infiniti-qx60-qx60-2013-3-5l-v6-cvt-awd-268-hp",
+                "generationId": "infiniti-qx60-qx60-2013",
+                "label": "3.5L V6 CVT AWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 268,
+                "torqueNm": 336,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2013-3-5l-v6-cvt-fwd-268-hp",
+                "generationId": "infiniti-qx60-qx60-2013",
+                "label": "3.5L V6 CVT FWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 268,
+                "torqueNm": 336,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2013-2-5l-l4-cvt-fwd-230-hp",
+                "generationId": "infiniti-qx60-qx60-2013",
+                "label": "2.5L L4 CVT FWD (230 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 230,
+                "torqueNm": 329,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx60-qx60-2013-2-5l-l4-cvt-awd-250-hp",
+                "generationId": "infiniti-qx60-qx60-2013",
+                "label": "2.5L L4 CVT AWD (250 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2488,
+                "powerHp": 250,
+                "torqueNm": 329,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx65",
+        "makeId": "infiniti",
+        "name": "QX65",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "infiniti-qx65-qx65-2026",
+            "modelId": "infiniti-qx65",
+            "name": "QX65 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "infiniti-qx65-qx65-2026-2-0l-vc-turbo-9at-awd-268-hp",
+                "generationId": "infiniti-qx65-qx65-2026",
+                "label": "2.0L VC-Turbo 9AT AWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 268,
+                "torqueNm": 388,
+                "transmission": "9-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx70",
+        "makeId": "infiniti",
+        "name": "QX70",
+        "yearStart": 2013,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "infiniti-qx70-qx70-2017",
+            "modelId": "infiniti-qx70",
+            "name": "QX70 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "infiniti-qx70-qx70-2017-3-7l-v6-7at-awd-325-hp",
+                "generationId": "infiniti-qx70-qx70-2017",
+                "label": "3.7L V6 7AT AWD (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 325,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx70-qx70-2013",
+            "modelId": "infiniti-qx70",
+            "name": "QX70 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "infiniti-qx70-qx70-2013-3-7l-v6-7at-awd-329-hp",
+                "generationId": "infiniti-qx70-qx70-2013",
+                "label": "3.7L V6 7AT AWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 328,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx70-qx70-2013-3-7l-v6-7at-rwd-329-hp",
+                "generationId": "infiniti-qx70-qx70-2013",
+                "label": "3.7L V6 7AT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 328,
+                "torqueNm": 362,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx70-qx70-2013-5-0l-v8-7at-awd-395-hp",
+                "generationId": "infiniti-qx70-qx70-2013",
+                "label": "5.0L V8 7AT AWD (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5026,
+                "powerHp": 395,
+                "torqueNm": 500,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "infiniti-qx80",
+        "makeId": "infiniti",
+        "name": "QX80",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "infiniti-qx80-qx80-2024",
+            "modelId": "infiniti-qx80",
+            "name": "QX80 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "infiniti-qx80-qx80-2024-3-5l-v6-twin-turbo-9at-rwd-456-hp",
+                "generationId": "infiniti-qx80-qx80-2024",
+                "label": "3.5L V6 Twin-Turbo 9AT RWD (456 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3492,
+                "powerHp": 456,
+                "torqueNm": 700,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx80-qx80-2024-3-5l-v6-twin-turbo-9at-awd-456-hp",
+                "generationId": "infiniti-qx80-qx80-2024",
+                "label": "3.5L V6 Twin-Turbo 9AT AWD (456 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3492,
+                "powerHp": 456.2,
+                "torqueNm": 700,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx80-qx80-2021",
+            "modelId": "infiniti-qx80",
+            "name": "QX80 (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "infiniti-qx80-qx80-2021-5-6l-v8-7at-awd-400-hp",
+                "generationId": "infiniti-qx80-qx80-2021",
+                "label": "5.6L V8 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 400,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx80-qx80-2021-5-6l-v8-7at-rwd-400-hp",
+                "generationId": "infiniti-qx80-qx80-2021",
+                "label": "5.6L V8 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 400,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx80-qx80-2018",
+            "modelId": "infiniti-qx80",
+            "name": "QX80 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "infiniti-qx80-qx80-2018-5-6l-v8-7at-awd-400-hp",
+                "generationId": "infiniti-qx80-qx80-2018",
+                "label": "5.6L V8 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 406,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx80-qx80-2018-5-6l-v8-7at-rwd-400-hp",
+                "generationId": "infiniti-qx80-qx80-2018",
+                "label": "5.6L V8 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 406,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "infiniti-qx80-qx80-2014",
+            "modelId": "infiniti-qx80",
+            "name": "QX80 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "infiniti-qx80-qx80-2014-5-6l-v8-7at-awd-400-hp",
+                "generationId": "infiniti-qx80-qx80-2014",
+                "label": "5.6L V8 7AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 405,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "infiniti-qx80-qx80-2014-5-6l-v8-7at-rwd-400-hp",
+                "generationId": "infiniti-qx80-qx80-2014",
+                "label": "5.6L V8 7AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5552,
+                "powerHp": 405,
+                "torqueNm": 560,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "datsun",
+    "group": "datsun",
+    "name": "Datsun",
+    "models": [
+      {
+        "id": "datsun-go",
+        "makeId": "datsun",
+        "name": "GO",
+        "yearStart": 2013,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "datsun-go-go-2018",
+            "modelId": "datsun-go",
+            "name": "GO (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "datsun-go-go-2018-1-2l-5mt-68-hp",
+                "generationId": "datsun-go-go-2018",
+                "label": "1.2L 5MT (68 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 68,
+                "torqueNm": 104,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "datsun-go-go-2013",
+            "modelId": "datsun-go",
+            "name": "GO (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "datsun-go-go-2013-1-2l-5mt-69-hp",
+                "generationId": "datsun-go-go-2013",
+                "label": "1.2L 5MT (69 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1198,
+                "powerHp": 68,
+                "torqueNm": 104,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "datsun-go-2",
+        "makeId": "datsun",
+        "name": "GO+",
+        "yearStart": 2013,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "datsun-go-2-go-2018",
+            "modelId": "datsun-go-2",
+            "name": "GO+ (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": []
+          },
+          {
+            "id": "datsun-go-2-go-2013",
+            "modelId": "datsun-go-2",
+            "name": "GO+ (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "datsun-go-2-go-2013-1-2l-5mt-69-hp",
+                "generationId": "datsun-go-2-go-2013",
+                "label": "1.2L 5MT (69 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1200,
+                "powerHp": 69,
+                "torqueNm": 104,
+                "transmission": "5 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "datsun-mi-do",
+        "makeId": "datsun",
+        "name": "Mi-Do",
+        "yearStart": 2014,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "datsun-mi-do-mi-do-2014",
+            "modelId": "datsun-mi-do",
+            "name": "Mi-Do (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "datsun-mi-do-mi-do-2014-1-6l-5mt-fwd-106-hp",
+                "generationId": "datsun-mi-do-mi-do-2014",
+                "label": "1.6L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 106,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "datsun-mi-do-mi-do-2014-1-6l-4at-fwd-88-hp",
+                "generationId": "datsun-mi-do-mi-do-2014",
+                "label": "1.6L 4AT FWD (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 88,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "datsun-mi-do-mi-do-2014-1-6l-5mt-fwd-88-hp",
+                "generationId": "datsun-mi-do-mi-do-2014",
+                "label": "1.6L 5MT FWD (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 88,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "datsun-on-do",
+        "makeId": "datsun",
+        "name": "on-Do",
+        "yearStart": 2014,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "datsun-on-do-on-do-2014",
+            "modelId": "datsun-on-do",
+            "name": "on-Do (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "datsun-on-do-on-do-2014-1-6l-4at-fwd-87-hp",
+                "generationId": "datsun-on-do-on-do-2014",
+                "label": "1.6L 4AT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 82,
+                "torqueNm": 132,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "datsun-on-do-on-do-2014-1-6l-5mt-fwd-82-hp",
+                "generationId": "datsun-on-do-on-do-2014",
+                "label": "1.6L 5MT FWD (82 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 82,
+                "torqueNm": 132,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "datsun-on-do-on-do-2014-1-6l-5mt-fwd-87-hp",
+                "generationId": "datsun-on-do-on-do-2014",
+                "label": "1.6L 5MT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 87,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "datsun-on-do-on-do-2014-1-6l-5mt-fwd-106-hp",
+                "generationId": "datsun-on-do-on-do-2014",
+                "label": "1.6L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1596,
+                "powerHp": 106,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

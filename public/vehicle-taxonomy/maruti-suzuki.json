@@ -1,0 +1,322 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "maruti-suzuki",
+    "group": "maruti-suzuki",
+    "name": "Maruti Suzuki",
+    "models": [
+      {
+        "id": "maruti-suzuki-800",
+        "makeId": "maruti-suzuki",
+        "name": "800",
+        "yearStart": 2000,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "maruti-suzuki-800-800-2000",
+            "modelId": "maruti-suzuki-800",
+            "name": "800 (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "maruti-suzuki-800-800-2000-0-8l-4mt-50-hp",
+                "generationId": "maruti-suzuki-800-800-2000",
+                "label": "0.8L 4MT (50 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 796,
+                "powerHp": 50,
+                "torqueNm": 58,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-alto",
+        "makeId": "maruti-suzuki",
+        "name": "Alto",
+        "yearStart": 2000,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "maruti-suzuki-alto-alto-2000",
+            "modelId": "maruti-suzuki-alto",
+            "name": "Alto (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "maruti-suzuki-alto-alto-2000-0-8l-5mt-fwd-47-hp",
+                "generationId": "maruti-suzuki-alto-alto-2000",
+                "label": "0.8L 5MT FWD (47 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 796,
+                "powerHp": 47,
+                "torqueNm": 62,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-baleno",
+        "makeId": "maruti-suzuki",
+        "name": "Baleno",
+        "yearStart": 2000,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "maruti-suzuki-baleno-baleno-2000",
+            "modelId": "maruti-suzuki-baleno",
+            "name": "Baleno (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "maruti-suzuki-baleno-baleno-2000-1-6l-5mt-90-hp",
+                "generationId": "maruti-suzuki-baleno-baleno-2000",
+                "label": "1.6L 5MT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 91,
+                "torqueNm": 132,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-ciaz",
+        "makeId": "maruti-suzuki",
+        "name": "Ciaz",
+        "yearStart": 2014,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "maruti-suzuki-ciaz-ciaz-2014",
+            "modelId": "maruti-suzuki-ciaz",
+            "name": "Ciaz (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "maruti-suzuki-ciaz-ciaz-2014-1-3d-5mt-fwd-90-hp",
+                "generationId": "maruti-suzuki-ciaz-ciaz-2014",
+                "label": "1.3D 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 201,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "maruti-suzuki-ciaz-ciaz-2014-1-4l-4at-fwd-92-hp",
+                "generationId": "maruti-suzuki-ciaz-ciaz-2014",
+                "label": "1.4L 4AT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1398,
+                "powerHp": 92,
+                "torqueNm": 130,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "maruti-suzuki-ciaz-ciaz-2014-1-4l-5mt-fwd-92-hp",
+                "generationId": "maruti-suzuki-ciaz-ciaz-2014",
+                "label": "1.4L 5MT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1398,
+                "powerHp": 92,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-esteem",
+        "makeId": "maruti-suzuki",
+        "name": "Esteem",
+        "yearStart": 1995,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "maruti-suzuki-esteem-esteem-1995",
+            "modelId": "maruti-suzuki-esteem",
+            "name": "Esteem (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "maruti-suzuki-esteem-esteem-1995-1-3l-5mt-85-hp",
+                "generationId": "maruti-suzuki-esteem-esteem-1995",
+                "label": "1.3L 5MT (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 85,
+                "torqueNm": 100,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-gipsy",
+        "makeId": "maruti-suzuki",
+        "name": "Gipsy",
+        "yearStart": 1985,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "maruti-suzuki-gipsy-gipsy-1985",
+            "modelId": "maruti-suzuki-gipsy",
+            "name": "Gipsy (1985)",
+            "yearStart": 1985,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "maruti-suzuki-gipsy-gipsy-1985-1-0l-4mt-awd-61-hp",
+                "generationId": "maruti-suzuki-gipsy-gipsy-1985",
+                "label": "1.0L 4MT AWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 970,
+                "powerHp": 61,
+                "torqueNm": 75,
+                "transmission": "4-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-swift",
+        "makeId": "maruti-suzuki",
+        "name": "Swift",
+        "yearStart": 2006,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "maruti-suzuki-swift-swift-2006",
+            "modelId": "maruti-suzuki-swift",
+            "name": "Swift (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "maruti-suzuki-swift-swift-2006-1-3-d",
+                "generationId": "maruti-suzuki-swift-swift-2006",
+                "label": "1.3 D",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 75,
+                "torqueNm": 190,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "maruti-suzuki-swift-swift-2006-1-3",
+                "generationId": "maruti-suzuki-swift-swift-2006",
+                "label": "1.3",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 87,
+                "torqueNm": 113,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-wagon-r",
+        "makeId": "maruti-suzuki",
+        "name": "Wagon R",
+        "yearStart": 2005,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "maruti-suzuki-wagon-r-wagon-r-2005",
+            "modelId": "maruti-suzuki-wagon-r",
+            "name": "Wagon R (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "maruti-suzuki-wagon-r-wagon-r-2005-1-1l-5mt-fwd-63-hp",
+                "generationId": "maruti-suzuki-wagon-r-wagon-r-2005",
+                "label": "1.1L 5MT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1061,
+                "powerHp": 64,
+                "torqueNm": 84,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maruti-suzuki-zen",
+        "makeId": "maruti-suzuki",
+        "name": "Zen",
+        "yearStart": 2006,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "maruti-suzuki-zen-zen-2006",
+            "modelId": "maruti-suzuki-zen",
+            "name": "Zen (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "maruti-suzuki-zen-zen-2006-1-1l-5mt-fwd-64-hp",
+                "generationId": "maruti-suzuki-zen-zen-2006",
+                "label": "1.1L 5MT FWD (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1061,
+                "powerHp": 64,
+                "torqueNm": 84,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

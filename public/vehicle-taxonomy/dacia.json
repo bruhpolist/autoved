@@ -1,0 +1,3245 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "dacia",
+    "group": "dacia",
+    "name": "Dacia",
+    "models": [
+      {
+        "id": "dacia-1100",
+        "makeId": "dacia",
+        "name": "1100",
+        "yearStart": 1968,
+        "yearEnd": 1971,
+        "generations": [
+          {
+            "id": "dacia-1100-1100-1968",
+            "modelId": "dacia-1100",
+            "name": "1100 (1968)",
+            "yearStart": 1968,
+            "yearEnd": 1971,
+            "engines": [
+              {
+                "id": "dacia-1100-1100-1968-1-1l-4mt-fwd-46-hp",
+                "generationId": "dacia-1100-1100-1968",
+                "label": "1.1L 4MT FWD (46 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1108,
+                "powerHp": 46,
+                "torqueNm": 77,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dacia-1100-1100-1968-1-1l-4mt-fwd-65-hp",
+                "generationId": "dacia-1100-1100-1968",
+                "label": "1.1L 4MT FWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1108,
+                "powerHp": 65,
+                "torqueNm": 80,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1300",
+        "makeId": "dacia",
+        "name": "1300",
+        "yearStart": 1969,
+        "yearEnd": 1979,
+        "generations": [
+          {
+            "id": "dacia-1300-1300-1969",
+            "modelId": "dacia-1300",
+            "name": "1300 (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1979,
+            "engines": [
+              {
+                "id": "dacia-1300-1300-1969-1-3l-4mt-54-hp",
+                "generationId": "dacia-1300-1300-1969",
+                "label": "1.3L 4MT (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1300-break",
+        "makeId": "dacia",
+        "name": "1300 Break",
+        "yearStart": 1972,
+        "yearEnd": 1980,
+        "generations": [
+          {
+            "id": "dacia-1300-break-1300-break-1972",
+            "modelId": "dacia-1300-break",
+            "name": "1300 Break (1972)",
+            "yearStart": 1972,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "dacia-1300-break-1300-break-1972-1-3l-4mt-54-hp",
+                "generationId": "dacia-1300-break-1300-break-1972",
+                "label": "1.3L 4MT (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1310",
+        "makeId": "dacia",
+        "name": "1310",
+        "yearStart": 1979,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "dacia-1310-1310-1999",
+            "modelId": "dacia-1310",
+            "name": "1310 (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "dacia-1310-1310-1999-1-4l-5mt-63-hp",
+                "generationId": "dacia-1310-1310-1999",
+                "label": "1.4L 5MT (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 63,
+                "torqueNm": 102,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-1310-1999-1-6l-5mt-72-hp",
+                "generationId": "dacia-1310-1310-1999",
+                "label": "1.6L 5MT (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1557,
+                "powerHp": 72,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-1310-1310-1994",
+            "modelId": "dacia-1310",
+            "name": "1310 (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "dacia-1310-1310-1994-1-3l-4mt-fwd-54-hp",
+                "generationId": "dacia-1310-1310-1994",
+                "label": "1.3L 4MT FWD (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-1310-1994-1-4l-5mt-fwd-63-hp",
+                "generationId": "dacia-1310-1310-1994",
+                "label": "1.4L 5MT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 63,
+                "torqueNm": 100,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-1310-1994-1-6l-5mt-fwd-72-hp",
+                "generationId": "dacia-1310-1310-1994",
+                "label": "1.6L 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1557,
+                "powerHp": 72,
+                "torqueNm": 123,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-1310-1310-1984",
+            "modelId": "dacia-1310",
+            "name": "1310 (1984)",
+            "yearStart": 1984,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "dacia-1310-1310-1984-1-3l-4mt-fwd-54-hp",
+                "generationId": "dacia-1310-1310-1984",
+                "label": "1.3L 4MT FWD (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-1310-1310-1979",
+            "modelId": "dacia-1310",
+            "name": "1310 (1979)",
+            "yearStart": 1979,
+            "yearEnd": 1984,
+            "engines": [
+              {
+                "id": "dacia-1310-1310-1979-1-3l-4mt-fwd-56-hp",
+                "generationId": "dacia-1310-1310-1979",
+                "label": "1.3L 4MT FWD (56 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 56,
+                "torqueNm": 92,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1310-break",
+        "makeId": "dacia",
+        "name": "1310 Break",
+        "yearStart": 1980,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "dacia-1310-break-1310-break-1999",
+            "modelId": "dacia-1310-break",
+            "name": "1310 Break (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "dacia-1310-break-1310-break-1999-1-4l-5mt-fwd-60-hp",
+                "generationId": "dacia-1310-break-1310-break-1999",
+                "label": "1.4L 5MT FWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 60,
+                "torqueNm": 97,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-break-1310-break-1999-1-4l-5mt-fwd-63-hp",
+                "generationId": "dacia-1310-break-1310-break-1999",
+                "label": "1.4L 5MT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 63,
+                "torqueNm": 102,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-break-1310-break-1999-1-6l-5mt-fwd-68-hp",
+                "generationId": "dacia-1310-break-1310-break-1999",
+                "label": "1.6L 5MT FWD (68 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1557,
+                "powerHp": 68,
+                "torqueNm": 116,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-1310-break-1310-break-1994",
+            "modelId": "dacia-1310-break",
+            "name": "1310 Break (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "dacia-1310-break-1310-break-1994-1-3l-4mt-fwd-54-hp",
+                "generationId": "dacia-1310-break-1310-break-1994",
+                "label": "1.3L 4MT FWD (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-break-1310-break-1994-1-4l-5mt-fwd-62-hp",
+                "generationId": "dacia-1310-break-1310-break-1994",
+                "label": "1.4L 5MT FWD (62 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 62,
+                "torqueNm": 100,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-break-1310-break-1994-1-6l-5mt-fwd-72-hp",
+                "generationId": "dacia-1310-break-1310-break-1994",
+                "label": "1.6L 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1557,
+                "powerHp": 72,
+                "torqueNm": 123,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-1310-break-1310-break-1984",
+            "modelId": "dacia-1310-break",
+            "name": "1310 Break (1984)",
+            "yearStart": 1984,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "dacia-1310-break-1310-break-1984-1-3l-4mt-fwd-54-hp",
+                "generationId": "dacia-1310-break-1310-break-1984",
+                "label": "1.3L 4MT FWD (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-break-1310-break-1984-1-4l-4mt-fwd-65-hp",
+                "generationId": "dacia-1310-break-1310-break-1984",
+                "label": "1.4L 4MT FWD (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 65,
+                "torqueNm": 100,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-1310-break-1310-break-1980",
+            "modelId": "dacia-1310-break",
+            "name": "1310 Break (1980)",
+            "yearStart": 1980,
+            "yearEnd": 1984,
+            "engines": [
+              {
+                "id": "dacia-1310-break-1310-break-1980-1-3l-4mt-56-hp",
+                "generationId": "dacia-1310-break-1310-break-1980",
+                "label": "1.3L 4MT (56 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 56,
+                "torqueNm": 92,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1310-1410-sport",
+        "makeId": "dacia",
+        "name": "1310/1410 Sport",
+        "yearStart": 1981,
+        "yearEnd": 1992,
+        "generations": [
+          {
+            "id": "dacia-1310-1410-sport-1310-1410-sport-1981",
+            "modelId": "dacia-1310-1410-sport",
+            "name": "1310/1410 Sport (1981)",
+            "yearStart": 1981,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "dacia-1310-1410-sport-1310-1410-sport-1981-1-3l-4mt-54-hp",
+                "generationId": "dacia-1310-1410-sport-1310-1410-sport-1981",
+                "label": "1.3L 4MT (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1310-1410-sport-1310-1410-sport-1981-1-4l-5mt-65-hp",
+                "generationId": "dacia-1310-1410-sport-1310-1410-sport-1981",
+                "label": "1.4L 5MT (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 65,
+                "torqueNm": 100,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1320",
+        "makeId": "dacia",
+        "name": "1320",
+        "yearStart": 1988,
+        "yearEnd": 1991,
+        "generations": [
+          {
+            "id": "dacia-1320-1320-1988",
+            "modelId": "dacia-1320",
+            "name": "1320 (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1991,
+            "engines": [
+              {
+                "id": "dacia-1320-1320-1988-1-3l-5mt-54-hp",
+                "generationId": "dacia-1320-1320-1988",
+                "label": "1.3L 5MT (54 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1289,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1320-1320-1988-1-4l-5mt-65-hp",
+                "generationId": "dacia-1320-1320-1988",
+                "label": "1.4L 5MT (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 65,
+                "torqueNm": 100,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-1325",
+        "makeId": "dacia",
+        "name": "1325",
+        "yearStart": 1990,
+        "yearEnd": 1996,
+        "generations": [
+          {
+            "id": "dacia-1325-1325-1990",
+            "modelId": "dacia-1325",
+            "name": "1325 (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "dacia-1325-1325-1990-1-4l-5mt-62-hp",
+                "generationId": "dacia-1325-1325-1990",
+                "label": "1.4L 5MT (62 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 62,
+                "torqueNm": 100,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-1325-1325-1990-1-6l-5mt-75-hp",
+                "generationId": "dacia-1325-1325-1990",
+                "label": "1.6L 5MT (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1579,
+                "powerHp": 75,
+                "torqueNm": 120,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-500",
+        "makeId": "dacia",
+        "name": "500",
+        "yearStart": 1985,
+        "yearEnd": 1992,
+        "generations": [
+          {
+            "id": "dacia-500-500-1985",
+            "modelId": "dacia-500",
+            "name": "500 (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "dacia-500-500-1985-0-5-4mt-22-hp",
+                "generationId": "dacia-500-500-1985",
+                "label": "0.5 4MT (22 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 2,
+                "displacementCc": 499,
+                "powerHp": 22,
+                "torqueNm": 34,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-bigster",
+        "makeId": "dacia",
+        "name": "Bigster",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "dacia-bigster-bigster-2024",
+            "modelId": "dacia-bigster",
+            "name": "Bigster (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "dacia-bigster-bigster-2024-1-8l-4at-fwd-156-hp",
+                "generationId": "dacia-bigster-bigster-2024",
+                "label": "1.8L 4AT FWD (156 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1793,
+                "powerHp": 109,
+                "torqueNm": 172,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-bigster-bigster-2024-1-2l-eco-g-lpg-6mt-fwd-140-hp",
+                "generationId": "dacia-bigster-bigster-2024",
+                "label": "1.2L ECO-G LPG 6MT FWD (140 HP)",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 140,
+                "torqueNm": 230,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-bigster-bigster-2024-1-2l-tce-mhev-6mt-awd-130-hp",
+                "generationId": "dacia-bigster-bigster-2024",
+                "label": "1.2L TCe MHEV 6MT AWD (130 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "6-manual speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-bigster-bigster-2024-1-2l-tce-mhev-6mt-fwd-140-hp",
+                "generationId": "dacia-bigster-bigster-2024",
+                "label": "1.2L TCe MHEV 6MT FWD (140 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 140,
+                "torqueNm": 230,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-dokker",
+        "makeId": "dacia",
+        "name": "Dokker",
+        "yearStart": 2012,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "dacia-dokker-dokker-2012",
+            "modelId": "dacia-dokker",
+            "name": "Dokker (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "dacia-dokker-dokker-2012-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-dokker-dokker-2012",
+                "label": "1.5L dCI 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 180,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-dokker-2012-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-dokker-dokker-2012",
+                "label": "1.5L dCI 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 199,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-dokker-2012-1-2l-tce-5mt-fwd-115-hp",
+                "generationId": "dacia-dokker-dokker-2012",
+                "label": "1.2L TCE 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1198,
+                "powerHp": 116,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-dokker-2012-1-6l-mpi-5mt-fwd-85-hp",
+                "generationId": "dacia-dokker-dokker-2012",
+                "label": "1.6L MPI 5MT FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 134,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-dokker-2012-1-6l-mpi-lpg-5mt-fwd-85-hp",
+                "generationId": "dacia-dokker-dokker-2012",
+                "label": "1.6L MPI LPG 5MT FWD (85 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 86,
+                "torqueNm": 132,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-dokker-van",
+        "makeId": "dacia",
+        "name": "Dokker Van",
+        "yearStart": 2012,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "dacia-dokker-van-dokker-van-2012",
+            "modelId": "dacia-dokker-van",
+            "name": "Dokker Van (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "dacia-dokker-van-dokker-van-2012-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-dokker-van-dokker-van-2012",
+                "label": "1.5L dCI 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 180,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-van-dokker-van-2012-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-dokker-van-dokker-van-2012",
+                "label": "1.5L dCI 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 199,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-van-dokker-van-2012-1-2l-tce-5mt-fwd-115-hp",
+                "generationId": "dacia-dokker-van-dokker-van-2012",
+                "label": "1.2L TCE 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1198,
+                "powerHp": 116,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-van-dokker-van-2012-1-6l-mpi-5mt-fwd-85-hp",
+                "generationId": "dacia-dokker-van-dokker-van-2012",
+                "label": "1.6L MPI 5MT FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 134,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-dokker-van-dokker-van-2012-1-6l-mpi-lpg-5mt-fwd-85-hp",
+                "generationId": "dacia-dokker-van-dokker-van-2012",
+                "label": "1.6L MPI LPG 5MT FWD (85 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 80,
+                "torqueNm": 132,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-duster",
+        "makeId": "dacia",
+        "name": "Duster",
+        "yearStart": 2010,
+        "generations": [
+          {
+            "id": "dacia-duster-duster-2023",
+            "modelId": "dacia-duster",
+            "name": "Duster (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "dacia-duster-duster-2023-1-2l-eco-g-120-6mt-fwd-120-hp",
+                "generationId": "dacia-duster-duster-2023",
+                "label": "1.2L Eco-G 120 6MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 120,
+                "torqueNm": 197,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2023-1-6l-fhev-140-multi-mode-at-fwd-140-hp",
+                "generationId": "dacia-duster-duster-2023",
+                "label": "1.6L FHEV 140 Multi-Mode AT FWD (140 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 94,
+                "transmission": "Automatic transmission Multi-Mode",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2023-1-2l-tce-130-6mt-awd-130-hp",
+                "generationId": "dacia-duster-duster-2023",
+                "label": "1.2L TCe 130 6MT AWD (130 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "6-manual speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2023-1-2l-tce-130-6mt-fwd-130-hp",
+                "generationId": "dacia-duster-duster-2023",
+                "label": "1.2L TCe 130 6MT FWD (130 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 130,
+                "torqueNm": 230,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-duster-duster-2021",
+            "modelId": "dacia-duster",
+            "name": "Duster (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "dacia-duster-duster-2021-dci-115-6mt-awd-115-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "dCi 115 6MT AWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "powerHp": 115,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2021-dci-115-6mt-fwd-115-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "dCi 115 6MT FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "powerHp": 115,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2021-tce-90-6mt-fwd-90-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "TCe 90 6MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 90,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2021-tce-130-6mt-fwd-130-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "TCe 130 6MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 130,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2021-tce-150-6mt-awd-150-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "TCe 150 6MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 150,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2021-tce-150-6at-fwd-150-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "TCe 150 6AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 150,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2021-eco-g-100-6mt-fwd-100-hp",
+                "generationId": "dacia-duster-duster-2021",
+                "label": "ECO-G 100 6MT FWD (100 HP)",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 4,
+                "powerHp": 100,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-duster-duster-2017",
+            "modelId": "dacia-duster",
+            "name": "Duster (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "dacia-duster-duster-2017-1-5l-dci-6mt-fwd-90-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.5L dCi 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 200,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-5l-dci-6mt-awd-110-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.5L dCi 6MT AWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 110,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-5l-dci-6at-fwd-110-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.5L dCi 6AT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 110,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-5l-dci-6mt-fwd-110-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.5L dCi 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 110,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-2l-tce-6mt-awd-125-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.2L TCe 6MT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1197,
+                "powerHp": 125,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-2l-tce-6mt-fwd-125-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.2L TCe 6MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1197,
+                "powerHp": 125,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-3l-tce-6mt-fwd-130-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.3L TCe 6MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1290,
+                "powerHp": 130,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-3l-tce-6mt-awd-150-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.3L TCe 6MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1290,
+                "powerHp": 150,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-6l-sce-6mt-awd-115-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.6L SCe 6MT AWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 115,
+                "torqueNm": 156,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-6l-sce-5mt-fwd-115-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.6L SCe 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 115,
+                "torqueNm": 156,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2017-1-6l-sce-lpg-5mt-115-hp",
+                "generationId": "dacia-duster-duster-2017",
+                "label": "1.6L SCe LPG 5MT (115 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 115,
+                "torqueNm": 144,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-duster-duster-2013",
+            "modelId": "dacia-duster",
+            "name": "Duster (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "dacia-duster-duster-2013-1-5l-dci-fwd-6mt-90-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.5L dCi FWD 6MT (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 91,
+                "torqueNm": 201,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2013-1-5l-dci-4x4-6mt-110-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.5L dCi 4x4 6MT (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 109,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2013-1-5l-dci-fwd-6at-110-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.5L dCi FWD 6AT (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 110,
+                "torqueNm": 250,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2013-1-5l-dci-fwd-6mt-110-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.5L dCi FWD 6MT (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 110,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2013-1-2l-tce-fwd-6mt-125-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.2L TCe FWD 6MT (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1197,
+                "powerHp": 125,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2013-1-6l-4x4-6mt-105-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.6L 4x4 6MT (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2013-1-6l-fwd-6mt-105-hp",
+                "generationId": "dacia-duster-duster-2013",
+                "label": "1.6L FWD 6MT (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-duster-duster-2010",
+            "modelId": "dacia-duster",
+            "name": "Duster (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "dacia-duster-duster-2010-1-5l-dci-5mt-fwd-85-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.5L dCi 5MT FWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 86,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-5l-dci-6mt-awd-85-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.5L dCi 6MT AWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 201,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-5l-dci-fwd-5mt-90-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.5L dCi FWD 5MT (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 91,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-5l-dci-6mt-fwd-110-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.5L dCi 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 107,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-5l-dci-6mt-awd-110-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.5L dCi 6MT AWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 109,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-2l-tce-6mt-fwd-125-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.2L TCe 6MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1197,
+                "powerHp": 125,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-6l-5mt-awd-105-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.6L 5MT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dacia-duster-duster-2010-1-6l-5mt-fwd-105-hp",
+                "generationId": "dacia-duster-duster-2010",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-duster-pick-up",
+        "makeId": "dacia",
+        "name": "Duster Pick-Up",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "dacia-duster-pick-up-duster-pick-up-2020",
+            "modelId": "dacia-duster-pick-up",
+            "name": "Duster Pick-Up (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "dacia-duster-pick-up-duster-pick-up-2020-blue-dci-115-hp",
+                "generationId": "dacia-duster-pick-up-duster-pick-up-2020",
+                "label": "Blue dCi (115 HP)",
+                "fuelType": "Diesel",
+                "powerHp": 115,
+                "torqueNm": 260,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-jogger",
+        "makeId": "dacia",
+        "name": "JOGGER",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "dacia-jogger-jogger-2026",
+            "modelId": "dacia-jogger",
+            "name": "JOGGER (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "dacia-jogger-jogger-2026-1-0l-tce-6mt-fwd-110-hp",
+                "generationId": "dacia-jogger-jogger-2026",
+                "label": "1.0L TCe 6MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 110,
+                "torqueNm": 200,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2026-1-0l-tce-6mt-fwd-110-hp-7-seat",
+                "generationId": "dacia-jogger-jogger-2026",
+                "label": "1.0L TCe 6MT FWD (110 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 110,
+                "torqueNm": 200,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-jogger-jogger-2022",
+            "modelId": "dacia-jogger",
+            "name": "JOGGER (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "dacia-jogger-jogger-2022-1-6l-fhev-fwd-141-hp",
+                "generationId": "dacia-jogger-jogger-2022",
+                "label": "1.6L FHEV FWD (141 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 94,
+                "torqueNm": 148,
+                "transmission": "automatic transmission Multi-Mode",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2022-1-6l-fhev-fwd-141-hp-7-seats",
+                "generationId": "dacia-jogger-jogger-2022",
+                "label": "1.6L FHEV FWD (141 HP) 7 Seats",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 94,
+                "torqueNm": 148,
+                "transmission": "automatic transmission Multi-Mode",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2022-1-0l-tce-ego-g-6mt-fwd-101-hp",
+                "generationId": "dacia-jogger-jogger-2022",
+                "label": "1.0L TCe EGO-G 6MT FWD (101 HP)",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 91,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2022-1-0l-tce-ego-g-6mt-fwd-101-hp-7-seats",
+                "generationId": "dacia-jogger-jogger-2022",
+                "label": "1.0L TCe EGO-G 6MT FWD (101 HP) 7 Seats",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 91,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-jogger-jogger-2020",
+            "modelId": "dacia-jogger",
+            "name": "JOGGER (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "dacia-jogger-jogger-2020-1-0l-tce-6mt-fwd-110-hp",
+                "generationId": "dacia-jogger-jogger-2020",
+                "label": "1.0L TCe 6MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 110,
+                "torqueNm": 200,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2020-1-0l-tce-6mt-fwd-110-hp-7-seats",
+                "generationId": "dacia-jogger-jogger-2020",
+                "label": "1.0L TCe 6MT FWD (110 HP) 7 Seats",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 110,
+                "torqueNm": 200,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2020-1-0l-tce-eco-g-6mt-fwd-101-hp",
+                "generationId": "dacia-jogger-jogger-2020",
+                "label": "1.0L TCe ECO-G 6MT FWD (101 HP)",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 91,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-jogger-jogger-2020-1-0l-tce-eco-g-6mt-fwd-101-hp-7-seats",
+                "generationId": "dacia-jogger-jogger-2020",
+                "label": "1.0L TCe ECO-G 6MT FWD (101 HP) 7 Seats",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 91,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-lodgy",
+        "makeId": "dacia",
+        "name": "Lodgy",
+        "yearStart": 2012,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "dacia-lodgy-lodgy-2012",
+            "modelId": "dacia-lodgy",
+            "name": "Lodgy (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "dacia-lodgy-lodgy-2012-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-lodgy-lodgy-2012",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-lodgy-lodgy-2012-1-5l-dci-6mt-fwd-110-hp",
+                "generationId": "dacia-lodgy-lodgy-2012",
+                "label": "1.5L dCi 6MT FWD (110 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 110,
+                "torqueNm": 240,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-lodgy-lodgy-2012-1-2l-tce-5mt-fwd-115-hp",
+                "generationId": "dacia-lodgy-lodgy-2012",
+                "label": "1.2L TCe 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1198,
+                "powerHp": 116,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-lodgy-lodgy-2012-1-6l-mpi-5mt-fwd-85-hp",
+                "generationId": "dacia-lodgy-lodgy-2012",
+                "label": "1.6L MPI 5MT FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 82,
+                "torqueNm": 134,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-logan",
+        "makeId": "dacia",
+        "name": "Logan",
+        "yearStart": 2004,
+        "generations": [
+          {
+            "id": "dacia-logan-logan-2020",
+            "modelId": "dacia-logan",
+            "name": "Logan (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "dacia-logan-logan-2020-1-0l-tce-100-eco-g-6mt",
+                "generationId": "dacia-logan-logan-2020",
+                "label": "1.0L TCe 100 ECO-G 6MT",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2020-1-0l-sce-65-5mt",
+                "generationId": "dacia-logan-logan-2020",
+                "label": "1.0L SCe 65 5MT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2020-1-0l-tce-90-6mt",
+                "generationId": "dacia-logan-logan-2020",
+                "label": "1.0L TCe 90 6MT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2020-1-0l-tce-90-cvt",
+                "generationId": "dacia-logan-logan-2020",
+                "label": "1.0L TCe 90 CVT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-logan-2016",
+            "modelId": "dacia-logan",
+            "name": "Logan (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dacia-logan-logan-2016-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 200,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2016-1-5l-dci-5at-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "1.5L dCi 5AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2016-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2016-0-9l-tce-5at-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "0.9L TCe 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2016-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2016-1-0l-12v-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "1.0L 12V 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 75,
+                "torqueNm": 97,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2016-0-9l-tce-gpl-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2016",
+                "label": "0.9L TCe GPL 5MT FWD (90 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-logan-2012",
+            "modelId": "dacia-logan",
+            "name": "Logan (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "dacia-logan-logan-2012-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-logan-2012",
+                "label": "1.5L dCI 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2012-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2012",
+                "label": "1.5L dCI 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2012-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2012",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2012-1-2l-16v-gpl-5mt-fwd-72-hp",
+                "generationId": "dacia-logan-logan-2012",
+                "label": "1.2L 16V GPL 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 72,
+                "torqueNm": 104,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2012-1-2l-16v-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-logan-2012",
+                "label": "1.2L 16V 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 107,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-logan-2008",
+            "modelId": "dacia-logan",
+            "name": "Logan (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dacia-logan-logan-2008-1-5l-dci-5mt-fwd-70-hp",
+                "generationId": "dacia-logan-logan-2008",
+                "label": "1.5L dCI 5MT FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2008-1-5l-dci-5mt-fwd-85-hp",
+                "generationId": "dacia-logan-logan-2008",
+                "label": "1.5L dCI 5MT FWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 86,
+                "torqueNm": 200,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2008-1-4l-mpi-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-logan-2008",
+                "label": "1.4L MPI 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 112,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2008-1-6l-mpi-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-logan-2008",
+                "label": "1.6L MPI 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 128,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2008-1-6l-16v-5mt-fwd-115-hp",
+                "generationId": "dacia-logan-logan-2008",
+                "label": "1.6L 16v 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-logan-2004",
+            "modelId": "dacia-logan",
+            "name": "Logan (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "dacia-logan-logan-2004-1-5l-dci-5mt-fwd-68-hp",
+                "generationId": "dacia-logan-logan-2004",
+                "label": "1.5L dCi 5MT FWD (68 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2004-1-4l-mpi-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-logan-2004",
+                "label": "1.4L MPI 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 112,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2004-1-6l-16v-5mt-fwd-87-hp",
+                "generationId": "dacia-logan-logan-2004",
+                "label": "1.6L 16v 5MT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 128,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-logan-2004-1-6l-mpi-5mt-fwd-105-hp",
+                "generationId": "dacia-logan-logan-2004",
+                "label": "1.6L MPI 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-logan-mcv",
+        "makeId": "dacia",
+        "name": "Logan MCV",
+        "yearStart": 2006,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "dacia-logan-mcv-logan-mcv-2016",
+            "modelId": "dacia-logan-mcv",
+            "name": "Logan MCV (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 200,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-1-5l-dci-5at-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "1.5L dCi 5AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-0-9l-tce-5at-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "0.9L TCe 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-1-0l-12v-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "1.0L 12V 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 75,
+                "torqueNm": 97,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2016-0-9l-tce-gpl-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2016",
+                "label": "0.9L TCe GPL 5MT FWD (90 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-mcv-logan-mcv-2013",
+            "modelId": "dacia-logan-mcv",
+            "name": "Logan MCV (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2013-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2013",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 201,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2013-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2013",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2013-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2013",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2013-1-2l-16v-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2013",
+                "label": "1.2L 16V 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 107,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-mcv-logan-mcv-2008",
+            "modelId": "dacia-logan-mcv",
+            "name": "Logan MCV (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-5l-dci-5mt-fwd-70-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.5L dCi 5MT FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 180,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-5l-dci-5mt-fwd-85-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.5L dCi 5MT FWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 86,
+                "torqueNm": 200,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-4l-mpi-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.4L MPI 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 112,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-6l-mpi-5mt-fwd-85-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.6L MPI 5MT FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 85,
+                "torqueNm": 135,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-6l-mpi-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.6L MPI 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 128,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-6l-16v-5mt-fwd-105-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.6L 16v 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2008-1-6l-lpg-5mt-fwd-85-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2008",
+                "label": "1.6L LPG 5MT FWD (85 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 85,
+                "torqueNm": 128,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-logan-mcv-logan-mcv-2006",
+            "modelId": "dacia-logan-mcv",
+            "name": "Logan MCV (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2006-1-5l-dci-5mt-fwd-70-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2006",
+                "label": "1.5L dCi 5MT FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2006-1-5l-dci-5mt-fwd-85-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2006",
+                "label": "1.5L dCi 5MT FWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 86,
+                "torqueNm": 200,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2006-1-4l-mpi-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2006",
+                "label": "1.4L MPI 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 112,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2006-1-6l-mpi-5mt-fwd-87-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2006",
+                "label": "1.6L MPI 5MT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 128,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-logan-mcv-2006-1-6l-16v-5mt-fwd-105-hp",
+                "generationId": "dacia-logan-mcv-logan-mcv-2006",
+                "label": "1.6L 16V 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-logan-mcv-stepway",
+        "makeId": "dacia",
+        "name": "Logan MCV Stepway",
+        "yearStart": 2017,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+            "modelId": "dacia-logan-mcv-stepway",
+            "name": "Logan MCV Stepway (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017-1-5l-dci-5mt-fwd-95-hp",
+                "generationId": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+                "label": "1.5L dCi 5MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 95,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017-0-9l-tce-5at-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+                "label": "0.9L TCe 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017-1-0l-5mt-fwd-101-hp",
+                "generationId": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+                "label": "1.0L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 101,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017-1-0l-5mt-fwd-101-hp-2",
+                "generationId": "dacia-logan-mcv-stepway-logan-mcv-stepway-2017",
+                "label": "1.0L 5MT FWD (101 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 101,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-logan-pick-up",
+        "makeId": "dacia",
+        "name": "Logan Pick-Up",
+        "yearStart": 2007,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "dacia-logan-pick-up-logan-pick-up-2007",
+            "modelId": "dacia-logan-pick-up",
+            "name": "Logan Pick-Up (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dacia-logan-pick-up-logan-pick-up-2007-1-5l-dci-fwd-70-hp",
+                "generationId": "dacia-logan-pick-up-logan-pick-up-2007",
+                "label": "1.5L dCi FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 74,
+                "torqueNm": 180,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-pick-up-logan-pick-up-2007-1-5l-dci-fwd-85-hp",
+                "generationId": "dacia-logan-pick-up-logan-pick-up-2007",
+                "label": "1.5L dCi FWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 87,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-pick-up-logan-pick-up-2007-1-6l-mpi-fwd-85-hp",
+                "generationId": "dacia-logan-pick-up-logan-pick-up-2007",
+                "label": "1.6L MPI FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 85,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-logan-van",
+        "makeId": "dacia",
+        "name": "Logan Van",
+        "yearStart": 2007,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "dacia-logan-van-logan-van-2007",
+            "modelId": "dacia-logan-van",
+            "name": "Logan Van (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dacia-logan-van-logan-van-2007-1-5l-dci-5mt-fwd-68-hp",
+                "generationId": "dacia-logan-van-logan-van-2007",
+                "label": "1.5L dCi 5MT FWD (68 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-van-logan-van-2007-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-van-logan-van-2007",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 180,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-van-logan-van-2007-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-logan-van-logan-van-2007",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 88,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-van-logan-van-2007-1-4l-mpi-5mt-fwd-75-hp",
+                "generationId": "dacia-logan-van-logan-van-2007",
+                "label": "1.4L MPI 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 113,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-van-logan-van-2007-1-6l-mpi-5mt-fwd-85-hp",
+                "generationId": "dacia-logan-van-logan-van-2007",
+                "label": "1.6L MPI 5MT FWD (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 84,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-logan-van-logan-van-2007-1-6l-mpi-5mt-fwd-105-hp",
+                "generationId": "dacia-logan-van-logan-van-2007",
+                "label": "1.6L MPI 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 148,
+                "transmission": "5-speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-nova",
+        "makeId": "dacia",
+        "name": "Nova",
+        "yearStart": 1995,
+        "yearEnd": 1999,
+        "generations": [
+          {
+            "id": "dacia-nova-nova-1995",
+            "modelId": "dacia-nova",
+            "name": "Nova (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "dacia-nova-nova-1995-1-4l-supernova-5mt-fwd-75-hp",
+                "generationId": "dacia-nova-nova-1995",
+                "label": "1.4L SuperNova 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 114,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-nova-nova-1995-1-4l-5mt-fwd-62-hp",
+                "generationId": "dacia-nova-nova-1995",
+                "label": "1.4L 5MT FWD (62 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1397,
+                "powerHp": 62,
+                "torqueNm": 99,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-nova-nova-1995-1-6l-5mt-fwd-72-hp",
+                "generationId": "dacia-nova-nova-1995",
+                "label": "1.6L 5MT FWD (72 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1557,
+                "powerHp": 72,
+                "torqueNm": 122,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-sandero",
+        "makeId": "dacia",
+        "name": "Sandero",
+        "yearStart": 2008,
+        "generations": [
+          {
+            "id": "dacia-sandero-sandero-2020",
+            "modelId": "dacia-sandero",
+            "name": "Sandero (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "dacia-sandero-sandero-2020-1-0l-sce-65-5mt",
+                "generationId": "dacia-sandero-sandero-2020",
+                "label": "1.0L SCe 65 5MT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2020-1-0l-tce-90-6mt",
+                "generationId": "dacia-sandero-sandero-2020",
+                "label": "1.0L TCe 90 6MT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2020-1-0l-tce-90-cvt",
+                "generationId": "dacia-sandero-sandero-2020",
+                "label": "1.0L TCe 90 CVT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2020-1-0l-tce-100-eco-g-6mt",
+                "generationId": "dacia-sandero-sandero-2020",
+                "label": "1.0L TCe 100 ECO-G 6MT",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-sandero-2016",
+            "modelId": "dacia-sandero",
+            "name": "Sandero (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dacia-sandero-sandero-2016-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 200,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2016-1-5l-dci-5at-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "1.5L dCi 5AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2016-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2016-0-9l-tce-5at-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "0.9L TCe 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2016-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2016-1-0l-12v-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "1.0L 12V 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 75,
+                "torqueNm": 97,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2016-1-0l-tce-5mt-fwd-101-hp",
+                "generationId": "dacia-sandero-sandero-2016",
+                "label": "1.0L TCe 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 101,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-sandero-2012",
+            "modelId": "dacia-sandero",
+            "name": "Sandero (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "dacia-sandero-sandero-2012-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2012",
+                "label": "1.5L dCI 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2012-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2012",
+                "label": "1.5L dCI 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2012-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2012",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2012-1-2l-16v-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2012",
+                "label": "1.2L 16v 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 107,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2012-1-2l-16v-lpg-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2012",
+                "label": "1.2L 16V LPG 5MT FWD (75 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 103,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-sandero-2008",
+            "modelId": "dacia-sandero",
+            "name": "Sandero (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dacia-sandero-sandero-2008-1-5l-dci-5mt-fwd-70-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.5L dCi 5MT FWD (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-5l-dci-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.5L dCi 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 75,
+                "torqueNm": 180,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-5l-dci-5mt-fwd-85-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.5L dCi 5MT FWD (85 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 86,
+                "torqueNm": 200,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 88,
+                "torqueNm": 201,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-6l-mpi-5mt-hiflex-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.6L MPI 5MT HIFLEX FWD (90 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 128,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-2l-16v-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.2L 16v 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1149,
+                "powerHp": 75,
+                "torqueNm": 107,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-4l-mpi-5mt-fwd-75-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.4L MPI 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 112,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-6l-mpi-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.6L MPI 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 87,
+                "torqueNm": 128,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-6l-16v-5mt-fwd-105-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.6L 16v 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 148,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-sandero-2008-1-4l-gpl-5mt-fwd-72-hp",
+                "generationId": "dacia-sandero-sandero-2008",
+                "label": "1.4L GPL 5MT FWD (72 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 72,
+                "torqueNm": 112,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-sandero-stepway",
+        "makeId": "dacia",
+        "name": "Sandero Stepway",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "dacia-sandero-stepway-sandero-stepway-2026",
+            "modelId": "dacia-sandero-stepway",
+            "name": "Sandero Stepway (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2026-1-0l-tce-6mt-fwd-110-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2026",
+                "label": "1.0L TCe 6MT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 110,
+                "torqueNm": 200,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2026-1-2l-eco-g-120-6at-fwd-120-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2026",
+                "label": "1.2L Eco-G 120 6AT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 120,
+                "torqueNm": 190,
+                "transmission": "6-speed automatic EDC",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2026-1-2l-eco-g-120-6mt-fwd-120-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2026",
+                "label": "1.2L Eco-G 120 6MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1199,
+                "powerHp": 120,
+                "torqueNm": 190,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-stepway-sandero-stepway-2020",
+            "modelId": "dacia-sandero-stepway",
+            "name": "Sandero Stepway (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2020-1-0l-tce-90-6mt",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2020",
+                "label": "1.0L TCe 90 6MT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2020-1-0l-tce-90-cvt",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2020",
+                "label": "1.0L TCe 90 CVT",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2020-1-0l-tce-100-eco-g-6mt",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2020",
+                "label": "1.0L TCe 100 ECO-G 6MT",
+                "fuelType": "Liquefied Petroleum Gas (LPG)",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-stepway-sandero-stepway-2016",
+            "modelId": "dacia-sandero-stepway",
+            "name": "Sandero Stepway (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2016-1-5l-dci-5at-fwd-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2016",
+                "label": "1.5L dCi 5AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2016-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2016",
+                "label": "1.5L dCi 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2016-1-5l-dci-5mt-fwd-95-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2016",
+                "label": "1.5L dCi 5MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 95,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2016-0-9l-tce-5at-fwd-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2016",
+                "label": "0.9L TCe 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2016-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2016",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-stepway-sandero-stepway-2012",
+            "modelId": "dacia-sandero-stepway",
+            "name": "Sandero Stepway (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2012-1-5l-dci-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2012",
+                "label": "1.5L dCI 5MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2012-0-9l-tce-5mt-fwd-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2012",
+                "label": "0.9L TCe 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-sandero-stepway-sandero-stepway-2009",
+            "modelId": "dacia-sandero-stepway",
+            "name": "Sandero Stepway (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2009-1-5l-dci-5mt-70-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2009",
+                "label": "1.5L dCi 5MT (70 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2009-1-5l-dci-5mt-90-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2009",
+                "label": "1.5L dCI 5MT (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 90,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2009-1-6l-mpi-5mt-85-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2009",
+                "label": "1.6L MPI 5MT (85 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 86,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-sandero-stepway-sandero-stepway-2009-1-6l-16v-5mt-105-hp",
+                "generationId": "dacia-sandero-stepway-sandero-stepway-2009",
+                "label": "1.6L 16v 5MT (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 148,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-solenza",
+        "makeId": "dacia",
+        "name": "Solenza",
+        "yearStart": 2003,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "dacia-solenza-solenza-2003",
+            "modelId": "dacia-solenza",
+            "name": "Solenza (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "dacia-solenza-solenza-2003-1-9l-d-5mt-fwd-62-hp",
+                "generationId": "dacia-solenza-solenza-2003",
+                "label": "1.9L D 5MT FWD (62 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1870,
+                "powerHp": 61,
+                "torqueNm": 120,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-solenza-solenza-2003-1-4l-5mt-fwd-75-hp",
+                "generationId": "dacia-solenza-solenza-2003",
+                "label": "1.4L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 114,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-spring",
+        "makeId": "dacia",
+        "name": "Spring",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "dacia-spring-spring-2026",
+            "modelId": "dacia-spring",
+            "name": "Spring (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "dacia-spring-spring-2026-27-5-kwh-fwd-82-hp",
+                "generationId": "dacia-spring-spring-2026",
+                "label": "27.5 kWh FWD (82 HP)",
+                "fuelType": "Electric",
+                "powerHp": 82,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-spring-spring-2024",
+            "modelId": "dacia-spring",
+            "name": "Spring (2024)",
+            "yearStart": 2024,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "dacia-spring-spring-2024-27-4-kwh-fwd-45-hp",
+                "generationId": "dacia-spring-spring-2024",
+                "label": "27.4 KWh FWD (45 HP)",
+                "fuelType": "Electric",
+                "powerHp": 45,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dacia-spring-spring-2024-27-4-kwh-fwd-65-hp",
+                "generationId": "dacia-spring-spring-2024",
+                "label": "27.4 KWh FWD (65 HP)",
+                "fuelType": "Electric",
+                "powerHp": 65,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-spring-spring-2021",
+            "modelId": "dacia-spring",
+            "name": "Spring (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "dacia-spring-spring-2021-26-8-kwh-44-hp",
+                "generationId": "dacia-spring-spring-2021",
+                "label": "26.8 KWh (44 HP)",
+                "fuelType": "Electric",
+                "powerHp": 44,
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dacia-spring-spring-2021-2",
+            "modelId": "dacia-spring",
+            "name": "Spring (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "dacia-spring-spring-2021-2-26-8-kwh-44-hp",
+                "generationId": "dacia-spring-spring-2021-2",
+                "label": "26.8 KWh (44 HP)",
+                "fuelType": "Electric",
+                "powerHp": 44,
+                "transmission": "single gear",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-striker",
+        "makeId": "dacia",
+        "name": "Striker",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "dacia-striker-striker-2026",
+            "modelId": "dacia-striker",
+            "name": "Striker (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "dacia-striker-striker-2026-1-2l-mhev-6at-fwd",
+                "generationId": "dacia-striker-striker-2026",
+                "label": "1.2L MHEV 6AT FWD",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dacia-supernova",
+        "makeId": "dacia",
+        "name": "SuperNova",
+        "yearStart": 1999,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "dacia-supernova-supernova-1999",
+            "modelId": "dacia-supernova",
+            "name": "SuperNova (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "dacia-supernova-supernova-1999-1-4",
+                "generationId": "dacia-supernova-supernova-1999",
+                "label": "1.4",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 114,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

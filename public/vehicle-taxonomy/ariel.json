@@ -1,0 +1,187 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ariel",
+    "group": "ariel",
+    "name": "Ariel",
+    "models": [
+      {
+        "id": "ariel-atom",
+        "makeId": "ariel",
+        "name": "Atom",
+        "yearStart": 1999,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "ariel-atom-atom-2011",
+            "modelId": "ariel-atom",
+            "name": "Atom (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "ariel-atom-atom-2011-3-0l-v8-6mt-500-hp",
+                "generationId": "ariel-atom-atom-2011",
+                "label": "3.0L V8 6MT (500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3000,
+                "powerHp": 507,
+                "torqueNm": 401,
+                "transmission": "Quaife 6-speed pneumatically controlled paddle shift sequential gearbox",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ariel-atom-atom-2008",
+            "modelId": "ariel-atom",
+            "name": "Atom (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "ariel-atom-atom-2008-2-4l-i-vtec-6mt-233-hp",
+                "generationId": "ariel-atom-atom-2008",
+                "label": "2.4L i-VTEC 6MT (233 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 234,
+                "torqueNm": 201,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ariel-atom-atom-2008-2-0l-i-vtec-6mt-245-hp",
+                "generationId": "ariel-atom-atom-2008",
+                "label": "2.0L i-VTEC 6MT (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 245,
+                "torqueNm": 209,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ariel-atom-atom-2008-2-0l-supercharged-6mt-304-hp",
+                "generationId": "ariel-atom-atom-2008",
+                "label": "2.0L Supercharged 6MT (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 305,
+                "torqueNm": 271,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ariel-atom-atom-2008-2-4l-i-vtec-6mt-370-hp",
+                "generationId": "ariel-atom-atom-2008",
+                "label": "2.4L i-VTEC 6MT (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 370,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ariel-atom-atom-2003",
+            "modelId": "ariel-atom",
+            "name": "Atom (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "ariel-atom-atom-2003-2-0l-i-vtec-6mt-rwd-220-hp",
+                "generationId": "ariel-atom-atom-2003",
+                "label": "2.0L i-VTEC 6MT RWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 223,
+                "torqueNm": 197,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ariel-atom-atom-2003-2-0l-supercharged-6mt-rwd-304-hp",
+                "generationId": "ariel-atom-atom-2003",
+                "label": "2.0L Supercharged 6MT RWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 304,
+                "torqueNm": 259,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ariel-atom-atom-1999",
+            "modelId": "ariel-atom",
+            "name": "Atom (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "ariel-atom-atom-1999-1-6l-dohc-6mt-rwd-113-hp",
+                "generationId": "ariel-atom-atom-1999",
+                "label": "1.6L DOHC 6MT RWD (113 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1588,
+                "powerHp": 113,
+                "torqueNm": 145,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ariel-nomad",
+        "makeId": "ariel",
+        "name": "Nomad",
+        "yearStart": 2015,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "ariel-nomad-nomad-2015",
+            "modelId": "ariel-nomad",
+            "name": "Nomad (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "ariel-nomad-nomad-2015-2-4-i-vtec-6mt-238-hp",
+                "generationId": "ariel-nomad-nomad-2015",
+                "label": "2.4 i-VTEC 6MT (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2354,
+                "powerHp": 238,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

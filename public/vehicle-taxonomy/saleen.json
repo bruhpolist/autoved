@@ -1,0 +1,76 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "saleen",
+    "group": "saleen",
+    "name": "Saleen",
+    "models": [
+      {
+        "id": "saleen-s7",
+        "makeId": "saleen",
+        "name": "S7",
+        "yearStart": 2000,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "saleen-s7-s7-2000",
+            "modelId": "saleen-s7",
+            "name": "S7 (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "saleen-s7-s7-2000-7-0-v8",
+                "generationId": "saleen-s7-s7-2000",
+                "label": "7.0 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6997,
+                "powerHp": 550,
+                "torqueNm": 712,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "saleen-s7tt",
+        "makeId": "saleen",
+        "name": "S7TT",
+        "yearStart": 2005,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "saleen-s7tt-s7tt-2005",
+            "modelId": "saleen-s7tt",
+            "name": "S7TT (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "saleen-s7tt-s7tt-2005-7-0l-v8-twin-turbo-6mt-750-hp",
+                "generationId": "saleen-s7tt-s7tt-2005",
+                "label": "7.0L V8 Twin Turbo 6MT (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6997,
+                "powerHp": 750,
+                "torqueNm": 949,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

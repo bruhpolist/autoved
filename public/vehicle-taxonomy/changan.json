@@ -1,0 +1,100 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "changan",
+    "group": "changan",
+    "name": "Changan",
+    "models": [
+      {
+        "id": "changan-alsvin",
+        "makeId": "changan",
+        "name": "Alsvin",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "changan-cs15",
+        "makeId": "changan",
+        "name": "CS15",
+        "yearStart": 2016,
+        "generations": []
+      },
+      {
+        "id": "changan-cs35",
+        "makeId": "changan",
+        "name": "CS35",
+        "yearStart": 2012,
+        "generations": []
+      },
+      {
+        "id": "changan-cs55",
+        "makeId": "changan",
+        "name": "CS55",
+        "yearStart": 2017,
+        "generations": []
+      },
+      {
+        "id": "changan-cs75",
+        "makeId": "changan",
+        "name": "CS75",
+        "yearStart": 2014,
+        "generations": []
+      },
+      {
+        "id": "changan-cs85",
+        "makeId": "changan",
+        "name": "CS85",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "changan-cs95",
+        "makeId": "changan",
+        "name": "CS95",
+        "yearStart": 2017,
+        "generations": []
+      },
+      {
+        "id": "changan-eado",
+        "makeId": "changan",
+        "name": "Eado",
+        "yearStart": 2012,
+        "generations": []
+      },
+      {
+        "id": "changan-hunter",
+        "makeId": "changan",
+        "name": "Hunter",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "changan-uni-k",
+        "makeId": "changan",
+        "name": "UNI-K",
+        "yearStart": 2021,
+        "generations": []
+      },
+      {
+        "id": "changan-uni-t",
+        "makeId": "changan",
+        "name": "UNI-T",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "changan-uni-v",
+        "makeId": "changan",
+        "name": "UNI-V",
+        "yearStart": 2022,
+        "generations": []
+      }
+    ]
+  }
+}

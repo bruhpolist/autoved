@@ -1,0 +1,287 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "chery",
+    "group": "chery",
+    "name": "Chery",
+    "models": [
+      {
+        "id": "chery-tiggo-7",
+        "makeId": "chery",
+        "name": "TIGGO 7",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "chery-tiggo-7-tiggo-7-2024",
+            "modelId": "chery-tiggo-7",
+            "name": "TIGGO 7 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "chery-tiggo-7-tiggo-7-2024-1-6l-tgdi-7at-awd-147-hp",
+                "generationId": "chery-tiggo-7-tiggo-7-2024",
+                "label": "1.6L TGDI 7AT AWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 147,
+                "torqueNm": 275,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-7-tiggo-7-2024-1-6l-tgdi-7at-fwd-147-hp",
+                "generationId": "chery-tiggo-7-tiggo-7-2024",
+                "label": "1.6L TGDI 7AT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 147,
+                "torqueNm": 275,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-7-tiggo-7-2024-1-5l-t-phev-fwd-279-hp",
+                "generationId": "chery-tiggo-7-tiggo-7-2024",
+                "label": "1.5L T PHEV FWD (279 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 279,
+                "transmission": "Dedicated Hybrid Transmission",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chery-tiggo-8",
+        "makeId": "chery",
+        "name": "TIGGO 8",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "chery-tiggo-8-tiggo-8-2025",
+            "modelId": "chery-tiggo-8",
+            "name": "TIGGO 8 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "chery-tiggo-8-tiggo-8-2025-1-6l-tgdi-7at-fwd-147-hp-7-seat",
+                "generationId": "chery-tiggo-8-tiggo-8-2025",
+                "label": "1.6L TGDI 7AT FWD (147 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 147,
+                "torqueNm": 275,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-8-tiggo-8-2025-csh-1-5l-phev-7at-awd-279-hp-7-seat",
+                "generationId": "chery-tiggo-8-tiggo-8-2025",
+                "label": "CSH 1.5L PHEV 7AT AWD (279 HP) 7 Seat",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 279,
+                "torqueNm": 215,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "chery-tiggo-8-tiggo-8-2022",
+            "modelId": "chery-tiggo-8",
+            "name": "TIGGO 8 (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "chery-tiggo-8-tiggo-8-2022-pro-290-tgdi-7at-fwd-197-hp",
+                "generationId": "chery-tiggo-8-tiggo-8-2022",
+                "label": "Pro 290 TGDI 7AT FWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 197,
+                "torqueNm": 290,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-8-tiggo-8-2022-pro-290-tgdi-7at-fwd-197-hp-7-seat",
+                "generationId": "chery-tiggo-8-tiggo-8-2022",
+                "label": "Pro 290 TGDI 7AT FWD (197 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 197,
+                "torqueNm": 290,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-8-tiggo-8-2022-pro-390-tgdi-7at-awd-254-hp",
+                "generationId": "chery-tiggo-8-tiggo-8-2022",
+                "label": "Pro 390 TGDI 7AT AWD (254 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 254,
+                "torqueNm": 390,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-8-tiggo-8-2022-pro-390-tgdi-7at-awd-254-hp-7-seat",
+                "generationId": "chery-tiggo-8-tiggo-8-2022",
+                "label": "Pro 390 TGDI 7AT AWD (254 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 254,
+                "torqueNm": 390,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-8-tiggo-8-2022-pro-1-5t-phev-3at-fwd-326-hp",
+                "generationId": "chery-tiggo-8-tiggo-8-2022",
+                "label": "Pro 1.5T PHEV 3AT FWD (326 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 156,
+                "torqueNm": 230,
+                "transmission": "3-speed automatic DHT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-8-tiggo-8-2022-pro-1-5t-phev-3at-fwd-326-hp-7-seat",
+                "generationId": "chery-tiggo-8-tiggo-8-2022",
+                "label": "Pro 1.5T PHEV 3AT FWD (326 HP) 7 Seat",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 156,
+                "torqueNm": 230,
+                "transmission": "3-speed automatic DHT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chery-tiggo-9",
+        "makeId": "chery",
+        "name": "TIGGO 9",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "chery-tiggo-9-tiggo-9-2025",
+            "modelId": "chery-tiggo-9",
+            "name": "TIGGO 9 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-2-0l-tgdi-8at-awd-261-hp",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "2.0L TGDI 8AT AWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-2-0l-tgdi-8at-awd-261-hp-7-seat",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "2.0L TGDI 8AT AWD (261 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-2-0l-tgdi-7at-fwd-261-hp",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "2.0L TGDI 7AT FWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-2-0l-tgdi-7at-fwd-261-hp-7-seat",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "2.0L TGDI 7AT FWD (261 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-2-0l-tgdi-8at-fwd-261-hp",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "2.0L TGDI 8AT FWD (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-2-0l-tgdi-8at-fwd-261-hp-7-seat",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "2.0L TGDI 8AT FWD (261 HP) 7 Seat",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 261,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "chery-tiggo-9-tiggo-9-2025-csh-1-5l-tgdi-phev-awd-428-hp",
+                "generationId": "chery-tiggo-9-tiggo-9-2025",
+                "label": "CSH 1.5L TGDI PHEV AWD (428 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 428,
+                "transmission": "3 Dedicated Hybrid Transmission (3DHT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

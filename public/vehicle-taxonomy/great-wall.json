@@ -1,0 +1,46 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "great-wall",
+    "group": "great-wall",
+    "name": "Great Wall",
+    "models": [
+      {
+        "id": "great-wall-poer",
+        "makeId": "great-wall",
+        "name": "Poer",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "great-wall-steed",
+        "makeId": "great-wall",
+        "name": "Steed",
+        "yearStart": 2006,
+        "yearEnd": 2020,
+        "generations": []
+      },
+      {
+        "id": "great-wall-voleex-c30",
+        "makeId": "great-wall",
+        "name": "Voleex C30",
+        "yearStart": 2010,
+        "yearEnd": 2017,
+        "generations": []
+      },
+      {
+        "id": "great-wall-wingle",
+        "makeId": "great-wall",
+        "name": "Wingle",
+        "yearStart": 2006,
+        "generations": []
+      }
+    ]
+  }
+}

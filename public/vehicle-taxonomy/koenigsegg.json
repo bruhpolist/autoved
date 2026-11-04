@@ -1,0 +1,396 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "koenigsegg",
+    "group": "koenigsegg",
+    "name": "Koenigsegg",
+    "models": [
+      {
+        "id": "koenigsegg-agera",
+        "makeId": "koenigsegg",
+        "name": "Agera",
+        "yearStart": 2010,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "koenigsegg-agera-agera-2015",
+            "modelId": "koenigsegg-agera",
+            "name": "Agera (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "koenigsegg-agera-agera-2015-5-0l-v8-7at-1-176-hp",
+                "generationId": "koenigsegg-agera-agera-2015",
+                "label": "5.0L V8 7AT (1,176 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 1176,
+                "torqueNm": 1001,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "koenigsegg-agera-agera-2013",
+            "modelId": "koenigsegg-agera",
+            "name": "Agera (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "koenigsegg-agera-agera-2013-5-0-v8-7at-1-130-hp",
+                "generationId": "koenigsegg-agera-agera-2013",
+                "label": "5.0 V8 7AT (1,130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 1130,
+                "torqueNm": 1100,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "koenigsegg-agera-agera-2011",
+            "modelId": "koenigsegg-agera",
+            "name": "Agera (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "koenigsegg-agera-agera-2011-5-0-v8-7at-1-115-hp",
+                "generationId": "koenigsegg-agera-agera-2011",
+                "label": "5.0 V8 7AT (1,115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 1115,
+                "torqueNm": 1100,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "koenigsegg-agera-agera-2011-5-0-v8-7at-1-140-hp",
+                "generationId": "koenigsegg-agera-agera-2011",
+                "label": "5.0 V8 7AT (1,140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 1140,
+                "torqueNm": 1200,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "koenigsegg-agera-agera-2010",
+            "modelId": "koenigsegg-agera",
+            "name": "Agera (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "koenigsegg-agera-agera-2010-5-0-v8-7at-910-hp",
+                "generationId": "koenigsegg-agera-agera-2010",
+                "label": "5.0 V8 7AT (910 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 960,
+                "torqueNm": 1100,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-cc8s",
+        "makeId": "koenigsegg",
+        "name": "CC8S",
+        "yearStart": 2002,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "koenigsegg-cc8s-cc8s-2002",
+            "modelId": "koenigsegg-cc8s",
+            "name": "CC8S (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "koenigsegg-cc8s-cc8s-2002-4-7l-v8-6mt-rwd-655-hp",
+                "generationId": "koenigsegg-cc8s-cc8s-2002",
+                "label": "4.7L V8 6MT RWD (655 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4700,
+                "powerHp": 655,
+                "torqueNm": 752,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-ccgt",
+        "makeId": "koenigsegg",
+        "name": "CCGT",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "koenigsegg-ccgt-ccgt-2026",
+            "modelId": "koenigsegg-ccgt",
+            "name": "CCGT (2026)",
+            "yearStart": 2026,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-ccr",
+        "makeId": "koenigsegg",
+        "name": "CCR",
+        "yearStart": 2004,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "koenigsegg-ccr-ccr-2004",
+            "modelId": "koenigsegg-ccr",
+            "name": "CCR (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "koenigsegg-ccr-ccr-2004-4-7l-v8-6mt-rwd-806-hp",
+                "generationId": "koenigsegg-ccr-ccr-2004",
+                "label": "4.7L V8 6MT RWD (806 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4700,
+                "powerHp": 806,
+                "torqueNm": 921,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-ccx",
+        "makeId": "koenigsegg",
+        "name": "CCX",
+        "yearStart": 2006,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "koenigsegg-ccx-ccx-2006",
+            "modelId": "koenigsegg-ccx",
+            "name": "CCX (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "koenigsegg-ccx-ccx-2006-4-7l-v8-6mt-rwd-817-hp",
+                "generationId": "koenigsegg-ccx-ccx-2006",
+                "label": "4.7L V8 6MT RWD (817 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4700,
+                "powerHp": 817,
+                "torqueNm": 921,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-ccxr",
+        "makeId": "koenigsegg",
+        "name": "CCXR",
+        "yearStart": 2007,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "koenigsegg-ccxr-ccxr-2007",
+            "modelId": "koenigsegg-ccxr",
+            "name": "CCXR (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "koenigsegg-ccxr-ccxr-2007-4-7l-v8-6mt-rwd-1032-hp",
+                "generationId": "koenigsegg-ccxr-ccxr-2007",
+                "label": "4.7L V8 6MT RWD (1032 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4700,
+                "powerHp": 1032,
+                "torqueNm": 1060,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-gemera",
+        "makeId": "koenigsegg",
+        "name": "Gemera",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "koenigsegg-gemera-gemera-2020",
+            "modelId": "koenigsegg-gemera",
+            "name": "Gemera (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "koenigsegg-gemera-gemera-2020-2-0l-awd-1723-hp",
+                "generationId": "koenigsegg-gemera-gemera-2020",
+                "label": "2.0L AWD (1723 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 3,
+                "powerHp": 1723,
+                "transmission": "Hydracopu Direct Drive",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-jesko",
+        "makeId": "koenigsegg",
+        "name": "Jesko",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "koenigsegg-jesko-jesko-2019",
+            "modelId": "koenigsegg-jesko",
+            "name": "Jesko (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "koenigsegg-jesko-jesko-2019-5-0l-v8-9at-awd-1280-hp",
+                "generationId": "koenigsegg-jesko-jesko-2019",
+                "label": "5.0L V8 9AT AWD (1280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 1280,
+                "torqueNm": 1500,
+                "transmission": "9-Speed automatic Light Speed Transmission (LST)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-one-1",
+        "makeId": "koenigsegg",
+        "name": "One:1",
+        "yearStart": 2014,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "koenigsegg-one-1-one-1-2014",
+            "modelId": "koenigsegg-one-1",
+            "name": "One:1 (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "koenigsegg-one-1-one-1-2014-5-0l-v8-7at-1-360-hp",
+                "generationId": "koenigsegg-one-1-one-1-2014",
+                "label": "5.0L V8 7AT (1,360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 1360,
+                "torqueNm": 1371,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-regera",
+        "makeId": "koenigsegg",
+        "name": "Regera",
+        "yearStart": 2015,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "koenigsegg-regera-regera-2015",
+            "modelId": "koenigsegg-regera",
+            "name": "Regera (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "koenigsegg-regera-regera-2015-5-0-v8-1-509-hp",
+                "generationId": "koenigsegg-regera-regera-2015",
+                "label": "5.0 V8 (1,509 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5065,
+                "powerHp": 1115,
+                "torqueNm": 1001,
+                "transmission": "single gear (Koenigsegg Direct Drive)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "koenigsegg-sadairs-spear",
+        "makeId": "koenigsegg",
+        "name": "Sadairs Spear",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "koenigsegg-sadairs-spear-sadairs-spear-2025",
+            "modelId": "koenigsegg-sadairs-spear",
+            "name": "Sadairs Spear (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "koenigsegg-sadairs-spear-sadairs-spear-2025-5-0l-v8-9at-rwd-1300-1625-hp",
+                "generationId": "koenigsegg-sadairs-spear-sadairs-spear-2025",
+                "label": "5.0L V8 9AT RWD (1300/1625 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 1300,
+                "torqueNm": 1000,
+                "transmission": "9-automatic speed LST",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

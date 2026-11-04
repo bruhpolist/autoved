@@ -1,0 +1,93 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "gac",
+    "group": "gac",
+    "name": "GAC",
+    "models": [
+      {
+        "id": "gac-aion-s",
+        "makeId": "gac",
+        "name": "Aion S",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "gac-aion-v",
+        "makeId": "gac",
+        "name": "Aion V",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "gac-aion-y",
+        "makeId": "gac",
+        "name": "Aion Y",
+        "yearStart": 2021,
+        "generations": []
+      },
+      {
+        "id": "gac-emkoo",
+        "makeId": "gac",
+        "name": "Emkoo",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "gac-emzoom",
+        "makeId": "gac",
+        "name": "Emzoom",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "gac-ga4",
+        "makeId": "gac",
+        "name": "GA4",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "gac-ga6",
+        "makeId": "gac",
+        "name": "GA6",
+        "yearStart": 2014,
+        "generations": []
+      },
+      {
+        "id": "gac-gn6",
+        "makeId": "gac",
+        "name": "GN6",
+        "yearStart": 2019,
+        "generations": []
+      },
+      {
+        "id": "gac-gs3",
+        "makeId": "gac",
+        "name": "GS3",
+        "yearStart": 2017,
+        "generations": []
+      },
+      {
+        "id": "gac-gs4",
+        "makeId": "gac",
+        "name": "GS4",
+        "yearStart": 2015,
+        "generations": []
+      },
+      {
+        "id": "gac-gs8",
+        "makeId": "gac",
+        "name": "GS8",
+        "yearStart": 2016,
+        "generations": []
+      }
+    ]
+  }
+}

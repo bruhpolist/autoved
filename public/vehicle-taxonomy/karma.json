@@ -1,0 +1,69 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "karma",
+    "group": "karma",
+    "name": "Karma",
+    "models": [
+      {
+        "id": "karma-revero-gt",
+        "makeId": "karma",
+        "name": "Revero GT",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "karma-revero-gt-revero-gt-2019",
+            "modelId": "karma-revero-gt",
+            "name": "Revero GT (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "karma-revero-gt-revero-gt-2019-2-0l-403-hp",
+                "generationId": "karma-revero-gt-revero-gt-2019",
+                "label": "2.0L (403 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 403,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "karma-revero-gts",
+        "makeId": "karma",
+        "name": "Revero GTS",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "karma-revero-gts-revero-gts-2019",
+            "modelId": "karma-revero-gts",
+            "name": "Revero GTS (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "karma-revero-gts-revero-gts-2019-394-kw-536-hp",
+                "generationId": "karma-revero-gts-revero-gts-2019",
+                "label": "394 KW (536 HP)",
+                "fuelType": "Electric",
+                "cylinders": 3,
+                "displacementCc": 1499,
+                "powerHp": 536,
+                "torqueNm": 861,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

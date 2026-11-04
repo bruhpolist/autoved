@@ -1,0 +1,1508 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "mg",
+    "group": "mg",
+    "name": "MG",
+    "models": [
+      {
+        "id": "mg-f-tf",
+        "makeId": "mg",
+        "name": "F/ TF",
+        "yearStart": 1995,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "mg-f-tf-f-tf-2002",
+            "modelId": "mg-f-tf",
+            "name": "F/ TF (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-f-tf-f-tf-2002-1-6l-5mt-rwd-116-hp",
+                "generationId": "mg-f-tf-f-tf-2002",
+                "label": "1.6L 5MT RWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1588,
+                "powerHp": 116,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-f-tf-f-tf-2002-1-8l-cvt-rwd-120-hp",
+                "generationId": "mg-f-tf-f-tf-2002",
+                "label": "1.8L CVT RWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 120,
+                "torqueNm": 165,
+                "transmission": "Continuously Variable Transmisssion",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-f-tf-f-tf-2002-1-8l-5mt-rwd-135-hp",
+                "generationId": "mg-f-tf-f-tf-2002",
+                "label": "1.8L 5MT RWD (135 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 136,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-f-tf-f-tf-2002-1-8l-5mt-rwd-160-hp",
+                "generationId": "mg-f-tf-f-tf-2002",
+                "label": "1.8L 5MT RWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-f-tf-f-tf-1995",
+            "modelId": "mg-f-tf",
+            "name": "F/ TF (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "mg-f-tf-f-tf-1995-1-8i-5mt-120-hp",
+                "generationId": "mg-f-tf-f-tf-1995",
+                "label": "1.8i 5MT (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 120,
+                "torqueNm": 152,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-f-tf-f-tf-1995-1-8i-vvc-5mt-145-hp",
+                "generationId": "mg-f-tf-f-tf-1995",
+                "label": "1.8i VVC 5MT (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 145,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-f-tf-f-tf-1995-1-8l-se-trophy-5mt-160-hp",
+                "generationId": "mg-f-tf-f-tf-1995",
+                "label": "1.8L SE Trophy 5MT (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-gs",
+        "makeId": "mg",
+        "name": "GS",
+        "yearStart": 2015,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "mg-gs-gs-2015",
+            "modelId": "mg-gs",
+            "name": "GS (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mg-gs-gs-2015-1-5l-tgi-6mt-166-hp",
+                "generationId": "mg-gs-gs-2015",
+                "label": "1.5L TGI 6MT (166 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 166,
+                "torqueNm": 250,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-gs-gs-2015-1-5l-tgi-7at-166-hp",
+                "generationId": "mg-gs-gs-2015",
+                "label": "1.5L TGI 7AT (166 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 166,
+                "torqueNm": 250,
+                "transmission": "7-automatic speed dual clutch",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-hs",
+        "makeId": "mg",
+        "name": "HS",
+        "yearStart": 2019,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "mg-hs-hs-2019",
+            "modelId": "mg-hs",
+            "name": "HS (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "mg-hs-hs-2019-1-5t-gdi-6mt-fwd-162-hp",
+                "generationId": "mg-hs-hs-2019",
+                "label": "1.5T GDI 6MT FWD (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 162,
+                "torqueNm": 250,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-hs-hs-2019-1-5t-gdi-7at-fwd-162-hp",
+                "generationId": "mg-hs-hs-2019",
+                "label": "1.5T GDI 7AT FWD (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 162,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-im5",
+        "makeId": "mg",
+        "name": "IM5",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "mg-im5-im5-2025",
+            "modelId": "mg-im5",
+            "name": "IM5 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "mg-im5-im5-2025-standard-range-75-kwh-rwd-295-hp",
+                "generationId": "mg-im5-im5-2025",
+                "label": "Standard Range 75 KWh RWD (295 HP)",
+                "fuelType": "Electric",
+                "powerHp": 295,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-im5-im5-2025-long-range-100-kwh-rwd-407-hp",
+                "generationId": "mg-im5-im5-2025",
+                "label": "Long Range 100 KWh RWD (407 HP)",
+                "fuelType": "Electric",
+                "powerHp": 407,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-im5-im5-2025-dual-motor-100-kwh-awd-751-hp",
+                "generationId": "mg-im5-im5-2025",
+                "label": "Dual Motor 100 KWh AWD (751 HP)",
+                "fuelType": "Electric",
+                "powerHp": 751,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-im6",
+        "makeId": "mg",
+        "name": "IM6",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "mg-im6-im6-2025",
+            "modelId": "mg-im6",
+            "name": "IM6 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "mg-im6-im6-2025-long-range-100-kwh",
+                "generationId": "mg-im6-im6-2025",
+                "label": "Long Range 100 KWh",
+                "fuelType": "Electric"
+              },
+              {
+                "id": "mg-im6-im6-2025-standard-range-75-kwh",
+                "generationId": "mg-im6-im6-2025",
+                "label": "Standard Range 75 KWh",
+                "fuelType": "Electric"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-marvel-r",
+        "makeId": "mg",
+        "name": "Marvel R",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "mg-marvel-r-marvel-r-2021",
+            "modelId": "mg-marvel-r",
+            "name": "Marvel R (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mg-marvel-r-marvel-r-2021-comfort-luxury-70-kwh-180-hp",
+                "generationId": "mg-marvel-r-marvel-r-2021",
+                "label": "Comfort / Luxury 70 KWh (180 HP)",
+                "fuelType": "Electric",
+                "powerHp": 180
+              },
+              {
+                "id": "mg-marvel-r-marvel-r-2021-performance-70-kwh-288-hp",
+                "generationId": "mg-marvel-r-marvel-r-2021",
+                "label": "Performance 70 KWh (288 HP)",
+                "fuelType": "Electric",
+                "powerHp": 288
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-mg-3",
+        "makeId": "mg",
+        "name": "MG 3",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "mg-mg-3-mg-3-2024",
+            "modelId": "mg-mg-3",
+            "name": "MG 3 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "mg-mg-3-mg-3-2024-1-5l-atkinson-3at-fwd-194-hp",
+                "generationId": "mg-mg-3-mg-3-2024",
+                "label": "1.5L Atkinson 3AT FWD (194 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "powerHp": 102,
+                "torqueNm": 128,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-mg-3-mg-3-2013",
+            "modelId": "mg-mg-3",
+            "name": "MG 3 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "mg-mg-3-mg-3-2013-1-3l-5at-fwd-92-hp",
+                "generationId": "mg-mg-3-mg-3-2013",
+                "label": "1.3L 5AT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1343,
+                "powerHp": 92,
+                "torqueNm": 118,
+                "transmission": "5-speed semi-automatic (e-shift)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-3-mg-3-2013-1-3l-5mt-fwd-92-hp",
+                "generationId": "mg-mg-3-mg-3-2013",
+                "label": "1.3L 5MT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1343,
+                "powerHp": 92,
+                "torqueNm": 118,
+                "transmission": "5 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-3-mg-3-2013-1-5l-5at-fwd-106-hp",
+                "generationId": "mg-mg-3-mg-3-2013",
+                "label": "1.5L 5AT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 136,
+                "transmission": "5-speed semi-automatic (e-shift)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-3-mg-3-2013-1-5l-5mt-fwd-106-hp",
+                "generationId": "mg-mg-3-mg-3-2013",
+                "label": "1.5L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 136,
+                "transmission": "5 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-3-mg-3-2013-1-5l-vti-tech-5mt-fwd-105-hp",
+                "generationId": "mg-mg-3-mg-3-2013",
+                "label": "1.5L VTi-TECH 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 137,
+                "transmission": "5 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-mg-4",
+        "makeId": "mg",
+        "name": "MG 4",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "mg-mg-4-mg-4-2023",
+            "modelId": "mg-mg-4",
+            "name": "MG 4 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "mg-mg-4-mg-4-2023-435-hp",
+                "generationId": "mg-mg-4-mg-4-2023",
+                "label": "435 HP",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-mg-4-mg-4-2022",
+            "modelId": "mg-mg-4",
+            "name": "MG 4 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "mg-mg-4-mg-4-2022-51-kwh-rwd-170-hp",
+                "generationId": "mg-mg-4-mg-4-2022",
+                "label": "51 KWh RWD (170 HP)",
+                "fuelType": "Electric",
+                "powerHp": 170,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-mg-4-mg-4-2022-64-kwh-rwd-204-hp",
+                "generationId": "mg-mg-4-mg-4-2022",
+                "label": "64 KWh RWD (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-mg-5",
+        "makeId": "mg",
+        "name": "MG 5",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "mg-mg-5-mg-5-2021",
+            "modelId": "mg-mg-5",
+            "name": "MG 5 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mg-mg-5-mg-5-2021-50-3-kwh",
+                "generationId": "mg-mg-5-mg-5-2021",
+                "label": "50.3 KWh",
+                "fuelType": "Electric",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-5-mg-5-2021-61-1-kwh-154-hp",
+                "generationId": "mg-mg-5-mg-5-2021",
+                "label": "61.1 KWh (154 HP)",
+                "fuelType": "Electric",
+                "powerHp": 154,
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-mg-6",
+        "makeId": "mg",
+        "name": "MG 6",
+        "yearStart": 2011,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "mg-mg-6-mg-6-2011",
+            "modelId": "mg-mg-6",
+            "name": "MG 6 (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "mg-mg-6-mg-6-2011-1-9l-dti-fwd-150-hp",
+                "generationId": "mg-mg-6-mg-6-2011",
+                "label": "1.9L DTi FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1849,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-6-mg-6-2011-1-8l-tci-5mt-fwd-160-hp",
+                "generationId": "mg-mg-6-mg-6-2011",
+                "label": "1.8L TCI 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 216,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-mg-6-mg-6-2011-2",
+            "modelId": "mg-mg-6",
+            "name": "MG 6 (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "mg-mg-6-mg-6-2011-2-1-9l-dti-6mt-fwd-150-hp",
+                "generationId": "mg-mg-6-mg-6-2011-2",
+                "label": "1.9L DTi 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1849,
+                "powerHp": 150,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-mg-6-mg-6-2011-2-1-8l-tci-5mt-fwd-160-hp",
+                "generationId": "mg-mg-6-mg-6-2011-2",
+                "label": "1.8L TCI 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 216,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-s5-ev",
+        "makeId": "mg",
+        "name": "S5 EV",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "mg-s5-ev-s5-ev-2025",
+            "modelId": "mg-s5-ev",
+            "name": "S5 EV (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "mg-s5-ev-s5-ev-2025-se-49-kwh-fwd-170-hp",
+                "generationId": "mg-s5-ev-s5-ev-2025",
+                "label": "SE 49 KWh FWD (170 HP)",
+                "fuelType": "Electric",
+                "powerHp": 170,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-s5-ev-s5-ev-2025-se-long-range-64-kwh-fwd-231-hp",
+                "generationId": "mg-s5-ev-s5-ev-2025",
+                "label": "SE Long Range 64 KWh FWD (231 HP)",
+                "fuelType": "Electric",
+                "powerHp": 231,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-s5-ev-s5-ev-2025-trophy-long-range-64-kwh-fwd-231-hp",
+                "generationId": "mg-s5-ev-s5-ev-2025",
+                "label": "Trophy Long Range 64 KWh FWD (231 HP)",
+                "fuelType": "Electric",
+                "powerHp": 231,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-u9",
+        "makeId": "mg",
+        "name": "U9",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "mg-u9-u9-2025",
+            "modelId": "mg-u9",
+            "name": "U9 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "mg-u9-u9-2025-2-5l-8at-awd-218-hp",
+                "generationId": "mg-u9-u9-2025",
+                "label": "2.5L 8AT AWD (218 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 218,
+                "torqueNm": 520,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-xpower",
+        "makeId": "mg",
+        "name": "XPower",
+        "yearStart": 2004,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "mg-xpower-xpower-2004",
+            "modelId": "mg-xpower",
+            "name": "XPower (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-xpower-xpower-2004-4-6l-v8-5mt-rwd-320-hp",
+                "generationId": "mg-xpower-xpower-2004",
+                "label": "4.6L V8 5MT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4600,
+                "powerHp": 320,
+                "torqueNm": 409,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mg-xpower-xpower-2004-5-0l-v8-5mt-rwd-405-hp",
+                "generationId": "mg-xpower-xpower-2004",
+                "label": "5.0L V8 5MT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4996,
+                "powerHp": 405,
+                "torqueNm": 510,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-zr",
+        "makeId": "mg",
+        "name": "ZR",
+        "yearStart": 2001,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "mg-zr-zr-3-doors-2004",
+            "modelId": "mg-zr",
+            "name": "ZR 3 Doors (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-zr-zr-3-doors-2004-2-0d-5mt-fwd-115-hp",
+                "generationId": "mg-zr-zr-3-doors-2004",
+                "label": "2.0d 5MT FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 113,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2004-1-8l-cvt-fwd-117-hp",
+                "generationId": "mg-zr-zr-3-doors-2004",
+                "label": "1.8L CVT FWD (117 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 117,
+                "torqueNm": 260,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2004-1-4l-5mt-fwd-105-hp",
+                "generationId": "mg-zr-zr-3-doors-2004",
+                "label": "1.4L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 105,
+                "torqueNm": 123,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2004-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zr-zr-3-doors-2004",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zr-zr-5-doors-2004",
+            "modelId": "mg-zr",
+            "name": "ZR 5 Doors (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-zr-zr-5-doors-2004-2-0d-5mt-fwd-103-hp",
+                "generationId": "mg-zr-zr-5-doors-2004",
+                "label": "2.0D 5MT FWD (103 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 103,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-5-doors-2004-1-4l-5tm-fwd-105-hp",
+                "generationId": "mg-zr-zr-5-doors-2004",
+                "label": "1.4L 5TM FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 105,
+                "torqueNm": 123,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-5-doors-2004-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zr-zr-5-doors-2004",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zr-zr-3-doors-2001",
+            "modelId": "mg-zr",
+            "name": "ZR 3 Doors (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mg-zr-zr-3-doors-2001-1-8l-16v-5mt-fwd-117-hp",
+                "generationId": "mg-zr-zr-3-doors-2001",
+                "label": "1.8L 16V 5MT FWD (117 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1795,
+                "powerHp": 117,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2001-1-8l-16v-cvt-fwd-117-hp",
+                "generationId": "mg-zr-zr-3-doors-2001",
+                "label": "1.8L 16V CVT FWD (117 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1795,
+                "powerHp": 117,
+                "torqueNm": 160,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2001-1-4d-5mt-fwd-103-hp",
+                "generationId": "mg-zr-zr-3-doors-2001",
+                "label": "1.4d 5MT FWD (103 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 103,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2001-1-4d-5mt-fwd-113-hp",
+                "generationId": "mg-zr-zr-3-doors-2001",
+                "label": "1.4d 5MT FWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 113,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2001-1-4l-5mt-fwd-105-hp",
+                "generationId": "mg-zr-zr-3-doors-2001",
+                "label": "1.4L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 103,
+                "torqueNm": 123,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-3-doors-2001-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zr-zr-3-doors-2001",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 174,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zr-zr-5-doors-2001",
+            "modelId": "mg-zr",
+            "name": "ZR 5 Doors (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mg-zr-zr-5-doors-2001-1-4d-5mt-fwd-100-hp",
+                "generationId": "mg-zr-zr-5-doors-2001",
+                "label": "1.4d 5MT FWD (100 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-5-doors-2001-2-0d-5mt-fwd-115-hp",
+                "generationId": "mg-zr-zr-5-doors-2001",
+                "label": "2.0d 5MT FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 115,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-5-doors-2001-1-4l-5mt-fwd-105-hp",
+                "generationId": "mg-zr-zr-5-doors-2001",
+                "label": "1.4L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1396,
+                "powerHp": 105,
+                "torqueNm": 123,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zr-zr-5-doors-2001-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zr-zr-5-doors-2001",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-zs",
+        "makeId": "mg",
+        "name": "ZS",
+        "yearStart": 2001,
+        "generations": [
+          {
+            "id": "mg-zs-zs-2021",
+            "modelId": "mg-zs",
+            "name": "ZS (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "mg-zs-zs-2021-long-range-70-kwh",
+                "generationId": "mg-zs-zs-2021",
+                "label": "Long Range 70 KWh",
+                "fuelType": "Electric"
+              },
+              {
+                "id": "mg-zs-zs-2021-standard-range-50-3-kwh",
+                "generationId": "mg-zs-zs-2021",
+                "label": "Standard Range 50.3 KWh",
+                "fuelType": "Electric"
+              }
+            ]
+          },
+          {
+            "id": "mg-zs-zs-2017",
+            "modelId": "mg-zs",
+            "name": "ZS (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "mg-zs-zs-2017-1-0t-gdi-6at-fwd-111-hp",
+                "generationId": "mg-zs-zs-2017",
+                "label": "1.0T GDI 6AT FWD (111 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 111,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-2017-1-5l-vti-tech-5mt-fwd-106-hp",
+                "generationId": "mg-zs-zs-2017",
+                "label": "1.5L VTI-tech 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 141,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zs-zs-hatchback-2004",
+            "modelId": "mg-zs",
+            "name": "ZS Hatchback (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-zs-zs-hatchback-2004-115-d-5mt-fwd-116-hp",
+                "generationId": "mg-zs-zs-hatchback-2004",
+                "label": "115 D 5MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 116,
+                "torqueNm": 260,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-hatchback-2004-120-5mt-fwd-121-hp",
+                "generationId": "mg-zs-zs-hatchback-2004",
+                "label": "120 5MT FWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 121,
+                "torqueNm": 160,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-hatchback-2004-180-5mt-fwd-177-hp",
+                "generationId": "mg-zs-zs-hatchback-2004",
+                "label": "180 5MT FWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zs-zs-sedan-2004",
+            "modelId": "mg-zs",
+            "name": "ZS Sedan (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-zs-zs-sedan-2004-115-d-5mt-fwd-116-hp",
+                "generationId": "mg-zs-zs-sedan-2004",
+                "label": "115 D 5MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 116,
+                "torqueNm": 260,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-sedan-2004-120-5mt-fwd-121-hp",
+                "generationId": "mg-zs-zs-sedan-2004",
+                "label": "120 5MT FWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 121,
+                "torqueNm": 160,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-sedan-2004-180-5mt-fwd-177-hp",
+                "generationId": "mg-zs-zs-sedan-2004",
+                "label": "180 5MT FWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zs-zs-hatchback-2002",
+            "modelId": "mg-zs",
+            "name": "ZS Hatchback (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mg-zs-zs-hatchback-2002-100-d",
+                "generationId": "mg-zs-zs-hatchback-2002",
+                "label": "100 D",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-hatchback-2002-115-d",
+                "generationId": "mg-zs-zs-hatchback-2002",
+                "label": "115 D",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 113,
+                "torqueNm": 260,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-hatchback-2002-120",
+                "generationId": "mg-zs-zs-hatchback-2002",
+                "label": "120",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 117,
+                "torqueNm": 160,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-hatchback-2002-180",
+                "generationId": "mg-zs-zs-hatchback-2002",
+                "label": "180",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zs-zs-sedan-2001",
+            "modelId": "mg-zs",
+            "name": "ZS Sedan (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mg-zs-zs-sedan-2001-2-0l-d-5mt-fwd-101-hp",
+                "generationId": "mg-zs-zs-sedan-2001",
+                "label": "2.0L D 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-sedan-2001-2-0l-d-5mt-fwd-113-hp",
+                "generationId": "mg-zs-zs-sedan-2001",
+                "label": "2.0L D 5MT FWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 113,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-sedan-2001-1-8l-5mt-fwd-117-hp",
+                "generationId": "mg-zs-zs-sedan-2001",
+                "label": "1.8L 5MT FWD (117 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 117,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zs-zs-sedan-2001-2-5l-v6-5mt-fwd-177-hp",
+                "generationId": "mg-zs-zs-sedan-2001",
+                "label": "2.5L V6 5MT FWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-zt",
+        "makeId": "mg",
+        "name": "ZT",
+        "yearStart": 2001,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "mg-zt-zt-2004",
+            "modelId": "mg-zt",
+            "name": "ZT (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-zt-zt-2004-2-0l-cdti-5mt-fwd-131-hp",
+                "generationId": "mg-zt-zt-2004",
+                "label": "2.0L CDTi 5MT FWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 131,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2004-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zt-zt-2004",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 215,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2004-2-5l-v6-5at-fwd-180-hp",
+                "generationId": "mg-zt-zt-2004",
+                "label": "2.5L V6 5AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2004-2-5l-v6-5mt-fwd-190-hp",
+                "generationId": "mg-zt-zt-2004",
+                "label": "2.5L V6 5MT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 190,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2004-4-6l-v8-5mt-fwd-260-hp",
+                "generationId": "mg-zt-zt-2004",
+                "label": "4.6L V8 5MT FWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 260,
+                "torqueNm": 410,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zt-zt-2001",
+            "modelId": "mg-zt",
+            "name": "ZT (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mg-zt-zt-2001-2-0d-5mt-fwd-116-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "2.0d 5MT FWD (116 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 116,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-2-0d-5mt-fwd-131-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "2.0d 5MT FWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 131,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-1-8i-16v-5at-fwd-120-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "1.8i 16V 5AT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1795,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-1-8i-16v-5mt-fwd-120-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "1.8i 16V 5MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1795,
+                "powerHp": 120,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-2-5l-v6-5mt-fwd-160-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "2.5L V6 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 215,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-2-5l-v6-5at-fwd-180-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "2.5L V6 5AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-2-0d-5at-fwd-131-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "2.0d 5AT FWD (131 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 180,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-zt-2001-2-5l-v6-5mt-fwd-190-hp",
+                "generationId": "mg-zt-zt-2001",
+                "label": "2.5L V6 5MT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 190,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mg-zt-t",
+        "makeId": "mg",
+        "name": "ZT-T",
+        "yearStart": 2001,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "mg-zt-t-zt-t-2004",
+            "modelId": "mg-zt-t",
+            "name": "ZT-T (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "mg-zt-t-zt-t-2004-2-0l-cdti-5mt-fwd-131-hp",
+                "generationId": "mg-zt-t-zt-t-2004",
+                "label": "2.0L CDTi 5MT FWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 131,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2004-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zt-t-zt-t-2004",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 215,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2004-2-5l-v6-5at-fwd-180-hp",
+                "generationId": "mg-zt-t-zt-t-2004",
+                "label": "2.5L V6 5AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 180,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2004-2-5l-v6-5mt-fwd-190-hp",
+                "generationId": "mg-zt-t-zt-t-2004",
+                "label": "2.5L V6 5MT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 190,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2004-2-5l-v8-5tm-fwd-260-hp",
+                "generationId": "mg-zt-t-zt-t-2004",
+                "label": "2.5L V8 5TM FWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 260,
+                "torqueNm": 410,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mg-zt-t-zt-t-2001",
+            "modelId": "mg-zt-t",
+            "name": "ZT-T (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mg-zt-t-zt-t-2001-2-0l-cdti-5mt-fwd-131-hp",
+                "generationId": "mg-zt-t-zt-t-2001",
+                "label": "2.0L CDTi 5MT FWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 131,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2001-1-8l-5mt-fwd-160-hp",
+                "generationId": "mg-zt-t-zt-t-2001",
+                "label": "1.8L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 160,
+                "torqueNm": 215,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2001-2-5l-v6-5at-fwd-180-hp",
+                "generationId": "mg-zt-t-zt-t-2001",
+                "label": "2.5L V6 5AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 180,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mg-zt-t-zt-t-2001-2-5l-v6-fwd-190-hp",
+                "generationId": "mg-zt-t-zt-t-2001",
+                "label": "2.5L V6 FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 190,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

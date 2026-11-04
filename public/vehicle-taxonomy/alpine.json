@@ -1,0 +1,341 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "alpine",
+    "group": "alpine",
+    "name": "Alpine",
+    "models": [
+      {
+        "id": "alpine-a110",
+        "makeId": "alpine",
+        "name": "A110",
+        "yearStart": 1962,
+        "generations": [
+          {
+            "id": "alpine-a110-a110-2024",
+            "modelId": "alpine-a110",
+            "name": "A110 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "alpine-a110-a110-2024-1-8l-7at-rwd-345-hp",
+                "generationId": "alpine-a110-a110-2024",
+                "label": "1.8L 7AT RWD (345 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 345,
+                "torqueNm": 420
+              }
+            ]
+          },
+          {
+            "id": "alpine-a110-a110-2023",
+            "modelId": "alpine-a110",
+            "name": "A110 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "alpine-a110-a110-2023-1-8l-7at-rwd-300-hp",
+                "generationId": "alpine-a110-a110-2023",
+                "label": "1.8L 7AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 300,
+                "torqueNm": 340,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "alpine-a110-a110-2021",
+            "modelId": "alpine-a110",
+            "name": "A110 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "alpine-a110-a110-2021-1-8l-7at-rwd-255-hp",
+                "generationId": "alpine-a110-a110-2021",
+                "label": "1.8L 7AT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 255,
+                "torqueNm": 320,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-2021-gt-1-8l-7at-rwd-304-hp",
+                "generationId": "alpine-a110-a110-2021",
+                "label": "GT 1.8L 7AT RWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 304,
+                "torqueNm": 340,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "alpine-a110-a110-2017",
+            "modelId": "alpine-a110",
+            "name": "A110 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "alpine-a110-a110-2017-a110-1-8l-7at-rwd-252-hp",
+                "generationId": "alpine-a110-a110-2017",
+                "label": "A110 1.8L 7AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1800,
+                "powerHp": 252,
+                "torqueNm": 320,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-2017-a110s-1-8l-7at-rwd-292-hp",
+                "generationId": "alpine-a110-a110-2017",
+                "label": "A110S 1.8L 7AT RWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1800,
+                "powerHp": 292,
+                "torqueNm": 320,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "alpine-a110-a110-1962",
+            "modelId": "alpine-a110",
+            "name": "A110 (1962)",
+            "yearStart": 1962,
+            "yearEnd": 1977,
+            "engines": [
+              {
+                "id": "alpine-a110-a110-1962-0-9l-4mt-51-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "0.9L 4MT (51 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 956,
+                "powerHp": 51,
+                "torqueNm": 74,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-1l-4mt-66-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.1L 4MT (66 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1108,
+                "powerHp": 66,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-1l-4mt-95-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.1L 4MT (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1108,
+                "powerHp": 95,
+                "torqueNm": 98,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-3l-5mt-110-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.3L 5MT (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1296,
+                "powerHp": 110,
+                "torqueNm": 127,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-3l-5mt-120-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.3L 5MT (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1296,
+                "powerHp": 120,
+                "torqueNm": 122,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-5l-5mt-90-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.5L 5MT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1470,
+                "powerHp": 90,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-6l-5mt-92-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.6L 5MT (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1565,
+                "powerHp": 92,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "alpine-a110-a110-1962-1-6l-5mt-125-hp",
+                "generationId": "alpine-a110-a110-1962",
+                "label": "1.6L 5MT (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1565,
+                "powerHp": 125,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "alpine-a110s",
+        "makeId": "alpine",
+        "name": "A110S",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "alpine-a110s-a110s-2021",
+            "modelId": "alpine-a110s",
+            "name": "A110S (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "alpine-a110s-a110s-2021-1-8l-7at-304-hp",
+                "generationId": "alpine-a110s-a110s-2021",
+                "label": "1.8L 7AT (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 304,
+                "torqueNm": 340,
+                "transmission": "7-speed automatic"
+              }
+            ]
+          },
+          {
+            "id": "alpine-a110s-a110s-2019",
+            "modelId": "alpine-a110s",
+            "name": "A110S (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "alpine-a110s-a110s-2019-1-8l-7at-292-hp",
+                "generationId": "alpine-a110s-a110s-2019",
+                "label": "1.8L 7AT (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 292,
+                "torqueNm": 320,
+                "transmission": "7-automatic speed dual clutch",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "alpine-a290",
+        "makeId": "alpine",
+        "name": "A290",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "alpine-a290-a290-2024",
+            "modelId": "alpine-a290",
+            "name": "A290 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "alpine-a290-a290-2024-gt-52-kwh-177-hp",
+                "generationId": "alpine-a290-a290-2024",
+                "label": "GT 52 KWh (177 HP)",
+                "fuelType": "Electric",
+                "powerHp": 177,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "alpine-a290-a290-2024-gt-performance-52-kwh-218-hp",
+                "generationId": "alpine-a290-a290-2024",
+                "label": "GT Performance 52 KWh (218 HP)",
+                "fuelType": "Electric",
+                "powerHp": 218,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "alpine-a390",
+        "makeId": "alpine",
+        "name": "A390",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "alpine-a390-a390-2025",
+            "modelId": "alpine-a390",
+            "name": "A390 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "alpine-a390-a390-2025-gt-89-kwh-400-hp",
+                "generationId": "alpine-a390-a390-2025",
+                "label": "GT 89 KWh (400 HP)",
+                "fuelType": "Electric",
+                "powerHp": 400,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "alpine-a390-a390-2025-gts-89-kwh-470-hp",
+                "generationId": "alpine-a390-a390-2025",
+                "label": "GTS 89 KWh (470 HP)",
+                "fuelType": "Electric",
+                "powerHp": 470,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

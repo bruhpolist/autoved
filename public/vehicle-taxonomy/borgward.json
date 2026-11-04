@@ -1,0 +1,46 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "borgward",
+    "group": "borgward",
+    "name": "Borgward",
+    "models": [
+      {
+        "id": "borgward-bx7",
+        "makeId": "borgward",
+        "name": "BX7",
+        "yearStart": 2016,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "borgward-bx7-bx7-2016",
+            "modelId": "borgward-bx7",
+            "name": "BX7 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "borgward-bx7-bx7-2016-2-0l-6at-awd-224-hp",
+                "generationId": "borgward-bx7-bx7-2016",
+                "label": "2.0L 6AT AWD (224 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1981,
+                "powerHp": 224,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

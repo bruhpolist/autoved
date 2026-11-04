@@ -1,0 +1,247 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "eagle",
+    "group": "eagle",
+    "name": "Eagle",
+    "models": [
+      {
+        "id": "eagle-premier",
+        "makeId": "eagle",
+        "name": "Premier",
+        "yearStart": 1987,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "eagle-premier-premier-1987",
+            "modelId": "eagle-premier",
+            "name": "Premier (1987)",
+            "yearStart": 1987,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "eagle-premier-premier-1987-3-0l-v6-4at-fwd-152-hp",
+                "generationId": "eagle-premier-premier-1987",
+                "label": "3.0L V6 4AT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2975,
+                "powerHp": 152,
+                "torqueNm": 232,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eagle-summit",
+        "makeId": "eagle",
+        "name": "Summit",
+        "yearStart": 1992,
+        "yearEnd": 1996,
+        "generations": [
+          {
+            "id": "eagle-summit-summit-1993",
+            "modelId": "eagle-summit",
+            "name": "Summit (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "eagle-summit-summit-1993-1-5l-12v-5mt-92-hp",
+                "generationId": "eagle-summit-summit-1993",
+                "label": "1.5L 12V 5MT (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1468,
+                "powerHp": 92,
+                "torqueNm": 126,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-1993-1-8i-16v-4at-116-hp",
+                "generationId": "eagle-summit-summit-1993",
+                "label": "1.8i 16V 4AT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 116,
+                "torqueNm": 158,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-1993-1-8i-16v-5mt-116-hp",
+                "generationId": "eagle-summit-summit-1993",
+                "label": "1.8i 16V 5MT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 116,
+                "torqueNm": 158,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "eagle-summit-summit-wagon-1992",
+            "modelId": "eagle-summit",
+            "name": "Summit Wagon (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "eagle-summit-summit-wagon-1992-1-8i-16v-4at-116-hp",
+                "generationId": "eagle-summit-summit-wagon-1992",
+                "label": "1.8i 16V 4AT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 116,
+                "torqueNm": 158,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-wagon-1992-1-8i-16v-5mt-116-hp",
+                "generationId": "eagle-summit-summit-wagon-1992",
+                "label": "1.8i 16V 5MT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1834,
+                "powerHp": 116,
+                "torqueNm": 158,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-wagon-1992-2-4i-4at-118-hp",
+                "generationId": "eagle-summit-summit-wagon-1992",
+                "label": "2.4i 4AT (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 118,
+                "torqueNm": 184,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-wagon-1992-2-4i-5mt-118-hp",
+                "generationId": "eagle-summit-summit-wagon-1992",
+                "label": "2.4i 5MT (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 118,
+                "torqueNm": 184,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-wagon-1992-2-4i-16v-4at-awd-136-hp",
+                "generationId": "eagle-summit-summit-wagon-1992",
+                "label": "2.4i 16V 4AT AWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 136,
+                "torqueNm": 197,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "eagle-summit-summit-wagon-1992-2-4i-16v-5mt-awd-136-hp",
+                "generationId": "eagle-summit-summit-wagon-1992",
+                "label": "2.4i 16V 5MT AWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2351,
+                "powerHp": 136,
+                "torqueNm": 197,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "eagle-talon",
+        "makeId": "eagle",
+        "name": "Talon",
+        "yearStart": 1995,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "eagle-talon-talon-1995",
+            "modelId": "eagle-talon",
+            "name": "Talon (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "eagle-talon-talon-1995-2-0i-16v-4at-140-hp",
+                "generationId": "eagle-talon-talon-1995",
+                "label": "2.0i 16V 4AT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 140,
+                "torqueNm": 176,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-talon-talon-1995-2-0i-16v-5mt-140-hp",
+                "generationId": "eagle-talon-talon-1995",
+                "label": "2.0i 16V 5MT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 140,
+                "torqueNm": 176,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "eagle-talon-talon-1995-2-0i-tsi-16v-4at-awd-205-hp",
+                "generationId": "eagle-talon-talon-1995",
+                "label": "2.0i TSi 16V 4AT AWD (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 205,
+                "torqueNm": 298,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "eagle-talon-talon-1995-2-0i-tsi-16v-4at-205-hp",
+                "generationId": "eagle-talon-talon-1995",
+                "label": "2.0i TSi 16V 4AT (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 205,
+                "torqueNm": 298,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

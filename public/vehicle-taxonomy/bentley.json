@@ -1,0 +1,1641 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "bentley",
+    "group": "bentley",
+    "name": "Bentley",
+    "models": [
+      {
+        "id": "bentley-arnage",
+        "makeId": "bentley",
+        "name": "Arnage",
+        "yearStart": 1999,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "bentley-arnage-arnage-2005",
+            "modelId": "bentley-arnage",
+            "name": "Arnage (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "bentley-arnage-arnage-2005-6-75l-v8-4at-rwd-457-hp",
+                "generationId": "bentley-arnage-arnage-2005",
+                "label": "6.75L V8 4AT RWD (457 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 457,
+                "torqueNm": 875,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-arnage-arnage-2005-2",
+            "modelId": "bentley-arnage",
+            "name": "Arnage (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "bentley-arnage-arnage-2005-2-6-75l-v8-4at-457-hp",
+                "generationId": "bentley-arnage-arnage-2005-2",
+                "label": "6.75L V8 4AT (457 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 457,
+                "torqueNm": 887,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-arnage-arnage-2005-3",
+            "modelId": "bentley-arnage",
+            "name": "Arnage (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "bentley-arnage-arnage-2005-3-6-75-v8-6at-456-hp",
+                "generationId": "bentley-arnage-arnage-2005-3",
+                "label": "6.75 V8 6AT (456 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6761,
+                "powerHp": 456,
+                "torqueNm": 875,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-arnage-arnage-2002",
+            "modelId": "bentley-arnage",
+            "name": "Arnage (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "bentley-arnage-arnage-2002-6-75l-v8-6at-507-hp",
+                "generationId": "bentley-arnage-arnage-2002",
+                "label": "6.75L V8 6AT (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6761,
+                "powerHp": 507,
+                "torqueNm": 1000,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-arnage-arnage-1999",
+            "modelId": "bentley-arnage",
+            "name": "Arnage (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "bentley-arnage-arnage-1999-6-75l-v8-4at-405-hp",
+                "generationId": "bentley-arnage-arnage-1999",
+                "label": "6.75L V8 4AT (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 405,
+                "torqueNm": 835,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-azure",
+        "makeId": "bentley",
+        "name": "Azure",
+        "yearStart": 1995,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "bentley-azure-azure-2008",
+            "modelId": "bentley-azure",
+            "name": "Azure (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bentley-azure-azure-2008-6-8l-v8-6at-rwd-507-hp",
+                "generationId": "bentley-azure-azure-2008",
+                "label": "6.8L V8 6AT RWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6761,
+                "powerHp": 507,
+                "torqueNm": 1001,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-azure-azure-2006",
+            "modelId": "bentley-azure",
+            "name": "Azure (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "bentley-azure-azure-2006-6-75l-v8-6at-rwd-507-hp",
+                "generationId": "bentley-azure-azure-2006",
+                "label": "6.75L V8 6AT RWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 507,
+                "torqueNm": 1000,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-azure-azure-2006-6-75l-v8-6at-rwd-457-hp",
+                "generationId": "bentley-azure-azure-2006",
+                "label": "6.75L V8 6AT RWD (457 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6761,
+                "powerHp": 456,
+                "torqueNm": 875,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-azure-azure-1995",
+            "modelId": "bentley-azure",
+            "name": "Azure (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "bentley-azure-azure-1995-6-75l-v8-4at-rwd-390-hp",
+                "generationId": "bentley-azure-azure-1995",
+                "label": "6.75L V8 4AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 390,
+                "torqueNm": 835,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-azure-azure-1995-6-75l-v8-4at-rwd-408-hp",
+                "generationId": "bentley-azure-azure-1995",
+                "label": "6.75L V8 4AT RWD (408 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 408,
+                "torqueNm": 800,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-azure-azure-1995-6-75l-v8-4at-rwd-426-hp",
+                "generationId": "bentley-azure-azure-1995",
+                "label": "6.75L V8 4AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 426,
+                "torqueNm": 875,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-batur",
+        "makeId": "bentley",
+        "name": "Batur",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "bentley-batur-batur-convertible-2024",
+            "modelId": "bentley-batur",
+            "name": "Batur Convertible (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "bentley-batur-batur-convertible-2024-6-0l-w12-750-hp",
+                "generationId": "bentley-batur-batur-convertible-2024",
+                "label": "6.0L W12 (750 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 750
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-bentayga",
+        "makeId": "bentley",
+        "name": "Bentayga",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "bentley-bentayga-bentayga-2021",
+            "modelId": "bentley-bentayga",
+            "name": "Bentayga (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "bentley-bentayga-bentayga-2021-4-0l-v8-awd-550-hp",
+                "generationId": "bentley-bentayga-bentayga-2021",
+                "label": "4.0L V8 AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 550,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-bentayga-bentayga-2020",
+            "modelId": "bentley-bentayga",
+            "name": "Bentayga (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "bentley-bentayga-bentayga-2020-4-0l-v8-8at-awd-550-hp",
+                "generationId": "bentley-bentayga-bentayga-2020",
+                "label": "4.0L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 550,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-bentayga-bentayga-2018",
+            "modelId": "bentley-bentayga",
+            "name": "Bentayga (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "bentley-bentayga-bentayga-2018-3-0l-v6-tfsi-8at-awd-449-hp",
+                "generationId": "bentley-bentayga-bentayga-2018",
+                "label": "3.0L V6 TFSi 8AT AWD (449 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 449,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-bentayga-bentayga-2015",
+            "modelId": "bentley-bentayga",
+            "name": "Bentayga (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "bentley-bentayga-bentayga-2015-4-0l-v8-8at-awd-435-hp",
+                "generationId": "bentley-bentayga-bentayga-2015",
+                "label": "4.0L V8 8AT AWD (435 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 3956,
+                "powerHp": 435,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-bentayga-bentayga-2015-4-0l-v8-8at-awd-550-hp",
+                "generationId": "bentley-bentayga-bentayga-2015",
+                "label": "4.0L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 550,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-bentayga-bentayga-2015-6-0l-w12-8at-awd-608-hp",
+                "generationId": "bentley-bentayga-bentayga-2015",
+                "label": "6.0L W12 8AT AWD (608 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5950,
+                "powerHp": 608,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-bentayga-speed",
+        "makeId": "bentley",
+        "name": "Bentayga Speed",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "bentley-bentayga-speed-bentayga-speed-2025",
+            "modelId": "bentley-bentayga-speed",
+            "name": "Bentayga Speed (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "bentley-bentayga-speed-bentayga-speed-2025-4-0l-v8-awd-650-hp",
+                "generationId": "bentley-bentayga-speed-bentayga-speed-2025",
+                "label": "4.0L V8 AWD (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 650,
+                "torqueNm": 850,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-bentayga-speed-bentayga-speed-2020",
+            "modelId": "bentley-bentayga-speed",
+            "name": "Bentayga Speed (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "bentley-bentayga-speed-bentayga-speed-2020-6-0l-w12-tsi-8at-awd-635-hp",
+                "generationId": "bentley-bentayga-speed-bentayga-speed-2020",
+                "label": "6.0L W12 TSI 8AT AWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5950,
+                "powerHp": 635,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-bentayga-speed-bentayga-speed-2019",
+            "modelId": "bentley-bentayga-speed",
+            "name": "Bentayga Speed (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "bentley-bentayga-speed-bentayga-speed-2019-6-0l-v12-8at-awd-635-hp",
+                "generationId": "bentley-bentayga-speed-bentayga-speed-2019",
+                "label": "6.0L V12 8AT AWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 635,
+                "torqueNm": 900,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-brooklands",
+        "makeId": "bentley",
+        "name": "Brooklands",
+        "yearStart": 2007,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "bentley-brooklands-brooklands-2007",
+            "modelId": "bentley-brooklands",
+            "name": "Brooklands (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bentley-brooklands-brooklands-2007-6-75l-v8-6at-rwd-537-hp",
+                "generationId": "bentley-brooklands-brooklands-2007",
+                "label": "6.75L V8 6AT RWD (537 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6761,
+                "powerHp": 537,
+                "torqueNm": 1050,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-continental",
+        "makeId": "bentley",
+        "name": "Continental",
+        "yearStart": 1952,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "bentley-continental-continental-2007",
+            "modelId": "bentley-continental",
+            "name": "Continental (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "bentley-continental-continental-2007-4-0-v8-8at-500-hp",
+                "generationId": "bentley-continental-continental-2007",
+                "label": "4.0 V8 8AT (500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3998,
+                "powerHp": 500,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-continental-2007-6-0-w12-6at-610-hp",
+                "generationId": "bentley-continental-continental-2007",
+                "label": "6.0 W12 6AT (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 610,
+                "torqueNm": 750,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-continental-2003",
+            "modelId": "bentley-continental",
+            "name": "Continental (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "bentley-continental-continental-2003-6-0l-w12-6at-560-hp",
+                "generationId": "bentley-continental-continental-2003",
+                "label": "6.0L W12 6AT (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 560,
+                "torqueNm": 650,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-continental-2003-6-0l-w12-6at-610-hp",
+                "generationId": "bentley-continental-continental-2003",
+                "label": "6.0L W12 6AT (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 610,
+                "torqueNm": 750,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-continental-1996",
+            "modelId": "bentley-continental",
+            "name": "Continental (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "bentley-continental-continental-1996-6-75l-v8-4at-405-hp",
+                "generationId": "bentley-continental-continental-1996",
+                "label": "6.75L V8 4AT (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 405,
+                "torqueNm": 750,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-continental-1996-6-75l-v8-4at-426-cp",
+                "generationId": "bentley-continental-continental-1996",
+                "label": "6.75L V8 4AT (426 CP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 426,
+                "torqueNm": 887,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-continental-1991",
+            "modelId": "bentley-continental",
+            "name": "Continental (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "bentley-continental-continental-1991-6-75l-v8-4at-rwd-320-hp",
+                "generationId": "bentley-continental-continental-1991",
+                "label": "6.75L V8 4AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 320,
+                "torqueNm": 650,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-continental-1991-6-75l-v8-4at-rwd-385-hp",
+                "generationId": "bentley-continental-continental-1991",
+                "label": "6.75L V8 4AT RWD (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 390.3,
+                "torqueNm": 750,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-continental-1991-6-75l-v8-4at-rwd-426-hp",
+                "generationId": "bentley-continental-continental-1991",
+                "label": "6.75L V8 4AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 426,
+                "torqueNm": 875,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-continental-1952",
+            "modelId": "bentley-continental",
+            "name": "Continental (1952)",
+            "yearStart": 1952,
+            "yearEnd": 1955,
+            "engines": [
+              {
+                "id": "bentley-continental-continental-1952-4-6",
+                "generationId": "bentley-continental-continental-1952",
+                "label": "4.6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4566,
+                "powerHp": 150,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-continental-flying-spur",
+        "makeId": "bentley",
+        "name": "Continental Flying Spur",
+        "yearStart": 2005,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "bentley-continental-flying-spur-continental-flying-spur-2009",
+            "modelId": "bentley-continental-flying-spur",
+            "name": "Continental Flying Spur (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "bentley-continental-flying-spur-continental-flying-spur-2009-6-0l-w12-6at-awd-610-hp",
+                "generationId": "bentley-continental-flying-spur-continental-flying-spur-2009",
+                "label": "6.0L W12 6AT AWD (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 612,
+                "torqueNm": 750,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-flying-spur-continental-flying-spur-2005",
+            "modelId": "bentley-continental-flying-spur",
+            "name": "Continental Flying Spur (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "bentley-continental-flying-spur-continental-flying-spur-2005-6-0l-w12-6at-560-hp",
+                "generationId": "bentley-continental-flying-spur-continental-flying-spur-2005",
+                "label": "6.0L W12 6AT (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 560,
+                "torqueNm": 649,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-flying-spur-continental-flying-spur-2005-6-0i-w12-6at-awd-610-hp",
+                "generationId": "bentley-continental-flying-spur-continental-flying-spur-2005",
+                "label": "6.0i W12 6AT AWD (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 610,
+                "torqueNm": 750,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-continental-gt",
+        "makeId": "bentley",
+        "name": "Continental GT",
+        "yearStart": 2011,
+        "generations": [
+          {
+            "id": "bentley-continental-gt-continental-gt-2026",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2026-4-0l-v8-8at-awd-680-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2026",
+                "label": "4.0L V8 8AT AWD (680 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 519,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2024",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2024-4-0l-v8-8at-awd-782-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2024",
+                "label": "4.0L V8 8AT AWD (782 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 600,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2021",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2021-gt-s-4-0l-v8-8at-rwd-550-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2021",
+                "label": "GT S 4.0L V8 8AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 550,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2021-6-0l-tsi-w12-8at-awd-659-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2021",
+                "label": "6.0L TSI W12 8AT AWD (659 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5950,
+                "powerHp": 659,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2021-2",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2021-2-6-0l-w12-8at-awd-659-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2021-2",
+                "label": "6.0L W12 8AT AWD (659 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5950,
+                "powerHp": 659,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2019",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2019-4-0l-v8-8at-rwd-550-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2019",
+                "label": "4.0L V8 8AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 550,
+                "torqueNm": 770,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2019-2",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2019-2-4-0l-v8-8at-rwd-550-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2019-2",
+                "label": "4.0L V8 8AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 550,
+                "torqueNm": 770,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2017",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2017-6-0-w12-8at-635-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2017",
+                "label": "6.0 W12 8AT (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 635,
+                "torqueNm": 90,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2017-2",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2017-2-6-0l-w12-8at-awd-710-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2017-2",
+                "label": "6.0L W12 8AT AWD (710 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 710,
+                "torqueNm": 1017,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2015",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2015-4-0l-v8-8at-awd-507-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2015",
+                "label": "4.0L V8 8AT AWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 507,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2015-4-0l-v8-s-8at-awd-528-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2015",
+                "label": "4.0L V8 S 8AT AWD (528 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 528,
+                "torqueNm": 680,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2015-6-0l-w12-8at-awd-582-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2015",
+                "label": "6.0L W12 8AT AWD (582 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 582,
+                "torqueNm": 720,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2015-speed-6-0l-w12-8at-awd-635-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2015",
+                "label": "Speed 6.0L W12 8AT AWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 642,
+                "torqueNm": 840,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2013",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2013-v8-4-0l-v8-8at-507-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2013",
+                "label": "V8 4.0L V8 8AT (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 507,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2013-v8-s-4-0l-v8-8at-528-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2013",
+                "label": "V8 S 4.0L V8 8AT (528 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 528,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2013-6-0l-w12-8at-575-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2013",
+                "label": "6.0L W12 8AT (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2013-speed-6-0l-w12-8at-635-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2013",
+                "label": "Speed 6.0L W12 8AT (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 635,
+                "torqueNm": 820,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gt-continental-gt-2011",
+            "modelId": "bentley-continental-gt",
+            "name": "Continental GT (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "bentley-continental-gt-continental-gt-2011-4-0l-v8-awd-500-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2011",
+                "label": "4.0L V8 AWD (500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3998,
+                "powerHp": 507,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2011-4-0l-v8-awd-529-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2011",
+                "label": "4.0L V8 AWD (529 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3998,
+                "powerHp": 529,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gt-continental-gt-2011-6-0l-w12-awd-575-hp",
+                "generationId": "bentley-continental-gt-continental-gt-2011",
+                "label": "6.0L W12 AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "6-speed automatic transmission with steering column-mounted paddleshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-continental-gtc",
+        "makeId": "bentley",
+        "name": "Continental GTC",
+        "yearStart": 2006,
+        "generations": [
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2026",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2026-4-0l-v8-8at-awd-680-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2026",
+                "label": "4.0L V8 8AT AWD (680 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 519,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2024",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2024-4-0l-v8-phev-8at-awd-782-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2024",
+                "label": "4.0L V8 PHEV 8AT AWD (782 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 600,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2018",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2018-6-0l-8at-635-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2018",
+                "label": "6.0L 8AT (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5950,
+                "powerHp": 635,
+                "torqueNm": 900,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2017",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2017-6-0-w12-8at-710-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2017",
+                "label": "6.0 W12 8AT (710 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 710,
+                "torqueNm": 1017,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2015",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2015-4-0l-v8-8at-awd-507-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2015",
+                "label": "4.0L V8 8AT AWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 507,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2015-4-0l-v8-s-8at-awd-528-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2015",
+                "label": "4.0L V8 S 8AT AWD (528 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 528,
+                "torqueNm": 680,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2015-6-0l-w12-8at-awd-590-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2015",
+                "label": "6.0L W12 8AT AWD (590 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 590,
+                "torqueNm": 720,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2015-speed-6-0l-w12-8at-awd-642-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2015",
+                "label": "Speed 6.0L W12 8AT AWD (642 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 642,
+                "torqueNm": 840,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2012",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2012-v8-4-0l-v8-8at-awd-507-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2012",
+                "label": "V8 4.0L V8 8AT AWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 507,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2012-v8-s-4-0l-v8-8at-awd-528-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2012",
+                "label": "V8 S 4.0L V8 8AT AWD (528 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 529,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2012-6-0l-w12-8at-awd-575-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2012",
+                "label": "6.0L W12 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2012-speed-6-0l-w12-8at-awd-635-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2012",
+                "label": "Speed 6.0L W12 8AT AWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 635,
+                "torqueNm": 820,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2011",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2011-4-0l-v8-8at-awd-529-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2011",
+                "label": "4.0L V8 8AT AWD (529 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 529,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2011-4-0l-v8-8at-awd-500-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2011",
+                "label": "4.0L V8 8AT AWD (500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3998,
+                "powerHp": 507,
+                "torqueNm": 660,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2011-6-0l-w12-6at-awd-575-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2011",
+                "label": "6.0L W12 6AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2011-6-0l-w12-8at-awd-635-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2011",
+                "label": "6.0L W12 8AT AWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 635,
+                "torqueNm": 820,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2009",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2009-6-0l-w12-6at-awd-610-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2009",
+                "label": "6.0L W12 6AT AWD (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 610,
+                "torqueNm": 750,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-continental-gtc-continental-gtc-2006",
+            "modelId": "bentley-continental-gtc",
+            "name": "Continental GTC (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "bentley-continental-gtc-continental-gtc-2006-6-0l-w12-6mt-560-hp",
+                "generationId": "bentley-continental-gtc-continental-gtc-2006",
+                "label": "6.0L W12 6MT (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 560,
+                "torqueNm": 650,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-flying-spur",
+        "makeId": "bentley",
+        "name": "Flying Spur",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "bentley-flying-spur-flying-spur-2026",
+            "modelId": "bentley-flying-spur",
+            "name": "Flying Spur (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "bentley-flying-spur-flying-spur-2026-4-0l-v8-tfsi-phev-8at-awd-680-hp",
+                "generationId": "bentley-flying-spur-flying-spur-2026",
+                "label": "4.0L V8 TFSI PHEV 8AT AWD (680 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 519,
+                "torqueNm": 770,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-flying-spur-flying-spur-2024",
+            "modelId": "bentley-flying-spur",
+            "name": "Flying Spur (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "bentley-flying-spur-flying-spur-2024-4-0l-v8-awd-782-hp",
+                "generationId": "bentley-flying-spur-flying-spur-2024",
+                "label": "4.0L V8 AWD (782 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "powerHp": 600,
+                "torqueNm": 600,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-flying-spur-flying-spur-2014",
+            "modelId": "bentley-flying-spur",
+            "name": "Flying Spur (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "bentley-flying-spur-flying-spur-2014-4-0l-v8-8at-awd-507-hp",
+                "generationId": "bentley-flying-spur-flying-spur-2014",
+                "label": "4.0L V8 8AT AWD (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 507,
+                "torqueNm": 659,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-flying-spur-flying-spur-2014-s-4-0l-v8-8at-awd-528-hp",
+                "generationId": "bentley-flying-spur-flying-spur-2014",
+                "label": "S 4.0L V8 8AT AWD (528 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3993,
+                "powerHp": 528,
+                "torqueNm": 680,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-flying-spur-flying-spur-2014-6-0l-w12-8at-awd-625-hp",
+                "generationId": "bentley-flying-spur-flying-spur-2014",
+                "label": "6.0L W12 8AT AWD (625 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 625,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "bentley-flying-spur-flying-spur-2014-s-6-0l-w12-8at-awd-635-hp",
+                "generationId": "bentley-flying-spur-flying-spur-2014",
+                "label": "S 6.0L W12 8AT AWD (635 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 635,
+                "torqueNm": 820,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-mulliner",
+        "makeId": "bentley",
+        "name": "Mulliner",
+        "yearStart": 2020,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "bentley-mulliner-mulliner-2022",
+            "modelId": "bentley-mulliner",
+            "name": "Mulliner (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "bentley-mulliner-mulliner-2022-w12-8at-731-hp",
+                "generationId": "bentley-mulliner-mulliner-2022",
+                "label": "W12 8AT (731 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "powerHp": 731,
+                "torqueNm": 1000,
+                "transmission": "8-speed automatic"
+              }
+            ]
+          },
+          {
+            "id": "bentley-mulliner-mulliner-2020",
+            "modelId": "bentley-mulliner",
+            "name": "Mulliner (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "bentley-mulliner-mulliner-2020-6-0l-w12-tsi-8at-awd-659-hp",
+                "generationId": "bentley-mulliner-mulliner-2020",
+                "label": "6.0L W12 TSI 8AT AWD (659 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5950,
+                "powerHp": 659,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-mulsanne",
+        "makeId": "bentley",
+        "name": "Mulsanne",
+        "yearStart": 2009,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "bentley-mulsanne-mulsanne-2016",
+            "modelId": "bentley-mulsanne",
+            "name": "Mulsanne (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "bentley-mulsanne-mulsanne-2016-6-75l-v8-8at-rwd-512-hp",
+                "generationId": "bentley-mulsanne-mulsanne-2016",
+                "label": "6.75L V8 8AT RWD (512 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6752,
+                "powerHp": 512,
+                "torqueNm": 1020,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-mulsanne-mulsanne-2016-speed-6-75l-v8-8at-rwd-537-hp",
+                "generationId": "bentley-mulsanne-mulsanne-2016",
+                "label": "Speed 6.75L V8 8AT RWD (537 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6752,
+                "powerHp": 537,
+                "torqueNm": 1100,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bentley-mulsanne-mulsanne-2009",
+            "modelId": "bentley-mulsanne",
+            "name": "Mulsanne (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "bentley-mulsanne-mulsanne-2009-6-75l-v8-8at-rwd-512-hp",
+                "generationId": "bentley-mulsanne-mulsanne-2009",
+                "label": "6.75L V8 8AT RWD (512 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "powerHp": 513,
+                "torqueNm": 1020,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "bentley-mulsanne-mulsanne-2009-speed-6-75l-v8-8at-rwd-537-hp",
+                "generationId": "bentley-mulsanne-mulsanne-2009",
+                "label": "Speed 6.75L V8 8AT RWD (537 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6752,
+                "powerHp": 537,
+                "torqueNm": 1100,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-state-limousine",
+        "makeId": "bentley",
+        "name": "State Limousine",
+        "generations": []
+      },
+      {
+        "id": "bentley-t1",
+        "makeId": "bentley",
+        "name": "T1",
+        "yearStart": 1965,
+        "yearEnd": 1976,
+        "generations": [
+          {
+            "id": "bentley-t1-t1-1965",
+            "modelId": "bentley-t1",
+            "name": "T1 (1965)",
+            "yearStart": 1965,
+            "yearEnd": 1976,
+            "engines": [
+              {
+                "id": "bentley-t1-t1-1965-6-2l-v8-3at-195-hp",
+                "generationId": "bentley-t1-t1-1965",
+                "label": "6.2L V8 3AT (195 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6223,
+                "powerHp": 195,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bentley-t2",
+        "makeId": "bentley",
+        "name": "T2",
+        "yearStart": 1977,
+        "yearEnd": 1980,
+        "generations": [
+          {
+            "id": "bentley-t2-t2-1977",
+            "modelId": "bentley-t2",
+            "name": "T2 (1977)",
+            "yearStart": 1977,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "bentley-t2-t2-1977-6-75-v8",
+                "generationId": "bentley-t2-t2-1977",
+                "label": "6.75 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6750,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

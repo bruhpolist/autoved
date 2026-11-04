@@ -1,0 +1,306 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "pagani",
+    "group": "pagani",
+    "name": "Pagani",
+    "models": [
+      {
+        "id": "pagani-huayra",
+        "makeId": "pagani",
+        "name": "Huayra",
+        "yearStart": 2012,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "pagani-huayra-huayra-roadster-2019",
+            "modelId": "pagani-huayra",
+            "name": "Huayra Roadster (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "pagani-huayra-huayra-roadster-2019-6-0l-v12-7at-802-hp",
+                "generationId": "pagani-huayra-huayra-roadster-2019",
+                "label": "6.0L V12 7AT (802 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 802.2,
+                "torqueNm": 1050,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pagani-huayra-huayra-roadster-2017",
+            "modelId": "pagani-huayra",
+            "name": "Huayra Roadster (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "pagani-huayra-huayra-roadster-2017-6-0l-v12-7at-764-hp",
+                "generationId": "pagani-huayra-huayra-roadster-2017",
+                "label": "6.0L V12 7AT (764 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 764,
+                "torqueNm": 1000,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pagani-huayra-huayra-2012",
+            "modelId": "pagani-huayra",
+            "name": "Huayra (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "pagani-huayra-huayra-2012-6-0-v12-7at-730-hp",
+                "generationId": "pagani-huayra-huayra-2012",
+                "label": "6.0 V12 7AT (730 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 730,
+                "torqueNm": 1001,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pagani-imola",
+        "makeId": "pagani",
+        "name": "Imola",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "pagani-imola-imola-2020",
+            "modelId": "pagani-imola",
+            "name": "Imola (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "pagani-imola-imola-2020-6-0l-v12-7at-827-hp",
+                "generationId": "pagani-imola-imola-2020",
+                "label": "6.0L V12 7AT (827 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 827,
+                "torqueNm": 1100,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pagani-utopia",
+        "makeId": "pagani",
+        "name": "Utopia",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "pagani-utopia-utopia-2022",
+            "modelId": "pagani-utopia",
+            "name": "Utopia (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "pagani-utopia-utopia-2022-6-0l-v12-7at-rwd-864-hp",
+                "generationId": "pagani-utopia-utopia-2022",
+                "label": "6.0L V12 7AT RWD (864 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 864,
+                "torqueNm": 1100,
+                "transmission": "7-speed transversal AMT (Automated Manual Transmission)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pagani-zonda",
+        "makeId": "pagani",
+        "name": "Zonda",
+        "yearStart": 2003,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "pagani-zonda-zonda-roadster-2003",
+            "modelId": "pagani-zonda",
+            "name": "Zonda Roadster (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "pagani-zonda-zonda-roadster-2003-7-3l-v12-6mt-rwd-555-hp",
+                "generationId": "pagani-zonda-zonda-roadster-2003",
+                "label": "7.3L V12 6MT RWD (555 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7291,
+                "powerHp": 555,
+                "torqueNm": 750,
+                "transmission": "6-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pagani-zonda-cinque",
+        "makeId": "pagani",
+        "name": "Zonda Cinque",
+        "yearStart": 2008,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "pagani-zonda-cinque-zonda-cinque-roadster-2009",
+            "modelId": "pagani-zonda-cinque",
+            "name": "Zonda Cinque Roadster (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pagani-zonda-cinque-zonda-cinque-roadster-2009-7-3l-v12-6at-rwd-678-hp",
+                "generationId": "pagani-zonda-cinque-zonda-cinque-roadster-2009",
+                "label": "7.3L V12 6AT RWD (678 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7291,
+                "powerHp": 678,
+                "torqueNm": 780,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pagani-zonda-cinque-zonda-cinque-2008",
+            "modelId": "pagani-zonda-cinque",
+            "name": "Zonda Cinque (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pagani-zonda-cinque-zonda-cinque-2008-7-3-v12-6at-678-hp",
+                "generationId": "pagani-zonda-cinque-zonda-cinque-2008",
+                "label": "7.3 V12 6AT (678 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7291,
+                "powerHp": 678,
+                "torqueNm": 780,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pagani-zonda-f",
+        "makeId": "pagani",
+        "name": "Zonda F",
+        "yearStart": 2005,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "pagani-zonda-f-zonda-f-roadster-2006",
+            "modelId": "pagani-zonda-f",
+            "name": "Zonda F Roadster (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pagani-zonda-f-zonda-f-roadster-2006-7-3l-v12-6mt-rwd-650-hp",
+                "generationId": "pagani-zonda-f-zonda-f-roadster-2006",
+                "label": "7.3L V12 6MT RWD (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7291,
+                "powerHp": 650,
+                "torqueNm": 780,
+                "transmission": "6-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pagani-zonda-f-zonda-f-2005",
+            "modelId": "pagani-zonda-f",
+            "name": "Zonda F (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pagani-zonda-f-zonda-f-2005-7-3-v12",
+                "generationId": "pagani-zonda-f-zonda-f-2005",
+                "label": "7.3 V12",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7291,
+                "powerHp": 602,
+                "torqueNm": 760,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pagani-zonda-s",
+        "makeId": "pagani",
+        "name": "Zonda S",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "pagani-zonda-s-zonda-s-2002",
+            "modelId": "pagani-zonda-s",
+            "name": "Zonda S (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "pagani-zonda-s-zonda-s-2002-7-3l-v12-6mt-rwd-555-hp",
+                "generationId": "pagani-zonda-s-zonda-s-2002",
+                "label": "7.3L V12 6MT RWD (555 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 7291,
+                "powerHp": 555,
+                "torqueNm": 750,
+                "transmission": "6-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

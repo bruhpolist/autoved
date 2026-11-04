@@ -1,0 +1,208 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "mahindra",
+    "group": "mahindra",
+    "name": "Mahindra",
+    "models": [
+      {
+        "id": "mahindra-bolero",
+        "makeId": "mahindra",
+        "name": "Bolero",
+        "yearStart": 2011,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "mahindra-bolero-bolero-2011",
+            "modelId": "mahindra-bolero",
+            "name": "Bolero (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mahindra-bolero-bolero-2011-2-5l-d-63-hp",
+                "generationId": "mahindra-bolero-bolero-2011",
+                "label": "2.5L D (63 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2523,
+                "powerHp": 63,
+                "torqueNm": 195,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mahindra-scorpio-goa",
+        "makeId": "mahindra",
+        "name": "Scorpio / GOA",
+        "yearStart": 2002,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "mahindra-scorpio-goa-scorpio-goa-2002",
+            "modelId": "mahindra-scorpio-goa",
+            "name": "Scorpio / GOA (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "mahindra-scorpio-goa-scorpio-goa-2002-2-2d-5mt-4wd-118-hp",
+                "generationId": "mahindra-scorpio-goa-scorpio-goa-2002",
+                "label": "2.2D 5MT 4WD (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 118,
+                "torqueNm": 290,
+                "transmission": "5 speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mahindra-scorpio-goa-scorpio-goa-2002-2-2d-6at-4wd-118-hp",
+                "generationId": "mahindra-scorpio-goa-scorpio-goa-2002",
+                "label": "2.2D 6AT 4WD (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 118,
+                "torqueNm": 290,
+                "transmission": "6 speed, automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mahindra-scorpio-goa-scorpio-goa-2002-2-6d-5mt-4wd-109-hp",
+                "generationId": "mahindra-scorpio-goa-scorpio-goa-2002",
+                "label": "2.6D 5MT 4WD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2609,
+                "powerHp": 109,
+                "torqueNm": 255,
+                "transmission": "5 speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mahindra-scorpio-goa-scorpio-goa-2002-2-6d-5mt-4wd-116-hp",
+                "generationId": "mahindra-scorpio-goa-scorpio-goa-2002",
+                "label": "2.6D 5MT 4WD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2609,
+                "powerHp": 116,
+                "torqueNm": 278,
+                "transmission": "5 speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mahindra-thar",
+        "makeId": "mahindra",
+        "name": "Thar",
+        "yearStart": 2010,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "mahindra-thar-thar-2010",
+            "modelId": "mahindra-thar",
+            "name": "Thar (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "mahindra-thar-thar-2010-2-5l-crde-5mt-awd-105-hp",
+                "generationId": "mahindra-thar-thar-2010",
+                "label": "2.5L CRDe 5MT AWD (105 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 106.5,
+                "torqueNm": 247,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mahindra-thar-thar-2010-2-5d-4wd-63-hp",
+                "generationId": "mahindra-thar-thar-2010",
+                "label": "2.5D 4WD (63 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2523,
+                "powerHp": 63.9,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mahindra-thar-thar-2010-2-5d-2wd-63-hp",
+                "generationId": "mahindra-thar-thar-2010",
+                "label": "2.5D 2WD (63 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2523,
+                "powerHp": 63.9,
+                "torqueNm": 182,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mahindra-verito",
+        "makeId": "mahindra",
+        "name": "Verito",
+        "yearStart": 2012,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "mahindra-verito-verito-2012",
+            "modelId": "mahindra-verito",
+            "name": "Verito (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "mahindra-verito-verito-2012-1-5l-dci-65-hp",
+                "generationId": "mahindra-verito-verito-2012",
+                "label": "1.5L dCI (65 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1461,
+                "powerHp": 65,
+                "torqueNm": 160,
+                "transmission": "5 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mahindra-verito-verito-2012-1-4l-mfpi-75-hp",
+                "generationId": "mahindra-verito-verito-2012",
+                "label": "1.4L MFPI (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1390,
+                "powerHp": 75,
+                "torqueNm": 110,
+                "transmission": "5 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

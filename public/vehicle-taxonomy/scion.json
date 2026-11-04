@@ -1,0 +1,406 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "scion",
+    "group": "scion",
+    "name": "Scion",
+    "models": [
+      {
+        "id": "scion-fr-s",
+        "makeId": "scion",
+        "name": "FR-S",
+        "yearStart": 2013,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "scion-fr-s-fr-s-2013",
+            "modelId": "scion-fr-s",
+            "name": "FR-S (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "scion-fr-s-fr-s-2013-2-0l-6at-200-hp",
+                "generationId": "scion-fr-s-fr-s-2013",
+                "label": "2.0L 6AT (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 205,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "scion-fr-s-fr-s-2013-2-0l-6mt-200-hp",
+                "generationId": "scion-fr-s-fr-s-2013",
+                "label": "2.0L 6MT (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 205,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-ia",
+        "makeId": "scion",
+        "name": "iA",
+        "yearStart": 2016,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "scion-ia-ia-2016",
+            "modelId": "scion-ia",
+            "name": "iA (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "scion-ia-ia-2016-1-5l-6at-fwd-106-hp",
+                "generationId": "scion-ia-ia-2016",
+                "label": "1.5L 6AT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 107,
+                "torqueNm": 140,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-ia-ia-2016-1-5l-6mt-fwd-106-hp",
+                "generationId": "scion-ia-ia-2016",
+                "label": "1.5L 6MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 107,
+                "torqueNm": 140,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-im",
+        "makeId": "scion",
+        "name": "iM",
+        "yearStart": 2016,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "scion-im-im-2016",
+            "modelId": "scion-im",
+            "name": "iM (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "scion-im-im-2016-1-8l-6mt-fwd-137-hp",
+                "generationId": "scion-im-im-2016",
+                "label": "1.8L 6MT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 139,
+                "torqueNm": 171,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-im-im-2016-1-8l-cvt-fwd-137-hp",
+                "generationId": "scion-im-im-2016",
+                "label": "1.8L CVT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 139,
+                "torqueNm": 171,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-iq",
+        "makeId": "scion",
+        "name": "iQ",
+        "yearStart": 2011,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "scion-iq-iq-2011",
+            "modelId": "scion-iq",
+            "name": "iQ (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "scion-iq-iq-2011-1-3-cvt-98-hp",
+                "generationId": "scion-iq-iq-2011",
+                "label": "1.3 CVT (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1329,
+                "powerHp": 98,
+                "torqueNm": 123,
+                "transmission": "Continuously variable automatic transmission",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-tc",
+        "makeId": "scion",
+        "name": "tC",
+        "yearStart": 2003,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "scion-tc-tc-2013",
+            "modelId": "scion-tc",
+            "name": "tC (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "scion-tc-tc-2013-2-5-6at-180-hp",
+                "generationId": "scion-tc-tc-2013",
+                "label": "2.5 6AT (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 182,
+                "torqueNm": 235,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-tc-tc-2013-2-5-6mt-180-hp",
+                "generationId": "scion-tc-tc-2013",
+                "label": "2.5 6MT (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 182,
+                "torqueNm": 235,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "scion-tc-tc-2003",
+            "modelId": "scion-tc",
+            "name": "tC (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "scion-tc-tc-2003-2-4l-vvti-4at-163-hp",
+                "generationId": "scion-tc-tc-2003",
+                "label": "2.4L VVTi 4AT (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 163,
+                "torqueNm": 220,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-tc-tc-2003-2-4l-vvti-5mt-163-hp",
+                "generationId": "scion-tc-tc-2003",
+                "label": "2.4L VVTi 5MT (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 163,
+                "torqueNm": 220,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-xa",
+        "makeId": "scion",
+        "name": "xA",
+        "yearStart": 2003,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "scion-xa-xa-2003",
+            "modelId": "scion-xa",
+            "name": "xA (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "scion-xa-xa-2003-1-5l-vvti-4at-fwd-105-hp",
+                "generationId": "scion-xa-xa-2003",
+                "label": "1.5l VVTi 4AT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 105,
+                "torqueNm": 137,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-xa-xa-2003-1-5l-vvti-5mt-fwd-105-hp",
+                "generationId": "scion-xa-xa-2003",
+                "label": "1.5l VVTi 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 105,
+                "torqueNm": 137,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-xb",
+        "makeId": "scion",
+        "name": "xB",
+        "yearStart": 2003,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "scion-xb-xb-2007",
+            "modelId": "scion-xb",
+            "name": "xB (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "scion-xb-xb-2007-2-4l-4at-fwd-158-hp",
+                "generationId": "scion-xb-xb-2007",
+                "label": "2.4L 4AT FWD (158 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-xb-xb-2007-2-4l-5mt-fwd-158-hp",
+                "generationId": "scion-xb-xb-2007",
+                "label": "2.4L 5MT FWD (158 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "scion-xb-xb-2003",
+            "modelId": "scion-xb",
+            "name": "xB (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "scion-xb-xb-2003-1-5l-vvti-5mt-fwd-108-hp",
+                "generationId": "scion-xb-xb-2003",
+                "label": "1.5L VVTi 5MT FWD (108 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 105,
+                "torqueNm": 137,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-xb-xb-2003-1-5l-vvti-4at-fwd-108-hp",
+                "generationId": "scion-xb-xb-2003",
+                "label": "1.5L VVTi 4AT FWD (108 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1496,
+                "powerHp": 108,
+                "torqueNm": 137,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scion-xd",
+        "makeId": "scion",
+        "name": "xD",
+        "yearStart": 2007,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "scion-xd-xd-2007",
+            "modelId": "scion-xd",
+            "name": "xD (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "scion-xd-xd-2007-1-8l-4at-fwd-128-hp",
+                "generationId": "scion-xd-xd-2007",
+                "label": "1.8L 4AT FWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 129,
+                "torqueNm": 169,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "scion-xd-xd-2007-1-8l-5mt-fwd-128-hp",
+                "generationId": "scion-xd-xd-2007",
+                "label": "1.8L 5MT FWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 129,
+                "torqueNm": 169,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

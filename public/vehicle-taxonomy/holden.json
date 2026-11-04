@@ -1,0 +1,4351 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "holden",
+    "group": "holden",
+    "name": "Holden",
+    "models": [
+      {
+        "id": "holden-adventra",
+        "makeId": "holden",
+        "name": "Adventra",
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "holden-adventra-adventra-2003",
+            "modelId": "holden-adventra",
+            "name": "Adventra (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "holden-adventra-adventra-2003-3-6l-v6-5at-awd-258-hp",
+                "generationId": "holden-adventra-adventra-2003",
+                "label": "3.6L V6 5AT AWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 258,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-adventra-adventra-2003-5-7l-v8-4at-awd-320-hp",
+                "generationId": "holden-adventra-adventra-2003",
+                "label": "5.7L V8 4AT AWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 320,
+                "torqueNm": 465,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-adventra-adventra-2003-5-7l-v8-4at-rwd-340-hp",
+                "generationId": "holden-adventra-adventra-2003",
+                "label": "5.7L V8 4AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 340,
+                "torqueNm": 470,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-astra",
+        "makeId": "holden",
+        "name": "Astra",
+        "yearStart": 2004,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "holden-astra-astra-5-doors-2005",
+            "modelId": "holden-astra",
+            "name": "Astra 5 Doors (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-3l-cdti-6at-fwd-90-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.3L CDTI 6AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 200,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-3l-cdti-6mt-fwd-90-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.3L CDTI 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 200,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-7-cdti-5mt-fwd-80-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.7 CDTI 5MT FWD (80 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 80,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-7l-cdti-5mt-fwd-101-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.7L CDTI 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-9l-cdti-6at-fwd-120-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.9L CDTI 6AT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-9l-cdti-6mt-fwd-120-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.9L CDTI 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-9l-cdti-6mt-fwd-150-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.9L CDTI 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 315,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-4l-5at-fwd-90-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.4L 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-4l-5mt-fwd-90-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.4L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-6l-5at-fwd-105-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.6L 5AT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 150,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-6l-5mt-fwd-105-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-8l-4at-fwd-125-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.8L 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-1-8l-5mt-fwd-125-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "1.8L 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-2-0l-turbo-6mt-fwd-170-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "2.0L Turbo 6MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-5-doors-2005-2-0l-turbo-6mt-fwd-200-hp",
+                "generationId": "holden-astra-astra-5-doors-2005",
+                "label": "2.0L Turbo 6MT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 262,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-astra-astra-3-doors-2004",
+            "modelId": "holden-astra",
+            "name": "Astra 3 Doors (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-3l-cdti-6at-fwd-90-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.3L CDTI 6AT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 200,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-3l-cdti-6mt-fwd-90-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.3L CDTI 6MT FWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 90,
+                "torqueNm": 200,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-7l-cdti-5mt-fwd-100-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.7L CDTI 5MT FWD (100 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 100,
+                "torqueNm": 240,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-9l-cdti-6mt-fwd-100-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.9L CDTI 6MT FWD (100 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 100,
+                "torqueNm": 260,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-9l-cdti-6at-fwd-120-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.9L CDTI 6AT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-9l-cdti-6mt-fwd-120-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.9L CDTI 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-9l-cdti-6mt-fwd-150-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.9L CDTI 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 315,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-4l-5at-fwd-90-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.4L 5AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-4l-5mt-fwd-90-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.4L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-6l-5at-fwd-105-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.6L 5AT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 150,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-6l-5mt-fwd-105-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-8l-4at-fwd-125-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.8L 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-1-8l-5mt-fwd-125-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "1.8L 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-2-0l-turbo-6mt-fwd-170-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "2.0L Turbo 6MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-astra-3-doors-2004-2-0l-turbo-6mt-fwd-200-hp",
+                "generationId": "holden-astra-astra-3-doors-2004",
+                "label": "2.0L Turbo 6MT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 262,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-astra-caravan",
+        "makeId": "holden",
+        "name": "Astra Caravan",
+        "yearStart": 2003,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "holden-astra-caravan-astra-caravan-2003",
+            "modelId": "holden-astra-caravan",
+            "name": "Astra Caravan (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-7l-cdti-5mt-fwd-80-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.7L CDTI 5MT FWD (80 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 80,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-7l-cdti-5mt-fwd-101-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.7L CDTI 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-9l-cdti-6at-fwd-120-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.9L CDTI 6AT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-9l-cdti-6mt-fwd-120-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.9L CDTI 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-9l-cdti-6mt-fwd-150-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.9L CDTI 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-4l-5mt-fwd-90-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.4L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-6l-5at-fwd-105-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.6L 5AT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 150,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-6l-5mt-fwd-105-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-8l-4at-fwd-125-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.8L 4AT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-1-8l-5mt-fwd-125-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "1.8L 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-2-0l-turbo-6mt-fwd-170-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "2.0L Turbo 6MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-caravan-astra-caravan-2003-2-0l-turbo-6mt-fwd-200-hp",
+                "generationId": "holden-astra-caravan-astra-caravan-2003",
+                "label": "2.0L Turbo 6MT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 262,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-astra-twintop",
+        "makeId": "holden",
+        "name": "Astra TwinTop",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "holden-astra-twintop-astra-twintop-2007",
+            "modelId": "holden-astra-twintop",
+            "name": "Astra TwinTop (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "holden-astra-twintop-astra-twintop-2007-1-9l-cdti-6mt-fwd-150-hp",
+                "generationId": "holden-astra-twintop-astra-twintop-2007",
+                "label": "1.9L CDTI 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-twintop-astra-twintop-2007-1-6l-5mt-fwd-115-hp",
+                "generationId": "holden-astra-twintop-astra-twintop-2007",
+                "label": "1.6L 5MT FWD (115 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 115,
+                "torqueNm": 155,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-twintop-astra-twintop-2007-1-8l-4at-fwd-140-hp",
+                "generationId": "holden-astra-twintop-astra-twintop-2007",
+                "label": "1.8L 4AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 175,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-twintop-astra-twintop-2007-1-8l-5mt-fwd-140-hp",
+                "generationId": "holden-astra-twintop-astra-twintop-2007",
+                "label": "1.8L 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 175,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-twintop-astra-twintop-2007-2-0l-turbo-6mt-fwd-170-hp",
+                "generationId": "holden-astra-twintop-astra-twintop-2007",
+                "label": "2.0L Turbo 6MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-astra-twintop-astra-twintop-2007-2-0l-turbo-6mt-fwd-200-hp",
+                "generationId": "holden-astra-twintop-astra-twintop-2007",
+                "label": "2.0L Turbo 6MT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 262,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-barina",
+        "makeId": "holden",
+        "name": "Barina",
+        "yearStart": 2000,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "holden-barina-barina-5-doors-2016",
+            "modelId": "holden-barina",
+            "name": "Barina 5 Doors (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "holden-barina-barina-5-doors-2016-1-6l-5mt-fwd-116-hp",
+                "generationId": "holden-barina-barina-5-doors-2016",
+                "label": "1.6L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 155,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2016-1-6l-6at-fwd-116-hp",
+                "generationId": "holden-barina-barina-5-doors-2016",
+                "label": "1.6L 6AT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 155,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-sedan-2012",
+            "modelId": "holden-barina",
+            "name": "Barina Sedan (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "holden-barina-barina-sedan-2012-1-6l-5mt-116-hp",
+                "generationId": "holden-barina-barina-sedan-2012",
+                "label": "1.6L 5MT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 155,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-sedan-2012-1-6l-6at-116-hp",
+                "generationId": "holden-barina-barina-sedan-2012",
+                "label": "1.6L 6AT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 155,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-5-doors-2011",
+            "modelId": "holden-barina",
+            "name": "Barina 5 Doors (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-barina-barina-5-doors-2011-1-6l-5mt-116-hp",
+                "generationId": "holden-barina-barina-5-doors-2011",
+                "label": "1.6L 5MT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 155,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2011-1-6l-6at-116-hp",
+                "generationId": "holden-barina-barina-5-doors-2011",
+                "label": "1.6L 6AT (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 155,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-sedan-2006",
+            "modelId": "holden-barina",
+            "name": "Barina Sedan (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "holden-barina-barina-sedan-2006-1-2l-5mt-fwd-73-hp",
+                "generationId": "holden-barina-barina-sedan-2006",
+                "label": "1.2L 5MT FWD (73 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1150,
+                "powerHp": 73,
+                "torqueNm": 104,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-sedan-2006-1-4l-5mt-fwd-95-hp",
+                "generationId": "holden-barina-barina-sedan-2006",
+                "label": "1.4L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 95,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-sedan-2006-1-6l-5mt-fwd-105-hp",
+                "generationId": "holden-barina-barina-sedan-2006",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-3-doors-2005",
+            "modelId": "holden-barina",
+            "name": "Barina 3 Doors (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "holden-barina-barina-3-doors-2005-1-2l-5mt-fwd-73-hp",
+                "generationId": "holden-barina-barina-3-doors-2005",
+                "label": "1.2L 5MT FWD (73 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1150,
+                "powerHp": 72,
+                "torqueNm": 104,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2005-1-4l-5mt-fwd-83-hp",
+                "generationId": "holden-barina-barina-3-doors-2005",
+                "label": "1.4L 5MT FWD (83 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 83,
+                "torqueNm": 123,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2005-1-4l-5mt-fwd-94-hp",
+                "generationId": "holden-barina-barina-3-doors-2005",
+                "label": "1.4L 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 94,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-5-doors-2005",
+            "modelId": "holden-barina",
+            "name": "Barina 5 Doors (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "holden-barina-barina-5-doors-2005-1-2l-5mt-fwd-73-hp",
+                "generationId": "holden-barina-barina-5-doors-2005",
+                "label": "1.2L 5MT FWD (73 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1150,
+                "powerHp": 72,
+                "torqueNm": 104,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2005-1-3l-5mt-fwd-80-hp",
+                "generationId": "holden-barina-barina-5-doors-2005",
+                "label": "1.3L 5MT FWD (80 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1349,
+                "powerHp": 80,
+                "torqueNm": 115,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2005-1-4l-5mt-fwd-83-hp",
+                "generationId": "holden-barina-barina-5-doors-2005",
+                "label": "1.4L 5MT FWD (83 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 83,
+                "torqueNm": 123,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2005-1-4l-5mt-fwd-94-hp",
+                "generationId": "holden-barina-barina-5-doors-2005",
+                "label": "1.4L 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 94,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2005-1-5l-5mt-fwd-84-hp",
+                "generationId": "holden-barina-barina-5-doors-2005",
+                "label": "1.5L 5MT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 84,
+                "torqueNm": 128,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2005-1-6l-5mt-fwd-105-hp",
+                "generationId": "holden-barina-barina-5-doors-2005",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-5-doors-2001",
+            "modelId": "holden-barina",
+            "name": "Barina 5 Doors (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-3l-cdti-5mt-fwd-69-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.3L CDTI 5MT FWD (69 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 69,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-7l-cdi-5mt-fwd-65-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.7L CDI 5MT FWD (65 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 65,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-7l-cdti-5mt-fwd-75-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.7L CDTI 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 75,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-7l-cdti-5mt-fwd-101-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.7L CDTI 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-0l-5mt-fwd-60-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.0L 5MT FWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 60,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-2l-5mt-fwd-75-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.2L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1199,
+                "powerHp": 75,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-4l-5mt-fwd-90-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.4L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-5-doors-2001-1-8l-5mt-fwd-126-hp",
+                "generationId": "holden-barina-barina-5-doors-2001",
+                "label": "1.8L 5MT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-barina-barina-3-doors-2000",
+            "modelId": "holden-barina",
+            "name": "Barina 3 Doors (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-3l-cdti-5mt-fwd-69-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.3L CDTI 5MT FWD (69 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1248,
+                "powerHp": 69,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-7l-di-5mt-fwd-65-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.7L DI 5MT FWD (65 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 65,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-7l-dti-5mt-fwd-75-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.7L DTI 5MT FWD (75 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 75,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-7l-cdti-5mt-fwd-101-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.7L CDTi 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1686,
+                "powerHp": 101,
+                "torqueNm": 240,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-0l-5mt-fwd-60-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.0L 5MT FWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 60,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-2l-5mt-fwd-80-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.2L 5MT FWD (80 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1199,
+                "powerHp": 80,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-4l-5mt-fwd-90-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.4L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 90,
+                "torqueNm": 125,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-barina-3-doors-2000-1-8l-5mt-fwd-126-hp",
+                "generationId": "holden-barina-barina-3-doors-2000",
+                "label": "1.8L 5MT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-barina-rs",
+        "makeId": "holden",
+        "name": "Barina RS",
+        "yearStart": 2013,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "holden-barina-rs-barina-rs-2013",
+            "modelId": "holden-barina-rs",
+            "name": "Barina RS (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-barina-rs-barina-rs-2013-1-4l-5mt-140-hp",
+                "generationId": "holden-barina-rs-barina-rs-2013",
+                "label": "1.4l 5MT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 140,
+                "torqueNm": 201,
+                "transmission": "5-Speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-barina-rs-barina-rs-2013-1-4l-6at-140-hp",
+                "generationId": "holden-barina-rs-barina-rs-2013",
+                "label": "1.4l 6AT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 140,
+                "torqueNm": 201,
+                "transmission": "6-speed automatic with Active Select",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-barina-spark",
+        "makeId": "holden",
+        "name": "Barina Spark",
+        "yearStart": 2010,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "holden-barina-spark-barina-spark-2010",
+            "modelId": "holden-barina-spark",
+            "name": "Barina Spark (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-barina-spark-barina-spark-2010-1-2l-5mt-79-hp",
+                "generationId": "holden-barina-spark-barina-spark-2010",
+                "label": "1.2L 5MT (79 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1206,
+                "powerHp": 79,
+                "torqueNm": 107,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-caprice-statesman",
+        "makeId": "holden",
+        "name": "Caprice/Statesman",
+        "yearStart": 1999,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "holden-caprice-statesman-caprice-statesman-2010",
+            "modelId": "holden-caprice-statesman",
+            "name": "Caprice/Statesman (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2010-3-6l-v6-6at-rwd-286-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2010",
+                "label": "3.6L V6 6AT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 339,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2010-6l-v8-6at-rwd-354-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2010",
+                "label": "6L V8 6AT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 354,
+                "torqueNm": 517,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2010-3-6l-lpg-6at-rwd-245-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2010",
+                "label": "3.6L LPG 6AT RWD (245 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-caprice-statesman-caprice-statesman-2006",
+            "modelId": "holden-caprice-statesman",
+            "name": "Caprice/Statesman (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2006-3-6l-5at-rwd-265-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2006",
+                "label": "3.6L 5AT RWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 265,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2006-6-0l-6at-rwd-368-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2006",
+                "label": "6.0L 6AT RWD (368 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 367,
+                "torqueNm": 530,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-caprice-statesman-caprice-statesman-2003",
+            "modelId": "holden-caprice-statesman",
+            "name": "Caprice/Statesman (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2003-3-6l-v6-5at-rwd-258-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2003",
+                "label": "3.6L V6 5AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 258,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2003-3-8l-v6-4at-rwd-207-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2003",
+                "label": "3.8L V6 4AT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3761,
+                "powerHp": 207,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2003-3-8l-v6-supercharged-4at-rwd-232-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2003",
+                "label": "3.8L V6 Supercharged 4AT RWD (232 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 232,
+                "torqueNm": 375,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2003-5-7l-v8-4at-rwd-340-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2003",
+                "label": "5.7L V8 4AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 340,
+                "torqueNm": 465,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-2003-5-7l-v8-4at-rwd-320-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-2003",
+                "label": "5.7L V8 4AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5667,
+                "powerHp": 320,
+                "torqueNm": 460,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-caprice-statesman-caprice-statesman-1999",
+            "modelId": "holden-caprice-statesman",
+            "name": "Caprice/Statesman (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-1999-3-8l-v6-4at-rwd-207-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-1999",
+                "label": "3.8L V6 4AT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 207,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-1999-3-8l-v6-supercharged-4at-rwd-232-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-1999",
+                "label": "3.8L V6 Supercharged 4AT RWD (232 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 232,
+                "torqueNm": 375,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-caprice-statesman-caprice-statesman-1999-5-7l-v6-4at-rwd-306-hp",
+                "generationId": "holden-caprice-statesman-caprice-statesman-1999",
+                "label": "5.7L V6 4AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5665,
+                "powerHp": 306,
+                "torqueNm": 460,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-captiva",
+        "makeId": "holden",
+        "name": "Captiva",
+        "yearStart": 2006,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "holden-captiva-captiva-2016",
+            "modelId": "holden-captiva",
+            "name": "Captiva (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "holden-captiva-captiva-2016-2-2l-6at-awd-184-hp",
+                "generationId": "holden-captiva-captiva-2016",
+                "label": "2.2L 6AT AWD (184 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 184,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2016-2-2l-6at-fwd-184-hp",
+                "generationId": "holden-captiva-captiva-2016",
+                "label": "2.2L 6AT FWD (184 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 184,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2016-2-4l-5mt-fwd-167-hp",
+                "generationId": "holden-captiva-captiva-2016",
+                "label": "2.4L 5MT FWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2348,
+                "powerHp": 167.2,
+                "torqueNm": 230,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2016-2-4l-6at-fwd-167-hp",
+                "generationId": "holden-captiva-captiva-2016",
+                "label": "2.4L 6AT FWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2348,
+                "powerHp": 167.2,
+                "torqueNm": 230,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2016-3-0l-v6-6at-awd-190-hp",
+                "generationId": "holden-captiva-captiva-2016",
+                "label": "3.0L V6 6AT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 190,
+                "torqueNm": 288,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-captiva-captiva-2011",
+            "modelId": "holden-captiva",
+            "name": "Captiva (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-captiva-captiva-2011-2-2l-dsl-v6-6mt-awd-163-hp",
+                "generationId": "holden-captiva-captiva-2011",
+                "label": "2.2L DSL V6 6MT AWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 163,
+                "torqueNm": 251,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2011-2-2l-dsl-6mt-awd-184-hp",
+                "generationId": "holden-captiva-captiva-2011",
+                "label": "2.2L DSL 6MT AWD (184 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 184,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2011-2-4l-dohc-6mt-awd-167-hp",
+                "generationId": "holden-captiva-captiva-2011",
+                "label": "2.4L DOHC 6MT AWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 167,
+                "torqueNm": 230,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2011-3-0l-v6-6at-awd-258-hp",
+                "generationId": "holden-captiva-captiva-2011",
+                "label": "3.0L V6 6AT AWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 258,
+                "torqueNm": 288,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-captiva-captiva-2006",
+            "modelId": "holden-captiva",
+            "name": "Captiva (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "holden-captiva-captiva-2006-2-0l-d-5mt-awd-152-hp",
+                "generationId": "holden-captiva-captiva-2006",
+                "label": "2.0L D 5MT AWD (152 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 152,
+                "torqueNm": 310,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2006-2-4l-5mt-awd-141-hp",
+                "generationId": "holden-captiva-captiva-2006",
+                "label": "2.4L 5MT AWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2405,
+                "powerHp": 141,
+                "torqueNm": 212,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-captiva-2006-3-2l-v6-5at-awd-230-hp",
+                "generationId": "holden-captiva-captiva-2006",
+                "label": "3.2L V6 5AT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3195,
+                "powerHp": 230,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-captiva-maxx",
+        "makeId": "holden",
+        "name": "Captiva MaXX",
+        "yearStart": 2006,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "holden-captiva-maxx-captiva-maxx-2006",
+            "modelId": "holden-captiva-maxx",
+            "name": "Captiva MaXX (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "holden-captiva-maxx-captiva-maxx-2006-2-0l-cdti-5mt-awd-126-hp",
+                "generationId": "holden-captiva-maxx-captiva-maxx-2006",
+                "label": "2.0L CDTI 5MT AWD (126 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 126,
+                "torqueNm": 295,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-maxx-captiva-maxx-2006-2-0l-cdti-5mtawd-150-hp",
+                "generationId": "holden-captiva-maxx-captiva-maxx-2006",
+                "label": "2.0L CDTI 5MTAWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-maxx-captiva-maxx-2006-2-4l-5mt-awd-140-hp",
+                "generationId": "holden-captiva-maxx-captiva-maxx-2006",
+                "label": "2.4L 5MT AWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2405,
+                "powerHp": 140,
+                "torqueNm": 220,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-captiva-maxx-captiva-maxx-2006-3-2l-v6-5at-awd-227-hp",
+                "generationId": "holden-captiva-maxx-captiva-maxx-2006",
+                "label": "3.2L V6 5AT AWD (227 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3195,
+                "powerHp": 227,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-combo",
+        "makeId": "holden",
+        "name": "Combo",
+        "yearStart": 2002,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "holden-combo-combo-2002",
+            "modelId": "holden-combo",
+            "name": "Combo (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "holden-combo-combo-2002-1-4l-ecotec-5mt-88-hp",
+                "generationId": "holden-combo-combo-2002",
+                "label": "1.4L Ecotec 5MT (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 88,
+                "torqueNm": 125,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-commodore",
+        "makeId": "holden",
+        "name": "Commodore",
+        "yearStart": 1997,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "holden-commodore-commodore-sedan-2018",
+            "modelId": "holden-commodore",
+            "name": "Commodore Sedan (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-sedan-2018-2-0l-dt4-8at-fwd-170-hp",
+                "generationId": "holden-commodore-commodore-sedan-2018",
+                "label": "2.0L DT4 8AT FWD (170 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1954,
+                "powerHp": 170,
+                "torqueNm": 400,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2018-2-0l-t4-9at-fwd-260-hp",
+                "generationId": "holden-commodore-commodore-sedan-2018",
+                "label": "2.0L T4 9AT FWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 260,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2018-3-6l-v6-9at-awd-320-hp",
+                "generationId": "holden-commodore-commodore-sedan-2018",
+                "label": "3.6L V6 9AT AWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3649,
+                "powerHp": 320,
+                "torqueNm": 381,
+                "transmission": "9-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-sedan-2015",
+            "modelId": "holden-commodore",
+            "name": "Commodore Sedan (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-sedan-2015-3-0l-v6-6at-rwd-252-hp",
+                "generationId": "holden-commodore-commodore-sedan-2015",
+                "label": "3.0L V6 6AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 252,
+                "torqueNm": 290,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2015-3-6l-v6-6at-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-sedan-2015",
+                "label": "3.6L V6 6AT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2015-3-6l-v6-6mt-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-sedan-2015",
+                "label": "3.6L V6 6MT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2015-6-2l-v8-6at-rwd-413-hp",
+                "generationId": "holden-commodore-commodore-sedan-2015",
+                "label": "6.2L V8 6AT RWD (413 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 413,
+                "torqueNm": 570,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2015-6-2l-v8-6mt-rwd-413-hp",
+                "generationId": "holden-commodore-commodore-sedan-2015",
+                "label": "6.2L V8 6MT RWD (413 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 413,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2015-3-6l-v6-6at-rwd-245-hp",
+                "generationId": "holden-commodore-commodore-sedan-2015",
+                "label": "3.6L V6 6AT RWD (245 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-wagon-2015",
+            "modelId": "holden-commodore",
+            "name": "Commodore Wagon (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-wagon-2015-3-0l-v6-6at-rwd-252-hp",
+                "generationId": "holden-commodore-commodore-wagon-2015",
+                "label": "3.0L V6 6AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 252,
+                "torqueNm": 290,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2015-3-6l-v6-6at-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-wagon-2015",
+                "label": "3.6L V6 6AT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2015-3-6l-v6-6mt-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-wagon-2015",
+                "label": "3.6L V6 6MT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2015-6-2l-v8-6at-rwd-413-hp",
+                "generationId": "holden-commodore-commodore-wagon-2015",
+                "label": "6.2L V8 6AT RWD (413 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 413,
+                "torqueNm": 570,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2015-6-2l-v8-6mt-rwd-413-hp",
+                "generationId": "holden-commodore-commodore-wagon-2015",
+                "label": "6.2L V8 6MT RWD (413 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 413,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2015-3-6l-v6-6at-rwd-245-hp",
+                "generationId": "holden-commodore-commodore-wagon-2015",
+                "label": "3.6L V6 6AT RWD (245 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-sedan-2013",
+            "modelId": "holden-commodore",
+            "name": "Commodore Sedan (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-sedan-2013-3-0l-v6-6at-rwd-252-hp",
+                "generationId": "holden-commodore-commodore-sedan-2013",
+                "label": "3.0L V6 6AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 252,
+                "torqueNm": 290,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2013-3-6l-v6-6at-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-sedan-2013",
+                "label": "3.6L V6 6AT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2013-3-6l-v6-6mt-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-sedan-2013",
+                "label": "3.6L V6 6MT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2013-6-0l-v8-6at-rwd-354-hp",
+                "generationId": "holden-commodore-commodore-sedan-2013",
+                "label": "6.0L V8 6AT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 354,
+                "torqueNm": 517,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2013-6-0l-v8-6mt-rwd-367-hp",
+                "generationId": "holden-commodore-commodore-sedan-2013",
+                "label": "6.0L V8 6MT RWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 364,
+                "torqueNm": 530,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2013-3-6l-v6-6at-rwd-245-hp",
+                "generationId": "holden-commodore-commodore-sedan-2013",
+                "label": "3.6L V6 6AT RWD (245 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-wagon-2013",
+            "modelId": "holden-commodore",
+            "name": "Commodore Wagon (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-wagon-2013-3-0l-v6-6at-rwd-252-hp",
+                "generationId": "holden-commodore-commodore-wagon-2013",
+                "label": "3.0L V6 6AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 252,
+                "torqueNm": 290,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2013-3-6l-v6-6at-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-wagon-2013",
+                "label": "3.6L V6 6AT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2013-3-6l-v6-6mt-rwd-286-hp",
+                "generationId": "holden-commodore-commodore-wagon-2013",
+                "label": "3.6L V6 6MT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2013-6-0l-v8-6at-rwd-354-hp",
+                "generationId": "holden-commodore-commodore-wagon-2013",
+                "label": "6.0L V8 6AT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 354,
+                "torqueNm": 517,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2013-6-0l-v8-6mt-rwd-367-hp",
+                "generationId": "holden-commodore-commodore-wagon-2013",
+                "label": "6.0L V8 6MT RWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 364,
+                "torqueNm": 530,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2013-3-6l-v6-6at-rwd-245-hp",
+                "generationId": "holden-commodore-commodore-wagon-2013",
+                "label": "3.6L V6 6AT RWD (245 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-sedan-2006",
+            "modelId": "holden-commodore",
+            "name": "Commodore Sedan (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-sedan-2006-3-0l-v6-6at-rwd-255-hp",
+                "generationId": "holden-commodore-commodore-sedan-2006",
+                "label": "3.0L V6 6AT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2986,
+                "powerHp": 258,
+                "torqueNm": 290,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2006-3-6l-v6-4at-rwd-245-hp",
+                "generationId": "holden-commodore-commodore-sedan-2006",
+                "label": "3.6L V6 4AT RWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 330,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2006-3-6l-v6-6at-rwd-245-hp",
+                "generationId": "holden-commodore-commodore-sedan-2006",
+                "label": "3.6L V6 6AT RWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2006-3-6l-v6-6at-rwd-265-hp",
+                "generationId": "holden-commodore-commodore-sedan-2006",
+                "label": "3.6L V6 6AT RWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 265,
+                "torqueNm": 340,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2006-6-0l-v8-6at-rwd-354-hp",
+                "generationId": "holden-commodore-commodore-sedan-2006",
+                "label": "6.0L V8 6AT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 354,
+                "torqueNm": 517,
+                "transmission": "6-speed automatic transmission with Active Select",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2006-6-0l-v8-6mt-rwd-367-hp",
+                "generationId": "holden-commodore-commodore-sedan-2006",
+                "label": "6.0L V8 6MT RWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 367,
+                "torqueNm": 530,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-sedan-2004",
+            "modelId": "holden-commodore",
+            "name": "Commodore Sedan (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-sedan-2004-3-6l-v6-4at-rwd-238-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "3.6L V6 4AT RWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 238,
+                "torqueNm": 320,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2004-3-6l-v6-6mt-rwd-258-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "3.6L V6 6MT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 258,
+                "torqueNm": 340,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2004-3-8l-v6-5mt-rwd-207-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "3.8L V6 5MT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3761,
+                "powerHp": 207,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2004-3-8l-v6-supercharged-4at-rwd-232-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "3.8L V6 Supercharged 4AT RWD (232 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3761,
+                "powerHp": 232,
+                "torqueNm": 375,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2004-5-7l-v8-4at-rwd-306-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "5.7L V8 4AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 306,
+                "torqueNm": 465,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2004-5-7l-v8-5mt-rwd-320-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "5.7L V8 5MT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 320,
+                "torqueNm": 465,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-2004-5-7l-v8-6mt-rwd-340-hp",
+                "generationId": "holden-commodore-commodore-sedan-2004",
+                "label": "5.7L V8 6MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 340,
+                "torqueNm": 470,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-wagon-2003",
+            "modelId": "holden-commodore",
+            "name": "Commodore Wagon (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-wagon-2003-3-6l-v6-4at-rwd-238-hp",
+                "generationId": "holden-commodore-commodore-wagon-2003",
+                "label": "3.6L V6 4AT RWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 238,
+                "torqueNm": 320,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2003-3-6l-v6-5at-rwd-258-hp",
+                "generationId": "holden-commodore-commodore-wagon-2003",
+                "label": "3.6L V6 5AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 258,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2003-3-8l-v6-5mt-rwd-207-hp",
+                "generationId": "holden-commodore-commodore-wagon-2003",
+                "label": "3.8L V6 5MT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3761,
+                "powerHp": 207,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2003-5-7l-v8-4at-rwd-306-hp",
+                "generationId": "holden-commodore-commodore-wagon-2003",
+                "label": "5.7L V8 4AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 306,
+                "torqueNm": 460,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-2003-5-7l-v8-5at-rwd-320-hp",
+                "generationId": "holden-commodore-commodore-wagon-2003",
+                "label": "5.7L V8 5AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 320,
+                "torqueNm": 465,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-sedan-1997",
+            "modelId": "holden-commodore",
+            "name": "Commodore Sedan (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-sedan-1997-3-8l-v6-5mt-rwd-207-hp",
+                "generationId": "holden-commodore-commodore-sedan-1997",
+                "label": "3.8L V6 5MT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 207,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-1997-3-8l-v6-supercharged-4at-rwd-232-hp",
+                "generationId": "holden-commodore-commodore-sedan-1997",
+                "label": "3.8L V6 Supercharged 4AT RWD (232 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 232,
+                "torqueNm": 375,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-sedan-1997-5-7l-v8-6mt-rwd-306-hp",
+                "generationId": "holden-commodore-commodore-sedan-1997",
+                "label": "5.7L V8 6MT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 306,
+                "torqueNm": 460,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-commodore-commodore-wagon-1997",
+            "modelId": "holden-commodore",
+            "name": "Commodore Wagon (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "holden-commodore-commodore-wagon-1997-3-8l-v6-4at-rwd-230-hp",
+                "generationId": "holden-commodore-commodore-wagon-1997",
+                "label": "3.8L V6 4AT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 230,
+                "torqueNm": 375,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-commodore-commodore-wagon-1997-5-7l-v8-5mt-rwd-300-hp",
+                "generationId": "holden-commodore-commodore-wagon-1997",
+                "label": "5.7L V8 5MT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 300,
+                "torqueNm": 446,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-crewman",
+        "makeId": "holden",
+        "name": "Crewman",
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "holden-crewman-crewman-2003",
+            "modelId": "holden-crewman",
+            "name": "Crewman (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "holden-crewman-crewman-2003-3-6l-v6-6mt-awd-238-hp",
+                "generationId": "holden-crewman-crewman-2003",
+                "label": "3.6L V6 6MT AWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 238,
+                "torqueNm": 320,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-crewman-crewman-2003-3-6l-v6-4at-awd-238-hp",
+                "generationId": "holden-crewman-crewman-2003",
+                "label": "3.6L V6 4AT AWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5665,
+                "powerHp": 238,
+                "torqueNm": 320,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-crewman-crewman-2003-5-7l-v8-4at-awd-320-hp",
+                "generationId": "holden-crewman-crewman-2003",
+                "label": "5.7L V8 4AT AWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 320,
+                "torqueNm": 460,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-crewman-crewman-2003-5-7l-v8-6mt-awd-320-hp",
+                "generationId": "holden-crewman-crewman-2003",
+                "label": "5.7L V8 6MT AWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 320,
+                "torqueNm": 460,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-crewman-crewman-2003-6-0l-v8-6mt-awd-353-hp",
+                "generationId": "holden-crewman-crewman-2003",
+                "label": "6.0L V8 6MT AWD (353 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 354,
+                "torqueNm": 460,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-crewman-crewman-2003-6-0l-v8-4at-awd-353-hp",
+                "generationId": "holden-crewman-crewman-2003",
+                "label": "6.0L V8 4AT AWD (353 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5965,
+                "powerHp": 354,
+                "torqueNm": 460,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-cruze-mk-i",
+        "makeId": "holden",
+        "name": "Cruze Mk I",
+        "yearStart": 2002,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "holden-cruze-mk-i-cruze-mk-i-2002",
+            "modelId": "holden-cruze-mk-i",
+            "name": "Cruze Mk I (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "holden-cruze-mk-i-cruze-mk-i-2002-1-3l-4at-fwd-88-hp",
+                "generationId": "holden-cruze-mk-i-cruze-mk-i-2002",
+                "label": "1.3L 4AT FWD (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1328,
+                "powerHp": 88,
+                "torqueNm": 118,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-cruze-mk-i-cruze-mk-i-2002-1-5l-4at-fwd-110-hp",
+                "generationId": "holden-cruze-mk-i-cruze-mk-i-2002",
+                "label": "1.5L 4AT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 110,
+                "torqueNm": 143,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-cruze-mk-ii",
+        "makeId": "holden",
+        "name": "Cruze Mk II",
+        "yearStart": 2008,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+            "modelId": "holden-cruze-mk-ii",
+            "name": "Cruze Mk II (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-cruze-mk-ii-cruze-mk-ii-2008-2-0l-5mt-fwd-147-hp",
+                "generationId": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+                "label": "2.0L 5MT FWD (147 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-cruze-mk-ii-cruze-mk-ii-2008-2-0l-6at-fwd-147-hp",
+                "generationId": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+                "label": "2.0L 6AT FWD (147 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-cruze-mk-ii-cruze-mk-ii-2008-1-4l-turbo-6at-fwd-140-hp",
+                "generationId": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+                "label": "1.4L Turbo 6AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 140,
+                "torqueNm": 201,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-cruze-mk-ii-cruze-mk-ii-2008-1-4l-turbo-6mt-fwd-140-hp",
+                "generationId": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+                "label": "1.4L Turbo 6MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 140,
+                "torqueNm": 201,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-cruze-mk-ii-cruze-mk-ii-2008-1-8l-5mt-fwd-140-hp",
+                "generationId": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+                "label": "1.8L 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 141,
+                "torqueNm": 175,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-cruze-mk-ii-cruze-mk-ii-2008-1-8l-6at-fwd-140-hp",
+                "generationId": "holden-cruze-mk-ii-cruze-mk-ii-2008",
+                "label": "1.8L 6AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 141,
+                "torqueNm": 175,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-drover",
+        "makeId": "holden",
+        "name": "Drover",
+        "yearStart": 1985,
+        "yearEnd": 1987,
+        "generations": [
+          {
+            "id": "holden-drover-drover-1985",
+            "modelId": "holden-drover",
+            "name": "Drover (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1987,
+            "engines": [
+              {
+                "id": "holden-drover-drover-1985-1-3l-5mt-64-hp",
+                "generationId": "holden-drover-drover-1985",
+                "label": "1.3L 5MT (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 64,
+                "torqueNm": 100,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-drover-deluxe",
+        "makeId": "holden",
+        "name": "Drover Deluxe",
+        "yearStart": 1985,
+        "yearEnd": 1987,
+        "generations": [
+          {
+            "id": "holden-drover-deluxe-drover-deluxe-1985",
+            "modelId": "holden-drover-deluxe",
+            "name": "Drover Deluxe (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1987,
+            "engines": [
+              {
+                "id": "holden-drover-deluxe-drover-deluxe-1985-1-3l-5mt-64-hp",
+                "generationId": "holden-drover-deluxe-drover-deluxe-1985",
+                "label": "1.3L 5MT (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 64,
+                "torqueNm": 100,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-epica",
+        "makeId": "holden",
+        "name": "Epica",
+        "yearStart": 2007,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "holden-epica-epica-2007",
+            "modelId": "holden-epica",
+            "name": "Epica (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "holden-epica-epica-2007-2-0l-d-6at-fwd-150-hp",
+                "generationId": "holden-epica-epica-2007",
+                "label": "2.0L D 6AT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-epica-epica-2007-2-5l-6at-fwd-155-hp",
+                "generationId": "holden-epica-epica-2007",
+                "label": "2.5L 6AT FWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2492,
+                "powerHp": 156,
+                "torqueNm": 236,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-frontera-mx",
+        "makeId": "holden",
+        "name": "Frontera MX",
+        "yearStart": 1997,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "holden-frontera-mx-frontera-mx-1997",
+            "modelId": "holden-frontera-mx",
+            "name": "Frontera MX (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "holden-frontera-mx-frontera-mx-1997-3-0l-td-5mt-awd-146-hp",
+                "generationId": "holden-frontera-mx-frontera-mx-1997",
+                "label": "3.0L TD 5MT AWD (146 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2999,
+                "powerHp": 145,
+                "torqueNm": 294,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-frontera-mx-frontera-mx-1997-2-2l-4at-rwd-136-hp",
+                "generationId": "holden-frontera-mx-frontera-mx-1997",
+                "label": "2.2L 4AT RWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 136,
+                "torqueNm": 200,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-frontera-mx-frontera-mx-1997-3-2l-v6-5mt-awd-189-hp",
+                "generationId": "holden-frontera-mx-frontera-mx-1997",
+                "label": "3.2L V6 5MT AWD (189 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3165,
+                "powerHp": 189,
+                "torqueNm": 265,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-frontera-mx-frontera-mx-1997-3-2l-v6-5mt-rwd-205-hp",
+                "generationId": "holden-frontera-mx-frontera-mx-1997",
+                "label": "3.2L V6 5MT RWD (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3165,
+                "powerHp": 205,
+                "torqueNm": 289,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-frontera-mx-frontera-mx-1997-3-5l-v6-4at-awd-224-hp",
+                "generationId": "holden-frontera-mx-frontera-mx-1997",
+                "label": "3.5L V6 4AT AWD (224 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3494,
+                "powerHp": 224,
+                "torqueNm": 335,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-hj",
+        "makeId": "holden",
+        "name": "HJ",
+        "yearStart": 1974,
+        "yearEnd": 1976,
+        "generations": [
+          {
+            "id": "holden-hj-hj-1974",
+            "modelId": "holden-hj",
+            "name": "HJ (1974)",
+            "yearStart": 1974,
+            "yearEnd": 1976,
+            "engines": [
+              {
+                "id": "holden-hj-hj-1974-2-8l",
+                "generationId": "holden-hj-hj-1974",
+                "label": "2.8L",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2835
+              },
+              {
+                "id": "holden-hj-hj-1974-3-3l",
+                "generationId": "holden-hj-hj-1974",
+                "label": "3.3L",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3310
+              },
+              {
+                "id": "holden-hj-hj-1974-4-1l",
+                "generationId": "holden-hj-hj-1974",
+                "label": "4.1L",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4146
+              },
+              {
+                "id": "holden-hj-hj-1974-5-0l",
+                "generationId": "holden-hj-hj-1974",
+                "label": "5.0L",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5047
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-hz",
+        "makeId": "holden",
+        "name": "HZ",
+        "yearStart": 1977,
+        "yearEnd": 1980,
+        "generations": [
+          {
+            "id": "holden-hz-hz-1977",
+            "modelId": "holden-hz",
+            "name": "HZ (1977)",
+            "yearStart": 1977,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "holden-hz-hz-1977-3-3",
+                "generationId": "holden-hz-hz-1977",
+                "label": "3.3",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3310,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-hz-hz-1977-4-1",
+                "generationId": "holden-hz-hz-1977",
+                "label": "4.1",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4146,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-hz-hz-1977-5-0",
+                "generationId": "holden-hz-hz-1977",
+                "label": "5.0",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5047,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-jackaroo",
+        "makeId": "holden",
+        "name": "Jackaroo",
+        "yearStart": 1998,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "holden-jackaroo-jackaroo-1998",
+            "modelId": "holden-jackaroo",
+            "name": "Jackaroo (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "holden-jackaroo-jackaroo-1998-3-0l-dti-5mt-awd-160-hp",
+                "generationId": "holden-jackaroo-jackaroo-1998",
+                "label": "3.0L DTI 5MT AWD (160 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2999,
+                "powerHp": 159,
+                "torqueNm": 333,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-jackaroo-jackaroo-1998-3-1l-d-5mt-awd-90-hp",
+                "generationId": "holden-jackaroo-jackaroo-1998",
+                "label": "3.1L D 5MT AWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 3059,
+                "powerHp": 90,
+                "torqueNm": 204,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-jackaroo-jackaroo-1998-3-1l-tdi-5mt-awd-126-hp",
+                "generationId": "holden-jackaroo-jackaroo-1998",
+                "label": "3.1L TDI 5MT AWD (126 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 3059,
+                "powerHp": 125,
+                "torqueNm": 274,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-jackaroo-jackaroo-1998-2-6l-5mt-awd-122-hp",
+                "generationId": "holden-jackaroo-jackaroo-1998",
+                "label": "2.6L 5MT AWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2581,
+                "powerHp": 122,
+                "torqueNm": 204,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-jackaroo-jackaroo-1998-3-2l-v6-5mt-awd-204-hp",
+                "generationId": "holden-jackaroo-jackaroo-1998",
+                "label": "3.2L V6 5MT AWD (204 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3165,
+                "powerHp": 204,
+                "torqueNm": 284,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-jackaroo-jackaroo-1998-3-5l-v6-4at-230-hp",
+                "generationId": "holden-jackaroo-jackaroo-1998",
+                "label": "3.5L V6 4AT (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3494,
+                "powerHp": 230,
+                "torqueNm": 314,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-malibu",
+        "makeId": "holden",
+        "name": "Malibu",
+        "yearStart": 2013,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "holden-malibu-malibu-2013",
+            "modelId": "holden-malibu",
+            "name": "Malibu (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-malibu-malibu-2013-2-0d-6at-fwd-159-hp",
+                "generationId": "holden-malibu-malibu-2013",
+                "label": "2.0D 6AT FWD (159 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1956,
+                "powerHp": 159,
+                "torqueNm": 350,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-malibu-malibu-2013-2-4l-6at-fwd-167-hp",
+                "generationId": "holden-malibu-malibu-2013",
+                "label": "2.4L 6AT FWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 167,
+                "torqueNm": 225,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-monaro",
+        "makeId": "holden",
+        "name": "Monaro",
+        "yearStart": 2001,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "holden-monaro-monaro-2001",
+            "modelId": "holden-monaro",
+            "name": "Monaro (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "holden-monaro-monaro-2001-3-8l-v6-4at-rwd-232-hp",
+                "generationId": "holden-monaro-monaro-2001",
+                "label": "3.8L V6 4AT RWD (232 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 232,
+                "torqueNm": 375,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-monaro-monaro-2001-5-7l-v8-5mt-rwd-306-hp",
+                "generationId": "holden-monaro-monaro-2001",
+                "label": "5.7L V8 5MT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 306,
+                "torqueNm": 460,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-monaro-monaro-2001-5-7l-v8-6mt-rwd-354-hp",
+                "generationId": "holden-monaro-monaro-2001",
+                "label": "5.7L V8 6MT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 354,
+                "torqueNm": 500,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-monaro-monaro-2001-5-7l-v8-5mt-rwd-320-hp",
+                "generationId": "holden-monaro-monaro-2001",
+                "label": "5.7L V8 5MT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5667,
+                "powerHp": 320,
+                "torqueNm": 460,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-monaro-monaro-2001-5-7l-v8-6mt-rwd-387-hp",
+                "generationId": "holden-monaro-monaro-2001",
+                "label": "5.7L V8 6MT RWD (387 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5667,
+                "powerHp": 387,
+                "torqueNm": 510,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-monaro-monaro-2001-6-0l-v8-6mt-rwd-404-hp",
+                "generationId": "holden-monaro-monaro-2001",
+                "label": "6.0L V8 6MT RWD (404 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 404,
+                "torqueNm": 530,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-rodeo",
+        "makeId": "holden",
+        "name": "Rodeo",
+        "yearStart": 1996,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "holden-rodeo-rodeo-2003",
+            "modelId": "holden-rodeo",
+            "name": "Rodeo (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "holden-rodeo-rodeo-2003-2-5l-td-5mt-rwd-79-hp",
+                "generationId": "holden-rodeo-rodeo-2003",
+                "label": "2.5L TD 5MT RWD (79 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 79,
+                "torqueNm": 176,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-2-5l-tdi-5mt-awd-101-hp",
+                "generationId": "holden-rodeo-rodeo-2003",
+                "label": "2.5L TDI 5MT AWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 101,
+                "torqueNm": 226,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-3-0l-tdi-5mt-rwd-120-hp",
+                "generationId": "holden-rodeo-rodeo-2003",
+                "label": "3.0L TDI 5MT RWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2999,
+                "powerHp": 120,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-3-0l-tdi-5mt-awd-131-hp",
+                "generationId": "holden-rodeo-rodeo-2003",
+                "label": "3.0L TDI 5MT AWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2999,
+                "powerHp": 131,
+                "torqueNm": 280,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-3-5l-v6-5mt-rwd-200-hp",
+                "generationId": "holden-rodeo-rodeo-2003",
+                "label": "3.5L V6 5MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3494,
+                "powerHp": 200,
+                "torqueNm": 280,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-rodeo-rodeo-2003-2",
+            "modelId": "holden-rodeo",
+            "name": "Rodeo (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "holden-rodeo-rodeo-2003-2-2-5l-td-5mt-rwd-79-hp",
+                "generationId": "holden-rodeo-rodeo-2003-2",
+                "label": "2.5L TD 5MT RWD (79 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 79,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-2-2-5l-tdi-5mt-rwd-101-hp",
+                "generationId": "holden-rodeo-rodeo-2003-2",
+                "label": "2.5L TDI 5MT RWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 101,
+                "torqueNm": 226,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-2-3-0l-td-5mt-rwd-120-hp",
+                "generationId": "holden-rodeo-rodeo-2003-2",
+                "label": "3.0L TD 5MT RWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2999,
+                "powerHp": 120,
+                "torqueNm": 245,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-2-3-0l-tdi-5mt-rwd-131-hp",
+                "generationId": "holden-rodeo-rodeo-2003-2",
+                "label": "3.0L TDI 5MT RWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2999,
+                "powerHp": 131,
+                "torqueNm": 294,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-2-2-4l-5mt-rwd-128-hp",
+                "generationId": "holden-rodeo-rodeo-2003-2",
+                "label": "2.4L 5MT RWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2405,
+                "powerHp": 128,
+                "torqueNm": 207,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-2003-2-3-5l-v6-5mt-rwd-200-hp",
+                "generationId": "holden-rodeo-rodeo-2003-2",
+                "label": "3.5L V6 5MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3494,
+                "powerHp": 200,
+                "torqueNm": 280,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-rodeo-rodeo-1996",
+            "modelId": "holden-rodeo",
+            "name": "Rodeo (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "holden-rodeo-rodeo-1996-2-5l-d-5mt-rwd-78-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "2.5L D 5MT RWD (78 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2499,
+                "powerHp": 79,
+                "torqueNm": 167,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-1996-2-8l-d-5mt-rwd-80-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "2.8L D 5MT RWD (80 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2771,
+                "powerHp": 80,
+                "torqueNm": 172,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-1996-2-8l-td-5mt-rwd-101-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "2.8L TD 5MT RWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2771,
+                "powerHp": 101,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-1996-2-2l-5mt-rwd-114-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "2.2L 5MT RWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 114,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-1996-2-6l-5mt-rwd-116-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "2.6L 5MT RWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2559,
+                "powerHp": 116,
+                "torqueNm": 191,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-1996-2-6l-5mt-rwd-121-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "2.6L 5MT RWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2559,
+                "powerHp": 121,
+                "torqueNm": 196,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-rodeo-rodeo-1996-3-2l-5mt-rwd-188-hp",
+                "generationId": "holden-rodeo-rodeo-1996",
+                "label": "3.2L 5MT RWD (188 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3165,
+                "powerHp": 188,
+                "torqueNm": 265,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-statesman",
+        "makeId": "holden",
+        "name": "Statesman",
+        "yearStart": 1999,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "holden-statesman-statesman-2006",
+            "modelId": "holden-statesman",
+            "name": "Statesman (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "holden-statesman-statesman-2006-3-6l-v6-4at-233-hp",
+                "generationId": "holden-statesman-statesman-2006",
+                "label": "3.6L V6 4AT (233 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3561,
+                "powerHp": 265,
+                "torqueNm": 340,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-statesman-statesman-2006-6-0l-v8-6at-367-hp",
+                "generationId": "holden-statesman-statesman-2006",
+                "label": "6.0L V8 6AT (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 367,
+                "torqueNm": 530,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-statesman-statesman-1999",
+            "modelId": "holden-statesman",
+            "name": "Statesman (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "holden-statesman-statesman-1999-3-8l-v6-4at-rwd-200-hp",
+                "generationId": "holden-statesman-statesman-1999",
+                "label": "3.8L V6 4AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 200,
+                "torqueNm": 304,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-statesman-statesman-1999-5-7l-v8-4at-rwd-306-hp",
+                "generationId": "holden-statesman-statesman-1999",
+                "label": "5.7L V8 4AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 306,
+                "torqueNm": 460,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-tigra",
+        "makeId": "holden",
+        "name": "Tigra",
+        "yearStart": 2005,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "holden-tigra-tigra-2005",
+            "modelId": "holden-tigra",
+            "name": "Tigra (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "holden-tigra-tigra-2005-1-8l-5mt-126-hp",
+                "generationId": "holden-tigra-tigra-2005",
+                "label": "1.8L 5MT (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-trax",
+        "makeId": "holden",
+        "name": "Trax",
+        "yearStart": 2013,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "holden-trax-trax-2016",
+            "modelId": "holden-trax",
+            "name": "Trax (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "holden-trax-trax-2016-1-4l-turbo-6at-fwd-140-hp",
+                "generationId": "holden-trax-trax-2016",
+                "label": "1.4L Turbo 6AT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "powerHp": 140,
+                "torqueNm": 200,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-trax-trax-2016-1-8l-5mt-fwd-140-hp",
+                "generationId": "holden-trax-trax-2016",
+                "label": "1.8L 5MT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 140,
+                "torqueNm": 175,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-trax-trax-2013",
+            "modelId": "holden-trax",
+            "name": "Trax (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "holden-trax-trax-2013-1-8l-5mt-140-hp",
+                "generationId": "holden-trax-trax-2013",
+                "label": "1.8L 5MT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 175,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-trax-trax-2013-1-8l-6at-140-hp",
+                "generationId": "holden-trax-trax-2013",
+                "label": "1.8L 6AT (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 140,
+                "torqueNm": 175,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-ute",
+        "makeId": "holden",
+        "name": "Ute",
+        "yearStart": 2003,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "holden-ute-ute-2015",
+            "modelId": "holden-ute",
+            "name": "Ute (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "holden-ute-ute-2015-3-6l-v6-6at-285-hp",
+                "generationId": "holden-ute-ute-2015",
+                "label": "3.6L V6 6AT (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 285,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2015-3-6l-v6-6mt-285-hp",
+                "generationId": "holden-ute-ute-2015",
+                "label": "3.6L V6 6MT (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 285,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2015-6-2l-v8-6at-413-hp",
+                "generationId": "holden-ute-ute-2015",
+                "label": "6.2L V8 6AT (413 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 413,
+                "torqueNm": 570,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2015-6-2l-v8-6mt-413-hp",
+                "generationId": "holden-ute-ute-2015",
+                "label": "6.2L V8 6MT (413 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 413,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-ute-ute-2013",
+            "modelId": "holden-ute",
+            "name": "Ute (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "holden-ute-ute-2013-3-6l-v6-6at-rwd-285-hp",
+                "generationId": "holden-ute-ute-2013",
+                "label": "3.6L V6 6AT RWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 285,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2013-3-6l-v6-6mt-rwd-285-hp",
+                "generationId": "holden-ute-ute-2013",
+                "label": "3.6L V6 6MT RWD (285 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 285,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2013-6-0l-v8-6at-rwd-353-hp",
+                "generationId": "holden-ute-ute-2013",
+                "label": "6.0L V8 6AT RWD (353 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 353,
+                "torqueNm": 517,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2013-6-0l-v8-6mt-rwd-367-hp",
+                "generationId": "holden-ute-ute-2013",
+                "label": "6.0L V8 6MT RWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 367,
+                "torqueNm": 530,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-ute-ute-2007",
+            "modelId": "holden-ute",
+            "name": "Ute (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "holden-ute-ute-2007-3-0l-v6-sidi-6at-rwd-258-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "3.0L V6 SIDI 6AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 258,
+                "torqueNm": 290,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-3-6l-v6-4at-rwd-238-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "3.6L V6 4AT RWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 238,
+                "torqueNm": 325,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-3-6l-v6-6at-rwd-286-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "3.6L V6 6AT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-3-6l-v6-6mt-rwd-286-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "3.6L V6 6MT RWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 286,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-6-0l-v8-6at-rwd-354-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "6.0L V8 6AT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 354,
+                "torqueNm": 517,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-6-0l-v8-6mt-rwd-370-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "6.0L V8 6MT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 367,
+                "torqueNm": 530,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-3-6l-v6-lpg-4at-rwd-238-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "3.6L V6 LPG 4AT RWD (238 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 238,
+                "torqueNm": 319,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2007-3-6l-v6-6at-lpg-rwd-245-hp",
+                "generationId": "holden-ute-ute-2007",
+                "label": "3.6L V6 6AT LPG RWD (245 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 245,
+                "torqueNm": 320,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-ute-ute-2003",
+            "modelId": "holden-ute",
+            "name": "Ute (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "holden-ute-ute-2003-3-6l-5mt-awd-238-hp",
+                "generationId": "holden-ute-ute-2003",
+                "label": "3.6L 5MT AWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 238,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "holden-ute-ute-2003-5-7l-v8-6mt-awd-340-hp",
+                "generationId": "holden-ute-ute-2003",
+                "label": "5.7L V8 6MT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 340,
+                "torqueNm": 470,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-vectra",
+        "makeId": "holden",
+        "name": "Vectra",
+        "yearStart": 1995,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "holden-vectra-vectra-liftback-2002",
+            "modelId": "holden-vectra",
+            "name": "Vectra Liftback (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "holden-vectra-vectra-liftback-2002-1-9l-cdti-fwd-120-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "1.9L CDTI FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-1-9l-cdti-fwd-150-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "1.9L CDTI FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 315,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-2-2l-dti-5mt-fwd-125-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "2.2L DTI 5MT FWD (125 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2171,
+                "powerHp": 125,
+                "torqueNm": 280,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-3-0l-cdti-v6-6mt-fwd-177-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "3.0L CDTi V6 6MT FWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2958,
+                "powerHp": 177,
+                "torqueNm": 370,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-1-8l-5mt-fwd-122-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "1.8L 5MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 122,
+                "torqueNm": 167,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-2-0l-turbo-6mt-fwd-175-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "2.0L Turbo 6MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 265,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-2-2l-5mt-fwd-147-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "2.2L 5MT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 147,
+                "torqueNm": 203,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-2002-3-2l-v6-5mt-fwd-211-hp",
+                "generationId": "holden-vectra-vectra-liftback-2002",
+                "label": "3.2L V6 5MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3175,
+                "powerHp": 211,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-vectra-vectra-sedan-2002",
+            "modelId": "holden-vectra",
+            "name": "Vectra Sedan (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "holden-vectra-vectra-sedan-2002-1-9l-cdti-6mt-fwd-120-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "1.9L CDTI 6MT FWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 120,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-1-9l-cdti-6mt-fwd-150-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "1.9L CDTI 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1910,
+                "powerHp": 150,
+                "torqueNm": 315,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-2-0l-dti-5mt-101-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "2.0L DTI 5MT (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 101,
+                "torqueNm": 230,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-2-2l-dti-5mt-126-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "2.2L DTI 5MT (126 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2171,
+                "powerHp": 125,
+                "torqueNm": 280,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-1-8l-5mt-fwd-122-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "1.8L 5MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 122,
+                "torqueNm": 167,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-2-0l-turbo-6mt-fwd-175-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "2.0L Turbo 6MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 265,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-2-2l-5mt-fwd-147-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "2.2L 5MT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 147,
+                "torqueNm": 203,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-2-6l-v6-5mt-fwd-170-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "2.6L V6 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2597,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-2002-3-2l-v6-5mt-fwd-211-hp",
+                "generationId": "holden-vectra-vectra-sedan-2002",
+                "label": "3.2L V6 5MT FWD (211 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3175,
+                "powerHp": 211,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-vectra-vectra-liftback-1995",
+            "modelId": "holden-vectra",
+            "name": "Vectra Liftback (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "holden-vectra-vectra-liftback-1995-2-0l-dti-5mt-fwd-101-hp",
+                "generationId": "holden-vectra-vectra-liftback-1995",
+                "label": "2.0L DTi 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 101,
+                "torqueNm": 230,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-1995-1-6i-5mt-fwd-75-hp",
+                "generationId": "holden-vectra-vectra-liftback-1995",
+                "label": "1.6i 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 75,
+                "torqueNm": 128,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-1995-1-6l-5mt-fwd-101-hp",
+                "generationId": "holden-vectra-vectra-liftback-1995",
+                "label": "1.6L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 101,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-1995-1-8l-5mt-fwd-125-hp",
+                "generationId": "holden-vectra-vectra-liftback-1995",
+                "label": "1.8L 5MT FWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-1995-2-2l-5mt-fwd-147-hp",
+                "generationId": "holden-vectra-vectra-liftback-1995",
+                "label": "2.2L 5MT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 147,
+                "torqueNm": 200,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-liftback-1995-2-6l-5mt-fwd-170-hp",
+                "generationId": "holden-vectra-vectra-liftback-1995",
+                "label": "2.6L 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2597,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "holden-vectra-vectra-sedan-1995",
+            "modelId": "holden-vectra",
+            "name": "Vectra Sedan (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "holden-vectra-vectra-sedan-1995-2-0l-dti-5mt-fwd-101-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "2.0L DTI 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1994,
+                "powerHp": 101,
+                "torqueNm": 230,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-1995-2-2l-dti-5mt-fwd-126-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "2.2L DTI 5MT FWD (126 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2171,
+                "powerHp": 125,
+                "torqueNm": 270,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-1995-1-6l-5mt-fwd-101-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "1.6L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 101,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-1995-1-8l-5mt-fwd-126-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "1.8L 5MT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 125,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-1995-2-0l-5mt-fwd-116-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "2.0L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 116,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-1995-2-2l-5mt-fwd-147-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "2.2L 5MT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 147,
+                "torqueNm": 200,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-vectra-vectra-sedan-1995-2-6l-v6-5mt-fwd-170-hp",
+                "generationId": "holden-vectra-vectra-sedan-1995",
+                "label": "2.6L V6 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2597,
+                "powerHp": 170,
+                "torqueNm": 250,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holden-zafira",
+        "makeId": "holden",
+        "name": "Zafira",
+        "yearStart": 1999,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "holden-zafira-zafira-1999",
+            "modelId": "holden-zafira",
+            "name": "Zafira (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "holden-zafira-zafira-1999-2-0l-dti-5mt-fwd-101-hp",
+                "generationId": "holden-zafira-zafira-1999",
+                "label": "2.0L DTi 5MT FWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 101,
+                "torqueNm": 230,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-zafira-zafira-1999-2-2l-dti-5mt-fwd-126-hp",
+                "generationId": "holden-zafira-zafira-1999",
+                "label": "2.2L DTi 5MT FWD (126 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2171,
+                "powerHp": 125,
+                "torqueNm": 280,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-zafira-zafira-1999-1-6l-5mt-fwd-101-hp",
+                "generationId": "holden-zafira-zafira-1999",
+                "label": "1.6L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 101,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-zafira-zafira-1999-1-8l-5mt-fwd-126-hp",
+                "generationId": "holden-zafira-zafira-1999",
+                "label": "1.8L 5MT FWD (126 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 126,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-zafira-zafira-1999-2-0l-turbo-5mt-fwd-192-hp",
+                "generationId": "holden-zafira-zafira-1999",
+                "label": "2.0L Turbo 5MT FWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 192,
+                "torqueNm": 250,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "holden-zafira-zafira-1999-2-2l-5mt-fwd-147-hp",
+                "generationId": "holden-zafira-zafira-1999",
+                "label": "2.2L 5MT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 147,
+                "torqueNm": 203,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

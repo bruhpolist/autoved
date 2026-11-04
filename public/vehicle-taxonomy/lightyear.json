@@ -1,0 +1,65 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "lightyear",
+    "group": "lightyear",
+    "name": "Lightyear",
+    "models": [
+      {
+        "id": "lightyear-lightyear-0",
+        "makeId": "lightyear",
+        "name": "Lightyear 0",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "lightyear-lightyear-0-lightyear-0-2022",
+            "modelId": "lightyear-lightyear-0",
+            "name": "Lightyear 0 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lightyear-lightyear-0-lightyear-0-2022-60-kwh-awd-172-hp",
+                "generationId": "lightyear-lightyear-0-lightyear-0-2022",
+                "label": "60 kWh AWD (172 HP)",
+                "fuelType": "Electric",
+                "powerHp": 172,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lightyear-lightyear-2",
+        "makeId": "lightyear",
+        "name": "Lightyear 2",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "lightyear-lightyear-2-lightyear-2-2023",
+            "modelId": "lightyear-lightyear-2",
+            "name": "Lightyear 2 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "lightyear-lightyear-2-lightyear-2-2023-60-kwh-awd-174-hp",
+                "generationId": "lightyear-lightyear-2-lightyear-2-2023",
+                "label": "60 KWh AWD (174 HP)",
+                "fuelType": "Electric",
+                "powerHp": 174,
+                "transmission": "1-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

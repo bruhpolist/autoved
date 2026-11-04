@@ -1,0 +1,3460 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "land-rover",
+    "group": "land-rover",
+    "name": "Land Rover",
+    "models": [
+      {
+        "id": "land-rover-defender-110",
+        "makeId": "land-rover",
+        "name": "Defender 110",
+        "yearStart": 1991,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "land-rover-defender-110-defender-110-2019",
+            "modelId": "land-rover-defender-110",
+            "name": "Defender 110 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "land-rover-defender-110-defender-110-2019-2-0l-sd4-8at-awd-200-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "2.0L SD4 8AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-2-0l-sd4-8at-awd-240-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "2.0L SD4 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 240,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-2-0l-si4-8at-awd-300-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "2.0L Si4 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-5-0l-v8-p525-8at-awd-525-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "5.0L V8 P525 8AT AWD (525 Hp)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 525,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-3-0l-p400-8at-awd-400-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "3.0L P400 8AT AWD (400 Hp)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 400,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-3-0l-p400-8at-awd-400-hp-5-2-seats",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "3.0L P400 8AT AWD (400 HP) 5+2 Seats",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 400,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-hard-top-3-0l-d250-8at-awd-249-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "Hard Top 3.0L D250 8AT AWD (249 Hp)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 249,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-2019-hard-top-3-0l-d300-8at-awd-299-hp",
+                "generationId": "land-rover-defender-110-defender-110-2019",
+                "label": "Hard Top 3.0L D300 8AT AWD (299 Hp)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 299,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-110-defender-110-2012",
+            "modelId": "land-rover-defender-110",
+            "name": "Defender 110 (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "land-rover-defender-110-defender-110-2012-2-2l-td-6mt-122-hp",
+                "generationId": "land-rover-defender-110-defender-110-2012",
+                "label": "2.2L TD 6MT (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 122,
+                "torqueNm": 361,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-110-defender-110-2007",
+            "modelId": "land-rover-defender-110",
+            "name": "Defender 110 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "land-rover-defender-110-defender-110-2007-2-4-td5-6mt-122-hp",
+                "generationId": "land-rover-defender-110-defender-110-2007",
+                "label": "2.4 Td5 6MT (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2401,
+                "powerHp": 122,
+                "torqueNm": 360,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-110-defender-110-1991",
+            "modelId": "land-rover-defender-110",
+            "name": "Defender 110 (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "land-rover-defender-110-defender-110-1991-2-5l-td-5mt-awd-86-hp",
+                "generationId": "land-rover-defender-110-defender-110-1991",
+                "label": "2.5L TD 5MT AWD (86 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 86,
+                "torqueNm": 203,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-1991-2-5l-tdi-5mt-awd-113-hp",
+                "generationId": "land-rover-defender-110-defender-110-1991",
+                "label": "2.5L TDI 5MT AWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 113,
+                "torqueNm": 265,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-1991-2-5l-td-5mt-awd-122-hp",
+                "generationId": "land-rover-defender-110-defender-110-1991",
+                "label": "2.5L TD 5MT AWD (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2495,
+                "powerHp": 122,
+                "torqueNm": 300,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-110-defender-110-1991-3-5l-v8-5mt-awd-136-hp",
+                "generationId": "land-rover-defender-110-defender-110-1991",
+                "label": "3.5L V8 5MT AWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3528,
+                "powerHp": 136,
+                "torqueNm": 256,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-defender-130",
+        "makeId": "land-rover",
+        "name": "Defender 130",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "land-rover-defender-130-defender-130-2022",
+            "modelId": "land-rover-defender-130",
+            "name": "Defender 130 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "land-rover-defender-130-defender-130-2022-p400-3-0l-8at-awd-395-hp-5-seats",
+                "generationId": "land-rover-defender-130-defender-130-2022",
+                "label": "P400 3.0L 8AT AWD (395 HP) 5-Seats",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 395,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-130-defender-130-2022-p400-3-0l-8at-awd-395-hp-8-seats",
+                "generationId": "land-rover-defender-130-defender-130-2022",
+                "label": "P400 3.0L 8AT AWD (395 HP) 8-Seats",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 395,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-130-defender-130-2022-d250-3-0l-8at-awd-246-hp-5-seats",
+                "generationId": "land-rover-defender-130-defender-130-2022",
+                "label": "D250 3.0L 8AT AWD (246 HP) 5-Seats",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 246,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-130-defender-130-2022-d250-3-0l-8at-awd-246-hp-8-seats",
+                "generationId": "land-rover-defender-130-defender-130-2022",
+                "label": "D250 3.0L 8AT AWD (246 HP) 8-Seats",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 246,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-130-defender-130-2022-d300-3-0l-8at-awd-296-hp-5-seats",
+                "generationId": "land-rover-defender-130-defender-130-2022",
+                "label": "D300 3.0L 8AT AWD (296 HP) 5-Seats",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 296,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-130-defender-130-2022-d300-3-0l-8at-awd-296-hp-8-seats",
+                "generationId": "land-rover-defender-130-defender-130-2022",
+                "label": "D300 3.0L 8AT AWD (296 HP) 8-Seats",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 296,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-defender-90",
+        "makeId": "land-rover",
+        "name": "Defender 90",
+        "yearStart": 1991,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "land-rover-defender-90-defender-90-2019",
+            "modelId": "land-rover-defender-90",
+            "name": "Defender 90 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "land-rover-defender-90-defender-90-2019-2-0l-sd4-8at-awd-200-hp",
+                "generationId": "land-rover-defender-90-defender-90-2019",
+                "label": "2.0L SD4 8AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-90-defender-90-2019-2-0l-sd4-8at-awd-240-hp",
+                "generationId": "land-rover-defender-90-defender-90-2019",
+                "label": "2.0L SD4 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 240,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-90-defender-90-2019-2-0l-si4-8at-awd-300-hp",
+                "generationId": "land-rover-defender-90-defender-90-2019",
+                "label": "2.0L Si4 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-90-defender-90-2019-3-0l-8at-awd-400-hp",
+                "generationId": "land-rover-defender-90-defender-90-2019",
+                "label": "3.0L 8AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 400,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-90-defender-90-2019-5-0l-v8-p525-8at-awd-525-hp",
+                "generationId": "land-rover-defender-90-defender-90-2019",
+                "label": "5.0L V8 P525 8AT AWD (525 Hp)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 525,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-90-defender-90-2018",
+            "modelId": "land-rover-defender-90",
+            "name": "Defender 90 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "land-rover-defender-90-defender-90-2018-5-0l-v8-8at-4x4-awd-405-hp",
+                "generationId": "land-rover-defender-90-defender-90-2018",
+                "label": "5.0L V8 8AT 4x4 AWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4997,
+                "powerHp": 405,
+                "torqueNm": 515,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-90-defender-90-2012",
+            "modelId": "land-rover-defender-90",
+            "name": "Defender 90 (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "land-rover-defender-90-defender-90-2012-2-2l-td-6mt-122-hp",
+                "generationId": "land-rover-defender-90-defender-90-2012",
+                "label": "2.2L TD 6MT (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 122,
+                "torqueNm": 361,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-90-defender-90-2007",
+            "modelId": "land-rover-defender-90",
+            "name": "Defender 90 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "land-rover-defender-90-defender-90-2007-2-4-td5-6mt-122-hp",
+                "generationId": "land-rover-defender-90-defender-90-2007",
+                "label": "2.4 Td5 6MT (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2401,
+                "powerHp": 122,
+                "torqueNm": 360,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-defender-90-defender-90-1991",
+            "modelId": "land-rover-defender-90",
+            "name": "Defender 90 (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "land-rover-defender-90-defender-90-1991-2-5l-tdi-5mt-awd-113-hp",
+                "generationId": "land-rover-defender-90-defender-90-1991",
+                "label": "2.5L TDI 5MT AWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 113,
+                "torqueNm": 265,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-90-defender-90-1991-2-5l-tdi-5mt-awd-122-hp",
+                "generationId": "land-rover-defender-90-defender-90-1991",
+                "label": "2.5L TDi 5MT AWD (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2495,
+                "powerHp": 122,
+                "torqueNm": 300,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-defender-90-defender-90-1991-3-5l-v8-4at-awd-182-hp",
+                "generationId": "land-rover-defender-90-defender-90-1991",
+                "label": "3.5L V8 4AT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3947,
+                "powerHp": 182,
+                "torqueNm": 314,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-defender-octa",
+        "makeId": "land-rover",
+        "name": "Defender Octa",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "land-rover-defender-octa-defender-octa-2024",
+            "modelId": "land-rover-defender-octa",
+            "name": "Defender Octa (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "land-rover-defender-octa-defender-octa-2024-4-4l-v8-mhev-8at-awd-635-hp",
+                "generationId": "land-rover-defender-octa-defender-octa-2024",
+                "label": "4.4L V8 MHEV 8AT AWD (635 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 635,
+                "torqueNm": 750,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-discovery",
+        "makeId": "land-rover",
+        "name": "Discovery",
+        "yearStart": 1990,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "land-rover-discovery-discovery-2017",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-2017-2-0l-sd4-8at-awd-240-hp",
+                "generationId": "land-rover-discovery-discovery-2017",
+                "label": "2.0L SD4 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2017-3-0l-v6-td6-8at-awd-258-hp",
+                "generationId": "land-rover-discovery-discovery-2017",
+                "label": "3.0L V6 TD6 8AT AWD (258 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2017-3-0l-v6-si6-8at-awd-340-hp",
+                "generationId": "land-rover-discovery-discovery-2017",
+                "label": "3.0L V6 Si6 8AT AWD (340 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-2013",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-2013-3-0l-sdv6-8at-256-hp",
+                "generationId": "land-rover-discovery-discovery-2013",
+                "label": "3.0L SDV6 8AT (256 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2998,
+                "powerHp": 256,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2013-3-0l-scv6-8at-340-hp",
+                "generationId": "land-rover-discovery-discovery-2013",
+                "label": "3.0L SCV6 8AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2998,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-2009",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-2009-2-7l-td-v6-6at-awd-190-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "2.7L TD V6 6AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 190,
+                "torqueNm": 441,
+                "transmission": "6-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2009-2-7l-td-v6-6mt-awd-190-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "2.7L TD V6 6MT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 190,
+                "torqueNm": 441,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2009-3-0l-td-v6-8at-awd-211-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "3.0L TD V6 8AT AWD (211 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 211,
+                "torqueNm": 521,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2009-3-0l-td-v6-6at-awd-245-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "3.0L TD V6 6AT AWD (245 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 245,
+                "torqueNm": 601,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2009-3-0l-sd-v6-8at-awd-256-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "3.0L SD V6 8AT AWD (256 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 256,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2009-4-0l-v6-6at-awd-218-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "4.0L V6 6AT AWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3999,
+                "powerHp": 218,
+                "torqueNm": 361,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2009-5-0l-v8-6at-awd-375-hp",
+                "generationId": "land-rover-discovery-discovery-2009",
+                "label": "5.0L V8 6AT AWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999.7,
+                "powerHp": 375,
+                "torqueNm": 508,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-2004",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-2004-2-7l-td-6mt-awd-190-hp",
+                "generationId": "land-rover-discovery-discovery-2004",
+                "label": "2.7L Td 6MT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 190,
+                "torqueNm": 445,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2004-4-0l-v8-6at-awd-219-hp",
+                "generationId": "land-rover-discovery-discovery-2004",
+                "label": "4.0L V8 6AT AWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4009,
+                "powerHp": 219,
+                "torqueNm": 365,
+                "transmission": "6-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2004-4-4l-v8-6at-awd-305-hp",
+                "generationId": "land-rover-discovery-discovery-2004",
+                "label": "4.4L V8 6AT AWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4394,
+                "powerHp": 305,
+                "torqueNm": 427,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-2002",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-2002-2-5-td5",
+                "generationId": "land-rover-discovery-discovery-2002",
+                "label": "2.5 Td5",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2495,
+                "powerHp": 137,
+                "torqueNm": 340,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-2002-4-0-v8",
+                "generationId": "land-rover-discovery-discovery-2002",
+                "label": "4.0 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 185,
+                "torqueNm": 340,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-1999",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-1999-2-5-td5",
+                "generationId": "land-rover-discovery-discovery-1999",
+                "label": "2.5 Td5",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2495,
+                "powerHp": 137,
+                "torqueNm": 300,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-1999-3-9-v8",
+                "generationId": "land-rover-discovery-discovery-1999",
+                "label": "3.9 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3947,
+                "powerHp": 185,
+                "torqueNm": 340,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-1994",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-1994-2-5",
+                "generationId": "land-rover-discovery-discovery-1994",
+                "label": "2.5",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 113,
+                "torqueNm": 265,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-1994-3-9-v8",
+                "generationId": "land-rover-discovery-discovery-1994",
+                "label": "3.9 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3947,
+                "powerHp": 185,
+                "torqueNm": 314,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-1994-2",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-1994-2-2-5l-tdi-5mt-awd-113-hp",
+                "generationId": "land-rover-discovery-discovery-1994-2",
+                "label": "2.5L TDI 5MT AWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 113,
+                "torqueNm": 265,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-1994-2-2-5l-tdi-4at-awd-122-hp",
+                "generationId": "land-rover-discovery-discovery-1994-2",
+                "label": "2.5L TDI 4AT AWD (122 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 122,
+                "torqueNm": 300,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-1994-2-4-0l-v8-5mt-awd-185-hp",
+                "generationId": "land-rover-discovery-discovery-1994-2",
+                "label": "4.0L V8 5MT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3947,
+                "powerHp": 185,
+                "torqueNm": 314,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-1990",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-1990-2-5l-tdi-5mt-awd-113-hp",
+                "generationId": "land-rover-discovery-discovery-1990",
+                "label": "2.5L TDI 5MT AWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 113,
+                "torqueNm": 265,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-1990-3-5l-v8-5mt-awd-155-hp",
+                "generationId": "land-rover-discovery-discovery-1990",
+                "label": "3.5L V8 5MT AWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3528,
+                "powerHp": 155,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-discovery-1990-2",
+            "modelId": "land-rover-discovery",
+            "name": "Discovery (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "land-rover-discovery-discovery-1990-2-2-5l-5mt-awd-113-hp",
+                "generationId": "land-rover-discovery-discovery-1990-2",
+                "label": "2.5L 5MT AWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2495,
+                "powerHp": 113,
+                "torqueNm": 264,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-discovery-1990-2-3-5l-v8-5mt-awd-155-hp",
+                "generationId": "land-rover-discovery-discovery-1990-2",
+                "label": "3.5L V8 5MT AWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3528,
+                "powerHp": 155,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-discovery-sport",
+        "makeId": "land-rover",
+        "name": "Discovery Sport",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "land-rover-discovery-sport-discovery-sport-2019",
+            "modelId": "land-rover-discovery-sport",
+            "name": "Discovery Sport (2019)",
+            "yearStart": 2019,
+            "engines": [
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2019-2-0l-d150-9at-awd-150-hp-5-seat",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2019",
+                "label": "2.0L D150 9AT AWD (150 HP) 5-Seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2019-2-0l-d150-9at-awd-150-hp-7-seat",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2019",
+                "label": "2.0L D150 9AT AWD (150 HP) 7-Seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2019-2-0l-d150-6mt-fwd-150-hp-5-seat",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2019",
+                "label": "2.0L D150 6MT FWD (150 HP) 5-Seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2019-2-0l-d150-6mt-fwd-150-hp-7-seat",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2019",
+                "label": "2.0L D150 6MT FWD (150 HP) 7-Seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2019-2-0l-d180-9at-awd-180-hp-5-seat",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2019",
+                "label": "2.0L D180 9AT AWD (180 HP) 5-Seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2019-2-0l-d180-9at-awd-180-hp-7-seat",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2019",
+                "label": "2.0L D180 9AT AWD (180 HP) 7-Seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-discovery-sport-discovery-sport-2014",
+            "modelId": "land-rover-discovery-sport",
+            "name": "Discovery Sport (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2014-2-2l-td4-6mt-awd-150-hp",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2014",
+                "label": "2.2L TD4 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2014-2-2l-td4-9at-awd-150-hp",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2014",
+                "label": "2.2L TD4 9AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2014-2-2l-sd4-6mt-awd-190-hp",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2014",
+                "label": "2.2L SD4 6MT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 189,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2014-2-2l-sd4-9at-awd-190-hp",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2014",
+                "label": "2.2L SD4 9AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2014-2-0l-si4-9at-awd-290-hp",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2014",
+                "label": "2.0L Si4 9AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 290,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-discovery-sport-discovery-sport-2014-2-0l-si4-9at-awd-240-hp",
+                "generationId": "land-rover-discovery-sport-discovery-sport-2014",
+                "label": "2.0L Si4 9AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-discovery-svx",
+        "makeId": "land-rover",
+        "name": "Discovery SVX",
+        "yearStart": 2018,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "land-rover-discovery-svx-discovery-svx-2018",
+            "modelId": "land-rover-discovery-svx",
+            "name": "Discovery SVX (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "land-rover-discovery-svx-discovery-svx-2018-5-0l-v8-8at-525-hp",
+                "generationId": "land-rover-discovery-svx-discovery-svx-2018",
+                "label": "5.0L V8 8AT (525 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 525,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-freelander",
+        "makeId": "land-rover",
+        "name": "Freelander",
+        "yearStart": 1998,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "land-rover-freelander-freelander-2009",
+            "modelId": "land-rover-freelander",
+            "name": "Freelander (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "land-rover-freelander-freelander-2009-2-2l-td4-6at-awd-150-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.2L TD4 6AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-2-2l-td4-6mt-awd-150-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.2L TD4 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-2-2l-ed4-6mt-fwd-150-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.2L eD4 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-2-2l-td4-6at-awd-160-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.2L TD4 6AT AWD (160 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 160,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-2-2l-td4-6mt-awd-160-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.2L TD4 6MT AWD (160 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 160,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-2-2l-sd4-6at-awd-190-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.2L SD4 6AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-2-0l-si4-gtdi-4wd-6at-240-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "2.0L Si4 GTDi 4WD 6AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2009-3-2l-6at-awd-230-hp",
+                "generationId": "land-rover-freelander-freelander-2009",
+                "label": "3.2L 6AT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3192,
+                "powerHp": 232,
+                "torqueNm": 317,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-freelander-freelander-2006",
+            "modelId": "land-rover-freelander",
+            "name": "Freelander (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "land-rover-freelander-freelander-2006-2-2l-6at-awd-160-hp",
+                "generationId": "land-rover-freelander-freelander-2006",
+                "label": "2.2L 6AT AWD (160 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 160,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2006-2-2l-6mt-awd-160-hp",
+                "generationId": "land-rover-freelander-freelander-2006",
+                "label": "2.2L 6MT AWD (160 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 160,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2006-3-2l-6at-awd-233-hp",
+                "generationId": "land-rover-freelander-freelander-2006",
+                "label": "3.2L 6AT AWD (233 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3192,
+                "powerHp": 233,
+                "torqueNm": 317,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-freelander-freelander-2003",
+            "modelId": "land-rover-freelander",
+            "name": "Freelander (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "land-rover-freelander-freelander-2003-2-0l-td4-5mt-awd-112-hp",
+                "generationId": "land-rover-freelander-freelander-2003",
+                "label": "2.0L Td4 5MT AWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 112,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2003-1-8i-5mt-awd-117-hp",
+                "generationId": "land-rover-freelander-freelander-2003",
+                "label": "1.8i 5MT AWD (117 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 117,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2003-2-5i-v6-5at-awd-177-hp",
+                "generationId": "land-rover-freelander-freelander-2003",
+                "label": "2.5i V6 5AT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-freelander-freelander-2000",
+            "modelId": "land-rover-freelander",
+            "name": "Freelander (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "land-rover-freelander-freelander-2000-2-0l-td4-5mt-awd-112-hp",
+                "generationId": "land-rover-freelander-freelander-2000",
+                "label": "2.0L Td4 5MT AWD (112 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1951,
+                "powerHp": 112,
+                "torqueNm": 260,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2000-1-8i-5mt-awd-117-hp",
+                "generationId": "land-rover-freelander-freelander-2000",
+                "label": "1.8i 5MT AWD (117 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 117,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-2000-2-5i-v6-5at-awd-177-hp",
+                "generationId": "land-rover-freelander-freelander-2000",
+                "label": "2.5i V6 5AT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-freelander-freelander-1998",
+            "modelId": "land-rover-freelander",
+            "name": "Freelander (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "land-rover-freelander-freelander-1998-2-0d-5mt-awd-97-hp",
+                "generationId": "land-rover-freelander-freelander-1998",
+                "label": "2.0d 5MT AWD (97 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 98,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-1998-1-8i-5mt-awd-120-hp",
+                "generationId": "land-rover-freelander-freelander-1998",
+                "label": "1.8i 5MT AWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 120,
+                "torqueNm": 165,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-freelander-freelander-1998-2-5i-v6-4at-awd-177-hp",
+                "generationId": "land-rover-freelander-freelander-1998",
+                "label": "2.5i V6 4AT AWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 177,
+                "torqueNm": 240,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover",
+        "makeId": "land-rover",
+        "name": "Range Rover",
+        "yearStart": 1988,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-range-rover-2026",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2026-118-5-kwh-550-hp",
+                "generationId": "land-rover-range-rover-range-rover-2026",
+                "label": "118.5 kWh (550 HP)",
+                "fuelType": "Electric",
+                "powerHp": 550,
+                "transmission": "1-automatic speed"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-2021",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2021-4-4l-v8-p530-8at-awd-530-hp",
+                "generationId": "land-rover-range-rover-range-rover-2021",
+                "label": "4.4L V8 P530 8AT AWD (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 530,
+                "torqueNm": 750,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2021-3-0l-p360-8at-awd-360-hp",
+                "generationId": "land-rover-range-rover-range-rover-2021",
+                "label": "3.0L P360 8AT AWD (360 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 360,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2021-3-0l-p400-8at-awd-400-hp",
+                "generationId": "land-rover-range-rover-range-rover-2021",
+                "label": "3.0L P400 8AT AWD (400 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 400,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2021-3-0l-d350-8at-awd-350-hp",
+                "generationId": "land-rover-range-rover-range-rover-2021",
+                "label": "3.0L D350 8AT AWD (350 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 350,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-2017",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2017-3-0l-v6-8at-awd-258-hp",
+                "generationId": "land-rover-range-rover-range-rover-2017",
+                "label": "3.0L V6 8AT AWD (258 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2017-4-4l-v8-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-range-rover-2017",
+                "label": "4.4L V8 8AT AWD (340 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 4367,
+                "powerHp": 340,
+                "torqueNm": 740,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2017-3-0l-v6-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-range-rover-2017",
+                "label": "3.0L V6 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2017-5-0l-v8-8at-awd-525-hp",
+                "generationId": "land-rover-range-rover-range-rover-2017",
+                "label": "5.0L V8 8AT AWD (525 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 525,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2017-5-0l-v8-8at-awd-565-hp",
+                "generationId": "land-rover-range-rover-range-rover-2017",
+                "label": "5.0L V8 8AT AWD (565 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 565,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-2013",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2013-3-0l-tdv6-8at-awd-258-hp",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "3.0L TDV6 8AT AWD (258 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 601,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2013-3-0l-v6-8at-awd-258-hp-biturbo",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "3.0L V6 8AT AWD (258 HP) biturbo",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 601,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2013-4-4l-v8-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "4.4L V8 8AT AWD (340 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 4367,
+                "powerHp": 340,
+                "torqueNm": 700,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2013-3-0l-sc-v6-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "3.0L SC V6 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2013-5-0l-v8-8at-awd-375-hp",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "5.0L V8 8AT AWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999,
+                "powerHp": 375,
+                "torqueNm": 508,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2013-5-0l-sc-v8-8at-awd-510-hp",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "5.0L SC V8 8AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999.7,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2013-3-0l-v6-hybrid-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-range-rover-2013",
+                "label": "3.0L V6 Hybrid 8AT AWD (340 HP)",
+                "fuelType": "Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 292,
+                "torqueNm": 601,
+                "transmission": "8-Speed automatic ZF 8HP70",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-2009",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2009-3-6l-v8-6at-awd-272-hp",
+                "generationId": "land-rover-range-rover-range-rover-2009",
+                "label": "3.6L V8 6AT AWD (272 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 3628,
+                "powerHp": 272,
+                "torqueNm": 629,
+                "transmission": "6-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2009-4-4l-v8-6at-awd-313-hp",
+                "generationId": "land-rover-range-rover-range-rover-2009",
+                "label": "4.4L V8 6AT AWD (313 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 4367,
+                "powerHp": 313,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2009-5-0l-v8-6at-awd-307-hp",
+                "generationId": "land-rover-range-rover-range-rover-2009",
+                "label": "5.0L V8 6AT AWD (307 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4394,
+                "powerHp": 307,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2009-5-0l-v8-sc-6at-awd-510-hp",
+                "generationId": "land-rover-range-rover-range-rover-2009",
+                "label": "5.0L V8 SC 6AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-2005",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2005-2-9l-td-v6-5at-awd-177-hp",
+                "generationId": "land-rover-range-rover-range-rover-2005",
+                "label": "2.9L TD V6 5AT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2926,
+                "powerHp": 177,
+                "torqueNm": 390,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2005-3-6l-td-v8-5at-awd-272-hp",
+                "generationId": "land-rover-range-rover-range-rover-2005",
+                "label": "3.6L TD V8 5AT AWD (272 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 3630,
+                "powerHp": 272,
+                "torqueNm": 640,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2005-4-2l-v8-supercharged-5at-awd-396-hp",
+                "generationId": "land-rover-range-rover-range-rover-2005",
+                "label": "4.2L V8 Supercharged 5AT AWD (396 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 396,
+                "torqueNm": 560,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2005-4-4l-v8-5at-awd-306-hp",
+                "generationId": "land-rover-range-rover-range-rover-2005",
+                "label": "4.4L V8 5AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4398,
+                "powerHp": 306,
+                "torqueNm": 425,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-2002",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-2002-2-9l-v6-td-5at-awd-177-hp",
+                "generationId": "land-rover-range-rover-range-rover-2002",
+                "label": "2.9L V6 TD 5AT AWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2926,
+                "powerHp": 177,
+                "torqueNm": 254,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-2002-4-4l-v8-5at-awd-286-hp",
+                "generationId": "land-rover-range-rover-range-rover-2002",
+                "label": "4.4L V8 5AT AWD (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4398,
+                "powerHp": 286,
+                "torqueNm": 440,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-1994",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-1994-2-5l-d-4at-awd-136-hp",
+                "generationId": "land-rover-range-rover-range-rover-1994",
+                "label": "2.5L D 4AT AWD (136 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 136,
+                "torqueNm": 270,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1994-2-5l-d-5mt-awd-136-hp",
+                "generationId": "land-rover-range-rover-range-rover-1994",
+                "label": "2.5L D 5MT AWD (136 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 136,
+                "torqueNm": 270,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1994-4-0l-v8-4at-awd-185-hp",
+                "generationId": "land-rover-range-rover-range-rover-1994",
+                "label": "4.0L V8 4AT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 185,
+                "torqueNm": 340,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1994-4-0l-v8-5mt-awd-185-hp",
+                "generationId": "land-rover-range-rover-range-rover-1994",
+                "label": "4.0L V8 5MT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 185,
+                "torqueNm": 340,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1994-4-0l-v8-5mt-awd-190-hp",
+                "generationId": "land-rover-range-rover-range-rover-1994",
+                "label": "4.0L V8 5MT AWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 190,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1994-4-5l-v8-4at-awd-226-hp",
+                "generationId": "land-rover-range-rover-range-rover-1994",
+                "label": "4.5L V8 4AT AWD (226 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4554,
+                "powerHp": 226,
+                "torqueNm": 241,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-1988",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-1988-2-5l-tdi-awd-113-hp",
+                "generationId": "land-rover-range-rover-range-rover-1988",
+                "label": "2.5L TDI AWD (113 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2500,
+                "powerHp": 113,
+                "torqueNm": 265,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1988-2-5l-td-5mt-awd-121-hp",
+                "generationId": "land-rover-range-rover-range-rover-1988",
+                "label": "2.5L TD 5MT AWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2500,
+                "powerHp": 121,
+                "torqueNm": 284,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1988-3-5l-v8-5mt-awd-167-hp",
+                "generationId": "land-rover-range-rover-range-rover-1988",
+                "label": "3.5L V8 5MT AWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3528,
+                "powerHp": 167,
+                "torqueNm": 279,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-1988-3-9l-v8-5mt-awd-185-hp",
+                "generationId": "land-rover-range-rover-range-rover-1988",
+                "label": "3.9L V8 5MT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3950,
+                "powerHp": 185,
+                "torqueNm": 313,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-range-rover-3-doors-1988",
+            "modelId": "land-rover-range-rover",
+            "name": "Range Rover 3 Doors (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-range-rover-3-doors-1988-2-5l-td-5mt-awd-121-hp",
+                "generationId": "land-rover-range-rover-range-rover-3-doors-1988",
+                "label": "2.5L TD 5MT AWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2500,
+                "powerHp": 121,
+                "torqueNm": 284,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-3-doors-1988-3-9l-v8-5mt-awd-121-hp",
+                "generationId": "land-rover-range-rover-range-rover-3-doors-1988",
+                "label": "3.9L V8 5MT AWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 3947,
+                "powerHp": 121,
+                "torqueNm": 284,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-range-rover-3-doors-1988-3-5l-v8-5mt-awd-167-hp",
+                "generationId": "land-rover-range-rover-range-rover-3-doors-1988",
+                "label": "3.5L V8 5MT AWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3528,
+                "powerHp": 167,
+                "torqueNm": 279,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-evoque",
+        "makeId": "land-rover",
+        "name": "Range Rover Evoque",
+        "yearStart": 2011,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-2-0l-d165-6mt-fwd-163-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "2.0L D165 6MT FWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-1-5l-p160-mhev-8at-fwd-160-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "1.5L P160 MHEV 8AT FWD (160 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1498,
+                "powerHp": 160,
+                "torqueNm": 260,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-2-0l-p200-mhev-9at-awd-200-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "2.0L P200 MHEV 9AT AWD (200 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 200,
+                "torqueNm": 320,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-2-0l-p250-mhev-9at-awd-249-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "2.0L P250 MHEV 9AT AWD (249 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 249,
+                "torqueNm": 365,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-2-0l-d165-mhev-9at-awd-163-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "2.0L D165 MHEV 9AT AWD (163 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-2-0l-d200-mhev-9at-awd-204-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "2.0L D200 MHEV 9AT AWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2023-1-5l-p300e-phev-8at-awd-309-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2023",
+                "label": "1.5L P300e PHEV 8AT AWD (309 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 3,
+                "displacementCc": 1498,
+                "powerHp": 200,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-td4-6mt-fwd-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Td4 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-1-5l-p160-8at-fwd-160-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "1.5L P160 8AT FWD (160 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 160,
+                "torqueNm": 260,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-si4-9at-awd-200-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Si4 9AT AWD (200 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-si4-9at-awd-249-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Si4 9AT AWD (249 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 249,
+                "torqueNm": 365,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-si4-9at-awd-300-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Si4 9AT AWD (300 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-d165-9at-awd-163-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L D165 9AT AWD (163 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-d165-6mt-fwd-163-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L D165 6MT FWD (163 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-d200-9at-awd-204-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L D200 9AT AWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-td4-9at-awd-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Td4 9AT AWD (150 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-td4-9at-awd-180-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Td4 9AT AWD (180 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2018-2-0l-sd4-9at-awd-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2018",
+                "label": "2.0L Sd4 9AT AWD (240 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque Convertible (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016-2-0l-td4-9at-awd-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016",
+                "label": "2.0L TD4 9AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016-2-0l-td4-9at-awd-180-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016",
+                "label": "2.0L TD4 9AT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016-2-0l-si4-9at-awd-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-convertible-2016",
+                "label": "2.0L Si4 9AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-2015",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-0l-ed4-2wd-6mt-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015",
+                "label": "2.0L eD4 2WD 6MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-0l-td4-4wd-6mt-180-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015",
+                "label": "2.0L TD4 4WD 6MT (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-0l-td4-4wd-9at-180-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015",
+                "label": "2.0L TD4 4WD 9AT (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-0l-si4-4wd-9at-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015",
+                "label": "2.0L Si4 4WD 9AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-2-0l-ed4-2wd-6mt-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015-2",
+                "label": "2.0L eD4 2WD 6MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-2-0l-td4-4wd-6mt-180-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015-2",
+                "label": "2.0L TD4 4WD 6MT (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-2-0l-td4-4wd-9at-180-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015-2",
+                "label": "2.0L TD4 4WD 9AT (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2015-2-2-0l-si4-4wd-9at-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2015-2",
+                "label": "2.0L Si4 4WD 9AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2l-td4-4wd-6at-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.2L TD4 4WD 6AT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2l-td4-4wd-6mt-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.2L TD4 4WD 6MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2l-6mt-fwd-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.2L 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2l-sd4-4wd-6at-190-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.2L SD4 4WD 6AT (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2l-sd4-4wd-6mt-190-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.2L SD4 4WD 6MT (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2l-sd4-4wd-9at-190-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.2L SD4 4WD 9AT (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-0l-si4-4wd-6at-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.0L Si4 4WD 6AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-0l-si4-4wd-9at-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011",
+                "label": "2.0L Si4 4WD 9AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+            "modelId": "land-rover-range-rover-evoque",
+            "name": "Range Rover Evoque (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-2l-td4-4wd-6at-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.2L TD4 4WD 6AT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-2l-td4-4wd-6mt-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.2L TD4 4WD 6MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-2l-2wd-6mt-150-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.2L 2WD 6MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-2l-sd4-4wd-6at-190-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.2L SD4 4WD 6AT (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-2l-sd4-4wd-6mt-190-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.2L SD4 4WD 6MT (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-2l-sd4-4wd-9at-190-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.2L SD4 4WD 9AT (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 420,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-0l-si4-4wd-6at-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.0L Si4 4WD 6AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-evoque-range-rover-evoque-2011-2-2-0l-si4-4wd-9at-240-hp",
+                "generationId": "land-rover-range-rover-evoque-range-rover-evoque-2011-2",
+                "label": "2.0L Si4 4WD 9AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-l",
+        "makeId": "land-rover",
+        "name": "Range Rover L",
+        "yearStart": 2014,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-l-range-rover-l-2014",
+            "modelId": "land-rover-range-rover-l",
+            "name": "Range Rover L (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-l-range-rover-l-2014-3-0l-tdv6-8at-awd-258-hp",
+                "generationId": "land-rover-range-rover-l-range-rover-l-2014",
+                "label": "3.0L TDV6 8AT AWD (258 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 601,
+                "transmission": "8-speed Automatic Transmission with Terrain Response",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-l-range-rover-l-2014-4-4l-sdv8-8at-awd-339-hp",
+                "generationId": "land-rover-range-rover-l-range-rover-l-2014",
+                "label": "4.4L SDV8 8AT AWD (339 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 4367,
+                "powerHp": 340,
+                "torqueNm": 700,
+                "transmission": "8-speed Automatic Transmission with Terrain Response",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-l-range-rover-l-2014-5-0l-sc-v8-8at-awd-510-hp",
+                "generationId": "land-rover-range-rover-l-range-rover-l-2014",
+                "label": "5.0L SC V8 8AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "8-speed Automatic Transmission with Terrain Response",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-phev",
+        "makeId": "land-rover",
+        "name": "Range Rover PHEV",
+        "yearStart": 2013,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-phev-range-rover-phev-2017",
+            "modelId": "land-rover-range-rover-phev",
+            "name": "Range Rover PHEV (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-phev-range-rover-phev-2017-2-0l-p400e-8at-awd-404-hp",
+                "generationId": "land-rover-range-rover-phev-range-rover-phev-2017",
+                "label": "2.0L P400e 8AT AWD (404 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-phev-range-rover-phev-2013",
+            "modelId": "land-rover-range-rover-phev",
+            "name": "Range Rover PHEV (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-phev-range-rover-phev-2013-3-0l-v6-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-phev-range-rover-phev-2013",
+                "label": "3.0L V6 8AT AWD (340 HP)",
+                "fuelType": "Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 292,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-sport",
+        "makeId": "land-rover",
+        "name": "Range Rover Sport",
+        "yearStart": 2005,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2023",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2023-4-4l-v8-mhev-8at-awd-635-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2023",
+                "label": "4.4L V8 MHEV 8AT AWD (635 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 635,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2023-p550e-3-0l-8at-awd-550-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2023",
+                "label": "P550e 3.0L 8AT AWD (550 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "powerHp": 550,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2022",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-p530-4-4l-v8-8at-awd-530-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "P530 4.4L V8 8AT AWD (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4395,
+                "powerHp": 530,
+                "torqueNm": 750,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-p400-3-0l-phev-8at-awd-395-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "P400 3.0L PHEV 8AT AWD (395 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 395,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-p440e-3-0l-phev-8at-awd-434-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "P440e 3.0L PHEV 8AT AWD (434 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 395,
+                "torqueNm": 620,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-p510e-3-0l-phev-8at-awd-503-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "P510e 3.0L PHEV 8AT AWD (503 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 503,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-d250-3-0l-8at-awd-245-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "D250 3.0L 8AT AWD (245 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 245,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-d300-3-0l-8at-awd-296-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "D300 3.0L 8AT AWD (296 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 296,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-d350-3-0l-8at-awd-345-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "D350 3.0L 8AT AWD (345 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 345,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2022-p550e-phev-8at-awd-550-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2022",
+                "label": "P550e PHEV 8AT AWD (550 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2019",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2019-3-0l-v6-awd-400-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2019",
+                "label": "3.0L V6 AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 400,
+                "torqueNm": 450,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2017",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2017-2-0l-8at-awd-240-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2017",
+                "label": "2.0L 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2017-3-0l-v6-8at-awd-258-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2017",
+                "label": "3.0L V6 8AT AWD (258 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2017-3-0l-v6-8at-awd-306-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2017",
+                "label": "3.0L V6 8AT AWD (306 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 306,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2013",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-3-0l-tdv6-8at-awd-258-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "3.0L TDV6 8AT AWD (258 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-3-0l-tdv6-8at-awd-258-hp-biturbo",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "3.0L TDV6 8AT AWD (258 HP) biturbo",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 258,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-3-0l-sdv6-8at-awd-292-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "3.0L SDV6 8AT AWD (292 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 292,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-3-0l-sdv6-8at-awd-306-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "3.0L SDV6 8AT AWD (306 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 306,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-4-4l-tdv8-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "4.4L TDV8 8AT AWD (340 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 4367,
+                "powerHp": 340,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-3-0l-v6-sc-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "3.0L V6 SC 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-5-0l-sc-v8-8at-awd-510-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "5.0L SC V8 8AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-5-0l-svr-v8-8at-awd-550-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "5.0L SVR V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999,
+                "powerHp": 551,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2013-3-0l-hybrid-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2013",
+                "label": "3.0L Hybrid 8AT AWD (340 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 292,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2009",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2009-3-0l-tdv6-8at-awd-211-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2009",
+                "label": "3.0L TDV6 8AT AWD (211 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 211,
+                "torqueNm": 521,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2009-3-0l-tdv6-6at-awd-245-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2009",
+                "label": "3.0L TDV6 6AT AWD (245 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 245,
+                "torqueNm": 601,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2009-3-0l-tdv6-8at-awd-256-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2009",
+                "label": "3.0L TDV6 8AT AWD (256 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 256,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2009-3-6l-tdv8-6at-awd-272-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2009",
+                "label": "3.6L TDV8 6AT AWD (272 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 3628,
+                "powerHp": 272,
+                "torqueNm": 640,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2009-5-0l-v8-6at-awd-375-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2009",
+                "label": "5.0L V8 6AT AWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999.7,
+                "powerHp": 375,
+                "torqueNm": 510,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2009-5-0l-v8-supercharged-6at-awd-510-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2009",
+                "label": "5.0L V8 Supercharged 6AT AWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999.7,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-range-rover-sport-2005",
+            "modelId": "land-rover-range-rover-sport",
+            "name": "Range Rover Sport (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2005-2-7l-tdv6-6at-awd-190-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2005",
+                "label": "2.7L TDV6 6AT AWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 190,
+                "torqueNm": 440,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2005-3-6l-tdv8-6at-awd-272-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2005",
+                "label": "3.6L TDV8 6AT AWD (272 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 3630,
+                "powerHp": 272,
+                "torqueNm": 640,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2005-4-2l-v8-sc-6at-awd-390-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2005",
+                "label": "4.2L V8 SC 6AT AWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4197,
+                "powerHp": 396,
+                "torqueNm": 556,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-sport-range-rover-sport-2005-4-4l-v8-6at-awd-300-hp",
+                "generationId": "land-rover-range-rover-sport-range-rover-sport-2005",
+                "label": "4.4L V8 6AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4394,
+                "powerHp": 305,
+                "torqueNm": 427,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-sport-phev",
+        "makeId": "land-rover",
+        "name": "Range Rover Sport PHEV",
+        "yearStart": 2017,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-sport-phev-range-rover-sport-phev-2017",
+            "modelId": "land-rover-range-rover-sport-phev",
+            "name": "Range Rover Sport PHEV (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-phev-range-rover-sport-phev-2017-2-0l-p400e-8at-awd-404-hp",
+                "generationId": "land-rover-range-rover-sport-phev-range-rover-sport-phev-2017",
+                "label": "2.0L P400e 8AT AWD (404 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2000,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-sport-svr",
+        "makeId": "land-rover",
+        "name": "Range Rover Sport SVR",
+        "yearStart": 2015,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-sport-svr-range-rover-sport-svr-2017",
+            "modelId": "land-rover-range-rover-sport-svr",
+            "name": "Range Rover Sport SVR (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-svr-range-rover-sport-svr-2017-5-0l-v8-8at-awd-575-hp",
+                "generationId": "land-rover-range-rover-sport-svr-range-rover-sport-svr-2017",
+                "label": "5.0L V8 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "land-rover-range-rover-sport-svr-range-rover-sport-svr-2015",
+            "modelId": "land-rover-range-rover-sport-svr",
+            "name": "Range Rover Sport SVR (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-sport-svr-range-rover-sport-svr-2015-5-0l-v8-8at-awd-551-hp",
+                "generationId": "land-rover-range-rover-sport-svr-range-rover-sport-svr-2015",
+                "label": "5.0L V8 8AT AWD (551 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999,
+                "powerHp": 551,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-rover-range-rover-velar",
+        "makeId": "land-rover",
+        "name": "Range Rover Velar",
+        "yearStart": 2017,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "land-rover-range-rover-velar-range-rover-velar-2017",
+            "modelId": "land-rover-range-rover-velar",
+            "name": "Range Rover Velar (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-d-200-2-0l-8at-awd-204-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "D 200 2.0L 8AT AWD (204 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-d-180-2-0l-8at-awd-180-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "D 180 2.0L 8AT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-d-240-2-0l-8at-awd-240-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "D 240 2.0L 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p-340-3-0l-v6-8at-awd-300-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P 340 3.0L V6 8AT AWD (300 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 300,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-d-300-3-0l-8at-awd-300-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "D 300 3.0L 8AT AWD (300 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 300,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p-250-2-0l-8at-awd-250-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P 250 2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p250-8at-awd-250-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P250 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p-380-3-0l-v6-8at-awd-380-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P 380 3.0L V6 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p400e-8at-awd-404-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P400e 8AT AWD (404 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 404,
+                "torqueNm": 640,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p340-8at-awd-340-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P340 8AT AWD (340 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 480,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-p400-8at-awd-400-hp",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "P400 8AT AWD (400 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 400,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-d-200-2-0l-8at-awd-204-hp-2",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "D 200 2.0L 8AT AWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "land-rover-range-rover-velar-range-rover-velar-2017-d-300-3-0l-8at-awd-300-hp-2",
+                "generationId": "land-rover-range-rover-velar-range-rover-velar-2017",
+                "label": "D 300 3.0L 8AT AWD (300 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 300,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

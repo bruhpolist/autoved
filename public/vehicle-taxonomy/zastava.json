@@ -1,0 +1,56 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "zastava",
+    "group": "zastava",
+    "name": "Zastava",
+    "models": [
+      {
+        "id": "zastava-101",
+        "makeId": "zastava",
+        "name": "101",
+        "yearStart": 1971,
+        "yearEnd": 2008,
+        "generations": []
+      },
+      {
+        "id": "zastava-128",
+        "makeId": "zastava",
+        "name": "128",
+        "yearStart": 1980,
+        "yearEnd": 2003,
+        "generations": []
+      },
+      {
+        "id": "zastava-750",
+        "makeId": "zastava",
+        "name": "750",
+        "yearStart": 1955,
+        "yearEnd": 1985,
+        "generations": []
+      },
+      {
+        "id": "zastava-florida",
+        "makeId": "zastava",
+        "name": "Florida",
+        "yearStart": 1988,
+        "yearEnd": 2008,
+        "generations": []
+      },
+      {
+        "id": "zastava-koral",
+        "makeId": "zastava",
+        "name": "Koral",
+        "yearStart": 1980,
+        "yearEnd": 2008,
+        "generations": []
+      }
+    ]
+  }
+}

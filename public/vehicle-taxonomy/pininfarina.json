@@ -1,0 +1,67 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "pininfarina",
+    "group": "pininfarina",
+    "name": "Pininfarina",
+    "models": [
+      {
+        "id": "pininfarina-b95",
+        "makeId": "pininfarina",
+        "name": "B95",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "pininfarina-b95-b95-2023",
+            "modelId": "pininfarina-b95",
+            "name": "B95 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "pininfarina-b95-b95-2023-120-kwh-1900-hp",
+                "generationId": "pininfarina-b95-b95-2023",
+                "label": "120 KWh (1900 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1900,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pininfarina-battista",
+        "makeId": "pininfarina",
+        "name": "Battista",
+        "yearStart": 2019,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "pininfarina-battista-battista-2019",
+            "modelId": "pininfarina-battista",
+            "name": "Battista (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "pininfarina-battista-battista-2019-120-kwh-1904-hp",
+                "generationId": "pininfarina-battista-battista-2019",
+                "label": "120 KWh (1904 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1904,
+                "transmission": "1-Automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "santana",
+    "group": "santana",
+    "name": "Santana",
+    "models": [
+      {
+        "id": "santana-300-350",
+        "makeId": "santana",
+        "name": "300 - 350",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "santana-300-350-300-350-2005",
+            "modelId": "santana-300-350",
+            "name": "300 - 350 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "santana-300-350-300-350-2005-300-5mt-awd-90-hp",
+                "generationId": "santana-300-350-300-350-2005",
+                "label": "300 5MT AWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 90,
+                "torqueNm": 214,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "santana-300-350-300-350-2005-350-5mt-awd-90-hp",
+                "generationId": "santana-300-350-300-350-2005",
+                "label": "350 5MT AWD (90 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1560,
+                "powerHp": 90,
+                "torqueNm": 214,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "santana-ps-10-pickup",
+        "makeId": "santana",
+        "name": "PS 10 Pickup",
+        "yearStart": 2003,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "santana-ps-10-pickup-ps-10-pickup-2003",
+            "modelId": "santana-ps-10-pickup",
+            "name": "PS 10 Pickup (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "santana-ps-10-pickup-ps-10-pickup-2003-2-8l-td-5mt-awd-125-hp",
+                "generationId": "santana-ps-10-pickup-ps-10-pickup-2003",
+                "label": "2.8L TD 5MT AWD (125 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2798,
+                "powerHp": 125,
+                "torqueNm": 275,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "santana-ps-10-plus",
+        "makeId": "santana",
+        "name": "PS 10 Plus",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "santana-ps-10-plus-ps-10-plus-2002",
+            "modelId": "santana-ps-10-plus",
+            "name": "PS 10 Plus (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "santana-ps-10-plus-ps-10-plus-2002-2-8l-td-5mt-awd-125-hp",
+                "generationId": "santana-ps-10-plus-ps-10-plus-2002",
+                "label": "2.8L TD 5MT AWD (125 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2798,
+                "powerHp": 125,
+                "torqueNm": 275,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "santana-ps-10-shortline",
+        "makeId": "santana",
+        "name": "PS 10 Shortline",
+        "yearStart": 2006,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "santana-ps-10-shortline-ps-10-shortline-2006",
+            "modelId": "santana-ps-10-shortline",
+            "name": "PS 10 Shortline (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "santana-ps-10-shortline-ps-10-shortline-2006-2-8l-td-5mt-awd-125-hp",
+                "generationId": "santana-ps-10-shortline-ps-10-shortline-2006",
+                "label": "2.8L TD 5MT AWD (125 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2798,
+                "powerHp": 125,
+                "torqueNm": 275,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

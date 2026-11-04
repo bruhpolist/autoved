@@ -1,0 +1,3239 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "gmc",
+    "group": "gmc",
+    "name": "GMC",
+    "models": [
+      {
+        "id": "gmc-acadia",
+        "makeId": "gmc",
+        "name": "Acadia",
+        "yearStart": 2007,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "gmc-acadia-acadia-2019",
+            "modelId": "gmc-acadia",
+            "name": "Acadia (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "gmc-acadia-acadia-2019-2-0l-9at-awd-230-hp",
+                "generationId": "gmc-acadia-acadia-2019",
+                "label": "2.0L 9AT AWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1986,
+                "powerHp": 230,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic Hydra-Matic 9T65",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2019-2-0l-9at-fwd-230-hp",
+                "generationId": "gmc-acadia-acadia-2019",
+                "label": "2.0L 9AT FWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1986,
+                "powerHp": 230,
+                "torqueNm": 350,
+                "transmission": "9-Speed automatic Hydra-Matic 9T65",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2019-2-5l-vvt-9at-awd-193-hp",
+                "generationId": "gmc-acadia-acadia-2019",
+                "label": "2.5L VVT 9AT AWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 193,
+                "torqueNm": 255,
+                "transmission": "9-Speed automatic Hydra-Matic 9T65",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2019-3-6l-v6-vvt-9at-awd-310-hp",
+                "generationId": "gmc-acadia-acadia-2019",
+                "label": "3.6L V6 VVT 9AT AWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3649,
+                "powerHp": 310,
+                "torqueNm": 373,
+                "transmission": "9-Speed automatic Hydra-Matic 9T65",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2019-3-6l-v6-vvt-9at-fwd-310-hp",
+                "generationId": "gmc-acadia-acadia-2019",
+                "label": "3.6L V6 VVT 9AT FWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3649,
+                "powerHp": 310,
+                "torqueNm": 373,
+                "transmission": "9-Speed automatic Hydra-Matic 9T65",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-acadia-acadia-2016",
+            "modelId": "gmc-acadia",
+            "name": "Acadia (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "gmc-acadia-acadia-2016-2-4l-6at-awd-193-hp",
+                "generationId": "gmc-acadia-acadia-2016",
+                "label": "2.4L 6AT AWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2458,
+                "powerHp": 193,
+                "torqueNm": 255,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2016-2-4l-6at-fwd-193-hp",
+                "generationId": "gmc-acadia-acadia-2016",
+                "label": "2.4L 6AT FWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2458,
+                "powerHp": 193,
+                "torqueNm": 255,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2016-3-6l-v6-6at-awd-310-hp",
+                "generationId": "gmc-acadia-acadia-2016",
+                "label": "3.6L V6 6AT AWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3654,
+                "powerHp": 314,
+                "torqueNm": 367,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2016-3-6l-v6-6at-fwd-310-hp",
+                "generationId": "gmc-acadia-acadia-2016",
+                "label": "3.6L V6 6AT FWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3654,
+                "powerHp": 314,
+                "torqueNm": 367,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-acadia-acadia-2012",
+            "modelId": "gmc-acadia",
+            "name": "Acadia (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "gmc-acadia-acadia-2012-3-6l-v6-6at-fwd-284-hp",
+                "generationId": "gmc-acadia-acadia-2012",
+                "label": "3.6L V6 6AT FWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 284.9,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2012-3-6l-v6-6at-awd-284-hp",
+                "generationId": "gmc-acadia-acadia-2012",
+                "label": "3.6L V6 6AT AWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 285,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2012-3-6l-v6-6at-awd-292-hp",
+                "generationId": "gmc-acadia-acadia-2012",
+                "label": "3.6L V6 6AT AWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 292,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2012-3-6l-v6-6at-fwd-292-hp",
+                "generationId": "gmc-acadia-acadia-2012",
+                "label": "3.6L V6 6AT FWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 292,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-acadia-acadia-2007",
+            "modelId": "gmc-acadia",
+            "name": "Acadia (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "gmc-acadia-acadia-2007-3-6l-v6-6at-awd-279-hp",
+                "generationId": "gmc-acadia-acadia-2007",
+                "label": "3.6L V6 6AT AWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 279,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2007-3-6l-v6-6at-fwd-279-hp",
+                "generationId": "gmc-acadia-acadia-2007",
+                "label": "3.6L V6 6AT FWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 279,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2007-3-6l-v6-6at-awd-292-hp",
+                "generationId": "gmc-acadia-acadia-2007",
+                "label": "3.6L V6 6AT AWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 292,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-acadia-acadia-2007-3-6l-v6-6at-fwd-292-hp",
+                "generationId": "gmc-acadia-acadia-2007",
+                "label": "3.6L V6 6AT FWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 292,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-canyon",
+        "makeId": "gmc",
+        "name": "Canyon",
+        "yearStart": 2004,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "gmc-canyon-canyon-crew-cab-2014",
+            "modelId": "gmc-canyon",
+            "name": "Canyon Crew Cab (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2014-2-8l-duramax-8at-awd-181-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2014",
+                "label": "2.8L Duramax 8AT AWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2753,
+                "powerHp": 183.5,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2014-2-8l-duramax-8at-rwd-181-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2014",
+                "label": "2.8L Duramax 8AT RWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2753,
+                "powerHp": 183.5,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2014-2-5l-6at-rwd-200-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2014",
+                "label": "2.5L 6AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2458,
+                "powerHp": 202.8,
+                "torqueNm": 259,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2014-3-6l-v6-8at-awd-308-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2014",
+                "label": "3.6L V6 8AT AWD (308 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3556,
+                "powerHp": 312.3,
+                "torqueNm": 373,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2014-3-6l-v6-8at-rwd-308-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2014",
+                "label": "3.6L V6 8AT RWD (308 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3556,
+                "powerHp": 312.3,
+                "torqueNm": 373,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-canyon-canyon-crew-cab-2004",
+            "modelId": "gmc-canyon",
+            "name": "Canyon Crew Cab (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2004-2-8l-5mt-rwd-177-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2004",
+                "label": "2.8L 5MT RWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2770,
+                "powerHp": 177,
+                "torqueNm": 251,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2004-2-9l-5mt-rwd-189-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2004",
+                "label": "2.9L 5MT RWD (189 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2921,
+                "powerHp": 189,
+                "torqueNm": 258,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2004-3-5l-5mt-rwd-223-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2004",
+                "label": "3.5L 5MT RWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3460,
+                "powerHp": 223,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2004-3-7l-4at-rwd-247-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2004",
+                "label": "3.7L 4AT RWD (247 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3654,
+                "powerHp": 246,
+                "torqueNm": 328,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-crew-cab-2004-5-3l-v8-4at-rwd-300-hp",
+                "generationId": "gmc-canyon-canyon-crew-cab-2004",
+                "label": "5.3L V8 4AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5325,
+                "powerHp": 305,
+                "torqueNm": 320,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-canyon-canyon-double-cab-2004",
+            "modelId": "gmc-canyon",
+            "name": "Canyon Double Cab (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-canyon-canyon-double-cab-2004-2-8l-5mt-rwd-177-hp",
+                "generationId": "gmc-canyon-canyon-double-cab-2004",
+                "label": "2.8L 5MT RWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2770,
+                "powerHp": 177,
+                "torqueNm": 251,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-double-cab-2004-2-9l-4at-rwd-189-hp",
+                "generationId": "gmc-canyon-canyon-double-cab-2004",
+                "label": "2.9L 4AT RWD (189 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2921,
+                "powerHp": 189,
+                "torqueNm": 258,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-double-cab-2004-3-5l-4at-rwd-223-hp",
+                "generationId": "gmc-canyon-canyon-double-cab-2004",
+                "label": "3.5L 4AT RWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3460,
+                "powerHp": 223,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-canyon-double-cab-2004-3-7l-4at-rwd-247-hp",
+                "generationId": "gmc-canyon-canyon-double-cab-2004",
+                "label": "3.7L 4AT RWD (247 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3648,
+                "powerHp": 246,
+                "torqueNm": 328,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-canyon-at4",
+        "makeId": "gmc",
+        "name": "CANYON AT4",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "gmc-canyon-at4-canyon-at4-2022",
+            "modelId": "gmc-canyon-at4",
+            "name": "CANYON AT4 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "gmc-canyon-at4-canyon-at4-2022-2-7l-turbo-8at-hydra-matic-rwd-314-hp",
+                "generationId": "gmc-canyon-at4-canyon-at4-2022",
+                "label": "2.7L Turbo 8AT Hydra-Matic RWD (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 314,
+                "torqueNm": 583,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-at4-canyon-at4-2022-2-7l-turbo-8at-hydra-matic-4wd-314-hp",
+                "generationId": "gmc-canyon-at4-canyon-at4-2022",
+                "label": "2.7L Turbo 8AT Hydra-Matic 4WD (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 314.3,
+                "torqueNm": 583,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-canyon-at4x",
+        "makeId": "gmc",
+        "name": "CANYON AT4X",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "gmc-canyon-at4x-canyon-at4x-2022",
+            "modelId": "gmc-canyon-at4x",
+            "name": "CANYON AT4X (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "gmc-canyon-at4x-canyon-at4x-2022-2-7l-turbo-8at-hydra-matic-4wd-314-hp",
+                "generationId": "gmc-canyon-at4x-canyon-at4x-2022",
+                "label": "2.7L Turbo 8AT Hydra-Matic 4WD (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 314,
+                "torqueNm": 583,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-canyon-denali",
+        "makeId": "gmc",
+        "name": "CANYON DENALI",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "gmc-canyon-denali-canyon-denali-2022",
+            "modelId": "gmc-canyon-denali",
+            "name": "CANYON DENALI (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "gmc-canyon-denali-canyon-denali-2022-2-7l-turbo-8at-hydra-matic-4wd-314-hp",
+                "generationId": "gmc-canyon-denali-canyon-denali-2022",
+                "label": "2.7L Turbo 8AT Hydra-Matic 4WD (314 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 314.3,
+                "torqueNm": 583,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-canyon-regular-cab",
+        "makeId": "gmc",
+        "name": "Canyon Regular Cab",
+        "yearStart": 2004,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "gmc-canyon-regular-cab-canyon-regular-cab-2004",
+            "modelId": "gmc-canyon-regular-cab",
+            "name": "Canyon Regular Cab (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-canyon-regular-cab-canyon-regular-cab-2004-2-8l-5mt-rwd-177-hp",
+                "generationId": "gmc-canyon-regular-cab-canyon-regular-cab-2004",
+                "label": "2.8L 5MT RWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2770,
+                "powerHp": 177,
+                "torqueNm": 251,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-regular-cab-canyon-regular-cab-2004-2-9l-5mt-fwd-189-hp",
+                "generationId": "gmc-canyon-regular-cab-canyon-regular-cab-2004",
+                "label": "2.9L 5MT FWD (189 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2912,
+                "powerHp": 189,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-regular-cab-canyon-regular-cab-2004-3-5l-5mt-fwd-223-hp",
+                "generationId": "gmc-canyon-regular-cab-canyon-regular-cab-2004",
+                "label": "3.5L 5MT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3460,
+                "powerHp": 223,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-canyon-regular-cab-canyon-regular-cab-2004-3-7l-4at-fwd-247-hp",
+                "generationId": "gmc-canyon-regular-cab-canyon-regular-cab-2004",
+                "label": "3.7L 4AT FWD (247 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 5,
+                "displacementCc": 3654,
+                "powerHp": 247,
+                "torqueNm": 242,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-envoy",
+        "makeId": "gmc",
+        "name": "Envoy",
+        "yearStart": 2001,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "gmc-envoy-envoy-2008",
+            "modelId": "gmc-envoy",
+            "name": "Envoy (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "gmc-envoy-envoy-2008-4-2l-4at-awd-275-hp",
+                "generationId": "gmc-envoy-envoy-2008",
+                "label": "4.2L 4AT AWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4157,
+                "powerHp": 279,
+                "torqueNm": 373,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-envoy-2008-4-2l-4at-rwd-275-hp",
+                "generationId": "gmc-envoy-envoy-2008",
+                "label": "4.2L 4AT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4157,
+                "powerHp": 279,
+                "torqueNm": 373,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-envoy-2008-5-3l-v8-4at-awd-290-hp",
+                "generationId": "gmc-envoy-envoy-2008",
+                "label": "5.3L V8 4AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 294,
+                "torqueNm": 441,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-envoy-2008-5-3l-v8-4at-rwd-290-hp",
+                "generationId": "gmc-envoy-envoy-2008",
+                "label": "5.3L V8 4AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 294,
+                "torqueNm": 441,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-envoy-2008-5-3l-v8-denali-4at-awd-300-hp",
+                "generationId": "gmc-envoy-envoy-2008",
+                "label": "5.3L V8 Denali 4AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 305,
+                "torqueNm": 447,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-envoy-2008-5-3l-v8-denali-4at-rwd-300-hp",
+                "generationId": "gmc-envoy-envoy-2008",
+                "label": "5.3L V8 Denali 4AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 305,
+                "torqueNm": 447,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-envoy-envoy-2001",
+            "modelId": "gmc-envoy",
+            "name": "Envoy (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "gmc-envoy-envoy-2001-4-2l-4at-279-hp",
+                "generationId": "gmc-envoy-envoy-2001",
+                "label": "4.2L 4AT (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4160,
+                "powerHp": 279,
+                "torqueNm": 373,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-envoy-2001-5-3i-4at-290-hp",
+                "generationId": "gmc-envoy-envoy-2001",
+                "label": "5.3i 4AT (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5328,
+                "powerHp": 290,
+                "torqueNm": 441,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-envoy-xl",
+        "makeId": "gmc",
+        "name": "Envoy XL",
+        "yearStart": 2001,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "gmc-envoy-xl-envoy-xl-2001",
+            "modelId": "gmc-envoy-xl",
+            "name": "Envoy XL (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "gmc-envoy-xl-envoy-xl-2001-4-2l-4at-279-hp",
+                "generationId": "gmc-envoy-xl-envoy-xl-2001",
+                "label": "4.2L 4AT (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4157,
+                "powerHp": 279,
+                "torqueNm": 373,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-xl-envoy-xl-2001-5-3l-4at-294-hp",
+                "generationId": "gmc-envoy-xl-envoy-xl-2001",
+                "label": "5.3L 4AT (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 294,
+                "torqueNm": 441,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-envoy-xuv",
+        "makeId": "gmc",
+        "name": "Envoy XUV",
+        "yearStart": 2003,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "gmc-envoy-xuv-envoy-xuv-2003",
+            "modelId": "gmc-envoy-xuv",
+            "name": "Envoy XUV (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "gmc-envoy-xuv-envoy-xuv-2003-4-2l-4at-279-hp",
+                "generationId": "gmc-envoy-xuv-envoy-xuv-2003",
+                "label": "4.2L 4AT (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4160,
+                "powerHp": 279,
+                "torqueNm": 373,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-envoy-xuv-envoy-xuv-2003-5-3l-v8-4at-294-hp",
+                "generationId": "gmc-envoy-xuv-envoy-xuv-2003",
+                "label": "5.3L V8 4AT (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 294,
+                "torqueNm": 441,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-hummer-ev",
+        "makeId": "gmc",
+        "name": "Hummer EV",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "gmc-hummer-ev-hummer-ev-2021",
+            "modelId": "gmc-hummer-ev",
+            "name": "Hummer EV (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "gmc-hummer-ev-hummer-ev-2021-three-motor-e4wd-1000-hp",
+                "generationId": "gmc-hummer-ev-hummer-ev-2021",
+                "label": "Three-motor e4WD (1000 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 1000,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-hummer-ev-suv",
+        "makeId": "gmc",
+        "name": "Hummer EV SUV",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "gmc-hummer-ev-suv-hummer-ev-suv-2023",
+            "modelId": "gmc-hummer-ev-suv",
+            "name": "Hummer EV SUV (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "gmc-hummer-ev-suv-hummer-ev-suv-2023-170-kwh-e4wd-570-hp",
+                "generationId": "gmc-hummer-ev-suv-hummer-ev-suv-2023",
+                "label": "170 KWh e4WD (570 HP)",
+                "fuelType": "Electric",
+                "powerHp": 570,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-hummer-ev-suv-hummer-ev-suv-2023-170-kwh-e4wd-625-hp",
+                "generationId": "gmc-hummer-ev-suv-hummer-ev-suv-2023",
+                "label": "170 KWh e4WD (625 HP)",
+                "fuelType": "Electric",
+                "powerHp": 625,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-hummer-ev-suv-hummer-ev-suv-2023-170-kwh-e4wd-830-hp",
+                "generationId": "gmc-hummer-ev-suv-hummer-ev-suv-2023",
+                "label": "170 KWh e4WD (830 HP)",
+                "fuelType": "Electric",
+                "powerHp": 830,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-jimmy",
+        "makeId": "gmc",
+        "name": "Jimmy",
+        "yearStart": 1997,
+        "yearEnd": 2001,
+        "generations": [
+          {
+            "id": "gmc-jimmy-jimmy-3-doors-1997",
+            "modelId": "gmc-jimmy",
+            "name": "Jimmy 3 Doors (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "gmc-jimmy-jimmy-3-doors-1997-4-3l-v6-5mt-194-hp",
+                "generationId": "gmc-jimmy-jimmy-3-doors-1997",
+                "label": "4.3L V6 5MT (194 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4300,
+                "powerHp": 194,
+                "torqueNm": 339,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-jimmy-jimmy-5-doors-1997",
+            "modelId": "gmc-jimmy",
+            "name": "Jimmy 5 Doors (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "gmc-jimmy-jimmy-5-doors-1997-4-3l-v6-4at-194-hp",
+                "generationId": "gmc-jimmy-jimmy-5-doors-1997",
+                "label": "4.3L V6 4AT (194 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4300,
+                "powerHp": 194,
+                "torqueNm": 339,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-safari",
+        "makeId": "gmc",
+        "name": "Safari",
+        "yearStart": 1994,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "gmc-safari-safari-1994",
+            "modelId": "gmc-safari",
+            "name": "Safari (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "gmc-safari-safari-1994-4-3l-v6-4at-194-hp",
+                "generationId": "gmc-safari-safari-1994",
+                "label": "4.3L V6 4AT (194 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4300,
+                "powerHp": 194,
+                "torqueNm": 339,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-savana",
+        "makeId": "gmc",
+        "name": "Savana",
+        "yearStart": 1995,
+        "generations": [
+          {
+            "id": "gmc-savana-savana-2013",
+            "modelId": "gmc-savana",
+            "name": "Savana (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "gmc-savana-savana-2013-5-3l-v8-sfi-4wd",
+                "generationId": "gmc-savana-savana-2013",
+                "label": "5.3L V8 SFI (4WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 198,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-4-3l-v6-mfi-2wd",
+                "generationId": "gmc-savana-savana-2013",
+                "label": "4.3L V6 MFI (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 198,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-5-3l-v8-sfi-2wd",
+                "generationId": "gmc-savana-savana-2013",
+                "label": "5.3L V8 SFI (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 198,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-savana-savana-2013-2",
+            "modelId": "gmc-savana",
+            "name": "Savana (2013)",
+            "yearStart": 2013,
+            "engines": [
+              {
+                "id": "gmc-savana-savana-2013-2-6-6-v8-duramax-2wd",
+                "generationId": "gmc-savana-savana-2013-2",
+                "label": "6.6 V8 Duramax (2WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6554,
+                "powerHp": 264,
+                "torqueNm": 712,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-2-4-8-v8-vortec-2wd",
+                "generationId": "gmc-savana-savana-2013-2",
+                "label": "4.8 V8 Vortec (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4752,
+                "powerHp": 289,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-2-6-0-v8-vortec-2wd",
+                "generationId": "gmc-savana-savana-2013-2",
+                "label": "6.0 V8 Vortec (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5965,
+                "powerHp": 328,
+                "torqueNm": 506,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-2-6-0-v8-vortec-gaseous-2wd",
+                "generationId": "gmc-savana-savana-2013-2",
+                "label": "6.0 V8 Vortec Gaseous (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5965,
+                "powerHp": 347,
+                "torqueNm": 506,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-savana-savana-2013-3",
+            "modelId": "gmc-savana",
+            "name": "Savana (2013)",
+            "yearStart": 2013,
+            "engines": [
+              {
+                "id": "gmc-savana-savana-2013-3-6-6l-v8-duramax-4x2",
+                "generationId": "gmc-savana-savana-2013-3",
+                "label": "6.6L V8 Duramax (4x2)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6554,
+                "powerHp": 264,
+                "torqueNm": 712,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-3-4-8l-v8-vortec-4x2",
+                "generationId": "gmc-savana-savana-2013-3",
+                "label": "4.8L V8 Vortec (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4752,
+                "powerHp": 289,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-3-6-0l-v8-vortec-4x2",
+                "generationId": "gmc-savana-savana-2013-3",
+                "label": "6.0L V8 Vortec (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 347,
+                "torqueNm": 506,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-savana-savana-2013-3-6-0l-v8-sfi-cng-4x2",
+                "generationId": "gmc-savana-savana-2013-3",
+                "label": "6.0L V8 SFI CNG (4x2)",
+                "fuelType": "Natural Gas",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 286,
+                "torqueNm": 434,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-savana-savana-2003",
+            "modelId": "gmc-savana",
+            "name": "Savana (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "gmc-savana-savana-2003-6-0l-v8-4at-rwd-305-hp",
+                "generationId": "gmc-savana-savana-2003",
+                "label": "6.0L V8 4AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 305,
+                "torqueNm": 488,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-savana-savana-1995",
+            "modelId": "gmc-savana",
+            "name": "Savana (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "gmc-savana-savana-1995-4-3",
+                "generationId": "gmc-savana-savana-1995",
+                "label": "4.3",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4300,
+                "torqueNm": 353,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-sierra-1500",
+        "makeId": "gmc",
+        "name": "Sierra 1500",
+        "yearStart": 2007,
+        "generations": [
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2026",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2026)",
+            "yearStart": 2026,
+            "engines": []
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2026-2",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2026)",
+            "yearStart": 2026,
+            "engines": []
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2026-3",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2026)",
+            "yearStart": 2026,
+            "engines": []
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2023",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2023)",
+            "yearStart": 2023,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2023-at4x-6-6l-duramax-v8-10at-awd-476-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2023",
+                "label": "AT4X 6.6L Duramax V8 10AT AWD (476 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "powerHp": 476.5,
+                "torqueNm": 1322,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2023-at4x-aev-edition-6-6l-duramax-v8-10at-awd-476-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2023",
+                "label": "AT4X AEV Edition 6.6L Duramax V8 10AT AWD (476 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "powerHp": 477,
+                "torqueNm": 1322,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2023-at4x-6-6l-v8-10at-awd-406-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2023",
+                "label": "AT4X 6.6L V8 10AT AWD (406 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 406.6,
+                "torqueNm": 629,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2023-at4x-aev-edition-6-6l-v8-10at-awd-406-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2023",
+                "label": "AT4X AEV Edition 6.6L V8 10AT AWD (406 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 407,
+                "torqueNm": 629,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2022",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2022-6-2l-v8-vvt-di-10-at-awd-426-hp-short-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2022",
+                "label": "6.2L V8 VVT DI 10 AT AWD (426 HP) Short Box",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 426,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2022-6-2l-v8-vvt-di-10-at-awd-426-hp-standard-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2022",
+                "label": "6.2L V8 VVT DI 10 AT AWD (426 HP) Standard Box",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 426,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2022-6-2l-v8-vvt-di-10-at-2wd-426-hp-short-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2022",
+                "label": "6.2L V8 VVT DI 10 AT 2WD (426 HP) Short Box",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 426,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2022-6-2l-v8-vvt-di-10-at-2wd-426-hp-standard-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2022",
+                "label": "6.2L V8 VVT DI 10 AT 2WD (426 HP) Standard Box",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 426,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2022-2",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2022-2-6-2l-v8-10at-rwd-426-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2022-2",
+                "label": "6.2L V8 10AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 426,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2022-3",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2022-3-755-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2022-3",
+                "label": "755 (HP)",
+                "fuelType": "Electric",
+                "powerHp": 755,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2018",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-7l-v8-8at-310-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018",
+                "label": "2.7L V8 8AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 310,
+                "torqueNm": 473,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-5-3l-v8-10at",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018",
+                "label": "5.3L V8 10AT",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5238,
+                "powerHp": 355,
+                "torqueNm": 519,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-6-2l-v8-10at-420-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018",
+                "label": "6.2L V8 10AT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2018-2",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-5-3l-v8-vvt-8at-2wd-355-hp-5-8-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018-2",
+                "label": "5.3L V8 VVT 8AT 2WD (355 HP) (5’ 8” box)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 355,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-5-3l-v8-vvt-8at-4wd-355-hp-5-8-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018-2",
+                "label": "5.3L V8 VVT 8AT 4WD (355 HP) (5’ 8” box)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 355,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-6-2l-v8-vvt-10at-2wd-420-hp-5-8-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018-2",
+                "label": "6.2L V8 VVT 10AT 2WD (420 HP) (5’ 8” box)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-Speed automatic"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-6-2l-v8-vvt-10at-4wd-420-hp-5-8-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018-2",
+                "label": "6.2L V8 VVT 10AT 4WD (420 HP) (5’ 8” box)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-Speed automatic"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-5-3l-v8-vvt-8at-4wd-355-hp-6-6-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018-2",
+                "label": "5.3L V8 VVT 8AT 4WD (355 HP) (6’ 6” box)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2018-2-6-2l-v8-vvt-10at-4wd-420-hp-6-6-box",
+                "generationId": "gmc-sierra-1500-sierra-1500-2018-2",
+                "label": "6.2L V8 VVT 10AT $4WD (420 HP) (6’ 6” box)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2013",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-4-3l-v6-ecotec3-4x4",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013",
+                "label": "4.3L V6 EcoTec3 (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 290,
+                "torqueNm": 414,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-4-3l-v6-ecotec3-4x2",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013",
+                "label": "4.3L V6 EcoTec3 (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 290,
+                "torqueNm": 414,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-5-3l-v8-ecotec3-4x4",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013",
+                "label": "5.3L V8 EcoTec3 (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5326,
+                "powerHp": 360,
+                "torqueNm": 519,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-5-3l-v8-ecotec3-4x2",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013",
+                "label": "5.3L V8 EcoTec3 (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5326,
+                "powerHp": 360,
+                "torqueNm": 519,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2013-2",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-2-4-3l-v6-ecotec3-4x4",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-2",
+                "label": "4.3L V6 EcoTec3 (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 290,
+                "torqueNm": 414,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-2-4-3l-v6-ecotec3-4x2",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-2",
+                "label": "4.3L V6 EcoTec3 (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 290,
+                "torqueNm": 414,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-2-5-3l-v8-ecotec3-4x4",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-2",
+                "label": "5.3L V8 EcoTec3 (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5326,
+                "powerHp": 360,
+                "torqueNm": 519,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-2-5-3l-v8-ecotec3-4x2",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-2",
+                "label": "5.3L V8 EcoTec3 (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5326,
+                "powerHp": 360,
+                "torqueNm": 519,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2013-3",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-3-4-3l-v6-ecotec3-4x4",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-3",
+                "label": "4.3L V6 EcoTec3 (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 290,
+                "torqueNm": 414,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-3-4-3l-v6-ecotec3-4x2",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-3",
+                "label": "4.3L V6 EcoTec3 (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4293,
+                "powerHp": 290,
+                "torqueNm": 414,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-3-5-3l-v8-ecotec3-4x4",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-3",
+                "label": "5.3L V8 EcoTec3 (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5356,
+                "powerHp": 360,
+                "torqueNm": 519,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-3-5-3l-v8-ecotec3-4x2",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-3",
+                "label": "5.3L V8 EcoTec3 (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5356,
+                "powerHp": 360,
+                "torqueNm": 519,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-3-6-2l-v8-8at-4x4-420-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-3",
+                "label": "6.2L V8 8AT 4x4 (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "8-speed automatic Hydra-Matic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2013-3-6-2l-v8-8at-4x2-420-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2013-3",
+                "label": "6.2L V8 8AT 4x2 (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "8-speed automatic Hydra-Matic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2008",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-4-3l-v6-4at-195-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008",
+                "label": "4.3L V6 4AT (195 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4300,
+                "powerHp": 197,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-4-8l-v8-4at-302-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008",
+                "label": "4.8L V8 4AT (302 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 306,
+                "torqueNm": 414,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-5-3l-v8-4at-315-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008",
+                "label": "5.3L V8 4AT (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 320,
+                "torqueNm": 454,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-5-3l-v8-flexfuel-4at-326-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008",
+                "label": "5.3L V8 FlexFuel 4AT (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 330,
+                "torqueNm": 472,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2008-2",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-2-5-3l-v8-flexfuel-rwd-330-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008-2",
+                "label": "5.3L V8 FlexFuel RWD (330 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 331,
+                "torqueNm": 472,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-2-4-8l-v8-4at-rwd-302-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008-2",
+                "label": "4.8L V8 4AT RWD (302 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 306,
+                "torqueNm": 414,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-2-5-3l-v8-4at-rwd-315-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008-2",
+                "label": "5.3L V8 4AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 320,
+                "torqueNm": 454,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-2-5-3l-v8-flexfuel-4at-rwd-326-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008-2",
+                "label": "5.3L V8 FlexFuel 4AT RWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 326,
+                "torqueNm": 461,
+                "transmission": "Automatic, 4 speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-2-6-2l-v8-4at-rwd-403-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008-2",
+                "label": "6.2L V8 4AT RWD (403 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 409,
+                "torqueNm": 565,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2008-2-6-0l-v8-6at-rwd-333-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2008-2",
+                "label": "6.0L V8 6AT RWD (333 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 332,
+                "torqueNm": 498,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-1500-sierra-1500-2007",
+            "modelId": "gmc-sierra-1500",
+            "name": "Sierra 1500 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2007-4-3l-v6-4at-195-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2007",
+                "label": "4.3L V6 4AT (195 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4300,
+                "powerHp": 197,
+                "torqueNm": 353,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2007-4-8l-v8-4at-302-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2007",
+                "label": "4.8L V8 4AT (302 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 306,
+                "torqueNm": 414,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2007-5-3l-v8-4at-315-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2007",
+                "label": "5.3L V8 4AT (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 320,
+                "torqueNm": 454,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-1500-sierra-1500-2007-5-3l-v8-flexfuel-4at-326-hp",
+                "generationId": "gmc-sierra-1500-sierra-1500-2007",
+                "label": "5.3L V8 FlexFuel 4AT (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 331,
+                "torqueNm": 472,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-sierra-2500hd",
+        "makeId": "gmc",
+        "name": "Sierra 2500HD",
+        "yearStart": 2008,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "gmc-sierra-2500hd-sierra-2500hd-2019",
+            "modelId": "gmc-sierra-2500hd",
+            "name": "Sierra 2500HD (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2019-6-6l-10at-445-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2019",
+                "label": "6.6L 10AT (445 HP)",
+                "powerHp": 445
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-2500hd-sierra-2500hd-2014",
+            "modelId": "gmc-sierra-2500hd",
+            "name": "Sierra 2500HD (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-6-6-v8-duramax-4x4",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014",
+                "label": "6.6 V8 Duramax (4x4)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-6-6-v8-duramax-4x2",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014",
+                "label": "6.6 V8 Duramax (4x2)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-6-0-v8-vortec-4x4",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014",
+                "label": "6.0 V8 Vortec (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-6-0-v8-vortec-4x2",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014",
+                "label": "6.0 V8 Vortec (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-2500hd-sierra-2500hd-2014-2",
+            "modelId": "gmc-sierra-2500hd",
+            "name": "Sierra 2500HD (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-2-6-6-v8-duramax-4x4",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014-2",
+                "label": "6.6 V8 Duramax (4x4)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-2-6-6-v8-duramax-4x2",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014-2",
+                "label": "6.6 V8 Duramax (4x2)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-2-6-0-v8-vortec-4x4",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014-2",
+                "label": "6.0 V8 Vortec (4x4)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2014-2-6-0-v8-vortec-4x2",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2014-2",
+                "label": "6.0 V8 Vortec (4x2)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-2500hd-sierra-2500hd-2008",
+            "modelId": "gmc-sierra-2500hd",
+            "name": "Sierra 2500HD (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-6-6-v8-6at-365-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008",
+                "label": "6.6 V8 6AT (365 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6599,
+                "powerHp": 370,
+                "torqueNm": 895,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-6-0-v8-6at-360-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008",
+                "label": "6.0 V8 6AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-2500hd-sierra-2500hd-2008-2",
+            "modelId": "gmc-sierra-2500hd",
+            "name": "Sierra 2500HD (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-2-6-6-v8-6at-365-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008-2",
+                "label": "6.6 V8 6AT (365 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6599,
+                "powerHp": 370,
+                "torqueNm": 895,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-2-6-0-v8-6at-360-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008-2",
+                "label": "6.0 V8 6AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-2500hd-sierra-2500hd-2008-3",
+            "modelId": "gmc-sierra-2500hd",
+            "name": "Sierra 2500HD (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-3-6-6-v8-6at-365-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008-3",
+                "label": "6.6 V8 6AT (365 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6599,
+                "powerHp": 370,
+                "torqueNm": 895,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-3-6-0-v8-6at-360-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008-3",
+                "label": "6.0 V8 6AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-2500hd-sierra-2500hd-2008-3-6-0-v8-hybrid-6at-332-hp",
+                "generationId": "gmc-sierra-2500hd-sierra-2500hd-2008-3",
+                "label": "6.0 V8 Hybrid 6AT (332 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 337,
+                "torqueNm": 498,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-sierra-3500hd",
+        "makeId": "gmc",
+        "name": "Sierra 3500HD",
+        "yearStart": 2008,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "gmc-sierra-3500hd-sierra-3500hd-2013",
+            "modelId": "gmc-sierra-3500hd",
+            "name": "Sierra 3500HD (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-6l-v8-turbo-diesel-drw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.6L V8 Turbo Diesel DRW (4WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 402,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-6l-v8-turbo-diesel-srw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.6L V8 Turbo Diesel SRW (4WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 402,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-6l-v8-turbo-diesel-srw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.6L V8 Turbo Diesel SRW (2WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 402,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-6l-v8-turbo-diesel-drw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.6L V8 Turbo Diesel DRW (2WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-0l-v8-vvt-drw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.0L V8 VVT DRW (4WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 326,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-0l-v8-vvt-srw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.0L V8 VVT SRW (4WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 326,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-0l-v8-vvt-drw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.0L V8 VVT DRW (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 326,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-6-0l-v8-vvt-srw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013",
+                "label": "6.0L V8 VVT SRW (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 326,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+            "modelId": "gmc-sierra-3500hd",
+            "name": "Sierra 3500HD (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2-6-6-v8-turbo-diesel-srw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+                "label": "6.6 V8 Turbo Diesel SRW (4WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2-6-6l-v8-turbo-diesel-drw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+                "label": "6.6L V8 Turbo Diesel DRW (4WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2-6-6l-v8-turbo-diesel-drw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+                "label": "6.6L V8 Turbo Diesel DRW (2WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2-6-6l-v8-turbo-diesel-srw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+                "label": "6.6L V8 Turbo Diesel SRW (2WD)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6604,
+                "powerHp": 403,
+                "torqueNm": 1037,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2-6-0l-v8-vvt-srw-4wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+                "label": "6.0L V8 VVT SRW (4WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 326,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2013-2-6-0l-v8-vvt-srw-2wd",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2013-2",
+                "label": "6.0L V8 VVT SRW (2WD)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5998,
+                "powerHp": 326,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-3500hd-sierra-3500hd-2008",
+            "modelId": "gmc-sierra-3500hd",
+            "name": "Sierra 3500HD (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2008-6-6-v8-6at-365-hp",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2008",
+                "label": "6.6 V8 6AT (365 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6599,
+                "powerHp": 370,
+                "torqueNm": 895,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2008-6-0-v8-6at-360-hp",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2008",
+                "label": "6.0 V8 6AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 365,
+                "torqueNm": 515,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-3500hd-sierra-3500hd-2008-2",
+            "modelId": "gmc-sierra-3500hd",
+            "name": "Sierra 3500HD (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2008-2-6-6-v8-6at-365-hp",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2008-2",
+                "label": "6.6 V8 6AT (365 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6599,
+                "powerHp": 370,
+                "torqueNm": 895,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2008-2-6-0-v8-6at-360-hp",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2008-2",
+                "label": "6.0 V8 6AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 360,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-sierra-3500hd-sierra-3500hd-2008-3",
+            "modelId": "gmc-sierra-3500hd",
+            "name": "Sierra 3500HD (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2008-3-6-6l-v8-6at-365-hp",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2008-3",
+                "label": "6.6L V8 6AT (365 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 6599,
+                "powerHp": 370,
+                "torqueNm": 895,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-sierra-3500hd-sierra-3500hd-2008-3-6-0l-v8-6at-360-hp",
+                "generationId": "gmc-sierra-3500hd-sierra-3500hd-2008-3",
+                "label": "6.0L V8 6AT (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 364,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-terrain",
+        "makeId": "gmc",
+        "name": "Terrain",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "gmc-terrain-terrain-2024",
+            "modelId": "gmc-terrain",
+            "name": "Terrain (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "gmc-terrain-terrain-2024-1-5l-8at-awd-175-hp",
+                "generationId": "gmc-terrain-terrain-2024",
+                "label": "1.5L 8AT AWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 175,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-terrain-terrain-2021",
+            "modelId": "gmc-terrain",
+            "name": "Terrain (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "gmc-terrain-terrain-2021-1-5l-9at-170-hp",
+                "generationId": "gmc-terrain-terrain-2021",
+                "label": "1.5L 9AT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 170,
+                "torqueNm": 275
+              }
+            ]
+          },
+          {
+            "id": "gmc-terrain-terrain-2017",
+            "modelId": "gmc-terrain",
+            "name": "Terrain (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "gmc-terrain-terrain-2017-1-6l-6at-awd-137-hp",
+                "generationId": "gmc-terrain-terrain-2017",
+                "label": "1.6L 6AT AWD (137 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 137,
+                "torqueNm": 325,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2017-1-6l-6at-137-hp",
+                "generationId": "gmc-terrain-terrain-2017",
+                "label": "1.6L 6AT (137 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 137,
+                "torqueNm": 325,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2017-1-5l-6at-awd-170-hp",
+                "generationId": "gmc-terrain-terrain-2017",
+                "label": "1.5L 6AT AWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 170,
+                "torqueNm": 275,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2017-1-5l-6at-170-hp",
+                "generationId": "gmc-terrain-terrain-2017",
+                "label": "1.5L 6AT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 170,
+                "torqueNm": 275,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2017-2-0l-9at-awd-252-hp",
+                "generationId": "gmc-terrain-terrain-2017",
+                "label": "2.0L 9AT AWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 252,
+                "torqueNm": 353,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2017-2-0l-9at-252-hp",
+                "generationId": "gmc-terrain-terrain-2017",
+                "label": "2.0L 9AT (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 252,
+                "torqueNm": 353,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-terrain-terrain-2016",
+            "modelId": "gmc-terrain",
+            "name": "Terrain (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "gmc-terrain-terrain-2016-2-4l-vvt-6at-awd-182-hp",
+                "generationId": "gmc-terrain-terrain-2016",
+                "label": "2.4L VVT 6AT AWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 185,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2016-2-4l-vvt-6at-fwd-182-hp",
+                "generationId": "gmc-terrain-terrain-2016",
+                "label": "2.4L VVT 6AT FWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 185,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2016-3-6l-v6-vvt-6at-awd-301-hp",
+                "generationId": "gmc-terrain-terrain-2016",
+                "label": "3.6L V6 VVT 6AT AWD (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 369,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2016-3-6l-v6-vvt-6at-fwd-301-hp",
+                "generationId": "gmc-terrain-terrain-2016",
+                "label": "3.6L V6 VVT 6AT FWD (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 369,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-terrain-terrain-2009",
+            "modelId": "gmc-terrain",
+            "name": "Terrain (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "gmc-terrain-terrain-2009-2-4l-dohc-6at-awd-180-hp",
+                "generationId": "gmc-terrain-terrain-2009",
+                "label": "2.4L DOHC 6AT AWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 182,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2009-2-4l-dohc-6at-fwd-182-hp",
+                "generationId": "gmc-terrain-terrain-2009",
+                "label": "2.4L DOHC 6AT FWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 185,
+                "torqueNm": 236,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2009-3-0l-v6-dohc-awd-264-hp",
+                "generationId": "gmc-terrain-terrain-2009",
+                "label": "3.0L V6 DOHC AWD (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 268,
+                "torqueNm": 301,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2009-3-0l-v6-dohc-fwd-264-hp",
+                "generationId": "gmc-terrain-terrain-2009",
+                "label": "3.0L V6 DOHC FWD (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 268,
+                "torqueNm": 301,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2009-3-6l-v6-dohc-6at-awd-301-hp",
+                "generationId": "gmc-terrain-terrain-2009",
+                "label": "3.6L V6 DOHC 6AT AWD (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 369,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-terrain-terrain-2009-3-6l-v6-dohc-6at-fwd-301-hp",
+                "generationId": "gmc-terrain-terrain-2009",
+                "label": "3.6L V6 DOHC 6AT FWD (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 305,
+                "torqueNm": 369,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-typhoon",
+        "makeId": "gmc",
+        "name": "Typhoon",
+        "yearStart": 1992,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "gmc-typhoon-typhoon-1992",
+            "modelId": "gmc-typhoon",
+            "name": "Typhoon (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "gmc-typhoon-typhoon-1992-4-3i-v6-4at-awd-283-hp",
+                "generationId": "gmc-typhoon-typhoon-1992",
+                "label": "4.3i V6 4AT AWD (283 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4500,
+                "powerHp": 289,
+                "torqueNm": 475,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-yukon",
+        "makeId": "gmc",
+        "name": "Yukon",
+        "yearStart": 1999,
+        "generations": [
+          {
+            "id": "gmc-yukon-yukon-2024",
+            "modelId": "gmc-yukon",
+            "name": "Yukon (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "gmc-yukon-yukon-2024-3-0l-duramax-10at-awd-309-hp",
+                "generationId": "gmc-yukon-yukon-2024",
+                "label": "3.0L Duramax 10AT AWD (309 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 309,
+                "torqueNm": 671,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2024-3-0l-duramax-10at-rwd-309-hp",
+                "generationId": "gmc-yukon-yukon-2024",
+                "label": "3.0L Duramax 10AT RWD (309 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 309.2,
+                "torqueNm": 671,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2024-6-2l-v8-10at-awd-426-hp",
+                "generationId": "gmc-yukon-yukon-2024",
+                "label": "6.2L V8 10AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 425.8,
+                "torqueNm": 624,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2024-6-2l-v8-10at-rwd-426-hp",
+                "generationId": "gmc-yukon-yukon-2024",
+                "label": "6.2L V8 10AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 425.8,
+                "torqueNm": 624,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-yukon-2020",
+            "modelId": "gmc-yukon",
+            "name": "Yukon (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "gmc-yukon-yukon-2020-5-3l-v8-vvt-di-10at-355-hp",
+                "generationId": "gmc-yukon-yukon-2020",
+                "label": "5,3L V8 VVT DI 10AT (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 355,
+                "torqueNm": 519,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2020-5-3l-v8-vvt-di-10at-awd-355-hp",
+                "generationId": "gmc-yukon-yukon-2020",
+                "label": "5,3L V8 VVT DI 10AT AWD (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2020-6-2l-v8-vvt-di-10at-awd-420-hp",
+                "generationId": "gmc-yukon-yukon-2020",
+                "label": "6.2L V8 VVT DI 10AT AWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2020-6-2l-v8-vvt-di-10at-420-hp",
+                "generationId": "gmc-yukon-yukon-2020",
+                "label": "6.2L V8 VVT DI 10AT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-yukon-2014",
+            "modelId": "gmc-yukon",
+            "name": "Yukon (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "gmc-yukon-yukon-2014-5-3l-ecotec3-v8-awd-6at-340-hp",
+                "generationId": "gmc-yukon-yukon-2014",
+                "label": "5.3L EcoTec3 V8 AWD 6AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 340,
+                "torqueNm": 519,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2014-5-3l-ecotec3-v8-rwd-6at-340-hp",
+                "generationId": "gmc-yukon-yukon-2014",
+                "label": "5.3L EcoTec3 V8 RWD 6AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 340,
+                "torqueNm": 519,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2014-6-2l-ecotec3-v8-awd-6at-426-hp",
+                "generationId": "gmc-yukon-yukon-2014",
+                "label": "6.2L EcoTec3 V8 AWD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 426,
+                "torqueNm": 610,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2014-6-2l-ecotec3-v8-rwd-6at-426-hp",
+                "generationId": "gmc-yukon-yukon-2014",
+                "label": "6.2L EcoTec3 V8 RWD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 426,
+                "torqueNm": 610,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-yukon-2008",
+            "modelId": "gmc-yukon",
+            "name": "Yukon (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "gmc-yukon-yukon-2008-4-8l-v8-4at-awd-290-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "4.8L V8 4AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 294,
+                "torqueNm": 393,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2008-4-8l-v8-4at-rwd-290-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "4.8L V8 4AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 294,
+                "torqueNm": 393,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2008-5-3l-v8-4at-awd-320-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "5.3L V8 4AT AWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 324,
+                "torqueNm": 461,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2008-5-3l-v8-4at-rwd-320-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "5.3L V8 4AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 324,
+                "torqueNm": 461,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2008-6-2l-v8-6at-rwd-380-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "6.2L V8 6AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 385,
+                "torqueNm": 563,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2008-6-0l-v8-hybrid-4at-awd-333-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "6.0L V8 Hybrid 4AT AWD (333 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 332,
+                "torqueNm": 498,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-2008-6-0l-v8-hybrid-4at-rwd-333-hp",
+                "generationId": "gmc-yukon-yukon-2008",
+                "label": "6.0L V8 Hybrid 4AT RWD (333 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 332,
+                "torqueNm": 498,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-yukon-1999",
+            "modelId": "gmc-yukon",
+            "name": "Yukon (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "gmc-yukon-yukon-1999-4-8l-v8-4at-rwd-290-hp",
+                "generationId": "gmc-yukon-yukon-1999",
+                "label": "4.8L V8 4AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 290,
+                "torqueNm": 400,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-1999-5-3l-v8-4at-rwd-300-hp",
+                "generationId": "gmc-yukon-yukon-1999",
+                "label": "5.3L V8 4AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 299,
+                "torqueNm": 463,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-yukon-1999-6-0l-v8-4at-rwd-329-hp",
+                "generationId": "gmc-yukon-yukon-1999",
+                "label": "6.0L V8 4AT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 329,
+                "torqueNm": 495,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gmc-yukon-xl",
+        "makeId": "gmc",
+        "name": "Yukon XL",
+        "yearStart": 1999,
+        "generations": [
+          {
+            "id": "gmc-yukon-xl-yukon-xl-2020",
+            "modelId": "gmc-yukon-xl",
+            "name": "Yukon XL (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2020-5-3l-v8-vvt-di-10at-awd-355-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2020",
+                "label": "5.3L V8 VVT DI 10AT AWD (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 355,
+                "torqueNm": 519,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2020-5-3l-v8-vvt-di-10at-355-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2020",
+                "label": "5.3L V8 VVT DI 10AT (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 355,
+                "torqueNm": 519,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2020-6-2l-v8-vvt-di-10at-awd-420-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2020",
+                "label": "6.2L V8 VVT DI 10AT AWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2020-6-2l-v8-vvt-di-10at-420-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2020",
+                "label": "6.2L V8 VVT DI 10AT (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 420,
+                "torqueNm": 623,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-xl-yukon-xl-2014",
+            "modelId": "gmc-yukon-xl",
+            "name": "Yukon XL (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2014-5-3l-ecotec3-v8-awd-6at-340-hpl",
+                "generationId": "gmc-yukon-xl-yukon-xl-2014",
+                "label": "5.3L EcoTec3 V8 AWD 6AT (340 HPL",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 340,
+                "torqueNm": 519,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2014-5-3l-ecotec3-v8-rwd-6at-340-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2014",
+                "label": "5.3L EcoTec3 V8 RWD 6AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 340,
+                "torqueNm": 519,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2014-6-2l-ecotec3-v8-awd-6at-426-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2014",
+                "label": "6.2L EcoTec3 V8 AWD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 426,
+                "torqueNm": 610,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2014-6-2l-ecotec3-v8-rwd-6at-426-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2014",
+                "label": "6.2L EcoTec3 V8 RWD 6AT (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 426,
+                "torqueNm": 610,
+                "transmission": "Hydra-Matic 6L80 6-speed auto",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-xl-yukon-xl-2008",
+            "modelId": "gmc-yukon-xl",
+            "name": "Yukon XL (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2008-5-3l-v8-4at-awd-319-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2008",
+                "label": "5.3L V8 4AT AWD (319 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 324,
+                "torqueNm": 461,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2008-5-3l-v8-4at-rwd-319-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2008",
+                "label": "5.3L V8 4AT RWD (319 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 324,
+                "torqueNm": 461,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-2008-6-2l-v8-6at-rwd-380-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-2008",
+                "label": "6.2L V8 6AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 385,
+                "torqueNm": 563,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "gmc-yukon-xl-yukon-xl-1999",
+            "modelId": "gmc-yukon-xl",
+            "name": "Yukon XL (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "gmc-yukon-xl-yukon-xl-1999-4-8l-v8-4at-rwd-275-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-1999",
+                "label": "4.8L V8 4AT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4807,
+                "powerHp": 275,
+                "torqueNm": 393,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-1999-5-3l-v8-4at-rwd-300-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-1999",
+                "label": "5.3L V8 4AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 299,
+                "torqueNm": 463,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-1999-6-0l-v8-4at-rwd-329-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-1999",
+                "label": "6.0L V8 4AT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 329,
+                "torqueNm": 495,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "gmc-yukon-xl-yukon-xl-1999-8-1l-v8-4at-rwd-329-hp",
+                "generationId": "gmc-yukon-xl-yukon-xl-1999",
+                "label": "8.1L V8 4AT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 8128,
+                "powerHp": 325,
+                "torqueNm": 597,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

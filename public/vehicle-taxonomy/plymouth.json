@@ -1,0 +1,456 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "plymouth",
+    "group": "plymouth",
+    "name": "Plymouth",
+    "models": [
+      {
+        "id": "plymouth-acclaim",
+        "makeId": "plymouth",
+        "name": "ACCLAIM",
+        "yearStart": 1988,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "plymouth-acclaim-acclaim-1988",
+            "modelId": "plymouth-acclaim",
+            "name": "ACCLAIM (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "plymouth-acclaim-acclaim-1988-2-5i-3at-fwd-102-hp",
+                "generationId": "plymouth-acclaim-acclaim-1988",
+                "label": "2.5i 3AT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 102,
+                "torqueNm": 183,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-acclaim-acclaim-1988-2-5i-5mt-fwd-102-hp",
+                "generationId": "plymouth-acclaim-acclaim-1988",
+                "label": "2.5i 5MT FWD (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 102,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-acclaim-acclaim-1988-3-0i-v6-4at-fwd-143-hp",
+                "generationId": "plymouth-acclaim-acclaim-1988",
+                "label": "3.0i V6 4AT FWD ((143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 143,
+                "torqueNm": 232,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plymouth-breeze",
+        "makeId": "plymouth",
+        "name": "BREEZE",
+        "yearStart": 1995,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "plymouth-breeze-breeze-1995",
+            "modelId": "plymouth-breeze",
+            "name": "BREEZE (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "plymouth-breeze-breeze-1995-2-0l-16v-4at-fwd-132-hp",
+                "generationId": "plymouth-breeze-breeze-1995",
+                "label": "2.0L 16V 4AT FWD (132 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 132,
+                "torqueNm": 175,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-breeze-breeze-1995-2-0l-16v-5mt-fwd-132-hp",
+                "generationId": "plymouth-breeze-breeze-1995",
+                "label": "2.0L 16V 5MT FWD (132 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 132,
+                "torqueNm": 175,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-breeze-breeze-1995-2-4l-4at-fwd-152-hp",
+                "generationId": "plymouth-breeze-breeze-1995",
+                "label": "2.4L 4AT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2492,
+                "powerHp": 152,
+                "torqueNm": 226,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plymouth-laser",
+        "makeId": "plymouth",
+        "name": "LASER",
+        "yearStart": 1989,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "plymouth-laser-laser-1989",
+            "modelId": "plymouth-laser",
+            "name": "LASER (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "plymouth-laser-laser-1989-1-8i-4at-fwd-94-hp",
+                "generationId": "plymouth-laser-laser-1989",
+                "label": "1.8i 4AT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1755,
+                "powerHp": 94,
+                "torqueNm": 142,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-laser-laser-1989-1-8i-5mt-fwd-94-hp",
+                "generationId": "plymouth-laser-laser-1989",
+                "label": "1.8i 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1755,
+                "powerHp": 94,
+                "torqueNm": 142,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-laser-laser-1989-2-0i-4at-fwd-137-hp",
+                "generationId": "plymouth-laser-laser-1989",
+                "label": "2.0i 4AT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 137,
+                "torqueNm": 169,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-laser-laser-1989-2-0i-5mt-fwd-137-hp",
+                "generationId": "plymouth-laser-laser-1989",
+                "label": "2.0i 5MT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 137,
+                "torqueNm": 169,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-laser-laser-1989-2-0i-turbo-4at-fwd-195-hp",
+                "generationId": "plymouth-laser-laser-1989",
+                "label": "2.0i Turbo 4AT FWD (195 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 195,
+                "torqueNm": 276,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-laser-laser-1989-2-0i-turbo-5mt-fwd-195-hp",
+                "generationId": "plymouth-laser-laser-1989",
+                "label": "2.0i Turbo 5MT FWD (195 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 195,
+                "torqueNm": 276,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plymouth-neon",
+        "makeId": "plymouth",
+        "name": "NEON",
+        "yearStart": 1994,
+        "yearEnd": 1999,
+        "generations": [
+          {
+            "id": "plymouth-neon-neon-coupe-1994",
+            "modelId": "plymouth-neon",
+            "name": "NEON COUPE (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "plymouth-neon-neon-coupe-1994-2-0l-16v-5mt-147-hp",
+                "generationId": "plymouth-neon-neon-coupe-1994",
+                "label": "2.0L 16V 5MT (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 147,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "plymouth-neon-neon-sedan-1994",
+            "modelId": "plymouth-neon",
+            "name": "NEON SEDAN (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "plymouth-neon-neon-sedan-1994-2-0i-sport-3at-132-hp",
+                "generationId": "plymouth-neon-neon-sedan-1994",
+                "label": "2.0i Sport 3AT (132 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 132,
+                "torqueNm": 175,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-neon-neon-sedan-1994-2-0i-sport-5mt-132-hp",
+                "generationId": "plymouth-neon-neon-sedan-1994",
+                "label": "2.0i Sport 5MT (132 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 132,
+                "torqueNm": 175,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plymouth-valiant",
+        "makeId": "plymouth",
+        "name": "Valiant",
+        "yearStart": 1967,
+        "yearEnd": 1973,
+        "generations": [
+          {
+            "id": "plymouth-valiant-valiant-1967",
+            "modelId": "plymouth-valiant",
+            "name": "Valiant (1967)",
+            "yearStart": 1967,
+            "yearEnd": 1973,
+            "engines": [
+              {
+                "id": "plymouth-valiant-valiant-1967-3-2l-3mt-rwd-127-hp",
+                "generationId": "plymouth-valiant-valiant-1967",
+                "label": "3.2L 3MT RWD (127 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3249,
+                "powerHp": 127,
+                "torqueNm": 244,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "plymouth-voyager",
+        "makeId": "plymouth",
+        "name": "VOYAGER",
+        "yearStart": 1984,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "plymouth-voyager-voyager-1995",
+            "modelId": "plymouth-voyager",
+            "name": "VOYAGER (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "plymouth-voyager-voyager-1995-2-4i-16v-3at-fwd-154-hp",
+                "generationId": "plymouth-voyager-voyager-1995",
+                "label": "2.4i 16V 3AT FWD (154 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2492,
+                "powerHp": 154,
+                "torqueNm": 226,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1995-3-0l-v6-se-3at-fwd-154-hp",
+                "generationId": "plymouth-voyager-voyager-1995",
+                "label": "3.0L V6 SE 3AT FWD (154 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 154.1,
+                "torqueNm": 239,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1995-3-3i-v6-4at-fwd-162-hp",
+                "generationId": "plymouth-voyager-voyager-1995",
+                "label": "3.3i V6 4AT FWD (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 162.2,
+                "torqueNm": 275,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "plymouth-voyager-voyager-1990",
+            "modelId": "plymouth-voyager",
+            "name": "VOYAGER (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "plymouth-voyager-voyager-1990-2-5l-awd-101-hp",
+                "generationId": "plymouth-voyager-voyager-1990",
+                "label": "2.5L AWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 101.4,
+                "torqueNm": 183,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1990-3-0i-v6-3at-fwd-144-hp",
+                "generationId": "plymouth-voyager-voyager-1990",
+                "label": "3.0i V6 3AT FWD ((144 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 144,
+                "torqueNm": 235,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1990-3-3i-v6-se-4at-awd-152-hp",
+                "generationId": "plymouth-voyager-voyager-1990",
+                "label": "3.3i V6 SE 4AT AWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 152,
+                "torqueNm": 251,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1990-3-3i-v6-4at-fwd-165-hp",
+                "generationId": "plymouth-voyager-voyager-1990",
+                "label": "3.3i V6 4AT FWD (165 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 165,
+                "torqueNm": 263,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "plymouth-voyager-voyager-1984",
+            "modelId": "plymouth-voyager",
+            "name": "VOYAGER (1984)",
+            "yearStart": 1984,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "plymouth-voyager-voyager-1984-2-5l-fwd-101-hp",
+                "generationId": "plymouth-voyager-voyager-1984",
+                "label": "2.5L FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 101,
+                "torqueNm": 164,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1984-3-0l-v6-fwd-138-hp",
+                "generationId": "plymouth-voyager-voyager-1984",
+                "label": "3.0L V6 FWD (138 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 137.9,
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "plymouth-voyager-voyager-1984-2-2l-3at-fwd-97-hp",
+                "generationId": "plymouth-voyager-voyager-1984",
+                "label": "2.2L 3AT FWD (97 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 98.3,
+                "torqueNm": 164,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

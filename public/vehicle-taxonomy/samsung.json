@@ -1,0 +1,162 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "samsung",
+    "group": "samsung",
+    "name": "Samsung",
+    "models": [
+      {
+        "id": "samsung-sm-3",
+        "makeId": "samsung",
+        "name": "SM 3",
+        "yearStart": 2002,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "samsung-sm-3-sm-3-2002",
+            "modelId": "samsung-sm-3",
+            "name": "SM 3 (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "samsung-sm-3-sm-3-2002-1-5l-5mt-100-hp",
+                "generationId": "samsung-sm-3-sm-3-2002",
+                "label": "1.5L 5MT (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 100,
+                "torqueNm": 136,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "samsung-sm-5",
+        "makeId": "samsung",
+        "name": "SM 5",
+        "yearStart": 1998,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "samsung-sm-5-sm-5-2004",
+            "modelId": "samsung-sm-5",
+            "name": "SM 5 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "samsung-sm-5-sm-5-2004-2-0",
+                "generationId": "samsung-sm-5-sm-5-2004",
+                "label": "2.0",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 136,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "samsung-sm-5-sm-5-1998",
+            "modelId": "samsung-sm-5",
+            "name": "SM 5 (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "samsung-sm-5-sm-5-1998-1-8l-5mt-134-hp",
+                "generationId": "samsung-sm-5-sm-5-1998",
+                "label": "1.8L 5MT (134 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1838,
+                "powerHp": 133,
+                "torqueNm": 161,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "samsung-sm-5-sm-5-1998-2-0l-5mt-144-hp",
+                "generationId": "samsung-sm-5-sm-5-1998",
+                "label": "2.0L 5MT (144 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 144,
+                "torqueNm": 182,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "samsung-sm-5-sm-5-1998-2-5l-v6-4at-173-hp",
+                "generationId": "samsung-sm-5-sm-5-1998",
+                "label": "2.5L V6 4AT (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2495,
+                "powerHp": 173,
+                "torqueNm": 221,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "samsung-sm-7",
+        "makeId": "samsung",
+        "name": "SM 7",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "samsung-sm-7-sm-7-2005",
+            "modelId": "samsung-sm-7",
+            "name": "SM 7 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "samsung-sm-7-sm-7-2005-2-3",
+                "generationId": "samsung-sm-7-sm-7-2005",
+                "label": "2.3",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2349,
+                "powerHp": 170,
+                "torqueNm": 226,
+                "transmission": "Automatic, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "samsung-sm-7-sm-7-2005-3-5-v6",
+                "generationId": "samsung-sm-7-sm-7-2005",
+                "label": "3.5 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 230,
+                "torqueNm": 330,
+                "transmission": "Automatic, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

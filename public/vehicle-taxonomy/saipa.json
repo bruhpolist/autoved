@@ -1,0 +1,59 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "saipa",
+    "group": "saipa",
+    "name": "Saipa",
+    "models": [
+      {
+        "id": "saipa-pride",
+        "makeId": "saipa",
+        "name": "Pride",
+        "yearStart": 1993,
+        "generations": []
+      },
+      {
+        "id": "saipa-quick",
+        "makeId": "saipa",
+        "name": "Quick",
+        "yearStart": 2018,
+        "generations": []
+      },
+      {
+        "id": "saipa-saba",
+        "makeId": "saipa",
+        "name": "Saba",
+        "yearStart": 1993,
+        "yearEnd": 2005,
+        "generations": []
+      },
+      {
+        "id": "saipa-saina",
+        "makeId": "saipa",
+        "name": "Saina",
+        "yearStart": 2016,
+        "generations": []
+      },
+      {
+        "id": "saipa-shahin",
+        "makeId": "saipa",
+        "name": "Shahin",
+        "yearStart": 2020,
+        "generations": []
+      },
+      {
+        "id": "saipa-tiba",
+        "makeId": "saipa",
+        "name": "Tiba",
+        "yearStart": 2009,
+        "generations": []
+      }
+    ]
+  }
+}

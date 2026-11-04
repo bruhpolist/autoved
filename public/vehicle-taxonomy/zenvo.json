@@ -1,0 +1,147 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "zenvo",
+    "group": "zenvo",
+    "name": "Zenvo",
+    "models": [
+      {
+        "id": "zenvo-aurora",
+        "makeId": "zenvo",
+        "name": "Aurora",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "zenvo-aurora-aurora-2023",
+            "modelId": "zenvo-aurora",
+            "name": "Aurora (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "zenvo-aurora-aurora-2023-6-6l-v12-7at-rwd-1471-hp",
+                "generationId": "zenvo-aurora-aurora-2023",
+                "label": "6.6L V12 7AT RWD (1471 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 12,
+                "powerHp": 1250,
+                "transmission": "Hybridised seven-speed paddle shift gearbox with >150 kW output",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "zenvo-aurora-aurora-2023-2",
+            "modelId": "zenvo-aurora",
+            "name": "Aurora (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "zenvo-aurora-aurora-2023-2-6-6l-v12-7at-awd-1876-hp",
+                "generationId": "zenvo-aurora-aurora-2023-2",
+                "label": "6.6L V12 7AT AWD (1876 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 12,
+                "powerHp": 1250,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zenvo-st1",
+        "makeId": "zenvo",
+        "name": "ST1",
+        "yearStart": 2009,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "zenvo-st1-st1-2009",
+            "modelId": "zenvo-st1",
+            "name": "ST1 (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "zenvo-st1-st1-2009-6-8-v8-7at-1104-hp",
+                "generationId": "zenvo-st1-st1-2009",
+                "label": "6.8 V8 7AT (1104 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6800,
+                "powerHp": 1104,
+                "torqueNm": 1430,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zenvo-ts1",
+        "makeId": "zenvo",
+        "name": "TS1",
+        "yearStart": 2017,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "zenvo-ts1-ts1-2017",
+            "modelId": "zenvo-ts1",
+            "name": "TS1 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "zenvo-ts1-ts1-2017-5-8-v8-7at-1118-hp",
+                "generationId": "zenvo-ts1-ts1-2017",
+                "label": "5.8 V8 7AT (1118 HP)",
+                "cylinders": 8,
+                "displacementCc": 5800,
+                "powerHp": 1118,
+                "torqueNm": 1139,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zenvo-tsr-s",
+        "makeId": "zenvo",
+        "name": "TSR-S",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "zenvo-tsr-s-tsr-s-2018",
+            "modelId": "zenvo-tsr-s",
+            "name": "TSR-S (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "zenvo-tsr-s-tsr-s-2018-5-8l-v8-7at-1177-hp",
+                "generationId": "zenvo-tsr-s-tsr-s-2018",
+                "label": "5.8L V8 7AT (1177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5800,
+                "powerHp": 1193.3,
+                "torqueNm": 1139,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

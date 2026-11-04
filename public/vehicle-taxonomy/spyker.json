@@ -1,0 +1,176 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "spyker",
+    "group": "spyker",
+    "name": "Spyker",
+    "models": [
+      {
+        "id": "spyker-c12-laturbie",
+        "makeId": "spyker",
+        "name": "C12 LaTurbie",
+        "yearStart": 2006,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "spyker-c12-laturbie-c12-laturbie-2006",
+            "modelId": "spyker-c12-laturbie",
+            "name": "C12 LaTurbie (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "spyker-c12-laturbie-c12-laturbie-2006-6-0l-w12-6mt-507-hp",
+                "generationId": "spyker-c12-laturbie-c12-laturbie-2006",
+                "label": "6.0L W12 6MT (507 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 506.9,
+                "torqueNm": 600,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spyker-c8",
+        "makeId": "spyker",
+        "name": "C8",
+        "yearStart": 2000,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "spyker-c8-c8-spyder-2000",
+            "modelId": "spyker-c8",
+            "name": "C8 Spyder (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "spyker-c8-c8-spyder-2000-4-2l-v8-6mt-400-hp",
+                "generationId": "spyker-c8-c8-spyder-2000",
+                "label": "4.2L V8 6MT (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4172,
+                "powerHp": 400,
+                "torqueNm": 480,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "spyker-c8-c8-spyder-2000-4-2l-v8-t-6mt-525-hp",
+                "generationId": "spyker-c8-c8-spyder-2000",
+                "label": "4.2L V8 T 6MT (525 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4172,
+                "powerHp": 525,
+                "torqueNm": 560,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spyker-c8-double-12-s",
+        "makeId": "spyker",
+        "name": "C8 Double 12 S",
+        "yearStart": 2002,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "spyker-c8-double-12-s-c8-double-12-s-2002",
+            "modelId": "spyker-c8-double-12-s",
+            "name": "C8 Double 12 S (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "spyker-c8-double-12-s-c8-double-12-s-2002-4-2-v8",
+                "generationId": "spyker-c8-double-12-s-c8-double-12-s-2002",
+                "label": "4.2 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4172,
+                "torqueNm": 480,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spyker-c8-laviolette",
+        "makeId": "spyker",
+        "name": "C8 Laviolette",
+        "yearStart": 2001,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "spyker-c8-laviolette-c8-laviolette-2001",
+            "modelId": "spyker-c8-laviolette",
+            "name": "C8 Laviolette (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "spyker-c8-laviolette-c8-laviolette-2001-4-2-v8",
+                "generationId": "spyker-c8-laviolette-c8-laviolette-2001",
+                "label": "4.2 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4172,
+                "torqueNm": 480,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "spyker-c8-preliator",
+        "makeId": "spyker",
+        "name": "C8 Preliator",
+        "yearStart": 2016,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "spyker-c8-preliator-c8-preliator-2016",
+            "modelId": "spyker-c8-preliator",
+            "name": "C8 Preliator (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "spyker-c8-preliator-c8-preliator-2016-4-2l-v8-6mt-rwd-525-hp",
+                "generationId": "spyker-c8-preliator-c8-preliator-2016",
+                "label": "4.2L V8 6MT RWD (525 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4172,
+                "powerHp": 525,
+                "torqueNm": 600,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

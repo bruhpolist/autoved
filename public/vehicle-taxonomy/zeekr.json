@@ -1,0 +1,188 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "zeekr",
+    "group": "zeekr",
+    "name": "Zeekr",
+    "models": [
+      {
+        "id": "zeekr-001",
+        "makeId": "zeekr",
+        "name": "001",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "zeekr-001-001-2025",
+            "modelId": "zeekr-001",
+            "name": "001 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "zeekr-001-001-2025-single-motor-103-kwh-rwd-503-hp",
+                "generationId": "zeekr-001-001-2025",
+                "label": "Single Motor 103 KWh RWD (503 HP)",
+                "fuelType": "Electric",
+                "powerHp": 503,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-001-001-2025-dual-motor-103-kwh-awd-925-hp",
+                "generationId": "zeekr-001-001-2025",
+                "label": "Dual Motor 103 KWh AWD (925 HP)",
+                "fuelType": "Electric",
+                "powerHp": 925,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "zeekr-001-001-2025-dual-motor-95-kwh-awd-925-hp",
+                "generationId": "zeekr-001-001-2025",
+                "label": "Dual Motor 95 KWh AWD (925 HP)",
+                "fuelType": "Electric",
+                "powerHp": 925,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zeekr-7gt",
+        "makeId": "zeekr",
+        "name": "7GT",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "zeekr-7gt-7gt-2026",
+            "modelId": "zeekr-7gt",
+            "name": "7GT (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "zeekr-7gt-7gt-2026-75-kwh-rwd-422-hp",
+                "generationId": "zeekr-7gt-7gt-2026",
+                "label": "75 KWh RWD (422 HP)",
+                "fuelType": "Electric",
+                "powerHp": 422,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-7gt-7gt-2026-long-range-100-kwh-rwd-422-hp",
+                "generationId": "zeekr-7gt-7gt-2026",
+                "label": "Long Range 100 KWh RWD (422 HP)",
+                "fuelType": "Electric",
+                "powerHp": 422,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-7gt-7gt-2026-100-kwh-awd-646-hp",
+                "generationId": "zeekr-7gt-7gt-2026",
+                "label": "100 KWh AWD (646 HP)",
+                "fuelType": "Electric",
+                "powerHp": 646,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zeekr-7x",
+        "makeId": "zeekr",
+        "name": "7X",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "zeekr-7x-7x-2024",
+            "modelId": "zeekr-7x",
+            "name": "7X (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "zeekr-7x-7x-2024-100-kwh-rwd-422-hp",
+                "generationId": "zeekr-7x-7x-2024",
+                "label": "100 KWh RWD (422 HP)",
+                "fuelType": "Electric",
+                "powerHp": 422,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-7x-7x-2024-75-kwh-rwd-422-hp",
+                "generationId": "zeekr-7x-7x-2024",
+                "label": "75 KWh RWD (422 HP)",
+                "fuelType": "Electric",
+                "powerHp": 422,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-7x-7x-2024-100-kwh-awd-646-hp",
+                "generationId": "zeekr-7x-7x-2024",
+                "label": "100 KWh AWD (646 HP)",
+                "fuelType": "Electric",
+                "powerHp": 646,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "zeekr-x",
+        "makeId": "zeekr",
+        "name": "X",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "zeekr-x-x-2023",
+            "modelId": "zeekr-x",
+            "name": "X (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "zeekr-x-x-2023-single-motor-49-kwh-rwd-272-hp",
+                "generationId": "zeekr-x-x-2023",
+                "label": "Single Motor 49 KWh RWD (272 HP)",
+                "fuelType": "Electric",
+                "powerHp": 272,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-x-x-2023-single-motor-69-kwh-rwd-272-hp",
+                "generationId": "zeekr-x-x-2023",
+                "label": "Single Motor 69 KWh RWD (272 HP)",
+                "fuelType": "Electric",
+                "powerHp": 272,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "zeekr-x-x-2023-dual-motor-69-kwh-awd-428-hp",
+                "generationId": "zeekr-x-x-2023",
+                "label": "Dual Motor 69 KWh AWD (428 HP)",
+                "fuelType": "Electric",
+                "powerHp": 428,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

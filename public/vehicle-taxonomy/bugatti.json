@@ -1,0 +1,469 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "bugatti",
+    "group": "bugatti",
+    "name": "Bugatti",
+    "models": [
+      {
+        "id": "bugatti-bolide",
+        "makeId": "bugatti",
+        "name": "Bolide",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "bugatti-bolide-bolide-2022",
+            "modelId": "bugatti-bolide",
+            "name": "Bolide (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "bugatti-bolide-bolide-2022-8-0l-w16-7at-awd-1850-hp",
+                "generationId": "bugatti-bolide-bolide-2022",
+                "label": "8.0L W16 7AT AWD (1850 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1850,
+                "torqueNm": 1850,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-brouillard",
+        "makeId": "bugatti",
+        "name": "Brouillard",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "bugatti-brouillard-brouillard-2025",
+            "modelId": "bugatti-brouillard",
+            "name": "Brouillard (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "bugatti-brouillard-brouillard-2025-8-0l-w16-7at-awd-1600-hp",
+                "generationId": "bugatti-brouillard-brouillard-2025",
+                "label": "8.0L W16 7AT AWD (1600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1600,
+                "torqueNm": 1600,
+                "transmission": "7-automatic speed DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-centodieci",
+        "makeId": "bugatti",
+        "name": "Centodieci",
+        "yearStart": 2019,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "bugatti-centodieci-centodieci-2019",
+            "modelId": "bugatti-centodieci",
+            "name": "Centodieci (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "bugatti-centodieci-centodieci-2019-8-0l-w16-7at-1600-hp",
+                "generationId": "bugatti-centodieci-centodieci-2019",
+                "label": "8.0L W16 7AT (1600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "powerHp": 1600,
+                "transmission": "7-automatic speed dual clutch",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-chiron",
+        "makeId": "bugatti",
+        "name": "Chiron",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "bugatti-chiron-chiron-2020",
+            "modelId": "bugatti-chiron",
+            "name": "Chiron (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "bugatti-chiron-chiron-2020-8-0l-w16-7at-1600-hp",
+                "generationId": "bugatti-chiron-chiron-2020",
+                "label": "8.0L W16 7AT (1600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1600,
+                "torqueNm": 1600,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-chiron-chiron-2020-2",
+            "modelId": "bugatti-chiron",
+            "name": "Chiron (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "bugatti-chiron-chiron-2020-2-8-0l-w16-7at-awd-1500-hp",
+                "generationId": "bugatti-chiron-chiron-2020-2",
+                "label": "8.0L W16 7AT AWD (1500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1500,
+                "torqueNm": 1600,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-chiron-chiron-2018",
+            "modelId": "bugatti-chiron",
+            "name": "Chiron (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "bugatti-chiron-chiron-2018-8-0l-w16-7at-1500-hp",
+                "generationId": "bugatti-chiron-chiron-2018",
+                "label": "8.0L W16 7AT (1500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1500,
+                "torqueNm": 1600,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-chiron-chiron-2016",
+            "modelId": "bugatti-chiron",
+            "name": "Chiron (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "bugatti-chiron-chiron-2016-8-0-w16-1-500-hp",
+                "generationId": "bugatti-chiron-chiron-2016",
+                "label": "8.0 W16 (1,500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1500,
+                "torqueNm": 1600,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-destrier",
+        "makeId": "bugatti",
+        "name": "Destrier",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "bugatti-destrier-destrier-2026",
+            "modelId": "bugatti-destrier",
+            "name": "Destrier (2026)",
+            "yearStart": 2026,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "bugatti-divo",
+        "makeId": "bugatti",
+        "name": "Divo",
+        "yearStart": 2018,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "bugatti-divo-divo-2018",
+            "modelId": "bugatti-divo",
+            "name": "Divo (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "bugatti-divo-divo-2018-8-0l-w16-awd-1500-hp",
+                "generationId": "bugatti-divo-divo-2018",
+                "label": "8.0L W16 AWD (1500 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1500,
+                "torqueNm": 1600,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-eb-110",
+        "makeId": "bugatti",
+        "name": "EB 110",
+        "yearStart": 1991,
+        "yearEnd": 1995,
+        "generations": [
+          {
+            "id": "bugatti-eb-110-eb-110-1992",
+            "modelId": "bugatti-eb-110",
+            "name": "EB 110 (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "bugatti-eb-110-eb-110-1992-3-5l-6mt-600-hp",
+                "generationId": "bugatti-eb-110-eb-110-1992",
+                "label": "3.5L 6MT (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3498,
+                "powerHp": 600,
+                "torqueNm": 637,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-eb-110-eb-110-1991",
+            "modelId": "bugatti-eb-110",
+            "name": "EB 110 (1991)",
+            "yearStart": 1991,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "bugatti-eb-110-eb-110-1991-3-5l-v12-6mt-awd-560-hp",
+                "generationId": "bugatti-eb-110-eb-110-1991",
+                "label": "3.5L V12 6MT AWD (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3500,
+                "powerHp": 560,
+                "torqueNm": 611,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-la-voiture-noire",
+        "makeId": "bugatti",
+        "name": "La Voiture Noire",
+        "yearStart": 2019,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "bugatti-la-voiture-noire-la-voiture-noire-2019",
+            "modelId": "bugatti-la-voiture-noire",
+            "name": "La Voiture Noire (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "bugatti-la-voiture-noire-la-voiture-noire-2019-8-0l-1500-hp",
+                "generationId": "bugatti-la-voiture-noire-la-voiture-noire-2019",
+                "label": "8.0L (1500 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 1500,
+                "torqueNm": 1600
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-mistral",
+        "makeId": "bugatti",
+        "name": "Mistral",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "bugatti-mistral-mistral-2022",
+            "modelId": "bugatti-mistral",
+            "name": "Mistral (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "bugatti-mistral-mistral-2022-8-0l-w16-1600-hp",
+                "generationId": "bugatti-mistral-mistral-2022",
+                "label": "8.0L W16 (1600 HP)",
+                "cylinders": 16,
+                "powerHp": 1600,
+                "torqueNm": 1600
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-tourbillon",
+        "makeId": "bugatti",
+        "name": "Tourbillon",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "bugatti-tourbillon-tourbillon-2024",
+            "modelId": "bugatti-tourbillon",
+            "name": "Tourbillon (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "bugatti-tourbillon-tourbillon-2024-8-3l-v16-8at-awd-1800-hp",
+                "generationId": "bugatti-tourbillon-tourbillon-2024",
+                "label": "8.3L V16 8AT AWD (1800 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 16,
+                "displacementCc": 8300,
+                "powerHp": 1000,
+                "torqueNm": 900,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bugatti-type-5",
+        "makeId": "bugatti",
+        "name": "Type 5",
+        "generations": []
+      },
+      {
+        "id": "bugatti-type-64",
+        "makeId": "bugatti",
+        "name": "Type 64",
+        "generations": []
+      },
+      {
+        "id": "bugatti-veyron",
+        "makeId": "bugatti",
+        "name": "Veyron",
+        "yearStart": 2005,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "bugatti-veyron-veyron-2012",
+            "modelId": "bugatti-veyron",
+            "name": "Veyron (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "bugatti-veyron-veyron-2012-8-0l-w16-7at-1200-hp",
+                "generationId": "bugatti-veyron-veyron-2012",
+                "label": "8.0L W16 7AT (1200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1201,
+                "torqueNm": 1500,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-veyron-veyron-2010",
+            "modelId": "bugatti-veyron",
+            "name": "Veyron (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bugatti-veyron-veyron-2010-8-0l-w16-7at-1201-hp",
+                "generationId": "bugatti-veyron-veyron-2010",
+                "label": "8.0L W16 7AT (1201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1201,
+                "torqueNm": 1500,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-veyron-veyron-2009",
+            "modelId": "bugatti-veyron",
+            "name": "Veyron (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "bugatti-veyron-veyron-2009-8-0l-w16-7at-1001-hp",
+                "generationId": "bugatti-veyron-veyron-2009",
+                "label": "8.0L W16 7AT (1001 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1001,
+                "torqueNm": 1250,
+                "transmission": "7-speed automatic (DSG)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "bugatti-veyron-veyron-2005",
+            "modelId": "bugatti-veyron",
+            "name": "Veyron (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "bugatti-veyron-veyron-2005-8-0l-w16-7at-awd-1001-hp",
+                "generationId": "bugatti-veyron-veyron-2005",
+                "label": "8.0L W16 7AT AWD (1001 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 16,
+                "displacementCc": 7993,
+                "powerHp": 1001,
+                "torqueNm": 1250,
+                "transmission": "7-speed automatic Sequential",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

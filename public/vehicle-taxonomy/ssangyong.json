@@ -1,0 +1,1279 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ssangyong",
+    "group": "ssangyong",
+    "name": "SsangYong",
+    "models": [
+      {
+        "id": "ssangyong-actyon",
+        "makeId": "ssangyong",
+        "name": "Actyon",
+        "yearStart": 2006,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "ssangyong-actyon-actyon-2006",
+            "modelId": "ssangyong-actyon",
+            "name": "Actyon (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-0l-4at-awd-141-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.0L 4AT AWD (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 141,
+                "torqueNm": 310,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-0l-5mt-awd-141-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.0L 5MT AWD (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 141,
+                "torqueNm": 310,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-0l-4at-rwd-141-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.0L 4AT RWD (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 141,
+                "torqueNm": 310,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-0l-5mt-rwd-141-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.0L 5MT RWD (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 141,
+                "torqueNm": 310,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-3l-4at-awd-150-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.3L 4AT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 150,
+                "torqueNm": 214,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-3l-5mt-awd-150-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.3L 5MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 150,
+                "torqueNm": 214,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-3l-4at-rwd-150-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.3L 4AT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 150,
+                "torqueNm": 214,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-actyon-actyon-2006-2-3l-5mt-rwd-150-hp",
+                "generationId": "ssangyong-actyon-actyon-2006",
+                "label": "2.3L 5MT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 150,
+                "torqueNm": 214,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-chairman",
+        "makeId": "ssangyong",
+        "name": "Chairman",
+        "yearStart": 2004,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "ssangyong-chairman-chairman-2008",
+            "modelId": "ssangyong-chairman",
+            "name": "Chairman (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "ssangyong-chairman-chairman-2008-2-8l-7at-rwd-197-hp",
+                "generationId": "ssangyong-chairman-chairman-2008",
+                "label": "2.8L 7AT RWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2799,
+                "powerHp": 197,
+                "torqueNm": 270,
+                "transmission": "7-Speed Automatic Transmission with Winter Mode (Mercedes-Benz)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-chairman-chairman-2008-3-2l-7at-rwd-225-hp",
+                "generationId": "ssangyong-chairman-chairman-2008",
+                "label": "3.2L 7AT RWD (225 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 224,
+                "torqueNm": 296,
+                "transmission": "7-Speed Automatic Transmission with Winter Mode (Mercedes-Benz)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-chairman-chairman-2008-3-6l-7at-rwd-250-hp",
+                "generationId": "ssangyong-chairman-chairman-2008",
+                "label": "3.6L 7AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3598,
+                "powerHp": 250,
+                "torqueNm": 343,
+                "transmission": "7-Speed Automatic Transmission with Winter Mode (Mercedes-Benz)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-chairman-chairman-2008-5-0l-v8-7at-rwd-306-hp",
+                "generationId": "ssangyong-chairman-chairman-2008",
+                "label": "5.0L V8 7AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4966,
+                "powerHp": 306,
+                "torqueNm": 441,
+                "transmission": "7-Speed Automatic Transmission with Winter Mode (Mercedes-Benz)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-chairman-chairman-2004",
+            "modelId": "ssangyong-chairman",
+            "name": "Chairman (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "ssangyong-chairman-chairman-2004-2-3l-5at-110-hp",
+                "generationId": "ssangyong-chairman-chairman-2004",
+                "label": "2.3L 5AT (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 110,
+                "torqueNm": 220,
+                "transmission": "Automatic, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-chairman-chairman-2004-2-8l-5at-201-hp",
+                "generationId": "ssangyong-chairman-chairman-2004",
+                "label": "2.8L 5AT (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2799,
+                "powerHp": 201,
+                "torqueNm": 268,
+                "transmission": "Automatic, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ssangyong-chairman-chairman-2004-3-2l-5at-215-hp",
+                "generationId": "ssangyong-chairman-chairman-2004",
+                "label": "3.2L 5AT (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 215,
+                "torqueNm": 309,
+                "transmission": "Automatic, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-korando",
+        "makeId": "ssangyong",
+        "name": "Korando",
+        "yearStart": 1997,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "ssangyong-korando-korando-2019",
+            "modelId": "ssangyong-korando",
+            "name": "Korando (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "ssangyong-korando-korando-2019-1-6l-dt-6mt-fwd-136-hp",
+                "generationId": "ssangyong-korando-korando-2019",
+                "label": "1.6L DT 6MT FWD (136 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 136,
+                "torqueNm": 324,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2019-1-5l-dt-6mt-fwd-163-hp",
+                "generationId": "ssangyong-korando-korando-2019",
+                "label": "1.5L DT 6MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-korando-korando-2017",
+            "modelId": "ssangyong-korando",
+            "name": "Korando (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-6mt-awd-178-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L 6MT AWD (178 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-elx-6at-awd-178-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L ELX 6AT AWD (178 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic Aisin",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-se-6mt-awd-178-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L SE 6MT AWD (178 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-elx-6mt-fwd-178-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L ELX 6MT FWD (178 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-le-6at-fwd-178-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L LE 6AT FWD (178 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-le-6mt-fwd-178-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L LE 6MT FWD (178 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2017-2-0l-se-6mt-fwd-146-hp",
+                "generationId": "ssangyong-korando-korando-2017",
+                "label": "2.0L SE 6MT FWD (146 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 178,
+                "torqueNm": 149,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-korando-korando-2013",
+            "modelId": "ssangyong-korando",
+            "name": "Korando (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "ssangyong-korando-korando-2013-2-0d-4wd-6mt-149-hp",
+                "generationId": "ssangyong-korando-korando-2013",
+                "label": "2.0d 4WD 6MT (149 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 361,
+                "transmission": "6 speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2013-2-0d-2wd-6mt-149-hp",
+                "generationId": "ssangyong-korando-korando-2013",
+                "label": "2.0d 2WD 6MT (149 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 361,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-korando-korando-2010",
+            "modelId": "ssangyong-korando",
+            "name": "Korando (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "ssangyong-korando-korando-2010-2-0d-4wd-6at-149-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0d 4WD 6AT (149 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0d-2wd-6mt-149-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0d 2WD 6MT (149 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 361,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0d-2wd-6at-175-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0d 2WD 6AT (175 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0d-awd-6at-175-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0d AWD 6AT (175 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 361,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0d-awd-6mt-175-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0d AWD 6MT (175 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 361,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0d-2wd-6mt-175-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0d 2WD 6MT (175 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 175,
+                "torqueNm": 361,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0l-mpi-4wd-6at-149-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0L MPI 4WD 6AT (149 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 149,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0l-mpi-4wd-6mt-149-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0L MPI 4WD 6MT (149 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 149,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0l-mpi-2wd-6at-149-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0L MPI 2WD 6AT (149 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 149,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-2010-2-0l-mpi-2wd-6mt-149-hp",
+                "generationId": "ssangyong-korando-korando-2010",
+                "label": "2.0L MPI 2WD 6MT (149 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 149,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-korando-korando-1997",
+            "modelId": "ssangyong-korando",
+            "name": "Korando (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "ssangyong-korando-korando-1997-2-3l-d-5mt-4wd-80-hp",
+                "generationId": "ssangyong-korando-korando-1997",
+                "label": "2.3L D 5MT 4WD (80 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2299,
+                "powerHp": 80,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-1997-2-3l-td-5mt-4wd-101-hp",
+                "generationId": "ssangyong-korando-korando-1997",
+                "label": "2.3L TD 5MT 4WD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2299,
+                "powerHp": 101,
+                "torqueNm": 205,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-1997-2-9l-d-5mt-4wd-95-hp",
+                "generationId": "ssangyong-korando-korando-1997",
+                "label": "2.9L D 5MT 4WD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2874,
+                "powerHp": 95,
+                "torqueNm": 190,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-1997-2-9l-td-5mt-4wd-120-hp",
+                "generationId": "ssangyong-korando-korando-1997",
+                "label": "2.9L TD 5MT 4WD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2874,
+                "powerHp": 120,
+                "torqueNm": 256,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-1997-2-3l-5mt-4wd-150-hp",
+                "generationId": "ssangyong-korando-korando-1997",
+                "label": "2.3L 5MT 4WD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 150,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-korando-korando-1997-3-2l-v6-4at-4wd-220-hp",
+                "generationId": "ssangyong-korando-korando-1997",
+                "label": "3.2L V6 4AT 4WD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 220,
+                "torqueNm": 306,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-kyron",
+        "makeId": "ssangyong",
+        "name": "Kyron",
+        "yearStart": 2004,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "ssangyong-kyron-kyron-2004",
+            "modelId": "ssangyong-kyron",
+            "name": "Kyron (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "ssangyong-kyron-kyron-2004-2-0l-xdi-5mt-141-hp",
+                "generationId": "ssangyong-kyron-kyron-2004",
+                "label": "2.0L Xdi 5MT (141 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 141,
+                "torqueNm": 310,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-musso",
+        "makeId": "ssangyong",
+        "name": "Musso",
+        "yearStart": 1998,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "ssangyong-musso-musso-2018",
+            "modelId": "ssangyong-musso",
+            "name": "Musso (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "ssangyong-musso-musso-2018-2-2l-e-xgdi-6mt-awd-131-hp",
+                "generationId": "ssangyong-musso-musso-2018",
+                "label": "2.2L e-XGDi 6MT AWD (131 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 131,
+                "torqueNm": 542,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-musso-musso-2018-2-2l-e-xgdi-6at-awd-181-hp",
+                "generationId": "ssangyong-musso-musso-2018",
+                "label": "2.2L e-XGDi 6AT AWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 181,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-musso-musso-1998",
+            "modelId": "ssangyong-musso",
+            "name": "Musso (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "ssangyong-musso-musso-1998-2-3l-td-5mt-awd-101-hp",
+                "generationId": "ssangyong-musso-musso-1998",
+                "label": "2.3L TD 5MT AWD (101 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2299,
+                "powerHp": 101,
+                "torqueNm": 209,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-musso-musso-1998-2-9l-td-5mt-awd-120-hp",
+                "generationId": "ssangyong-musso-musso-1998",
+                "label": "2.9L TD 5MT AWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2874,
+                "powerHp": 120,
+                "torqueNm": 256,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-musso-musso-1998-2-3l-5mt-awd-140-hp",
+                "generationId": "ssangyong-musso-musso-1998",
+                "label": "2.3L 5MT AWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 140,
+                "torqueNm": 200,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-musso-musso-1998-3-2l-v6-4at-awd-219-hp",
+                "generationId": "ssangyong-musso-musso-1998",
+                "label": "3.2L V6 4AT AWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 219,
+                "torqueNm": 301,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-musso-sports",
+        "makeId": "ssangyong",
+        "name": "Musso Sports",
+        "yearStart": 1998,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "ssangyong-musso-sports-musso-sports-1998",
+            "modelId": "ssangyong-musso-sports",
+            "name": "Musso Sports (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "ssangyong-musso-sports-musso-sports-1998-2-9l-td-5mt-awd-120-hp",
+                "generationId": "ssangyong-musso-sports-musso-sports-1998",
+                "label": "2.9L TD 5MT AWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2874,
+                "powerHp": 120,
+                "torqueNm": 256,
+                "transmission": "5-manual speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-rexton",
+        "makeId": "ssangyong",
+        "name": "Rexton",
+        "yearStart": 2001,
+        "generations": [
+          {
+            "id": "ssangyong-rexton-rexton-2021",
+            "modelId": "ssangyong-rexton",
+            "name": "Rexton (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "ssangyong-rexton-rexton-2021-2-2l-8at-awd-202-hp",
+                "generationId": "ssangyong-rexton-rexton-2021",
+                "label": "2.2L 8AT AWD (202 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "powerHp": 202,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-rexton-rexton-2018",
+            "modelId": "ssangyong-rexton",
+            "name": "Rexton (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "ssangyong-rexton-rexton-2018-2-2l-6mt-5-seats-awd-181-hp",
+                "generationId": "ssangyong-rexton-rexton-2018",
+                "label": "2.2L 6MT 5 seats AWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 181,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2018-2-2l-6mt-7-seats-awd-181-hp",
+                "generationId": "ssangyong-rexton-rexton-2018",
+                "label": "2.2L 6MT 7 seats AWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 181,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2018-2-2l-7at-5-seats-awd-181-hp",
+                "generationId": "ssangyong-rexton-rexton-2018",
+                "label": "2.2L 7AT 5 seats AWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 181,
+                "torqueNm": 420,
+                "transmission": "7-speed automatic E-Tronic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2018-2-2l-7at-7-seats-awd-181-hp",
+                "generationId": "ssangyong-rexton-rexton-2018",
+                "label": "2.2L 7AT 7 seats AWD (181 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 181,
+                "torqueNm": 420,
+                "transmission": "7-speed automatic E-Tronic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-rexton-rexton-2006",
+            "modelId": "ssangyong-rexton",
+            "name": "Rexton (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ssangyong-rexton-rexton-2006-rx-200e-xdi-5at-awd-155-hp",
+                "generationId": "ssangyong-rexton-rexton-2006",
+                "label": "RX 200e-XDi 5AT AWD (155 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 155,
+                "torqueNm": 361,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2006-rx-200e-xdi-6mt-awd-155-hp",
+                "generationId": "ssangyong-rexton-rexton-2006",
+                "label": "RX 200e-XDi 6MT AWD (155 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 155,
+                "torqueNm": 361,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2006-2-7l-xdi-5at-awd-156-hp",
+                "generationId": "ssangyong-rexton-rexton-2006",
+                "label": "2.7L Xdi 5AT AWD (156 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2696,
+                "powerHp": 165,
+                "torqueNm": 340,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2006-2-7l-xdi-5mt-awd-156-hp",
+                "generationId": "ssangyong-rexton-rexton-2006",
+                "label": "2.7L Xdi 5MT AWD (156 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2696,
+                "powerHp": 165,
+                "torqueNm": 340,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-rexton-rexton-2001",
+            "modelId": "ssangyong-rexton",
+            "name": "Rexton (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "ssangyong-rexton-rexton-2001-2-7l-xdi-5mt-awd-165-hp",
+                "generationId": "ssangyong-rexton-rexton-2001",
+                "label": "2.7L Xdi 5MT AWD (165 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2696,
+                "powerHp": 165,
+                "torqueNm": 340,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2001-2-9l-xdi-5mt-awd-120-hp",
+                "generationId": "ssangyong-rexton-rexton-2001",
+                "label": "2.9L Xdi 5MT AWD (120 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2874,
+                "powerHp": 120,
+                "torqueNm": 256,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2001-2-3l-5mt-awd-150-hp",
+                "generationId": "ssangyong-rexton-rexton-2001",
+                "label": "2.3L 5MT AWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2295,
+                "powerHp": 150,
+                "torqueNm": 224,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-rexton-rexton-2001-3-2l-v6-4at-awd-220-hp",
+                "generationId": "ssangyong-rexton-rexton-2001",
+                "label": "3.2L V6 4AT AWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3199,
+                "powerHp": 220,
+                "torqueNm": 312,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-rodius",
+        "makeId": "ssangyong",
+        "name": "Rodius",
+        "yearStart": 2004,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "ssangyong-rodius-rodius-2004",
+            "modelId": "ssangyong-rodius",
+            "name": "Rodius (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "ssangyong-rodius-rodius-2004-2-7l-xdi-5mt-165-hp",
+                "generationId": "ssangyong-rodius-rodius-2004",
+                "label": "2.7L Xdi 5MT (165 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 5,
+                "displacementCc": 2696,
+                "powerHp": 165,
+                "torqueNm": 342,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-tivoli",
+        "makeId": "ssangyong",
+        "name": "Tivoli",
+        "yearStart": 2015,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "ssangyong-tivoli-tivoli-2019",
+            "modelId": "ssangyong-tivoli",
+            "name": "Tivoli (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "ssangyong-tivoli-tivoli-2019-1-6l-6at-awd-136-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2019",
+                "label": "1.6L 6AT AWD (136 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 136,
+                "torqueNm": 324,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2019-1-2l-gdi-t-6mt-awd-128-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2019",
+                "label": "1.2L GDI-T 6MT AWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1197,
+                "powerHp": 128,
+                "torqueNm": 230,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2019-1-5l-gdi-t-6at-awd-163-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2019",
+                "label": "1.5L GDi-T 6AT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2019-1-5l-gdi-t-6mt-awd-163-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2019",
+                "label": "1.5L GDi-T 6MT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ssangyong-tivoli-tivoli-2015",
+            "modelId": "ssangyong-tivoli",
+            "name": "Tivoli (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6at-awd-115-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6AT AWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6mt-awd-115-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6MT AWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6at-fdw-115-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6AT FDW (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6mt-fwd-115-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6MT FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6at-awd-128-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6AT AWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6mt-awd-128-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6MT AWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6at-fwd-128-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6AT FWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-tivoli-2015-1-6l-6mt-fwd-128-hp",
+                "generationId": "ssangyong-tivoli-tivoli-2015",
+                "label": "1.6L 6MT FWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ssangyong-tivoli-xlv",
+        "makeId": "ssangyong",
+        "name": "Tivoli XLV",
+        "yearStart": 2016,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+            "modelId": "ssangyong-tivoli-xlv",
+            "name": "Tivoli XLV (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6at-awd-115-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6AT AWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6mt-awd-115-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6MT AWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6at-fwd-115-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6AT FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6mt-fwd-115-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6MT FWD (115 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 115,
+                "torqueNm": 300,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6at-awd-128-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6AT AWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6at-fwd-128-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6AT FWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "ssangyong-tivoli-xlv-tivoli-xlv-2016-1-6l-6mt-fwd-128-hp",
+                "generationId": "ssangyong-tivoli-xlv-tivoli-xlv-2016",
+                "label": "1.6L 6MT FWD (128 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1597,
+                "powerHp": 128,
+                "torqueNm": 160,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

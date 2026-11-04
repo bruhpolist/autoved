@@ -1,0 +1,1129 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "daihatsu",
+    "group": "daihatsu",
+    "name": "Daihatsu",
+    "models": [
+      {
+        "id": "daihatsu-altis",
+        "makeId": "daihatsu",
+        "name": "Altis",
+        "yearStart": 2000,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "daihatsu-altis-altis-2012",
+            "modelId": "daihatsu-altis",
+            "name": "Altis (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "daihatsu-altis-altis-2012-2-5l-cvt-203-hp",
+                "generationId": "daihatsu-altis-altis-2012",
+                "label": "2.5L CVT (203 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 160,
+                "torqueNm": 213,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-altis-altis-2006",
+            "modelId": "daihatsu-altis",
+            "name": "Altis (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "daihatsu-altis-altis-2006-2-4l-5at-awd-167-hp",
+                "generationId": "daihatsu-altis-altis-2006",
+                "label": "2.4L 5AT AWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 167,
+                "torqueNm": 224,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-altis-altis-2006-2-4l-5at-fwd-167-hp",
+                "generationId": "daihatsu-altis-altis-2006",
+                "label": "2.4L 5AT FWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 167,
+                "torqueNm": 224,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-altis-altis-2001",
+            "modelId": "daihatsu-altis",
+            "name": "Altis (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "daihatsu-altis-altis-2001-2-4i-16v-4at-awd-159-hp",
+                "generationId": "daihatsu-altis-altis-2001",
+                "label": "2.4i 16V 4AT AWD (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-altis-altis-2001-2-4i-16v-4at-fwd-159-hp",
+                "generationId": "daihatsu-altis-altis-2001",
+                "label": "2.4i 16V 4AT FWD (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 159,
+                "torqueNm": 191,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-altis-altis-2000",
+            "modelId": "daihatsu-altis",
+            "name": "Altis (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "daihatsu-altis-altis-2000-2-5l-4at-rwd-131-hp",
+                "generationId": "daihatsu-altis-altis-2000",
+                "label": "2.5L 4AT RWD (131 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2498,
+                "powerHp": 131,
+                "torqueNm": 191,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-applause",
+        "makeId": "daihatsu",
+        "name": "Applause",
+        "yearStart": 1989,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "daihatsu-applause-applause-1997",
+            "modelId": "daihatsu-applause",
+            "name": "Applause (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "daihatsu-applause-applause-1997-1-6l-16v-4at-fwd-99-hp",
+                "generationId": "daihatsu-applause-applause-1997",
+                "label": "1.6L 16V 4AT FWD (99 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 99,
+                "torqueNm": 138,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-applause-applause-1997-1-6l-16v-5mt-fwd-99-hp",
+                "generationId": "daihatsu-applause-applause-1997",
+                "label": "1.6L 16V 5MT FWD (99 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 99,
+                "torqueNm": 138,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-applause-applause-1989",
+            "modelId": "daihatsu-applause",
+            "name": "Applause (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "daihatsu-applause-applause-1989-1-6l-6mt-fwd-90-hp",
+                "generationId": "daihatsu-applause-applause-1989",
+                "label": "1.6L 6MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1589,
+                "powerHp": 90,
+                "torqueNm": 123,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-applause-applause-1989-1-6l-3at-fwd-105-hp",
+                "generationId": "daihatsu-applause-applause-1989",
+                "label": "1.6L 3AT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1589,
+                "powerHp": 105,
+                "torqueNm": 134,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-applause-applause-1989-1-6l-5mt-fwd-105-hp",
+                "generationId": "daihatsu-applause-applause-1989",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1589,
+                "powerHp": 105,
+                "torqueNm": 134,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-ayla",
+        "makeId": "daihatsu",
+        "name": "Ayla",
+        "yearStart": 2013,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "daihatsu-ayla-ayla-2013",
+            "modelId": "daihatsu-ayla",
+            "name": "Ayla (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "daihatsu-ayla-ayla-2013-1-0l-4at-65-hp",
+                "generationId": "daihatsu-ayla-ayla-2013",
+                "label": "1.0L 4AT (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 65,
+                "torqueNm": 91,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-ayla-ayla-2013-1-0l-5mt-65-hp",
+                "generationId": "daihatsu-ayla-ayla-2013",
+                "label": "1.0L 5MT (65 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 65,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-ayla-ayla-2013-1-2l-4at-88-hp",
+                "generationId": "daihatsu-ayla-ayla-2013",
+                "label": "1.2L 4AT (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1197,
+                "powerHp": 88,
+                "torqueNm": 108,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-ayla-ayla-2013-1-2l-5mt-88-hp",
+                "generationId": "daihatsu-ayla-ayla-2013",
+                "label": "1.2L 5MT (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1197,
+                "powerHp": 88,
+                "torqueNm": 108,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-copen",
+        "makeId": "daihatsu",
+        "name": "Copen",
+        "yearStart": 2004,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "daihatsu-copen-copen-2004",
+            "modelId": "daihatsu-copen",
+            "name": "Copen (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "daihatsu-copen-copen-2004-0-7l-turbo-4at-fwd-67-hp",
+                "generationId": "daihatsu-copen-copen-2004",
+                "label": "0.7L Turbo 4AT FWD (67 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 659,
+                "powerHp": 68,
+                "torqueNm": 100,
+                "transmission": "4 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-copen-copen-2004-0-7l-turbo-5mt-fwd-67-hp",
+                "generationId": "daihatsu-copen-copen-2004",
+                "label": "0.7L Turbo 5MT FWD (67 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 659,
+                "powerHp": 68,
+                "torqueNm": 100,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-copen-copen-2004-1-3l-4at-fwd-fwd-87-hp",
+                "generationId": "daihatsu-copen-copen-2004",
+                "label": "1.3L 4AT FWD FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 87,
+                "torqueNm": 121,
+                "transmission": "4 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-copen-copen-2004-1-3l-5mt-fwd-87-hp",
+                "generationId": "daihatsu-copen-copen-2004",
+                "label": "1.3L 5MT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 87,
+                "torqueNm": 121,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-cuore",
+        "makeId": "daihatsu",
+        "name": "Cuore",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "daihatsu-cuore-cuore-2007",
+            "modelId": "daihatsu-cuore",
+            "name": "Cuore (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "daihatsu-cuore-cuore-2007-1-0l-4at-fwd-69-hp",
+                "generationId": "daihatsu-cuore-cuore-2007",
+                "label": "1.0L 4AT FWD (69 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 69,
+                "torqueNm": 94,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-cuore-cuore-2007-1-0l-5mt-fwd-69-hp",
+                "generationId": "daihatsu-cuore-cuore-2007",
+                "label": "1.0L 5MT FWD (69 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 69,
+                "torqueNm": 94,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-feroza-hardtop",
+        "makeId": "daihatsu",
+        "name": "Feroza Hardtop",
+        "yearStart": 1991,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "daihatsu-feroza-hardtop-feroza-hardtop-1994",
+            "modelId": "daihatsu-feroza-hardtop",
+            "name": "Feroza Hardtop (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "daihatsu-feroza-hardtop-feroza-hardtop-1994-1-6",
+                "generationId": "daihatsu-feroza-hardtop-feroza-hardtop-1994",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1589,
+                "powerHp": 95,
+                "torqueNm": 128,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-feroza-hardtop-feroza-hardtop-1991",
+            "modelId": "daihatsu-feroza-hardtop",
+            "name": "Feroza Hardtop (1991)",
+            "yearStart": 1991,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "daihatsu-feroza-hardtop-feroza-hardtop-1991-1-6",
+                "generationId": "daihatsu-feroza-hardtop-feroza-hardtop-1991",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1589,
+                "powerHp": 95,
+                "torqueNm": 128,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-feroza-softtop",
+        "makeId": "daihatsu",
+        "name": "Feroza Softtop",
+        "yearStart": 1995,
+        "yearEnd": 1998,
+        "generations": [
+          {
+            "id": "daihatsu-feroza-softtop-feroza-softtop-1995",
+            "modelId": "daihatsu-feroza-softtop",
+            "name": "Feroza Softtop (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "daihatsu-feroza-softtop-feroza-softtop-1995-1-6",
+                "generationId": "daihatsu-feroza-softtop-feroza-softtop-1995",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1589,
+                "powerHp": 86,
+                "torqueNm": 126,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-gran-move",
+        "makeId": "daihatsu",
+        "name": "Gran Move",
+        "yearStart": 1996,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "daihatsu-gran-move-gran-move-1999",
+            "modelId": "daihatsu-gran-move",
+            "name": "Gran Move (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daihatsu-gran-move-gran-move-1999-1-6l-5mt-fwd-91-hp",
+                "generationId": "daihatsu-gran-move-gran-move-1999",
+                "label": "1.6L 5MT FWD (91 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1590,
+                "powerHp": 91,
+                "torqueNm": 126,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-gran-move-gran-move-1996",
+            "modelId": "daihatsu-gran-move",
+            "name": "Gran Move (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "daihatsu-gran-move-gran-move-1996-1-5l-5mt-90-hp",
+                "generationId": "daihatsu-gran-move-gran-move-1996",
+                "label": "1.5L 5MT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 90,
+                "torqueNm": 119,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-materia",
+        "makeId": "daihatsu",
+        "name": "Materia",
+        "yearStart": 2007,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "daihatsu-materia-materia-2007",
+            "modelId": "daihatsu-materia",
+            "name": "Materia (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "daihatsu-materia-materia-2007-1-3l-5mt-fwd-91-hp",
+                "generationId": "daihatsu-materia-materia-2007",
+                "label": "1.3L 5MT FWD (91 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 91,
+                "torqueNm": 120,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-materia-materia-2007-1-5l-5mt-fwd-103-hp",
+                "generationId": "daihatsu-materia-materia-2007",
+                "label": "1.5L 5MT FWD (103 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1495,
+                "powerHp": 103,
+                "torqueNm": 132,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-move",
+        "makeId": "daihatsu",
+        "name": "Move",
+        "yearStart": 1997,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "daihatsu-move-move-1999",
+            "modelId": "daihatsu-move",
+            "name": "Move (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daihatsu-move-move-1999-1-0l-5mt-fwd-55-hp",
+                "generationId": "daihatsu-move-move-1999",
+                "label": "1.0L 5MT FWD (55 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-move-move-1999-1-0l-5mt-fwd-58-hp",
+                "generationId": "daihatsu-move-move-1999",
+                "label": "1.0L 5MT FWD (58 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 58,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-move-move-1997",
+            "modelId": "daihatsu-move",
+            "name": "Move (1997)",
+            "yearStart": 1997,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "daihatsu-move-move-1997-0-8l-5mt-fwd-42-hp",
+                "generationId": "daihatsu-move-move-1997",
+                "label": "0.8L 5MT FWD (42 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 847,
+                "powerHp": 42,
+                "torqueNm": 67,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-move-move-1997-1-0i-3at-fwd-56-hp",
+                "generationId": "daihatsu-move-move-1997",
+                "label": "1.0i 3AT FWD (56 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 56,
+                "torqueNm": 88,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-move-move-1997-1-0i-5mt-fwd-56-hp",
+                "generationId": "daihatsu-move-move-1997",
+                "label": "1.0i 5MT FWD (56 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 56,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-rocky",
+        "makeId": "daihatsu",
+        "name": "Rocky",
+        "yearStart": 1988,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "daihatsu-rocky-rocky-wagon-1988",
+            "modelId": "daihatsu-rocky",
+            "name": "Rocky Wagon (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "daihatsu-rocky-rocky-wagon-1988-2-8-d-5mt-73-hp",
+                "generationId": "daihatsu-rocky-rocky-wagon-1988",
+                "label": "2.8 D 5MT (73 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2765,
+                "powerHp": 73,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-rocky-rocky-wagon-1988-2-8l-turbo-d-91-hp",
+                "generationId": "daihatsu-rocky-rocky-wagon-1988",
+                "label": "2.8L Turbo D (91 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2765,
+                "powerHp": 91,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-rocky-rocky-wagon-1988-2-8l-turbo-d-102-hp",
+                "generationId": "daihatsu-rocky-rocky-wagon-1988",
+                "label": "2.8L Turbo D (102 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2765,
+                "powerHp": 102,
+                "torqueNm": 234,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-rocky-rocky-wagon-1988-2-0l-5mt-88-hp",
+                "generationId": "daihatsu-rocky-rocky-wagon-1988",
+                "label": "2.0L 5MT (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 88,
+                "torqueNm": 157,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-rocky-hardtop",
+        "makeId": "daihatsu",
+        "name": "Rocky Hardtop",
+        "yearStart": 1988,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "daihatsu-rocky-hardtop-rocky-hardtop-1988",
+            "modelId": "daihatsu-rocky-hardtop",
+            "name": "Rocky Hardtop (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "daihatsu-rocky-hardtop-rocky-hardtop-1988-2-8l-d-5mt-awd-73-hp",
+                "generationId": "daihatsu-rocky-hardtop-rocky-hardtop-1988",
+                "label": "2.8L D 5MT AWD (73 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2765,
+                "powerHp": 73,
+                "torqueNm": 170,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-rocky-hardtop-rocky-hardtop-1988-2-8l-turbo-d-5mt-awd-91-hp",
+                "generationId": "daihatsu-rocky-hardtop-rocky-hardtop-1988",
+                "label": "2.8L Turbo D 5MT AWD (91 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2765,
+                "powerHp": 91,
+                "torqueNm": 223,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-rocky-hardtop-rocky-hardtop-1988-2-0l-5mt-awd-88-hp",
+                "generationId": "daihatsu-rocky-hardtop-rocky-hardtop-1988",
+                "label": "2.0L 5MT AWD (88 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 88,
+                "torqueNm": 157,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-sirion",
+        "makeId": "daihatsu",
+        "name": "Sirion",
+        "yearStart": 1998,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "daihatsu-sirion-sirion-2010",
+            "modelId": "daihatsu-sirion",
+            "name": "Sirion (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "daihatsu-sirion-sirion-2010-1-0l-5mt-69-hp",
+                "generationId": "daihatsu-sirion-sirion-2010",
+                "label": "1.0l 5MT (69 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 69,
+                "torqueNm": 94,
+                "transmission": "5-Speed, Manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-sirion-sirion-2001",
+            "modelId": "daihatsu-sirion",
+            "name": "Sirion (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "daihatsu-sirion-sirion-2001-1-0l-5mt-fwd-55-hp",
+                "generationId": "daihatsu-sirion-sirion-2001",
+                "label": "1.0L 5MT FWD (55 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-sirion-sirion-2001-1-3l-5mt-fwd-101-hp",
+                "generationId": "daihatsu-sirion-sirion-2001",
+                "label": "1.3L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1298,
+                "powerHp": 101,
+                "torqueNm": 120,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-sirion-sirion-1998",
+            "modelId": "daihatsu-sirion",
+            "name": "Sirion (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daihatsu-sirion-sirion-1998-1-0l-5mt-fwd-55-hp",
+                "generationId": "daihatsu-sirion-sirion-1998",
+                "label": "1.0L 5MT FWD (55 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 54,
+                "torqueNm": 88,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-sirion-sirion-1998-1-3l-5mt-fwd-101-hp",
+                "generationId": "daihatsu-sirion-sirion-1998",
+                "label": "1.3L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 102,
+                "torqueNm": 120,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-sirion-2",
+        "makeId": "daihatsu",
+        "name": "Sirion 2",
+        "yearStart": 2005,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "daihatsu-sirion-2-sirion-2-2005",
+            "modelId": "daihatsu-sirion-2",
+            "name": "Sirion 2 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "daihatsu-sirion-2-sirion-2-2005-1-0l-5mt-fwd-71-hp",
+                "generationId": "daihatsu-sirion-2-sirion-2-2005",
+                "label": "1.0L 5MT FWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 998,
+                "powerHp": 69,
+                "torqueNm": 94,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-sirion-2-sirion-2-2005-1-3l-5mt-fwd-87-hp",
+                "generationId": "daihatsu-sirion-2-sirion-2-2005",
+                "label": "1.3L 5MT FWD (87 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 90,
+                "torqueNm": 120,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-terios",
+        "makeId": "daihatsu",
+        "name": "Terios",
+        "yearStart": 1997,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "daihatsu-terios-terios-2006",
+            "modelId": "daihatsu-terios",
+            "name": "Terios (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "daihatsu-terios-terios-2006-1-5l-4at-awd-105-hp",
+                "generationId": "daihatsu-terios-terios-2006",
+                "label": "1.5L 4AT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1495,
+                "powerHp": 105,
+                "torqueNm": 140,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-terios-terios-2006-1-5l-5mt-awd-105-hp",
+                "generationId": "daihatsu-terios-terios-2006",
+                "label": "1.5L 5MT AWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1495,
+                "powerHp": 105,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daihatsu-terios-terios-2006-1-5l-5mt-rwd-105-hp",
+                "generationId": "daihatsu-terios-terios-2006",
+                "label": "1.5L 5MT RWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1495,
+                "powerHp": 105,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-terios-terios-2000",
+            "modelId": "daihatsu-terios",
+            "name": "Terios (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "daihatsu-terios-terios-2000-1-3i-4at-awd-86-hp",
+                "generationId": "daihatsu-terios-terios-2000",
+                "label": "1.3i 4AT AWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 86,
+                "torqueNm": 120,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-terios-terios-2000-1-3i-5mt-fwd-86-hp",
+                "generationId": "daihatsu-terios-terios-2000",
+                "label": "1.3i 5MT FWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1298,
+                "powerHp": 86,
+                "torqueNm": 120,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daihatsu-terios-terios-1997",
+            "modelId": "daihatsu-terios",
+            "name": "Terios (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "daihatsu-terios-terios-1997-1-3i-4at-83-hp",
+                "generationId": "daihatsu-terios-terios-1997",
+                "label": "1.3i 4AT (83 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1296,
+                "powerHp": 83,
+                "torqueNm": 105,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-terios-terios-1997-1-3i-5mt-83-hp",
+                "generationId": "daihatsu-terios-terios-1997",
+                "label": "1.3i 5MT (83 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1296,
+                "powerHp": 83,
+                "torqueNm": 105,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-trevis",
+        "makeId": "daihatsu",
+        "name": "Trevis",
+        "yearStart": 2004,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "daihatsu-trevis-trevis-2004",
+            "modelId": "daihatsu-trevis",
+            "name": "Trevis (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "daihatsu-trevis-trevis-2004-1-0l-4at-fwd-58-hp",
+                "generationId": "daihatsu-trevis-trevis-2004",
+                "label": "1.0L 4AT FWD (58 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 58,
+                "torqueNm": 91,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-trevis-trevis-2004-1-0l-5mt-fwd-58-hp",
+                "generationId": "daihatsu-trevis-trevis-2004",
+                "label": "1.0L 5MT FWD (58 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 989,
+                "powerHp": 58,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daihatsu-valera",
+        "makeId": "daihatsu",
+        "name": "Valera",
+        "yearStart": 1996,
+        "yearEnd": 2001,
+        "generations": [
+          {
+            "id": "daihatsu-valera-valera-1996",
+            "modelId": "daihatsu-valera",
+            "name": "Valera (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "daihatsu-valera-valera-1996-1-5l-5mt-fwd-75-hp",
+                "generationId": "daihatsu-valera-valera-1996",
+                "label": "1.5L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 75,
+                "torqueNm": 110,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-valera-valera-1996-1-5l-4at-fwd-90-hp",
+                "generationId": "daihatsu-valera-valera-1996",
+                "label": "1.5L 4AT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 90,
+                "torqueNm": 119,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daihatsu-valera-valera-1996-1-5l-5mt-fwd-90-hp",
+                "generationId": "daihatsu-valera-valera-1996",
+                "label": "1.5L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 90,
+                "torqueNm": 119,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

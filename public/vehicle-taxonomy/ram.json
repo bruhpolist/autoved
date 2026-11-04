@@ -1,0 +1,1840 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ram",
+    "group": "ram",
+    "name": "Ram",
+    "models": [
+      {
+        "id": "ram-trucks-1500",
+        "makeId": "ram",
+        "name": "Trucks 1500",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "ram-trucks-1500-trucks-1500-2026",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2026-5-7l-hemi-v8-8at-awd",
+                "generationId": "ram-trucks-1500-trucks-1500-2026",
+                "label": "5.7L HEMI V8 8AT AWD",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 556,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2024",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2024-3-0l-sst-8at-rwd-426-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2024",
+                "label": "3.0L SST 8AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 425.8,
+                "torqueNm": 635,
+                "transmission": "8-speed automatic TorqueFlite",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2024-3-0l-sst-8at-awd-426-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2024",
+                "label": "3.0L SST 8AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 426,
+                "torqueNm": 635,
+                "transmission": "8-speed automatic TorqueFlite",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2024-3-0l-sst-ho-8at-awd-545-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2024",
+                "label": "3.0L SST HO 8AT AWD (545 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 547.5,
+                "torqueNm": 707,
+                "transmission": "8-speed automatic TorqueFlite",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2023",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2023-229-kwh",
+                "generationId": "ram-trucks-1500-trucks-1500-2023",
+                "label": "229 KWh",
+                "fuelType": "Electric",
+                "powerHp": 654,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2023-standard-168-kwh-awd-654-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2023",
+                "label": "Standard 168 KWh AWD (654 HP)",
+                "fuelType": "Electric",
+                "powerHp": 654,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2020",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2020-6-2l-hemi-v8-8at-702-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2020",
+                "label": "6.2L HEMI V8 8AT (702 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 702,
+                "torqueNm": 881,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2018",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-3-0l-ecodiesel-v6-8at-4x2-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018",
+                "label": "3.0L EcoDiesel V6 8AT 4x2 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-3-6l-v6-24v-vvt-8at-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018",
+                "label": "3.6L V6 24V VVT 8AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5654,
+                "powerHp": 305,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-5-7-v8-hemi-mds-6at-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018",
+                "label": "5.7 V8 HEMI MDS 6AT (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 395,
+                "torqueNm": 556,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-5-7-v8-hemi-mds-8at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018",
+                "label": "5.7 V8 HEMI MDS 8AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 395,
+                "torqueNm": 556,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2018-2",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-2-3-0l-ecodiesel-v6-8at-4x4-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018-2",
+                "label": "3.0L EcoDiesel V6 8AT 4x4 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-2-3-0l-ecodiesel-v6-8at-4x2-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018-2",
+                "label": "3.0L EcoDiesel V6 8AT 4x2 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-2-3-6l-v6-24v-vvt-8at-awd-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018-2",
+                "label": "3.6L V6 24V VVT 8AT AWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 305,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2018-2-3-6l-v6-24v-vvt-8at-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2018-2",
+                "label": "3.6L V6 24V VVT 8AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 305,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2015",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-0l-v6-ecodiesel-8at-4x4-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "3.0L V6 ECODIESEL 8AT 4x4 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-0l-v6-ecodiesel-8at-4x2-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "3.0L V6 ECODIESEL 8AT 4x2 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-6l-v6-pentastar-8at-4x4-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "3.6L V6 Pentastar 8AT 4x4 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 305,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-6l-v6-pentastar-8at-4x2-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "3.6L V6 Pentastar 8AT 4x2 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 305,
+                "torqueNm": 364,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-5-7l-v8-hemi-6at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "5.7L V8 HEMI 6AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-5-7l-v8-hemi-8at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "5.7L V8 HEMI 8AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-5-7l-v8-hemi-6at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "5.7L V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-5-7l-v8-hemi-8at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015",
+                "label": "5.7L V8 HEMI 8AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2015-2",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-3-0l-v6-ecodiesel-8at-4x4-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "3.0L V6 ECODIESEL 8AT 4x4 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-3-0l-v6-ecodiesel-8at-4x2-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "3.0L V6 ECODIESEL 8AT 4x2 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 240,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-3-6l-v6-pentastar-8at-4x4-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "3.6L V6 Pentastar 8AT 4x4 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 305,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-3-6l-v6-pentastar-8at-4x2-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "3.6L V6 Pentastar 8AT 4x2 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 305,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-5-7l-v8-hemi-6at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "5.7L V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 365,
+                "torqueNm": 548,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-5-7l-v8-hemi-6at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "5.7L V8 HEMI 6AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-5-7l-v8-hemi-8at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "5.7L V8 HEMI 8AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-2-5-7l-v8-hemi-8at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-2",
+                "label": "5.7L V8 HEMI 8AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2015-3",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-3-0l-v6-ecodiesel-8at-4x4-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "3.0L V6 ECODIESEL 8AT 4x4 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 243,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-3-0l-v6-ecodiesel-8at-4x2-240-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "3.0L V6 ECODIESEL 8AT 4x2 (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 243,
+                "torqueNm": 570,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-3-6l-v6-pentastar-8at-4x4-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "3.6L V6 Pentastar 8AT 4x4 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 309,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-3-6l-v6-pentastar-8at-4x2-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "3.6L V6 Pentastar 8AT 4x2 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 309,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-5-7l-v8-hemi-8at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "5.7L V8 HEMI 8AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-5-7l-v8-hemi-8at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "5.7L V8 HEMI 8AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 395,
+                "torqueNm": 548,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-5-7l-v8-hemi-6at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "5.7L V8 HEMI 6AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 401,
+                "torqueNm": 556,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2015-3-5-7l-v8-hemi-6at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2015-3",
+                "label": "5.7L V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 401,
+                "torqueNm": 556,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2013",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-6l-v6-pentastar-8at-4x4-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013",
+                "label": "3.6L V6 Pentastar 8AT 4x4 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 308.6,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-6l-v6-pentastar-8at-4x2-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013",
+                "label": "3.6L V6 Pentastar 8AT 4x2 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 308.6,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-4-7l-v8-6at-4x4-310-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013",
+                "label": "4.7L V8 6AT 4x4 (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4703,
+                "powerHp": 314.3,
+                "torqueNm": 447,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-4-7l-v8-6at-4x2-310-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013",
+                "label": "4.7L V8 6AT 4x2 (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4703,
+                "powerHp": 314.3,
+                "torqueNm": 447,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-5-7l-v8-hemi-6at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013",
+                "label": "5.7L V8 HEMI 6AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 552,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-5-7l-v8-hemi-6at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013",
+                "label": "5.7L V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 552,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2013-2",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-2-3-6-v6-pentastar-8at-4x4-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-2",
+                "label": "3.6 V6 Pentastar 8AT 4x4 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 400.5,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-2-3-6-v6-pentastar-8at-4x2-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-2",
+                "label": "3.6 V6 Pentastar 8AT 4x2 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 400.5,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-2-4-7-v8-6at-4x4-310-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-2",
+                "label": "4.7 V8 6AT 4x4 (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4703,
+                "powerHp": 314.3,
+                "torqueNm": 44,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-2-4-7-v8-6at-4x2-310-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-2",
+                "label": "4.7 V8 6AT 4x2 (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4703,
+                "powerHp": 314.3,
+                "torqueNm": 447,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-2-5-7-v8-hemi-6at-4x4-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-2",
+                "label": "5.7 V8 HEMI 6AT 4x4 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 552,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-2-5-7-v8-hemi-6at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-2",
+                "label": "5.7 V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 552,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-1500-trucks-1500-2013-3",
+            "modelId": "ram-trucks-1500",
+            "name": "Trucks 1500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-3-6l-v6-pentastar-8at-4x4-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-3",
+                "label": "3.6L V6 Pentastar 8AT 4x4 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 308.2,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-3-6l-v6-pentastar-8at-4x2-305-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-3",
+                "label": "3.6L V6 Pentastar 8AT 4x2 (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 308.2,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-4-7l-v8-6at-4x4-310-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-3",
+                "label": "4.7L V8 6AT 4x4 (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4703,
+                "powerHp": 310,
+                "torqueNm": 447,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-4-7l-v8-6at-4x2-310-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-3",
+                "label": "4.7L V8 6AT 4x2 (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4703,
+                "powerHp": 310,
+                "torqueNm": 447,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-5-7l-v8-hemi-6at-4x2-395-hp-2",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-3",
+                "label": "5.7L V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 552,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-1500-trucks-1500-2013-3-5-7l-v8-hemi-6at-4x2-395-hp",
+                "generationId": "ram-trucks-1500-trucks-1500-2013-3",
+                "label": "5.7L V8 HEMI 6AT 4x2 (395 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 400.5,
+                "torqueNm": 552,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ram-trucks-2500",
+        "makeId": "ram",
+        "name": "Trucks 2500",
+        "yearStart": 2013,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "ram-trucks-2500-trucks-2500-2016",
+            "modelId": "ram-trucks-2500",
+            "name": "Trucks 2500 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-6-7l-cummins-6at-4x4-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "6.7L Cummins 6AT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-6-7l-cummins-6mt-4x4-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "6.7L Cummins 6MT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-6-7l-cummins-6at-4x2-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "6.7L Cummins 6AT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-6-7l-cummins-6mt-4x2-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "6.7L Cummins 6MT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-6-4l-hemi-v8-6at-4x4-410-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "6.4L HEMI V8 6AT 4x4 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 582,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-6-4l-hemi-v8-6at-4x2-410-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "6.4L HEMI V8 6AT 4x2 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 582,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-5-7l-v8-hemi-cng-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "5.7L V8 HEMI CNG 6AT 4x4 (383 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-5-7l-v8-hemi-cng-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016",
+                "label": "5.7L V8 HEMI CNG 6AT 4x2 (383 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-2500-trucks-2500-2016-2",
+            "modelId": "ram-trucks-2500",
+            "name": "Trucks 2500 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-6-7l-cummins-6at-4x4-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "6.7L Cummins 6AT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-6-7l-cummins-6mt-4x4-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "6.7L Cummins 6MT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-6-7l-cummins-6at-4x2-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "6.7L Cummins 6AT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-6-7l-cummins-6mt-4x2-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "6.7L Cummins 6MT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-6-4l-v8-hemi-6at-4x4-410-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "6.4L V8 HEMI 6AT 4x4 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-6-4l-v8-hemi-6at-4x2-410-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "6.4L V8 HEMI 6AT 4x2 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-5-7l-v8-hemi-cng-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "5.7L V8 HEMI CNG 6AT 4x4 (383 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-2-5-7l-v8-hemi-cng-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-2",
+                "label": "5.7L V8 HEMI CNG 6AT 4x2 (383 HP)",
+                "fuelType": "Natural Gas",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-2500-trucks-2500-2016-3",
+            "modelId": "ram-trucks-2500",
+            "name": "Trucks 2500 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-6-7l-cummins-6at-4x4-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "6.7L Cummins 6AT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-6-7l-cummins-6mt-4x4-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "6.7L Cummins 6MT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-6-7l-cummins-6at-4x2-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "6.7L Cummins 6AT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-6-7l-cummins-6mt-4x2-385-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "6.7L Cummins 6MT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-6-4l-v8-hemi-6at-4x4-410-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "6.4L V8 HEMI 6AT 4x4 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2016-3-6-4l-v8-hemi-6at-4x2-410-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2016-3",
+                "label": "6.4L V8 HEMI 6AT 4x2 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-2500-trucks-2500-2013",
+            "modelId": "ram-trucks-2500",
+            "name": "Trucks 2500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-6-7l-cummins-6at-4x4-370-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013",
+                "label": "6.7L Cummins 6AT 4x4 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-6-7l-cummins-6at-4x2-370-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013",
+                "label": "6.7L Cummins 6AT 4x2 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-2500-trucks-2500-2013-2",
+            "modelId": "ram-trucks-2500",
+            "name": "Trucks 2500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-2-6-7-cummins-6at-4x4-370-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-2",
+                "label": "6.7 Cummins 6AT 4x4 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-2-6-7-cummins-6at-4x2-370-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-2",
+                "label": "6.7 Cummins 6AT 4x2 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-2-5-7-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-2",
+                "label": "5.7 V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-2-5-7-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-2",
+                "label": "5.7 V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-2500-trucks-2500-2013-3",
+            "modelId": "ram-trucks-2500",
+            "name": "Trucks 2500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-3-6-7-cummins-6at-4x4-370-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-3",
+                "label": "6.7 Cummins 6AT 4x4 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-3-6-7-cummins-6at-4x2-370-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-3",
+                "label": "6.7 Cummins 6AT 4x2 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-3-5-7-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-3",
+                "label": "5.7 V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-2500-trucks-2500-2013-3-5-7-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-2500-trucks-2500-2013-3",
+                "label": "5.7 V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ram-trucks-3500",
+        "makeId": "ram",
+        "name": "Trucks 3500",
+        "yearStart": 2013,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "ram-trucks-3500-trucks-3500-2016",
+            "modelId": "ram-trucks-3500",
+            "name": "Trucks 3500 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-6-7l-cummins-6at-awd-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "6.7L Cummins 6AT AWD (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-6-7l-cummins-6mt-awd-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "6.7L Cummins 6MT AWD (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-6-7l-cummins-6at-rwd-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "6.7L Cummins 6AT RWD (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-6-7l-cummins-6mt-rwd-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "6.7L Cummins 6MT RWD (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-5-7l-v8-hemi-6at-awd-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "5.7L V8 HEMI 6AT AWD (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-5-7l-v8-hemi-6at-rwd-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "5.7L V8 HEMI 6AT RWD (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-6-4l-v8-hemi-6at-awd-410-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "6.4L V8 HEMI 6AT AWD (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-6-4l-v8-hemi-6at-rwd-410-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016",
+                "label": "6.4L V8 HEMI 6AT RWD (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-3500-trucks-3500-2016-2",
+            "modelId": "ram-trucks-3500",
+            "name": "Trucks 3500 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-6-7l-cummins-6at-4x4-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "6.7L Cummins 6AT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-6-7l-cummins-6at-4x2-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "6.7L Cummins 6AT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-6-7l-cummins-6mt-4x2-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "6.7L Cummins 6MT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-6-7l-cummins-6mt-4x4-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "6.7L Cummins 6MT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-6-4l-v8-hemi-6at-4x4-410-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "6.4L V8 HEMI 6AT 4x4 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-2-6-4l-v8-hemi-6at-4x2-410-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-2",
+                "label": "6.4L V8 HEMI 6AT 4x2 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-3500-trucks-3500-2016-3",
+            "modelId": "ram-trucks-3500",
+            "name": "Trucks 3500 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-6-7l-cummins-6at-4x4-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "6.7L Cummins 6AT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-6-7l-cummins-6mt-4x4-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "6.7L Cummins 6MT 4x4 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-6-7l-cummins-6at-4x2-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "6.7L Cummins 6AT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-6-7l-cummins-6mt-4x2-385-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "6.7L Cummins 6MT 4x2 (385 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 390,
+                "torqueNm": 1220,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5653,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-6-4l-v8-hemi-6at-4x4-410-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "6.4L V8 HEMI 6AT 4x4 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2016-3-6-4l-v8-hemi-6at-4x2-410-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2016-3",
+                "label": "6.4L V8 HEMI 6AT 4x2 (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6423,
+                "powerHp": 416,
+                "torqueNm": 583,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-3500-trucks-3500-2013",
+            "modelId": "ram-trucks-3500",
+            "name": "Trucks 3500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-6-7l-cummins-6at-4x4-370-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013",
+                "label": "6.7L Cummins 6AT 4x4 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-6-7l-cummins-6at-4x2-370-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013",
+                "label": "6.7L Cummins 6AT 4x2 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-3500-trucks-3500-2013-2",
+            "modelId": "ram-trucks-3500",
+            "name": "Trucks 3500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-2-6-7l-cummins-6at-4x4-370-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-2",
+                "label": "6.7L Cummins 6AT 4x4 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-2-6-7l-cummins-6at-4x2-370-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-2",
+                "label": "6.7L Cummins 6AT 4x2 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-2-5-7l-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-2",
+                "label": "5.7L V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-2-5-7l-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-2",
+                "label": "5.7L V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ram-trucks-3500-trucks-3500-2013-3",
+            "modelId": "ram-trucks-3500",
+            "name": "Trucks 3500 (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-3-6-7-cummins-6at-4x4-370-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-3",
+                "label": "6.7 Cummins 6AT 4x4 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-3-6-7-cummins-6at-4x2-370-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-3",
+                "label": "6.7 Cummins 6AT 4x2 (370 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6686,
+                "powerHp": 375.1,
+                "torqueNm": 1085,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-3-5-7-v8-hemi-6at-4x4-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-3",
+                "label": "5.7 V8 HEMI 6AT 4x4 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "ram-trucks-3500-trucks-3500-2013-3-5-7-v8-hemi-6at-4x2-383-hp",
+                "generationId": "ram-trucks-3500-trucks-3500-2013-3",
+                "label": "5.7 V8 HEMI 6AT 4x2 (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 388.3,
+                "torqueNm": 542,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

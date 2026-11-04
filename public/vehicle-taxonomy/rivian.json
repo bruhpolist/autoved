@@ -1,0 +1,183 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "rivian",
+    "group": "rivian",
+    "name": "Rivian",
+    "models": [
+      {
+        "id": "rivian-r1s",
+        "makeId": "rivian",
+        "name": "R1S",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "rivian-r1s-r1s-2021",
+            "modelId": "rivian-r1s",
+            "name": "R1S (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "rivian-r1s-r1s-2021-105-kwh-awd-408-hp",
+                "generationId": "rivian-r1s-r1s-2021",
+                "label": "105 KWh AWD (408 HP)",
+                "fuelType": "Electric",
+                "powerHp": 408,
+                "torqueNm": 560,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rivian-r1s-r1s-2021-180-kwh-awd-710-hp",
+                "generationId": "rivian-r1s-r1s-2021",
+                "label": "180 KWh AWD (710 HP)",
+                "fuelType": "Electric",
+                "powerHp": 710,
+                "torqueNm": 560,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rivian-r1s-r1s-2021-135-kwh-awd-764-hp",
+                "generationId": "rivian-r1s-r1s-2021",
+                "label": "135 KWh AWD (764 HP)",
+                "fuelType": "Electric",
+                "powerHp": 764,
+                "torqueNm": 560,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rivian-r1s-r1s-2021-835-hp",
+                "generationId": "rivian-r1s-r1s-2021",
+                "label": "(835 HP)",
+                "fuelType": "Electric",
+                "powerHp": 835,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rivian-r1t",
+        "makeId": "rivian",
+        "name": "R1T",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "rivian-r1t-r1t-2021",
+            "modelId": "rivian-r1t",
+            "name": "R1T (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "rivian-r1t-r1t-2021-105-kwh-awd-408-hp",
+                "generationId": "rivian-r1t-r1t-2021",
+                "label": "105 KWh AWD (408 HP)",
+                "fuelType": "Electric",
+                "powerHp": 408,
+                "torqueNm": 560,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rivian-r1t-r1t-2021-180-kwh-awd-710-hp",
+                "generationId": "rivian-r1t-r1t-2021",
+                "label": "180 KWh AWD (710 HP)",
+                "fuelType": "Electric",
+                "powerHp": 710,
+                "torqueNm": 560,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rivian-r1t-r1t-2021-135-kwh-awd-764-hp",
+                "generationId": "rivian-r1t-r1t-2021",
+                "label": "135 KWh AWD (764 HP)",
+                "fuelType": "Electric",
+                "powerHp": 764,
+                "torqueNm": 560,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rivian-r2",
+        "makeId": "rivian",
+        "name": "R2",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "rivian-r2-r2-2024",
+            "modelId": "rivian-r2",
+            "name": "R2 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "rivian-r2-r2-2024-standard-long-range-87-9-kwh-rwd-350-hp",
+                "generationId": "rivian-r2-r2-2024",
+                "label": "Standard Long Range 87.9 KWh RWD (350 HP)",
+                "fuelType": "Electric",
+                "powerHp": 350,
+                "transmission": "1-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "rivian-r2-r2-2024-premium-dual-motor-87-9-kwh-awd-450-hp",
+                "generationId": "rivian-r2-r2-2024",
+                "label": "Premium Dual Motor 87.9 KWh AWD (450 HP)",
+                "fuelType": "Electric",
+                "powerHp": 450,
+                "transmission": "1-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "rivian-r2-r2-2024-performance-dual-motor-87-9-kwh-awd-656-hp",
+                "generationId": "rivian-r2-r2-2024",
+                "label": "Performance Dual Motor 87.9 KWh AWD (656 HP)",
+                "fuelType": "Electric",
+                "powerHp": 656,
+                "transmission": "1-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rivian-r3",
+        "makeId": "rivian",
+        "name": "R3",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "rivian-r3-r3-2024",
+            "modelId": "rivian-r3",
+            "name": "R3 (2024)",
+            "yearStart": 2024,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "rivian-r3x",
+        "makeId": "rivian",
+        "name": "R3X",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "rivian-r3x-r3x-2024",
+            "modelId": "rivian-r3x",
+            "name": "R3X (2024)",
+            "yearStart": 2024,
+            "engines": []
+          }
+        ]
+      }
+    ]
+  }
+}

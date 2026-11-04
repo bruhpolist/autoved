@@ -1,0 +1,73 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "artega",
+    "group": "artega",
+    "name": "Artega",
+    "models": [
+      {
+        "id": "artega-gt",
+        "makeId": "artega",
+        "name": "GT",
+        "yearStart": 2010,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "artega-gt-gt-2010",
+            "modelId": "artega-gt",
+            "name": "GT (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "artega-gt-gt-2010-3-6l-v6-6at-300-hp",
+                "generationId": "artega-gt-gt-2010",
+                "label": "3.6L V6 6AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3597,
+                "powerHp": 300,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic DSG",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "artega-scalo",
+        "makeId": "artega",
+        "name": "Scalo",
+        "yearStart": 2015,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "artega-scalo-scalo-2015",
+            "modelId": "artega-scalo",
+            "name": "Scalo (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "artega-scalo-scalo-2015-37-kwh-265-hp",
+                "generationId": "artega-scalo-scalo-2015",
+                "label": "37 KWh (265 HP)",
+                "fuelType": "Electric",
+                "powerHp": 265,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

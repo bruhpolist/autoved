@@ -1,0 +1,636 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "mercury",
+    "group": "mercury",
+    "name": "Mercury",
+    "models": [
+      {
+        "id": "mercury-cougar",
+        "makeId": "mercury",
+        "name": "Cougar",
+        "yearStart": 1998,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "mercury-cougar-cougar-1998",
+            "modelId": "mercury-cougar",
+            "name": "Cougar (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "mercury-cougar-cougar-1998-2-0-16v",
+                "generationId": "mercury-cougar-cougar-1998",
+                "label": "2.0 16V",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2008,
+                "powerHp": 126,
+                "torqueNm": 177,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-cougar-cougar-1998-2-5-v6",
+                "generationId": "mercury-cougar-cougar-1998",
+                "label": "2.5 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2544,
+                "powerHp": 172,
+                "torqueNm": 224,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-grand-marquis",
+        "makeId": "mercury",
+        "name": "Grand Marquis",
+        "yearStart": 2002,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "mercury-grand-marquis-grand-marquis-2008",
+            "modelId": "mercury-grand-marquis",
+            "name": "Grand Marquis (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "mercury-grand-marquis-grand-marquis-2008-4-6-v8-duratec-4at-224-hp",
+                "generationId": "mercury-grand-marquis-grand-marquis-2008",
+                "label": "4.6 V8 Duratec 4AT (224 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 227,
+                "torqueNm": 369,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercury-grand-marquis-grand-marquis-2002",
+            "modelId": "mercury-grand-marquis",
+            "name": "Grand Marquis (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "mercury-grand-marquis-grand-marquis-2002-4-6-v8",
+                "generationId": "mercury-grand-marquis-grand-marquis-2002",
+                "label": "4.6 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 224,
+                "torqueNm": 275,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-marauder",
+        "makeId": "mercury",
+        "name": "Marauder",
+        "yearStart": 2003,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "mercury-marauder-marauder-2003",
+            "modelId": "mercury-marauder",
+            "name": "Marauder (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "mercury-marauder-marauder-2003-4-6l-v8-4at-300-hp",
+                "generationId": "mercury-marauder-marauder-2003",
+                "label": "4.6L V8 4AT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 300,
+                "torqueNm": 431,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-mariner",
+        "makeId": "mercury",
+        "name": "Mariner",
+        "yearStart": 2004,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "mercury-mariner-mariner-2008",
+            "modelId": "mercury-mariner",
+            "name": "Mariner (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "mercury-mariner-mariner-2008-2-5l-6at-awd-171-hp",
+                "generationId": "mercury-mariner-mariner-2008",
+                "label": "2.5L 6AT AWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 174,
+                "torqueNm": 232,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2008-2-5l-5mt-fwd-171-hp",
+                "generationId": "mercury-mariner-mariner-2008",
+                "label": "2.5L 5MT FWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 174,
+                "torqueNm": 232,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2008-2-5l-6at-fwd-171-hp",
+                "generationId": "mercury-mariner-mariner-2008",
+                "label": "2.5L 6AT FWD (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 174,
+                "torqueNm": 232,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2008-3-0l-v6-6at-awd-240-hp",
+                "generationId": "mercury-mariner-mariner-2008",
+                "label": "3.0L V6 6AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 243,
+                "torqueNm": 316,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2008-3-0l-v6-6at-fwd-240-hp",
+                "generationId": "mercury-mariner-mariner-2008",
+                "label": "3.0L V6 6AT FWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 243,
+                "torqueNm": 316,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2008-2-5-hybrid-cvt-250-hp",
+                "generationId": "mercury-mariner-mariner-2008",
+                "label": "2.5 Hybrid CVT (250 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 174,
+                "torqueNm": 184,
+                "transmission": "ECVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercury-mariner-mariner-2007",
+            "modelId": "mercury-mariner",
+            "name": "Mariner (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "mercury-mariner-mariner-2007-2-3l-16v-4at-fwd-155-hp",
+                "generationId": "mercury-mariner-mariner-2007",
+                "label": "2.3L 16V 4AT FWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 155,
+                "torqueNm": 206,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2007-3-0l-v6-4at-fwd-202-hp",
+                "generationId": "mercury-mariner-mariner-2007",
+                "label": "3.0L V6 4AT FWD (202 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 203,
+                "torqueNm": 262,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2007-2-3l-hybrid-4at-fwd-135-hp",
+                "generationId": "mercury-mariner-mariner-2007",
+                "label": "2.3L Hybrid 4AT FWD (135 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 135,
+                "torqueNm": 168,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercury-mariner-mariner-2004",
+            "modelId": "mercury-mariner",
+            "name": "Mariner (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "mercury-mariner-mariner-2004-2-3l-16v-4at-awd-153-hp",
+                "generationId": "mercury-mariner-mariner-2004",
+                "label": "2.3L 16V 4AT AWD (153 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 155,
+                "torqueNm": 206,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2004-3-0l-v6-4at-awd-200-hp-2",
+                "generationId": "mercury-mariner-mariner-2004",
+                "label": "3.0L V6 4AT AWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 203,
+                "torqueNm": 262,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2004-3-0l-v6-4at-awd-200-hp",
+                "generationId": "mercury-mariner-mariner-2004",
+                "label": "3.0L V6 4AT AWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 203,
+                "torqueNm": 262,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-mariner-mariner-2004-2-3l-16v-4at-awd-153-hp-2",
+                "generationId": "mercury-mariner-mariner-2004",
+                "label": "2.3L 16V 4AT AWD (153 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 155,
+                "torqueNm": 168,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-milan",
+        "makeId": "mercury",
+        "name": "Milan",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "mercury-milan-milan-2009",
+            "modelId": "mercury-milan",
+            "name": "Milan (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "mercury-milan-milan-2009-3-0l-v6-flex-fuel-6at-awd-250-hp",
+                "generationId": "mercury-milan-milan-2009",
+                "label": "3.0L V6 Flex Fuel 6AT AWD (250 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 6,
+                "displacementCc": 2976,
+                "powerHp": 253.5,
+                "torqueNm": 309,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercury-milan-milan-2009-3-0l-v6-flex-fuel-6at-fwd-250-hp",
+                "generationId": "mercury-milan-milan-2009",
+                "label": "3.0L V6 Flex Fuel 6AT FWD (250 HP)",
+                "fuelType": "Ethanol",
+                "cylinders": 6,
+                "displacementCc": 2976,
+                "powerHp": 253.5,
+                "torqueNm": 309,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-milan-milan-2009-2-5l-dohc-6at-fwd-175-hp",
+                "generationId": "mercury-milan-milan-2009",
+                "label": "2.5L DOHC 6AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 177.4,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-milan-milan-2009-3-0l-dohc-6at-awd-240-hp",
+                "generationId": "mercury-milan-milan-2009",
+                "label": "3.0L DOHC 6AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2976,
+                "powerHp": 243.3,
+                "torqueNm": 302,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "mercury-milan-milan-2009-3-0l-dohc-6at-fwd-240-hp",
+                "generationId": "mercury-milan-milan-2009",
+                "label": "3.0L DOHC 6AT FWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2976,
+                "powerHp": 243.3,
+                "torqueNm": 302,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-milan-milan-2009-2-5l-dohc-hybrid-cvt-fwd-191hp",
+                "generationId": "mercury-milan-milan-2009",
+                "label": "2.5L DOHC Hybrid CVT FWD (191HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2488,
+                "powerHp": 158.2,
+                "torqueNm": 184,
+                "transmission": "Continuously Variable Transmission (CVT)",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercury-milan-milan-2005",
+            "modelId": "mercury-milan",
+            "name": "Milan (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "mercury-milan-milan-2005-2-3l-16v-5mt-fwd-160-hp",
+                "generationId": "mercury-milan-milan-2005",
+                "label": "2.3L 16V 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2261,
+                "powerHp": 160,
+                "torqueNm": 203,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "mercury-milan-milan-2005-3-0l-v6-6at-fwd-110-hp",
+                "generationId": "mercury-milan-milan-2005",
+                "label": "3.0L V6 6AT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 210,
+                "torqueNm": 271,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-montego",
+        "makeId": "mercury",
+        "name": "Montego",
+        "yearStart": 2004,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "mercury-montego-montego-2004",
+            "modelId": "mercury-montego",
+            "name": "Montego (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "mercury-montego-montego-2004-3-0-v6-6at-203-hp",
+                "generationId": "mercury-montego-montego-2004",
+                "label": "3.0 V6 6AT (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 203,
+                "torqueNm": 281,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-monterey",
+        "makeId": "mercury",
+        "name": "Monterey",
+        "yearStart": 2004,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "mercury-monterey-monterey-2004",
+            "modelId": "mercury-monterey",
+            "name": "Monterey (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "mercury-monterey-monterey-2004-4-2l-v6-6at-203-h-p",
+                "generationId": "mercury-monterey-monterey-2004",
+                "label": "4.2L V6 6AT (203 H{P)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4195,
+                "powerHp": 203,
+                "torqueNm": 360,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-mountaineer",
+        "makeId": "mercury",
+        "name": "Mountaineer",
+        "yearStart": 2006,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "mercury-mountaineer-mountaineer-2006",
+            "modelId": "mercury-mountaineer",
+            "name": "Mountaineer (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "mercury-mountaineer-mountaineer-2006-4-0l-v6-5at-210-hp",
+                "generationId": "mercury-mountaineer-mountaineer-2006",
+                "label": "4.0L V6 5AT (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4009,
+                "powerHp": 210,
+                "torqueNm": 344,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "mercury-mountaineer-mountaineer-2006-4-6l-v8-6at-292-hp",
+                "generationId": "mercury-mountaineer-mountaineer-2006",
+                "label": "4.6L V8 6AT (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4606,
+                "powerHp": 292,
+                "torqueNm": 407,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-sable",
+        "makeId": "mercury",
+        "name": "Sable",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "mercury-sable-sable-2007",
+            "modelId": "mercury-sable",
+            "name": "Sable (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "mercury-sable-sable-2007-3-5l-v6-6at-266-hp",
+                "generationId": "mercury-sable-sable-2007",
+                "label": "3.5L V6 6AT (266 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3496,
+                "powerHp": 266,
+                "torqueNm": 338,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mercury-villager",
+        "makeId": "mercury",
+        "name": "Villager",
+        "yearStart": 1992,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "mercury-villager-villager-1998",
+            "modelId": "mercury-villager",
+            "name": "Villager (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "mercury-villager-villager-1998-3-3l-v6-4at-fwd-173-hp",
+                "generationId": "mercury-villager-villager-1998",
+                "label": "3.3L V6 4AT FWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3275,
+                "powerHp": 173,
+                "torqueNm": 271,
+                "transmission": "4-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "mercury-villager-villager-1992",
+            "modelId": "mercury-villager",
+            "name": "Villager (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "mercury-villager-villager-1992-3-0l-v6-4at-fwd-151-hp",
+                "generationId": "mercury-villager-villager-1992",
+                "label": "3.0L V6 4AT FWD (151 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2985,
+                "powerHp": 151,
+                "torqueNm": 236,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

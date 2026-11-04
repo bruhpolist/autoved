@@ -1,0 +1,3752 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "jaguar",
+    "group": "jaguar",
+    "name": "Jaguar",
+    "models": [
+      {
+        "id": "jaguar-e-pace",
+        "makeId": "jaguar",
+        "name": "E-Pace",
+        "yearStart": 2017,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "jaguar-e-pace-e-pace-2017",
+            "modelId": "jaguar-e-pace",
+            "name": "E-Pace (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "jaguar-e-pace-e-pace-2017-d150-6mt-awd-150-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "D150 6MT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-d150-9at-awd-150-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "D150 9AT AWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-d150-6mt-fwd-150-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "D150 6MT FWD (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 150,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-d180-6mt-awd-180-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "D180 6MT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-d180-9at-awd-180-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "D180 9AT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-d240-9at-awd-240-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "D240 9AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-p200-9at-awd-200-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "P200 9AT AWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 200,
+                "torqueNm": 340,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-p250-9at-awd-250-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "P250 9AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-e-pace-e-pace-2017-p300-9at-awd-300-hp",
+                "generationId": "jaguar-e-pace-e-pace-2017",
+                "label": "P300 9AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-f-pace",
+        "makeId": "jaguar",
+        "name": "F-Pace",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "jaguar-f-pace-f-pace-2020",
+            "modelId": "jaguar-f-pace",
+            "name": "F-Pace (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-pace-f-pace-2020-3-0l-8at-awd-300-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "3.0L 8AT AWD (300 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 300,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-2-0l-8at-awd-250-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-2-0l-8at-phev-awd-404-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "2.0L 8AT PHEV AWD (404 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 1997,
+                "powerHp": 404,
+                "torqueNm": 640,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-3-0l-8at-awd-340-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "3.0L 8AT AWD (340 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 480,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-3-0l-8at-awd-400-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "3.0L 8AT AWD (400 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 400,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-2-0l-8at-awd-163-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "2.0L 8AT AWD (163 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-2-0l-8at-awd-204-hp",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "2.0L 8AT AWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2020-3-0l-8at-awd-300-hp-2",
+                "generationId": "jaguar-f-pace-f-pace-2020",
+                "label": "3.0L 8AT AWD (300 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 6,
+                "displacementCc": 2996,
+                "powerHp": 300,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-pace-f-pace-2015",
+            "modelId": "jaguar-f-pace",
+            "name": "F-Pace (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0l-6mt-awd-163-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0L 6MT AWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0l-6mt-awd-180-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0L 6MT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0l-8at-awd-180-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0L 8AT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0l-6mt-rwd-180-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0L 6MT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0d-8at-awd-240-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0d 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-3-0l-v6-awd-300-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "3.0L V6 AWD (300 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 300,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-3-0l-v6-8at-awd-380-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "3.0L V6 8AT AWD (380 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0l-8at-awd-250-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-pace-f-pace-2015-2-0l-8at-awd-300-hp",
+                "generationId": "jaguar-f-pace-f-pace-2015",
+                "label": "2.0L 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-f-pace-svr",
+        "makeId": "jaguar",
+        "name": "F-Pace SVR",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "jaguar-f-pace-svr-f-pace-svr-2020",
+            "modelId": "jaguar-f-pace-svr",
+            "name": "F-Pace SVR (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-pace-svr-f-pace-svr-2020-5-0l-v8-spercharged-8at-550-hp",
+                "generationId": "jaguar-f-pace-svr-f-pace-svr-2020",
+                "label": "5.0L V8 Spercharged 8AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-pace-svr-f-pace-svr-2018",
+            "modelId": "jaguar-f-pace-svr",
+            "name": "F-Pace SVR (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-pace-svr-f-pace-svr-2018-5-0l-v8-8at-550-hp",
+                "generationId": "jaguar-f-pace-svr-f-pace-svr-2018",
+                "label": "5.0L V8 8AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 680,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-f-type",
+        "makeId": "jaguar",
+        "name": "F-Type",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "jaguar-f-type-f-type-convertible-2020",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Convertible (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-convertible-2020-2-0l-8at-rwd-300-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2020",
+                "label": "2.0L 8AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2020-3-0l-8at-awd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2020",
+                "label": "3.0L 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2020-3-0l-8at-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2020",
+                "label": "3.0L 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2020-5-0l-v8-8at-awd-450-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2020",
+                "label": "5.0L V8 8AT AWD (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 450,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2020-5-0l-v8-8at-rwd-450-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2020",
+                "label": "5.0L V8 8AT RWD (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 450,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2020-5-0l-v8-8at-awd-575-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2020",
+                "label": "5.0L V8 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic Quickshift",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-f-type-coupe-2020",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Coupe (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-coupe-2020-3-0l-v6-8at-awd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2020",
+                "label": "3.0L V6 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2020-2-0l-8at-rwd-300-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2020",
+                "label": "2.0L 8AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2020-3-0l-v6-8at-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2020",
+                "label": "3.0L V6 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2020-5-0l-v8-8at-awd-450-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2020",
+                "label": "5.0L V8 8AT AWD (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 450,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2020-5-0l-v8-8at-rwd-450-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2020",
+                "label": "5.0L V8 8AT RWD (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 450,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2020-5-0l-v8-8at-awd-575-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2020",
+                "label": "5.0L V8 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-f-type-convertible-2017",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Convertible (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-2-0l-8at-rwd-300-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "2.0L 8AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-3-0l-v6-6mt-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "3.0L V6 6MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-3-0l-v6-8at-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "3.0L V6 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-r-dynamic-3-0l-v6-8at-awd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "R-Dynamic 3.0L V6 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-r-dynamic-3-0l-v6-6mt-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "R-Dynamic 3.0L V6 6MT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-r-dynamic-3-0l-v6-8at-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "R-Dynamic 3.0L V6 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2017-r-5-0l-v8-8at-awd-550-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2017",
+                "label": "R 5.0L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 680,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-f-type-coupe-2017",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-3-0l-v6-8at-awd-400-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017",
+                "label": "3.0L V6 8AT AWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 400,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-3-0l-v6-8at-rwd-400-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017",
+                "label": "3.0L V6 8AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 400,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-f-type-coupe-2017-2",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-2-0l-8at-rwd-300-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "2.0L 8AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-3-0l-v6-6mt-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "3.0L V6 6MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-3-0l-v6-8at-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "3.0L V6 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-r-dynamic-3-0l-v6-8at-awd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "R-Dynamic 3.0L V6 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-r-dynamic-3-0l-v6-6mt-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "R-Dynamic 3.0L V6 6MT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-r-dynamic-3-0l-v6-8at-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "R-Dynamic 3.0L V6 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2017-2-r-5-0l-v8-8at-awd-550-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2017-2",
+                "label": "R 5.0L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 680,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-f-type-coupe-2014",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Coupe (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-coupe-2014-3-0l-v6-6mt-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2014",
+                "label": "3.0L V6 6MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2014-3-0l-v6-8at-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2014",
+                "label": "3.0L V6 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2014-s-3-0l-v6-6mt-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2014",
+                "label": "S 3.0L V6 6MT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2014-s-3-0l-v6-8at-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2014",
+                "label": "S 3.0L V6 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2014-r-5-0l-v8-8at-awd-550-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2014",
+                "label": "R 5.0L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-coupe-2014-r-5-0l-v8-8at-rwd-550-hp",
+                "generationId": "jaguar-f-type-f-type-coupe-2014",
+                "label": "R 5.0L V8 8AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-f-type-convertible-2013",
+            "modelId": "jaguar-f-type",
+            "name": "F-Type Convertible (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-3-0l-v6-6mt-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "3.0L V6 6MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-3-0l-v6-8at-rwd-340-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "3.0L V6 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-s-3-0l-v6-8at-awd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "S 3.0L V6 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-s-3-0l-v6-6mt-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "S 3.0L V6 6MT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-s-3-0l-v6-8at-rwd-380-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "S 3.0L V6 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 380,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-r-5-0l-v8-8at-awd-550-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "R 5.0L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 549,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-f-type-f-type-convertible-2013-r-5-0l-v8-8at-rwd-550-hp",
+                "generationId": "jaguar-f-type-f-type-convertible-2013",
+                "label": "R 5.0L V8 8AT RWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 551,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-f-type-svr",
+        "makeId": "jaguar",
+        "name": "F-Type SVR",
+        "yearStart": 2016,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "jaguar-f-type-svr-f-type-svr-coupe-2017",
+            "modelId": "jaguar-f-type-svr",
+            "name": "F-Type SVR Coupe (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-svr-f-type-svr-coupe-2017-5-0l-v8-8at-awd-575-hp",
+                "generationId": "jaguar-f-type-svr-f-type-svr-coupe-2017",
+                "label": "5.0L V8 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-svr-f-type-svr-2016",
+            "modelId": "jaguar-f-type-svr",
+            "name": "F-Type SVR (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "jaguar-f-type-svr-f-type-svr-2016-5-0l-v8-8at-awd-575-hp",
+                "generationId": "jaguar-f-type-svr-f-type-svr-2016",
+                "label": "5.0L V8 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-svr-f-type-svr-2016-2",
+            "modelId": "jaguar-f-type-svr",
+            "name": "F-Type SVR (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-svr-f-type-svr-2016-2-5-0-v8-8at-awd-575-hp",
+                "generationId": "jaguar-f-type-svr-f-type-svr-2016-2",
+                "label": "5.0 V8 8AT AWD (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-f-type-svr-f-type-svr-coupe-2016",
+            "modelId": "jaguar-f-type-svr",
+            "name": "F-Type SVR Coupe (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-f-type-svr-f-type-svr-coupe-2016-5-0-v8-8at-575-hp",
+                "generationId": "jaguar-f-type-svr-f-type-svr-coupe-2016",
+                "label": "5.0 V8 8AT (575 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-i-pace",
+        "makeId": "jaguar",
+        "name": "I-Pace",
+        "yearStart": 2018,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "jaguar-i-pace-i-pace-2018",
+            "modelId": "jaguar-i-pace",
+            "name": "I-Pace (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "jaguar-i-pace-i-pace-2018-394-hp-294-kw",
+                "generationId": "jaguar-i-pace-i-pace-2018",
+                "label": "394 HP (294 Kw)",
+                "fuelType": "Electric",
+                "cylinders": 400,
+                "powerHp": 394,
+                "transmission": "Automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-s-type",
+        "makeId": "jaguar",
+        "name": "S-Type",
+        "yearStart": 1999,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "jaguar-s-type-s-type-2004",
+            "modelId": "jaguar-s-type",
+            "name": "S-Type (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "jaguar-s-type-s-type-2004-2-7l-d-v6-6at-rwd-207-hp",
+                "generationId": "jaguar-s-type-s-type-2004",
+                "label": "2.7L D V6 6AT RWD (207 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 207,
+                "torqueNm": 435,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-s-type-s-type-2004-2-7l-d-v6-6mt-rwd-207-hp",
+                "generationId": "jaguar-s-type-s-type-2004",
+                "label": "2.7L D V6 6MT RWD (207 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 207,
+                "torqueNm": 435,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-s-type-s-type-2004-2-5l-v6-5mt-rwd-204-hp",
+                "generationId": "jaguar-s-type-s-type-2004",
+                "label": "2.5L V6 5MT RWD (204 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2497,
+                "powerHp": 204,
+                "torqueNm": 250,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-s-type-s-type-2004-3-0l-v6-5mt-rwd-243-hp",
+                "generationId": "jaguar-s-type-s-type-2004",
+                "label": "3.0L V6 5MT RWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 243,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-s-type-s-type-2004-4-2l-v8-6at-rwd-305-hp",
+                "generationId": "jaguar-s-type-s-type-2004",
+                "label": "4.2L V8 6AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 305,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-s-type-s-type-1999",
+            "modelId": "jaguar-s-type",
+            "name": "S-Type (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "jaguar-s-type-s-type-1999-3-0l-v6-5mt-rwd-243-hp",
+                "generationId": "jaguar-s-type-s-type-1999",
+                "label": "3.0L V6 5MT RWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 243,
+                "torqueNm": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-s-type-s-type-1999-4-0l-v8-5at-rwd-248-hp",
+                "generationId": "jaguar-s-type-s-type-1999",
+                "label": "4.0L V8 5AT RWD (248 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 284,
+                "torqueNm": 390,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-s-type-r",
+        "makeId": "jaguar",
+        "name": "S-Type R",
+        "yearStart": 2002,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "jaguar-s-type-r-s-type-r-2004",
+            "modelId": "jaguar-s-type-r",
+            "name": "S-Type R (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "jaguar-s-type-r-s-type-r-2004-4-2l-v8-sc-6at-rwd-400-hp",
+                "generationId": "jaguar-s-type-r-s-type-r-2004",
+                "label": "4.2L V8 SC 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 400,
+                "torqueNm": 541,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-s-type-r-s-type-r-2002",
+            "modelId": "jaguar-s-type-r",
+            "name": "S-Type R (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "jaguar-s-type-r-s-type-r-2002-4-2l-v8-sc-6at-rwd-405-hp",
+                "generationId": "jaguar-s-type-r-s-type-r-2002",
+                "label": "4.2L V8 SC 6AT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 405,
+                "torqueNm": 540,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-x-type",
+        "makeId": "jaguar",
+        "name": "X-Type",
+        "yearStart": 2001,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "jaguar-x-type-x-type-estate-2004",
+            "modelId": "jaguar-x-type",
+            "name": "X-Type Estate (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "jaguar-x-type-x-type-estate-2004-2-0d-5mt-fwd-130-hp",
+                "generationId": "jaguar-x-type-x-type-estate-2004",
+                "label": "2.0D 5MT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 131,
+                "torqueNm": 329,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-estate-2004-2-2d-5mt-fwd-155-hp",
+                "generationId": "jaguar-x-type-x-type-estate-2004",
+                "label": "2.2D 5MT FWD (155 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 155,
+                "torqueNm": 360,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-estate-2004-2-1l-v6-5mt-fwd-159-hp",
+                "generationId": "jaguar-x-type-x-type-estate-2004",
+                "label": "2.1L V6 5MT FWD (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2099,
+                "powerHp": 159,
+                "torqueNm": 200,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-estate-2004-2-5l-v6-awd-5mt-197-hp",
+                "generationId": "jaguar-x-type-x-type-estate-2004",
+                "label": "2.5L V6 AWD 5MT (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2495,
+                "powerHp": 197,
+                "torqueNm": 241,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-estate-2004-3-0l-v6-awd-5at-234-hp",
+                "generationId": "jaguar-x-type-x-type-estate-2004",
+                "label": "3.0L V6 AWD 5AT (234 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2968,
+                "powerHp": 234,
+                "torqueNm": 279,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-x-type-x-type-2001",
+            "modelId": "jaguar-x-type",
+            "name": "X-Type (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "jaguar-x-type-x-type-2001-2-0d-5mt-fwd-130-hp",
+                "generationId": "jaguar-x-type-x-type-2001",
+                "label": "2.0D 5MT FWD (130 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 131,
+                "torqueNm": 330,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-2001-2-2d-5mt-fwd-155-hp",
+                "generationId": "jaguar-x-type-x-type-2001",
+                "label": "2.2D 5MT FWD (155 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 155,
+                "torqueNm": 360,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-2001-2-1l-v6-5mt-fwd-159-hp",
+                "generationId": "jaguar-x-type-x-type-2001",
+                "label": "2.1L V6 5MT FWD (159 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2099,
+                "powerHp": 159,
+                "torqueNm": 200,
+                "transmission": "5-manual speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-2001-2-5l-v6-awd-5mt-197-hp",
+                "generationId": "jaguar-x-type-x-type-2001",
+                "label": "2.5L V6 AWD 5MT (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2495,
+                "powerHp": 197,
+                "torqueNm": 244,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-x-type-x-type-2001-3-0l-v6-awd-5at-234-hp",
+                "generationId": "jaguar-x-type-x-type-2001",
+                "label": "3.0L V6 AWD 5AT (234 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2968,
+                "powerHp": 234,
+                "torqueNm": 279,
+                "transmission": "5 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xe",
+        "makeId": "jaguar",
+        "name": "XE",
+        "yearStart": 2015,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "jaguar-xe-xe-2019",
+            "modelId": "jaguar-xe",
+            "name": "XE (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "jaguar-xe-xe-2019-2-0l-d180-8at-awd-180-hp",
+                "generationId": "jaguar-xe-xe-2019",
+                "label": "2.0L D180 8AT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2019-2-0l-d180-8at-rwd-180-hp",
+                "generationId": "jaguar-xe-xe-2019",
+                "label": "2.0L D180 8AT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2019-2-0l-p250-8at-awd-250-hp",
+                "generationId": "jaguar-xe-xe-2019",
+                "label": "2.0L P250 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2019-2-0l-p250-8at-rwd-250-hp",
+                "generationId": "jaguar-xe-xe-2019",
+                "label": "2.0L P250 8AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2019-2-0l-p300-8at-awd-300-hp",
+                "generationId": "jaguar-xe-xe-2019",
+                "label": "2.0L P300 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2019-2-0l-p300-8at-rwd-300-hp",
+                "generationId": "jaguar-xe-xe-2019",
+                "label": "2.0L P300 8AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xe-xe-2018",
+            "modelId": "jaguar-xe",
+            "name": "XE (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "jaguar-xe-xe-2018-2-0l-8at-awd-300-hp",
+                "generationId": "jaguar-xe-xe-2018",
+                "label": "2.0L 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xe-xe-2015",
+            "modelId": "jaguar-xe",
+            "name": "XE (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-6mt-rwd-163-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 6MT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-rwd-163-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-6mt-rwd-180-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 6MT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 179,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-rwd-180-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 179,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-awd-240-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-rwd-200-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 200,
+                "torqueNm": 320,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-rwd-240-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-awd-250-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-rwd-250-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-2-0l-8at-awd-300-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "2.0L 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xe-xe-2015-s-3-0l-8at-rwd-340-hp",
+                "generationId": "jaguar-xe-xe-2015",
+                "label": "S 3.0L 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xe-sv",
+        "makeId": "jaguar",
+        "name": "XE SV",
+        "yearStart": 2017,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "jaguar-xe-sv-xe-sv-2017",
+            "modelId": "jaguar-xe-sv",
+            "name": "XE SV (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "jaguar-xe-sv-xe-sv-2017-5-0l-v8-8at-awd-600-hp",
+                "generationId": "jaguar-xe-sv-xe-sv-2017",
+                "label": "5.0L V8 8AT AWD (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4999,
+                "powerHp": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xf",
+        "makeId": "jaguar",
+        "name": "XF",
+        "yearStart": 2008,
+        "generations": [
+          {
+            "id": "jaguar-xf-xf-2020",
+            "modelId": "jaguar-xf",
+            "name": "XF (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jaguar-xf-xf-2020-2-0l-8at-awd-250-hp",
+                "generationId": "jaguar-xf-xf-2020",
+                "label": "2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2020-2-0l-8at-250-hp",
+                "generationId": "jaguar-xf-xf-2020",
+                "label": "2.0L 8AT (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2020-2-0l-8at-awd-300-hp",
+                "generationId": "jaguar-xf-xf-2020",
+                "label": "2.0L 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2020-2-0l-8at-awd-204-hp",
+                "generationId": "jaguar-xf-xf-2020",
+                "label": "2.0L 8AT AWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2020-2-0l-8at-204-hp",
+                "generationId": "jaguar-xf-xf-2020",
+                "label": "2.0L 8AT (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xf-xf-2015",
+            "modelId": "jaguar-xf",
+            "name": "XF (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-6mt-rwd-163-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 6MT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-rwd-163-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-6mt-rwd-180-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 6MT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 181,
+                "torqueNm": 430,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-rwd-180-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 181,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-awd-240-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-rwd-240-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT RWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-3-0l-v6-8at-rwd-300-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "3.0L V6 8AT RWD (300 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 300,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-rwd-200-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 200,
+                "torqueNm": 320,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-awd-250-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-rwd-250-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-2-0l-8at-awd-300-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "2.0L 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2015-3-0l-v6-8at-rwd-380-hp",
+                "generationId": "jaguar-xf-xf-2015",
+                "label": "3.0L V6 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 381,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xf-xf-2012",
+            "modelId": "jaguar-xf",
+            "name": "XF (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "jaguar-xf-xf-2012-2-2d-8at-rwd-163-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "2.2D 8AT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2178,
+                "powerHp": 163,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-2-2d-8at-rwd-200-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "2.2D 8AT RWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2178,
+                "powerHp": 200,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-3-0d-v6-8at-rwd-240-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "3.0D V6 8AT RWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 241,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-3-0d-v6-8at-rwd-275-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "3.0D V6 8AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 275,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-2-0l-ti-8at-rwd-240-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "2.0L Ti 8AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-3-0l-v6-sc-awd-8at-340-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "3.0L V6 SC AWD 8AT (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-3-0l-v6-sc-8at-rwd-340-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "3.0L V6 SC 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2012-5-0l-v8-sc-8at-rwd-470-hp",
+                "generationId": "jaguar-xf-xf-2012",
+                "label": "5.0L V8 SC 8AT RWD (470 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 470,
+                "torqueNm": 575,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xf-xf-2011",
+            "modelId": "jaguar-xf",
+            "name": "XF (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "jaguar-xf-xf-2011-5-0l-v8-6at-385-hp",
+                "generationId": "jaguar-xf-xf-2011",
+                "label": "5.0L V8 6AT (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xf-xf-2008",
+            "modelId": "jaguar-xf",
+            "name": "XF (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "jaguar-xf-xf-2008-2-2d-8at-rwd-163-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "2.2D 8AT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 166,
+                "torqueNm": 450,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-2-2d-8at-rwd-192-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "2.2D 8AT RWD (192 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 192,
+                "torqueNm": 450,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-2-7d-6at-rwd-207-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "2.7D 6AT RWD (207 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2720,
+                "powerHp": 207,
+                "torqueNm": 435,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-3-0l-d-v6-8at-rwd-271-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "3.0L D V6 8AT RWD (271 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 275,
+                "torqueNm": 601,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-3-0l-ds-v6-8at-rwd-271-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "3.0L DS V6 8AT RWD (271 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 275,
+                "torqueNm": 601,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-3-0l-v6-6at-rwd-238-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "3.0L V6 6AT RWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 238,
+                "torqueNm": 293,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-4-2l-v8-6at-rwd-300-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "4.2L V8 6AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 300,
+                "torqueNm": 411,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-4-2l-v8-supercharged-sv-cat-rwd-416-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "4.2L V8 Supercharged SV cAT RWD (416 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 416,
+                "torqueNm": 560,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-5-0l-v8-6at-rwd-379-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "5.0L V8 6AT RWD (379 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-xf-2008-5-0l-v8-supercharged-6at-rwd-503-hp",
+                "generationId": "jaguar-xf-xf-2008",
+                "label": "5.0L V8 Supercharged 6AT RWD (503 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xf-sportbrake",
+        "makeId": "jaguar",
+        "name": "XF Sportbrake",
+        "yearStart": 2012,
+        "generations": [
+          {
+            "id": "jaguar-xf-sportbrake-xf-sportbrake-2020",
+            "modelId": "jaguar-xf-sportbrake",
+            "name": "XF Sportbrake (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2020-2-0l-8at-awd-250-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2020",
+                "label": "2.0L 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 250,
+                "torqueNm": 265,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2020-2-0l-8at-rwd-250-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2020",
+                "label": "2.0L 8AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 250,
+                "torqueNm": 265,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2020-2-0l-8at-awd-300-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2020",
+                "label": "2.0L 8AT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 300,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2020-2-0l-8at-awd-204-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2020",
+                "label": "2.0L 8AT AWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2020-2-0l-8at-rwd-204-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2020",
+                "label": "2.0L 8AT RWD (204 HP)",
+                "fuelType": "Mild Hybrid Diesel",
+                "cylinders": 4,
+                "powerHp": 204,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+            "modelId": "jaguar-xf-sportbrake",
+            "name": "XF Sportbrake (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-2-0l-6mt-rwd-163-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "2.0L 6MT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-2-0l-8at-rwd-163-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "2.0L 8AT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 163,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-2-0l-8at-awd-180-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "2.0L 8AT AWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-2-0l-8at-rwd-180-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "2.0L 8AT RWD (180 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 180,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-2-0l-8at-awd-240-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "2.0L 8AT AWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-3-0l-v6-8at-rwd-300-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "3.0L V6 8AT RWD (300 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 300,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2017-2-0l-8at-rwd-250-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2017",
+                "label": "2.0L 8AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1997,
+                "powerHp": 250,
+                "torqueNm": 365,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xf-sportbrake-xf-sportbrake-2012",
+            "modelId": "jaguar-xf-sportbrake",
+            "name": "XF Sportbrake (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2012-2-2l-8at-rwd-163-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2012",
+                "label": "2.2L 8AT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 163,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2012-2-2l-8at-rwd-190-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2012",
+                "label": "2.2L 8AT RWD (190 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 190,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2012-2-2l-8at-rwd-200-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2012",
+                "label": "2.2L 8AT RWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2179,
+                "powerHp": 200,
+                "torqueNm": 249,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2012-3-0l-v6-8at-rwd-240-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2012",
+                "label": "3.0L V6 8AT RWD (240 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 240,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xf-sportbrake-xf-sportbrake-2012-3-0l-v6-8at-rwd-275-hp",
+                "generationId": "jaguar-xf-sportbrake-xf-sportbrake-2012",
+                "label": "3.0L V6 8AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 275,
+                "torqueNm": 601,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xfr",
+        "makeId": "jaguar",
+        "name": "XFR",
+        "yearStart": 2009,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "jaguar-xfr-xfr-2009",
+            "modelId": "jaguar-xfr",
+            "name": "XFR (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "jaguar-xfr-xfr-2009-5-0l-v8-6at-rwd-510-hp",
+                "generationId": "jaguar-xfr-xfr-2009",
+                "label": "5.0L V8 6AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xfr-xfr-2009-5-0l-v8-8at-rwd-510-hp",
+                "generationId": "jaguar-xfr-xfr-2009",
+                "label": "5.0L V8 8AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xj",
+        "makeId": "jaguar",
+        "name": "XJ",
+        "yearStart": 1979,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "jaguar-xj-xj-2012",
+            "modelId": "jaguar-xj",
+            "name": "XJ (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-2012-3-0d-v6-8at-rwd-275-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "3.0D V6 8AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 275,
+                "torqueNm": 601,
+                "transmission": "8-speed, Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-2-0l-i4-ti-8at-rwd-240-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "2.0L i4 Ti 8AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-3-0l-8at-rwd-340-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "3.0L 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-3-0l-v6-8at-awd-340-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "3.0L V6 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-3-0l-v6-8at-rwd-340-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "3.0L V6 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-5-0l-v8-8at-rwd-385-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "5.0L V8 8AT RWD (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-5-0l-v8-8at-rwd-470-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "5.0L V8 8AT RWD (470 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 470,
+                "torqueNm": 575,
+                "transmission": "8-speed, Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2012-5-0l-v8-8at-rwd-510-hp",
+                "generationId": "jaguar-xj-xj-2012",
+                "label": "5.0L V8 8AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-2009",
+            "modelId": "jaguar-xj",
+            "name": "XJ (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-2009-3-0l-v6-lwb-6at-rwd-275-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "3.0L V6 LWB 6AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 275,
+                "torqueNm": 500,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-3-0l-v6-swb-6at-rwd-275-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "3.0L V6 SWB 6AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2993,
+                "powerHp": 275,
+                "torqueNm": 500,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-2-0l-lwb-8at-rwd-240-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "2.0L LWB 8AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-2-0l-swb-8at-rwd-240-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "2.0L SWB 8AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 241,
+                "torqueNm": 340,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-3-0l-v6-swb-8at-awd-340-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "3.0L V6 SWB 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-3-0l-v6-lwb-8at-awd-340-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "3.0L V6 LWB 8AT AWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-3-0l-v6-lwb-8at-rwd-340-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "3.0L V6 LWB 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-3-0l-v6-swb-8at-rwd-340-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "3.0L V6 SWB 8AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 340,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-5-0l-v8-lwb-6at-rwd-385-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "5.0L V8 LWB 6AT RWD (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-5-0l-v8-swb-6at-rwd-385-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "5.0L V8 SWB 6AT RWD (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-5-0l-v8-supercharged-lwb-6at-rwd-510-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "5.0L V8 Supercharged LWB 6AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2009-5-0l-v8-supercharged-swb-6at-rwd-510-hp",
+                "generationId": "jaguar-xj-xj-2009",
+                "label": "5.0L V8 Supercharged SWB 6AT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-2007",
+            "modelId": "jaguar-xj",
+            "name": "XJ (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-2007-2-7l-d-6at-rwd-207-hp",
+                "generationId": "jaguar-xj-xj-2007",
+                "label": "2.7L D 6AT RWD (207 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2733,
+                "powerHp": 207,
+                "torqueNm": 435,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2007-3-0l-v6-6at-rwd-240-hp",
+                "generationId": "jaguar-xj-xj-2007",
+                "label": "3.0L V6 6AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 240,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2007-3-6l-v8-6at-rwd-266-hp",
+                "generationId": "jaguar-xj-xj-2007",
+                "label": "3.6L V8 6AT RWD (266 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3555,
+                "powerHp": 266,
+                "torqueNm": 345,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2007-4-2l-v8-6at-rwd-305-hp",
+                "generationId": "jaguar-xj-xj-2007",
+                "label": "4.2L V8 6AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 305,
+                "torqueNm": 420,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2007-4-2l-sc-v8-6at-rwd-405-hp",
+                "generationId": "jaguar-xj-xj-2007",
+                "label": "4.2L SC V8 6AT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 405,
+                "torqueNm": 560,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-2003",
+            "modelId": "jaguar-xj",
+            "name": "XJ (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-2003-2-7l-d-v6-6at-rwd-204-hp",
+                "generationId": "jaguar-xj-xj-2003",
+                "label": "2.7L D V6 6AT RWD (204 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2733,
+                "powerHp": 170,
+                "torqueNm": 435,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2003-3-0l-v6-6at-rwd-240-hp",
+                "generationId": "jaguar-xj-xj-2003",
+                "label": "3.0L V6 6AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2967,
+                "powerHp": 243,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2003-3-6l-v8-6at-rwd-258-hp",
+                "generationId": "jaguar-xj-xj-2003",
+                "label": "3.6L V8 6AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3555,
+                "powerHp": 258,
+                "torqueNm": 335,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2003-4-2l-v8-6at-rwd-300-hp",
+                "generationId": "jaguar-xj-xj-2003",
+                "label": "4.2L V8 6AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 305,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-2003-4-2l-super-v8-6at-rwd-400-hp",
+                "generationId": "jaguar-xj-xj-2003",
+                "label": "4.2L Super V8 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 405,
+                "torqueNm": 553,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-1997",
+            "modelId": "jaguar-xj",
+            "name": "XJ (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-1997-3-2l-v8-5at-rwd-240-hp",
+                "generationId": "jaguar-xj-xj-1997",
+                "label": "3.2L V8 5AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3248,
+                "powerHp": 240,
+                "torqueNm": 316,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1997-4-0l-v8-5at-rwd-290-hp",
+                "generationId": "jaguar-xj-xj-1997",
+                "label": "4.0L V8 5AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 290,
+                "torqueNm": 393,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-1994",
+            "modelId": "jaguar-xj",
+            "name": "XJ (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-1994-3-2l-4at-rwd-219-hp",
+                "generationId": "jaguar-xj-xj-1994",
+                "label": "3.2L 4AT RWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3239,
+                "powerHp": 219,
+                "torqueNm": 315,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1994-3-2l-5mt-rwd-219-hp",
+                "generationId": "jaguar-xj-xj-1994",
+                "label": "3.2L 5MT RWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3239,
+                "powerHp": 219,
+                "torqueNm": 315,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1994-4-0l-4at-rwd-249-hp",
+                "generationId": "jaguar-xj-xj-1994",
+                "label": "4.0L 4AT RWD (249 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3980,
+                "powerHp": 249,
+                "torqueNm": 404,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1994-4-0l-5mt-rwd-249-hp",
+                "generationId": "jaguar-xj-xj-1994",
+                "label": "4.0L 5MT RWD (249 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3980,
+                "powerHp": 249,
+                "torqueNm": 404,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1994-6-0l-v12-4at-rwd-318-hp",
+                "generationId": "jaguar-xj-xj-1994",
+                "label": "6.0L V12 4AT RWD (318 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5993,
+                "powerHp": 318,
+                "torqueNm": 478,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-1986",
+            "modelId": "jaguar-xj",
+            "name": "XJ (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-1986-2-9l-5mt-rwd-150-hp",
+                "generationId": "jaguar-xj-xj-1986",
+                "label": "2.9L 5MT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2919,
+                "powerHp": 150,
+                "torqueNm": 225,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1986-3-2l-5mt-rwd-200-hp",
+                "generationId": "jaguar-xj-xj-1986",
+                "label": "3.2L 5MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3229,
+                "powerHp": 200,
+                "torqueNm": 298,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1986-3-6l-5mt-rwd-203-hp",
+                "generationId": "jaguar-xj-xj-1986",
+                "label": "3.6L 5MT RWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3590,
+                "powerHp": 203,
+                "torqueNm": 302,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1986-4-0l-5mt-rwd-226-hp",
+                "generationId": "jaguar-xj-xj-1986",
+                "label": "4.0L 5MT RWD (226 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3980,
+                "powerHp": 226,
+                "torqueNm": 377,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1986-6-0l-v12-4at-rwd-318-hp",
+                "generationId": "jaguar-xj-xj-1986",
+                "label": "6.0L V12 4AT RWD (318 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5994,
+                "powerHp": 318,
+                "torqueNm": 463,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1986-6-0l-v12-5mt-rwd-318-hp",
+                "generationId": "jaguar-xj-xj-1986",
+                "label": "6.0L V12 5MT RWD (318 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5994,
+                "powerHp": 318,
+                "torqueNm": 463,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xj-xj-1979",
+            "modelId": "jaguar-xj",
+            "name": "XJ (1979)",
+            "yearStart": 1979,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "jaguar-xj-xj-1979-3-4l-v6-5mt-fwd-162-hp",
+                "generationId": "jaguar-xj-xj-1979",
+                "label": "3.4L V6 5MT FWD (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3442,
+                "powerHp": 162,
+                "torqueNm": 255,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1979-4-2l-5mt-fwd-208-hp",
+                "generationId": "jaguar-xj-xj-1979",
+                "label": "4.2L 5MT FWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4235,
+                "powerHp": 208,
+                "torqueNm": 314,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-xj-xj-1979-5-3l-v12-3at-rwd-290-hp",
+                "generationId": "jaguar-xj-xj-1979",
+                "label": "5.3L V12 3AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5345,
+                "powerHp": 290,
+                "torqueNm": 436,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xj220",
+        "makeId": "jaguar",
+        "name": "XJ220",
+        "yearStart": 1992,
+        "yearEnd": 1994,
+        "generations": [
+          {
+            "id": "jaguar-xj220-xj220-1992",
+            "modelId": "jaguar-xj220",
+            "name": "XJ220 (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "jaguar-xj220-xj220-1992-3-5l-v6-turbo-5mt-rwd-542-hp",
+                "generationId": "jaguar-xj220-xj220-1992",
+                "label": "3.5L V6 Turbo 5MT RWD (542 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 542,
+                "torqueNm": 640,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xjr",
+        "makeId": "jaguar",
+        "name": "XJR",
+        "yearStart": 1990,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "jaguar-xjr-xjr-2017",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-2017-5-0l-v8-8at-rwd-575-hp",
+                "generationId": "jaguar-xjr-xjr-2017",
+                "label": "5.0L V8 8AT RWD (575 HP)",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 575,
+                "torqueNm": 700,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xjr-xjr-2013",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-2013-5-0-sc-v8-8at-550-hp",
+                "generationId": "jaguar-xjr-xjr-2013",
+                "label": "5.0 SC V8 8AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 681,
+                "transmission": "8-speed automatic transmission",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xjr-xjr-2007",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-2007-4-2l-v8-s-c-6at-rwd-400-hp",
+                "generationId": "jaguar-xjr-xjr-2007",
+                "label": "4.2L V8 S/C 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 400,
+                "torqueNm": 553,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xjr-xjr-2003",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-2003-4-2l-v8-s-c-6at-rwd-400-hp",
+                "generationId": "jaguar-xjr-xjr-2003",
+                "label": "4.2L V8 S/C 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 400,
+                "torqueNm": 553,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xjr-xjr-1997",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-1997-4-0l-supercharged-v8-5at-rwd-370-hp",
+                "generationId": "jaguar-xjr-xjr-1997",
+                "label": "4.0L Supercharged V8 5AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 370,
+                "torqueNm": 525,
+                "transmission": "5-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xjr-xjr-1994",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-1994-4-0l-supercharged-4at-rwd-326-hp",
+                "generationId": "jaguar-xjr-xjr-1994",
+                "label": "4.0L Supercharged 4AT RWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3980,
+                "powerHp": 326,
+                "torqueNm": 512,
+                "transmission": "4-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xjr-xjr-1994-4-0l-supercharged-5mt-rwd-326-hp",
+                "generationId": "jaguar-xjr-xjr-1994",
+                "label": "4.0L Supercharged 5MT RWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3980,
+                "powerHp": 326,
+                "torqueNm": 512,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xjr-xjr-1990",
+            "modelId": "jaguar-xjr",
+            "name": "XJR (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "jaguar-xjr-xjr-1990-6-0l-v12-6mt-rwd-450-hp",
+                "generationId": "jaguar-xjr-xjr-1990",
+                "label": "6.0L V12 6MT RWD (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5993,
+                "powerHp": 450,
+                "torqueNm": 570,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xk",
+        "makeId": "jaguar",
+        "name": "XK",
+        "yearStart": 1996,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "jaguar-xk-xk-2010",
+            "modelId": "jaguar-xk",
+            "name": "XK (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-2010-5-0l-v8-6at-385-hp",
+                "generationId": "jaguar-xk-xk-2010",
+                "label": "5.0L V8 6AT (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "torqueNm": 515,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-convertible-2010",
+            "modelId": "jaguar-xk",
+            "name": "XK Convertible (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-convertible-2010-5-0l-v8-6at-385-hp",
+                "generationId": "jaguar-xk-xk-convertible-2010",
+                "label": "5.0L V8 6AT (385 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 385,
+                "torqueNm": 515,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-2006",
+            "modelId": "jaguar-xk",
+            "name": "XK (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-2006-3-5l-v8-6at-rwd-258-hp",
+                "generationId": "jaguar-xk-xk-2006",
+                "label": "3.5L V8 6AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3555,
+                "powerHp": 258,
+                "torqueNm": 358,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xk-xk-2006-4-2l-v8-6at-rwd-300-hp",
+                "generationId": "jaguar-xk-xk-2006",
+                "label": "4.2L V8 6AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 300,
+                "torqueNm": 420,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xk-xk-2006-5-0l-v8-6at-rwd-379-hp",
+                "generationId": "jaguar-xk-xk-2006",
+                "label": "5.0L V8 6AT RWD (379 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 379,
+                "torqueNm": 515,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-convertible-2006",
+            "modelId": "jaguar-xk",
+            "name": "XK Convertible (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-convertible-2006-3-5l-v8-6at-rwd-258-hp",
+                "generationId": "jaguar-xk-xk-convertible-2006",
+                "label": "3.5L V8 6AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 298,
+                "torqueNm": 411,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xk-xk-convertible-2006-4-2l-v8-6at-rwd-416-hp",
+                "generationId": "jaguar-xk-xk-convertible-2006",
+                "label": "4.2L V8 6AT RWD (416 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 416,
+                "torqueNm": 560,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-2002",
+            "modelId": "jaguar-xk",
+            "name": "XK (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-2002-4-2-v8",
+                "generationId": "jaguar-xk-xk-2002",
+                "label": "4.2 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 300,
+                "torqueNm": 420,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-convertible-2002",
+            "modelId": "jaguar-xk",
+            "name": "XK Convertible (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-convertible-2002-4-2l-v8-6at-rwd-300-hp",
+                "generationId": "jaguar-xk-xk-convertible-2002",
+                "label": "4.2L V8 6AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 300,
+                "torqueNm": 420,
+                "transmission": "6-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-1996",
+            "modelId": "jaguar-xk",
+            "name": "XK (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-1996-4-0l-v8-5at-rwd-294-hp",
+                "generationId": "jaguar-xk-xk-1996",
+                "label": "4.0L V8 5AT RWD (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 298,
+                "torqueNm": 411,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xk-xk-convertible-1996",
+            "modelId": "jaguar-xk",
+            "name": "XK Convertible (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "jaguar-xk-xk-convertible-1996-4-0l-v8-5at-rwd-294-hp",
+                "generationId": "jaguar-xk-xk-convertible-1996",
+                "label": "4.0L V8 5AT RWD (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 294,
+                "torqueNm": 393,
+                "transmission": "5-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "jaguar-xkr",
+        "makeId": "jaguar",
+        "name": "XKR",
+        "yearStart": 1998,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "jaguar-xkr-xkr-2011",
+            "modelId": "jaguar-xkr",
+            "name": "XKR (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-2011-5-0l-sc-6at-550-hp",
+                "generationId": "jaguar-xkr-xkr-2011",
+                "label": "5.0L SC 6AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 681,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-convertible-2011",
+            "modelId": "jaguar-xkr",
+            "name": "XKR Convertible (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-convertible-2011-5-0l-v8-6at-550-hp",
+                "generationId": "jaguar-xkr-xkr-convertible-2011",
+                "label": "5.0L V8 6AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 550,
+                "torqueNm": 681,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-2009",
+            "modelId": "jaguar-xkr",
+            "name": "XKR (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-2009-5-0l-v8-6a-rwd-510-hp",
+                "generationId": "jaguar-xkr-xkr-2009",
+                "label": "5.0L V8 6A RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-convertible-2009",
+            "modelId": "jaguar-xkr",
+            "name": "XKR Convertible (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-convertible-2009-4-2l-v8-6at-fwd-420-hp",
+                "generationId": "jaguar-xkr-xkr-convertible-2009",
+                "label": "4.2L V8 6AT FWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 426,
+                "torqueNm": 560,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "jaguar-xkr-xkr-convertible-2009-5-0l-v8-sc-6at-fwd-510-hp",
+                "generationId": "jaguar-xkr-xkr-convertible-2009",
+                "label": "5.0L V8 SC 6AT FWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5000,
+                "powerHp": 510,
+                "torqueNm": 625,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-2008",
+            "modelId": "jaguar-xkr",
+            "name": "XKR (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-2008-4-2l-v8-6at-rwd-415-hp",
+                "generationId": "jaguar-xkr-xkr-2008",
+                "label": "4.2L V8 6AT RWD (415 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 415,
+                "torqueNm": 560,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-2006",
+            "modelId": "jaguar-xkr",
+            "name": "XKR (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-2006-4-2l-v8-sc-6at-rwd-420-hp",
+                "generationId": "jaguar-xkr-xkr-2006",
+                "label": "4.2L V8 SC 6AT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 420,
+                "torqueNm": 560,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-convertible-2006",
+            "modelId": "jaguar-xkr",
+            "name": "XKR Convertible (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-convertible-2006-4-2l-v8-sc-6at-rwd-416-hp",
+                "generationId": "jaguar-xkr-xkr-convertible-2006",
+                "label": "4.2L V8 SC 6AT RWD (416 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 416,
+                "torqueNm": 560,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-2002",
+            "modelId": "jaguar-xkr",
+            "name": "XKR (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-2002-4-0l-v8-sc-6at-rwd-363-hp",
+                "generationId": "jaguar-xkr-xkr-2002",
+                "label": "4.0L V8 SC 6AT RWD (363 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3998,
+                "powerHp": 363,
+                "torqueNm": 505,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "jaguar-xkr-xkr-2002-4-2l-v8-sc-6at-rwd-400-hp",
+                "generationId": "jaguar-xkr-xkr-2002",
+                "label": "4.2L V8 SC 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 400,
+                "torqueNm": 553,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-convertible-2002",
+            "modelId": "jaguar-xkr",
+            "name": "XKR Convertible (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-convertible-2002-4-2l-v8-sc-6at-rwd-405-hp",
+                "generationId": "jaguar-xkr-xkr-convertible-2002",
+                "label": "4.2L V8 SC 6AT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4196,
+                "powerHp": 405,
+                "torqueNm": 553,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-1998",
+            "modelId": "jaguar-xkr",
+            "name": "XKR (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-1998-4-0l-v8-sc-5at-375-hp",
+                "generationId": "jaguar-xkr-xkr-1998",
+                "label": "4.0L V8 SC 5AT (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 375,
+                "torqueNm": 525,
+                "transmission": "5-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "jaguar-xkr-xkr-convertible-1998",
+            "modelId": "jaguar-xkr",
+            "name": "XKR Convertible (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "jaguar-xkr-xkr-convertible-1998-4-0l-v8-sc-5at-rwd-375-hp",
+                "generationId": "jaguar-xkr-xkr-convertible-1998",
+                "label": "4.0L V8 SC 5AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3996,
+                "powerHp": 375,
+                "torqueNm": 525,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

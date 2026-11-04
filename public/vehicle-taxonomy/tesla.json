@@ -1,0 +1,602 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "tesla",
+    "group": "tesla",
+    "name": "Tesla",
+    "models": [
+      {
+        "id": "tesla-cybertruck",
+        "makeId": "tesla",
+        "name": "Cybertruck",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "tesla-cybertruck-cybertruck-2021",
+            "modelId": "tesla-cybertruck",
+            "name": "Cybertruck (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "tesla-cybertruck-cybertruck-2021-single-motor-rwd",
+                "generationId": "tesla-cybertruck-cybertruck-2021",
+                "label": "Single Motor RWD",
+                "fuelType": "Electric",
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-cybertruck-cybertruck-2021-123-kwh-dual-motor-awd-600-hp",
+                "generationId": "tesla-cybertruck-cybertruck-2021",
+                "label": "123 KWh Dual Motor AWD (600 HP)",
+                "fuelType": "Electric",
+                "powerHp": 600,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-cybertruck-cybertruck-2021-cyberbeast-tri-motor-123-kwh-awd-845-hp",
+                "generationId": "tesla-cybertruck-cybertruck-2021",
+                "label": "Cyberbeast Tri Motor 123 KWh AWD (845 HP)",
+                "fuelType": "Electric",
+                "powerHp": 845,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tesla-model-3",
+        "makeId": "tesla",
+        "name": "Model 3",
+        "yearStart": 2017,
+        "generations": [
+          {
+            "id": "tesla-model-3-model-3-2023",
+            "modelId": "tesla-model-3",
+            "name": "Model 3 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "tesla-model-3-model-3-2023-dual-motor-standard-range-rwd-279-hp",
+                "generationId": "tesla-model-3-model-3-2023",
+                "label": "Dual Motor Standard Range RWD (279 HP)",
+                "fuelType": "Electric",
+                "powerHp": 279,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-3-model-3-2023-dual-motor-standard-range-awd-444-hp",
+                "generationId": "tesla-model-3-model-3-2023",
+                "label": "Dual Motor Standard Range AWD (444 HP)",
+                "fuelType": "Electric",
+                "powerHp": 444,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-3-model-3-2017",
+            "modelId": "tesla-model-3",
+            "name": "Model 3 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "tesla-model-3-model-3-2017-long-range-75-kwh-rwd-283-hp",
+                "generationId": "tesla-model-3-model-3-2017",
+                "label": "Long Range 75 KWh RWD (283 HP)",
+                "fuelType": "Electric",
+                "powerHp": 283,
+                "torqueNm": 450,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-3-model-3-2017-mid-range-62-kwh-rwd-283-hp",
+                "generationId": "tesla-model-3-model-3-2017",
+                "label": "Mid Range 62 KWh RWD (283 HP)",
+                "fuelType": "Electric",
+                "powerHp": 283,
+                "torqueNm": 450,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-3-model-3-2017-standard-range-50-kwh-rwd-283-hp",
+                "generationId": "tesla-model-3-model-3-2017",
+                "label": "Standard Range 50 KWh RWD (283 HP)",
+                "fuelType": "Electric",
+                "powerHp": 283,
+                "torqueNm": 450,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-3-model-3-2017-standard-range-plus-54-kwh-rwd-283-hp",
+                "generationId": "tesla-model-3-model-3-2017",
+                "label": "Standard Range Plus 54 KWh RWD (283 HP)",
+                "fuelType": "Electric",
+                "powerHp": 283,
+                "torqueNm": 450,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-3-model-3-2017-long-range-75-kwh-awd-346-hp",
+                "generationId": "tesla-model-3-model-3-2017",
+                "label": "Long Range 75 KWh AWD (346 HP)",
+                "fuelType": "Electric",
+                "powerHp": 346,
+                "torqueNm": 510,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-3-model-3-2017-performance-75-kwh-awd-450-hp",
+                "generationId": "tesla-model-3-model-3-2017",
+                "label": "Performance 75 KWh AWD (450 HP)",
+                "fuelType": "Electric",
+                "powerHp": 450,
+                "torqueNm": 639,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tesla-model-s",
+        "makeId": "tesla",
+        "name": "Model S",
+        "yearStart": 2012,
+        "generations": [
+          {
+            "id": "tesla-model-s-model-s-2021",
+            "modelId": "tesla-model-s",
+            "name": "Model S (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "tesla-model-s-model-s-2021-long-range-100-kwh-dual-motor-awd-670-hp",
+                "generationId": "tesla-model-s-model-s-2021",
+                "label": "Long Range 100 KWh Dual Motor AWD (670 HP)",
+                "fuelType": "Electric",
+                "powerHp": 670,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-s-model-s-2019",
+            "modelId": "tesla-model-s",
+            "name": "Model S (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "tesla-model-s-model-s-2019-plaid-100-kwh-tri-motor-awd-1020-hp",
+                "generationId": "tesla-model-s-model-s-2019",
+                "label": "Plaid 100 KWh Tri Motor AWD (1020 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1020,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-s-model-s-2016",
+            "modelId": "tesla-model-s",
+            "name": "Model S (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "tesla-model-s-model-s-2016-100d",
+                "generationId": "tesla-model-s-model-s-2016",
+                "label": "100D",
+                "fuelType": "Electric",
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2016-70-awd-315-hp",
+                "generationId": "tesla-model-s-model-s-2016",
+                "label": "70 AWD (315 HP)",
+                "fuelType": "Electric",
+                "powerHp": 319.4,
+                "torqueNm": 441,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2016-70d-awd-328-hp",
+                "generationId": "tesla-model-s-model-s-2016",
+                "label": "70D AWD (328 HP)",
+                "fuelType": "Electric",
+                "powerHp": 332.5,
+                "torqueNm": 525,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2016-90d-awd-417-hp",
+                "generationId": "tesla-model-s-model-s-2016",
+                "label": "90D AWD (417 HP)",
+                "fuelType": "Electric",
+                "powerHp": 422.8,
+                "torqueNm": 658,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2016-p90d-awd-532-hp",
+                "generationId": "tesla-model-s-model-s-2016",
+                "label": "P90D AWD (532 HP)",
+                "fuelType": "Electric",
+                "powerHp": 539,
+                "torqueNm": 967,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2016-p100d-awd-613-hp",
+                "generationId": "tesla-model-s-model-s-2016",
+                "label": "P100D AWD (613 HP)",
+                "fuelType": "Electric",
+                "powerHp": 613,
+                "torqueNm": 1074,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-s-model-s-2012",
+            "modelId": "tesla-model-s",
+            "name": "Model S (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "tesla-model-s-model-s-2012-85d-rwd-376-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "85D RWD (376 HP)",
+                "fuelType": "Electric",
+                "powerHp": 381,
+                "torqueNm": 441,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-60-rwd-380-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "60 RWD (380 HP)",
+                "fuelType": "Electric",
+                "powerHp": 385,
+                "torqueNm": 441,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-85-rwd-380-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "85 RWD (380 HP)",
+                "fuelType": "Electric",
+                "powerHp": 385,
+                "torqueNm": 441,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-70-rwd-387-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "70 RWD (387 HP)",
+                "fuelType": "Electric",
+                "powerHp": 387.5,
+                "torqueNm": 441,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-90d-awd-525-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "90D AWD (525 HP)",
+                "fuelType": "Electric",
+                "powerHp": 525,
+                "torqueNm": 658,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-70d-rwd-525-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "70D RWD (525 HP)",
+                "fuelType": "Electric",
+                "powerHp": 525,
+                "torqueNm": 525,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-p85d-awd-691-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "P85D AWD (691 HP)",
+                "fuelType": "Electric",
+                "powerHp": 700,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-s-model-s-2012-p90d-awd-762-hp",
+                "generationId": "tesla-model-s-model-s-2012",
+                "label": "P90D AWD (762 HP)",
+                "fuelType": "Electric",
+                "powerHp": 762,
+                "torqueNm": 967,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tesla-model-x",
+        "makeId": "tesla",
+        "name": "Model X",
+        "yearStart": 2015,
+        "generations": [
+          {
+            "id": "tesla-model-x-model-x-2023",
+            "modelId": "tesla-model-x",
+            "name": "Model X (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "tesla-model-x-model-x-2023-dual-motor-awd-100-kwh-670-hp",
+                "generationId": "tesla-model-x-model-x-2023",
+                "label": "Dual Motor AWD 100 kWh (670 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 670,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-x-model-x-2023-plaid-tri-motor-awd-100-kwh-1020-hp",
+                "generationId": "tesla-model-x-model-x-2023",
+                "label": "Plaid Tri Motor AWD 100 kWh (1020 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1020,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-x-model-x-2021",
+            "modelId": "tesla-model-x",
+            "name": "Model X (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "tesla-model-x-model-x-2021-long-range-awd-100-kwh-670-hp",
+                "generationId": "tesla-model-x-model-x-2021",
+                "label": "Long Range AWD 100 kWh (670 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 670,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-x-model-x-2021-plaid-dual-motor-awd-100-kwh-1020-hp",
+                "generationId": "tesla-model-x-model-x-2021",
+                "label": "Plaid Dual Motor AWD 100 kWh (1020 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1020,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-x-model-x-2015",
+            "modelId": "tesla-model-x",
+            "name": "Model X (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "tesla-model-x-model-x-2015-75d-awd-333-hp",
+                "generationId": "tesla-model-x-model-x-2015",
+                "label": "75D AWD (333 HP)",
+                "fuelType": "Electric",
+                "powerHp": 333,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-x-model-x-2015-90d-awd-525-hp",
+                "generationId": "tesla-model-x-model-x-2015",
+                "label": "90D AWD (525 HP)",
+                "fuelType": "Electric",
+                "powerHp": 525,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-x-model-x-2015-p100d-awd-613-hp",
+                "generationId": "tesla-model-x-model-x-2015",
+                "label": "P100D AWD (613 HP)",
+                "fuelType": "Electric",
+                "powerHp": 613,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-x-model-x-2015-p100d-awd-680-hp",
+                "generationId": "tesla-model-x-model-x-2015",
+                "label": "P100D AWD (680 HP)",
+                "fuelType": "Electric",
+                "powerHp": 680,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "tesla-model-x-model-x-2015-p90d-awd-762-hp",
+                "generationId": "tesla-model-x-model-x-2015",
+                "label": "P90D AWD (762 HP)",
+                "fuelType": "Electric",
+                "powerHp": 773,
+                "torqueNm": 930,
+                "transmission": "single gear",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tesla-model-y",
+        "makeId": "tesla",
+        "name": "Model Y",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "tesla-model-y-model-y-2024",
+            "modelId": "tesla-model-y",
+            "name": "Model Y (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "tesla-model-y-model-y-2024-62-5-kwh-rwd-299-hp",
+                "generationId": "tesla-model-y-model-y-2024",
+                "label": "62.5 KWh RWD (299 HP)",
+                "fuelType": "Electric",
+                "powerHp": 299,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-y-model-y-2024-long-range-78-4-kwh-rwd-347-hp",
+                "generationId": "tesla-model-y-model-y-2024",
+                "label": "Long Range 78.4 KWh RWD (347 HP)",
+                "fuelType": "Electric",
+                "powerHp": 347,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-model-y-model-y-2024-long-range-dual-motor-78-4-kwh-awd-514-hp",
+                "generationId": "tesla-model-y-model-y-2024",
+                "label": "Long Range Dual Motor 78.4 KWh AWD (514 HP)",
+                "fuelType": "Electric",
+                "powerHp": 514,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-model-y-model-y-2019",
+            "modelId": "tesla-model-y",
+            "name": "Model Y (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "tesla-model-y-model-y-2019-y-standard-range-60-kwh-204-hp",
+                "generationId": "tesla-model-y-model-y-2019",
+                "label": "Y Standard Range 60 KWh (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "torqueNm": 350,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tesla-roadster",
+        "makeId": "tesla",
+        "name": "Roadster",
+        "yearStart": 2008,
+        "generations": [
+          {
+            "id": "tesla-roadster-roadster-2018",
+            "modelId": "tesla-roadster",
+            "name": "Roadster (2018)",
+            "yearStart": 2018,
+            "engines": [
+              {
+                "id": "tesla-roadster-roadster-2018-568-kw-awd-772-hp",
+                "generationId": "tesla-roadster-roadster-2018",
+                "label": "568 KW AWD (772 HP)",
+                "fuelType": "Electric",
+                "powerHp": 772,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-roadster-roadster-2009",
+            "modelId": "tesla-roadster",
+            "name": "Roadster (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "tesla-roadster-roadster-2009-ac-induction-248-hp",
+                "generationId": "tesla-roadster-roadster-2009",
+                "label": "AC induction (248 HP)",
+                "fuelType": "Electric",
+                "powerHp": 248,
+                "torqueNm": 370,
+                "transmission": "Single Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "tesla-roadster-roadster-2009-sport-ac-induction-288-hp",
+                "generationId": "tesla-roadster-roadster-2009",
+                "label": "SPORT AC induction (288 HP)",
+                "fuelType": "Electric",
+                "powerHp": 288,
+                "torqueNm": 400,
+                "transmission": "Single Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "tesla-roadster-roadster-2008",
+            "modelId": "tesla-roadster",
+            "name": "Roadster (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "tesla-roadster-roadster-2008-ac-induction-1at-248-hp",
+                "generationId": "tesla-roadster-roadster-2008",
+                "label": "AC induction 1AT (248 HP)",
+                "fuelType": "Electric",
+                "cylinders": 375,
+                "powerHp": 248,
+                "torqueNm": 374,
+                "transmission": "Single Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "genesis",
+    "group": "genesis",
+    "name": "Genesis",
+    "models": [
+      {
+        "id": "genesis-g70",
+        "makeId": "genesis",
+        "name": "G70",
+        "yearStart": 2017,
+        "generations": [
+          {
+            "id": "genesis-g70-g70-2021",
+            "modelId": "genesis-g70",
+            "name": "G70 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "genesis-g70-g70-2021-2-2l-e-vgt-8at-awd-202-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.2L e-VGT 8AT AWD (202 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2199,
+                "powerHp": 202,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-2-2l-e-vgt-8at-rwd-202-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.2L e-VGT 8AT RWD (202 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2199,
+                "powerHp": 202,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-2-0l-t-gdi-8at-rwd-197-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.0L T-GDi 8AT RWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 197,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-2-0l-t-gdi-8at-awd-245-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.0L T-GDi 8AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 245,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-2-0l-t-gdi-8at-rwd-245-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.0L T-GDi 8AT RWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 245,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-2-0l-t-gdi-8at-awd-252-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.0L T-GDi 8AT AWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 252,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-2-0l-t-gdi-8at-rwd-252-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "2.0L T-GDi 8AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 252,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-3-3l-t-gdi-v6-awd-370-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "3.3L T-GDi V6 AWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2021-3-3l-t-gdi-v6-rwd-370-hp",
+                "generationId": "genesis-g70-g70-2021",
+                "label": "3.3L T-GDi V6 RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "genesis-g70-g70-2017",
+            "modelId": "genesis-g70",
+            "name": "G70 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "genesis-g70-g70-2017-2-2l-d-8at-awd-202-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "2.2L D 8AT AWD (202 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2199,
+                "powerHp": 202,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-2-2l-d-8at-rwd-202-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "2.2L D 8AT RWD (202 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2199,
+                "powerHp": 202,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-2-0l-t-gdi-8at-awd-252-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "2.0L T-GDI 8AT AWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 252,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-2-0l-t-gdi-8at-rwd-252-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "2.0L T-GDI 8AT RWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 252,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-3-3l-t-gdi-v6-8at-awd-370-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "3.3L T-GDI V6 8AT AWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-sport-3-3l-t-gdi-v6-8at-awd-370-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "Sport 3.3L T-GDi V6 8AT AWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 520,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-3-3l-t-gdi-v6-8at-rwd-370-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "3.3L T-GDI V6 8AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-g70-2017-sport-3-3l-t-gdi-v6-8at-rwd-370-hp",
+                "generationId": "genesis-g70-g70-2017",
+                "label": "Sport 3.3L T-GDi V6 8AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 520,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genesis-g70-shooting-brake",
+        "makeId": "genesis",
+        "name": "G70 Shooting Brake",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "genesis-g70-shooting-brake-g70-shooting-brake-2021",
+            "modelId": "genesis-g70-shooting-brake",
+            "name": "G70 Shooting Brake (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "genesis-g70-shooting-brake-g70-shooting-brake-2021-2-2l-crdi-8at-awd-200-hp",
+                "generationId": "genesis-g70-shooting-brake-g70-shooting-brake-2021",
+                "label": "2.2L CRDi 8AT AWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2199,
+                "powerHp": 200,
+                "torqueNm": 440,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-shooting-brake-g70-shooting-brake-2021-2-2l-crdi-8at-rwd-200-hp",
+                "generationId": "genesis-g70-shooting-brake-g70-shooting-brake-2021",
+                "label": "2.2L CRDi 8AT RWD (200 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2199,
+                "powerHp": 200,
+                "torqueNm": 440,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-shooting-brake-g70-shooting-brake-2021-2-0l-t-gdi-8at-awd-197-hp",
+                "generationId": "genesis-g70-shooting-brake-g70-shooting-brake-2021",
+                "label": "2.0L T-GDi 8AT AWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 197,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-shooting-brake-g70-shooting-brake-2021-2-0l-t-gdi-8at-awd-245-hp",
+                "generationId": "genesis-g70-shooting-brake-g70-shooting-brake-2021",
+                "label": "2.0L T-GDi 8AT AWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 245,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g70-shooting-brake-g70-shooting-brake-2021-2-0l-t-gdi-8at-rwd-245-hp",
+                "generationId": "genesis-g70-shooting-brake-g70-shooting-brake-2021",
+                "label": "2.0L T-GDi 8AT RWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 245,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genesis-g80",
+        "makeId": "genesis",
+        "name": "G80",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "genesis-g80-g80-2020",
+            "modelId": "genesis-g80",
+            "name": "G80 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "genesis-g80-g80-2020-2-2l-8at-rwd-213-hp",
+                "generationId": "genesis-g80-g80-2020",
+                "label": "2.2L 8AT RWD (213 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2151,
+                "powerHp": 212.9,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2020-ev-272-kw-awd-370-hp",
+                "generationId": "genesis-g80-g80-2020",
+                "label": "EV 272 KW AWD (370 HP)",
+                "fuelType": "Electric",
+                "powerHp": 370,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2020-2-5l-8at-rwd-300-hp",
+                "generationId": "genesis-g80-g80-2020",
+                "label": "2.5L 8AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2497,
+                "powerHp": 300,
+                "torqueNm": 422,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2020-3-5l-v6-8at-rwd-375-hp",
+                "generationId": "genesis-g80-g80-2020",
+                "label": "3.5L V6 8AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3470,
+                "powerHp": 300,
+                "torqueNm": 530,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "genesis-g80-g80-2016",
+            "modelId": "genesis-g80",
+            "name": "G80 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "genesis-g80-g80-2016-3-3l-gdi-v6-8at-awd-282-hp",
+                "generationId": "genesis-g80-g80-2016",
+                "label": "3.3L GDI V6 8AT AWD (282 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 282,
+                "torqueNm": 347,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2016-3-3l-gdi-v6-8at-rwd-282-hp",
+                "generationId": "genesis-g80-g80-2016",
+                "label": "3.3L GDI V6 8AT RWD (282 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 282,
+                "torqueNm": 347,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2016-3-8l-v6-8at-awd-315-hp",
+                "generationId": "genesis-g80-g80-2016",
+                "label": "3.8L V6 8AT AWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 315,
+                "torqueNm": 397,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2016-3-8l-v6-8at-rwd-315-hp",
+                "generationId": "genesis-g80-g80-2016",
+                "label": "3.8L V6 8AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 315,
+                "torqueNm": 397,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g80-g80-2016-5-0l-v8-8at-rwd-426-hp",
+                "generationId": "genesis-g80-g80-2016",
+                "label": "5.0L V8 8AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5038,
+                "powerHp": 426,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genesis-g90",
+        "makeId": "genesis",
+        "name": "G90",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "genesis-g90-g90-2022",
+            "modelId": "genesis-g90",
+            "name": "G90 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "genesis-g90-g90-2022-lwb-3-5l-t-gdi-48v-8at-awd",
+                "generationId": "genesis-g90-g90-2022",
+                "label": "LWB 3.5L T-GDI 48V 8AT AWD",
+                "fuelType": "Gasoline",
+                "displacementCc": 3470,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2022-3-5l-t-gdi-8at-awd-380-hp",
+                "generationId": "genesis-g90-g90-2022",
+                "label": "3.5L T-GDI 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "displacementCc": 3470,
+                "powerHp": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2022-3-5l-t-gdi-8at-rwd-380-hp",
+                "generationId": "genesis-g90-g90-2022",
+                "label": "3.5L T-GDI 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "displacementCc": 3470,
+                "powerHp": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "genesis-g90-g90-2019",
+            "modelId": "genesis-g90",
+            "name": "G90 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "genesis-g90-g90-2019-3-3l-v6-8at-awd-365-hp",
+                "generationId": "genesis-g90-g90-2019",
+                "label": "3.3L V6 8AT AWD (365 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 365,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2019-3-3l-v6-8at-rwd-365-hp",
+                "generationId": "genesis-g90-g90-2019",
+                "label": "3.3L V6 8AT RWD (365 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 365,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2019-5-0l-v8-8at-awd-420-hp",
+                "generationId": "genesis-g90-g90-2019",
+                "label": "5.0L V8 8AT AWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5038,
+                "powerHp": 420,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2019-5-0l-v8-8at-rwd-420-hp",
+                "generationId": "genesis-g90-g90-2019",
+                "label": "5.0L V8 8AT RWD (420 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5038,
+                "powerHp": 420,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "genesis-g90-g90-2016",
+            "modelId": "genesis-g90",
+            "name": "G90 (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "genesis-g90-g90-2016-3-3l-v6-8at-awd-370-hp",
+                "generationId": "genesis-g90-g90-2016",
+                "label": "3.3L V6 8AT AWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2016-3-3l-v6-8at-rwd-370-hp",
+                "generationId": "genesis-g90-g90-2016",
+                "label": "3.3L V6 8AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3342,
+                "powerHp": 370,
+                "torqueNm": 510,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2016-5-0l-v8-8at-awd-426-hp",
+                "generationId": "genesis-g90-g90-2016",
+                "label": "5.0L V8 8AT AWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5038,
+                "powerHp": 426,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-g90-g90-2016-5-0l-v8-8at-rwd-426-hp",
+                "generationId": "genesis-g90-g90-2016",
+                "label": "5.0L V8 8AT RWD (426 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5038,
+                "powerHp": 426,
+                "torqueNm": 519,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genesis-gv60",
+        "makeId": "genesis",
+        "name": "GV60",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "genesis-gv60-gv60-2022",
+            "modelId": "genesis-gv60",
+            "name": "GV60 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "genesis-gv60-gv60-2022-standard-77-4-kwh-rwd-228-hp",
+                "generationId": "genesis-gv60-gv60-2022",
+                "label": "Standard 77.4 kWh RWD (228 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 228,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-gv60-gv60-2022-standard-77-4-kwh-awd-318-hp",
+                "generationId": "genesis-gv60-gv60-2022",
+                "label": "Standard 77.4 kWh AWD (318 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 318,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv60-gv60-2022-performance-77-4-kwh-awd-435-hp",
+                "generationId": "genesis-gv60-gv60-2022",
+                "label": "Performance 77.4 kWh AWD (435 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv60-gv60-2022-sport-plus-77-4-kwh-awd-490-hp",
+                "generationId": "genesis-gv60-gv60-2022",
+                "label": "Sport Plus 77.4 kWh AWD (490 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 490,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genesis-gv70",
+        "makeId": "genesis",
+        "name": "GV70",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "genesis-gv70-gv70-2024",
+            "modelId": "genesis-gv70",
+            "name": "GV70 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "genesis-gv70-gv70-2024-77-4-kwh-awd-429-hp",
+                "generationId": "genesis-gv70-gv70-2024",
+                "label": "77.4 KWh AWD (429 HP)",
+                "fuelType": "Electric",
+                "powerHp": 429,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2024-2-5l-gdi-16v-8at-awd-304-hp",
+                "generationId": "genesis-gv70-gv70-2024",
+                "label": "2.5L GDI 16V 8AT AWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2497,
+                "powerHp": 304,
+                "torqueNm": 422,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2024-3-5l-v6-gdi-mpi-24v-8at-awd-380-hp",
+                "generationId": "genesis-gv70-gv70-2024",
+                "label": "3.5L V6 GDI+MPI 24V 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3470,
+                "powerHp": 380,
+                "torqueNm": 530,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "genesis-gv70-gv70-2020",
+            "modelId": "genesis-gv70",
+            "name": "GV70 (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "genesis-gv70-gv70-2020-2-2l-e-vgt-8at-awd-210-hp",
+                "generationId": "genesis-gv70-gv70-2020",
+                "label": "2.2L e-VGT 8AT AWD (210 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2151,
+                "powerHp": 210,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2020-2-2l-e-vgt-8at-rwd-210-hp",
+                "generationId": "genesis-gv70-gv70-2020",
+                "label": "2.2L e-VGT 8AT RWD (210 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2151,
+                "powerHp": 210,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2020-77-4-kwh-awd-435-hp",
+                "generationId": "genesis-gv70-gv70-2020",
+                "label": "77.4 kWh AWD (435 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 435,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2020-2-5l-t-gdi-v6-8at-awd-304-hp",
+                "generationId": "genesis-gv70-gv70-2020",
+                "label": "2.5L T-GDI V6 8AT AWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2497,
+                "powerHp": 304,
+                "torqueNm": 422,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2020-2-5l-t-gdi-v6-8at-rwd-304-hp",
+                "generationId": "genesis-gv70-gv70-2020",
+                "label": "2.5L T-GDI V6 8AT RWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2497,
+                "powerHp": 304,
+                "torqueNm": 422,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "genesis-gv70-gv70-2020-3-5l-t-gdi-v6-8at-awd-380-hp",
+                "generationId": "genesis-gv70-gv70-2020",
+                "label": "3.5L T-GDI V6 8AT AWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3470,
+                "powerHp": 380,
+                "torqueNm": 530,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "genesis-gv80",
+        "makeId": "genesis",
+        "name": "GV80",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "genesis-gv80-gv80-2023",
+            "modelId": "genesis-gv80",
+            "name": "GV80 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "genesis-gv80-gv80-2023-2-5l-300-hp",
+                "generationId": "genesis-gv80-gv80-2023",
+                "label": "2.5L (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 300
+              },
+              {
+                "id": "genesis-gv80-gv80-2023-3-5l-375-hp",
+                "generationId": "genesis-gv80-gv80-2023",
+                "label": "3.5L (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 375
+              }
+            ]
+          },
+          {
+            "id": "genesis-gv80-gv80-coupe-2023",
+            "modelId": "genesis-gv80",
+            "name": "GV80 Coupe (2023)",
+            "yearStart": 2023,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "genesis-gv90",
+        "makeId": "genesis",
+        "name": "GV90",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "genesis-gv90-gv90-2026",
+            "modelId": "genesis-gv90",
+            "name": "GV90 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "genesis-gv90-gv90-2026-123-5-kwh",
+                "generationId": "genesis-gv90-gv90-2026",
+                "label": "123.5 KWh",
+                "fuelType": "Electric"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

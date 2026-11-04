@@ -1,0 +1,4014 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "dodge",
+    "group": "dodge",
+    "name": "Dodge",
+    "models": [
+      {
+        "id": "dodge-aries",
+        "makeId": "dodge",
+        "name": "Aries",
+        "yearStart": 1981,
+        "yearEnd": 1989,
+        "generations": [
+          {
+            "id": "dodge-aries-aries-coupe-1981",
+            "modelId": "dodge-aries",
+            "name": "Aries Coupe (1981)",
+            "yearStart": 1981,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "dodge-aries-aries-coupe-1981-2-2l-3at-fwd-84-hp",
+                "generationId": "dodge-aries-aries-coupe-1981",
+                "label": "2.2L 3AT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 85,
+                "torqueNm": 151,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-aries-aries-coupe-1981-2-2l-4mt-fwd-84-hp",
+                "generationId": "dodge-aries-aries-coupe-1981",
+                "label": "2.2L 4MT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 85,
+                "torqueNm": 151,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-aries-aries-coupe-1981-2-5l-3at-fwd-100-hp",
+                "generationId": "dodge-aries-aries-coupe-1981",
+                "label": "2.5L 3AT FWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 101,
+                "torqueNm": 180,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-aries-aries-coupe-1981-2-6l-3at-fwd-92-hp",
+                "generationId": "dodge-aries-aries-coupe-1981",
+                "label": "2.6L 3AT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2555,
+                "powerHp": 93,
+                "torqueNm": 178,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-avenger",
+        "makeId": "dodge",
+        "name": "Avenger",
+        "yearStart": 2007,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "dodge-avenger-avenger-2010",
+            "modelId": "dodge-avenger",
+            "name": "Avenger (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "dodge-avenger-avenger-2010-2-4l-4at-fwd-175-hp",
+                "generationId": "dodge-avenger-avenger-2010",
+                "label": "2.4L 4AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2010-2-4l-6at-fwd-175-hp",
+                "generationId": "dodge-avenger-avenger-2010",
+                "label": "2.4L 6AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2010-3-6l-v6-6at-fwd-287-hp",
+                "generationId": "dodge-avenger-avenger-2010",
+                "label": "3.6L V6 6AT FWD (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-avenger-avenger-2007",
+            "modelId": "dodge-avenger",
+            "name": "Avenger (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "dodge-avenger-avenger-2007-2-0l-crd-6at-fwd-140-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "2.0L CRD 6AT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-speed automatic (DCT)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2007-2-0l-crd-6mt-fwd-140-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "2.0L CRD 6MT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2007-2-0l-5mt-fwd-156-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "2.0L 5MT FWD (156 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 156,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2007-2-4l-4at-fwd-175-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "2.4L 4AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2007-2-7l-v6-4at-fwd-188-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "2.7L V6 4AT FWD (188 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 188,
+                "torqueNm": 256,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2007-3-5l-v6-6at-awd-238-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "3.5L V6 6AT AWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 238,
+                "torqueNm": 315,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-avenger-avenger-2007-3-5l-v6-6at-fwd-238-hp",
+                "generationId": "dodge-avenger-avenger-2007",
+                "label": "3.5L V6 6AT FWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 238,
+                "torqueNm": 315,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-caliber",
+        "makeId": "dodge",
+        "name": "Caliber",
+        "yearStart": 2006,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "dodge-caliber-caliber-2006",
+            "modelId": "dodge-caliber",
+            "name": "Caliber (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "dodge-caliber-caliber-2006-2-0l-crd-6mt-fwd-140-hp",
+                "generationId": "dodge-caliber-caliber-2006",
+                "label": "2.0L CRD 6MT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-caliber-2006-2-2l-crd-6mt-fwd-163-hp",
+                "generationId": "dodge-caliber-caliber-2006",
+                "label": "2.2L CRD 6MT FWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2143,
+                "powerHp": 163,
+                "torqueNm": 320,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-caliber-2006-1-8l-5mt-fwd-150-hp",
+                "generationId": "dodge-caliber-caliber-2006",
+                "label": "1.8L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 150,
+                "torqueNm": 169,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-caliber-2006-2-0l-5mt-fwd-160-hp",
+                "generationId": "dodge-caliber-caliber-2006",
+                "label": "2.0L 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 160,
+                "torqueNm": 191,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-caliber-2006-2-0l-cvt-fwd-160-hp",
+                "generationId": "dodge-caliber-caliber-2006",
+                "label": "2.0L CVT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 160,
+                "torqueNm": 191,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-caliber-2006-2-4l-5mt-fwd-170-hp",
+                "generationId": "dodge-caliber-caliber-2006",
+                "label": "2.4L 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 223,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-caliber-srt4",
+        "makeId": "dodge",
+        "name": "Caliber SRT4",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "dodge-caliber-srt4-caliber-srt4-2007",
+            "modelId": "dodge-caliber-srt4",
+            "name": "Caliber SRT4 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "dodge-caliber-srt4-caliber-srt4-2007-2-4l-turbo-6mt-fwd-290-hp",
+                "generationId": "dodge-caliber-srt4-caliber-srt4-2007",
+                "label": "2.4L Turbo 6MT FWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 290,
+                "torqueNm": 359,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-srt4-caliber-srt4-2007-2-4l-turbo-6mt-fwd-295-hp",
+                "generationId": "dodge-caliber-srt4-caliber-srt4-2007",
+                "label": "2.4L Turbo 6MT FWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 295,
+                "torqueNm": 363,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caliber-srt4-caliber-srt4-2007-2-4l-turbo-6mt-fwd-303-hp",
+                "generationId": "dodge-caliber-srt4-caliber-srt4-2007",
+                "label": "2.4L Turbo 6MT FWD (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 303,
+                "torqueNm": 352,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-caravan",
+        "makeId": "dodge",
+        "name": "Caravan",
+        "yearStart": 1983,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "dodge-caravan-caravan-2007",
+            "modelId": "dodge-caravan",
+            "name": "Caravan (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "dodge-caravan-caravan-2007-3-3l-v6-4at-fwd-175-hp",
+                "generationId": "dodge-caravan-caravan-2007",
+                "label": "3.3L V6 4AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 175,
+                "torqueNm": 278,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-2007-3-8l-v6-6at-fwd-197-hp",
+                "generationId": "dodge-caravan-caravan-2007",
+                "label": "3.8L V6 6AT FWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 197,
+                "torqueNm": 230,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-2007-4-0l-v6-6at-fwd-251-hp",
+                "generationId": "dodge-caravan-caravan-2007",
+                "label": "4.0L V6 6AT FWD (251 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 252,
+                "torqueNm": 351,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-2007-3-6l-v6-6at-fwd-287-hp",
+                "generationId": "dodge-caravan-caravan-2007",
+                "label": "3.6L V6 6AT FWD (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-caravan-caravan-2001",
+            "modelId": "dodge-caravan",
+            "name": "Caravan (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "dodge-caravan-caravan-2001-2-4l-3at-fwd-150-hp",
+                "generationId": "dodge-caravan-caravan-2001",
+                "label": "2.4L 3AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 152,
+                "torqueNm": 226,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-2001-3-3l-v6-4at-fwd-180-hp",
+                "generationId": "dodge-caravan-caravan-2001",
+                "label": "3.3L V6 4AT FWD (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 182,
+                "torqueNm": 273,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-2001-3-8l-v6-4at-fwd-218-hp",
+                "generationId": "dodge-caravan-caravan-2001",
+                "label": "3.8L V6 4AT FWD (218 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 218,
+                "torqueNm": 332,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-caravan-caravan-1995",
+            "modelId": "dodge-caravan",
+            "name": "Caravan (1995)",
+            "yearStart": 1995,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "dodge-caravan-caravan-1995-2-4l-3at-fwd-150-hp",
+                "generationId": "dodge-caravan-caravan-1995",
+                "label": "2.4L 3AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 150,
+                "torqueNm": 226,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1995-3-0l-v6-3at-fwd-150-hp",
+                "generationId": "dodge-caravan-caravan-1995",
+                "label": "3.0L V6 3AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 150,
+                "torqueNm": 239,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1995-3-3l-v6-4at-fwd-155-hp",
+                "generationId": "dodge-caravan-caravan-1995",
+                "label": "3.3L V6 4AT FWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3301,
+                "powerHp": 155,
+                "torqueNm": 275,
+                "transmission": "4-Automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1995-3-8l-v6-4at-awd-208-hp",
+                "generationId": "dodge-caravan-caravan-1995",
+                "label": "3.8L V6 4AT AWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3778,
+                "powerHp": 208,
+                "torqueNm": 325,
+                "transmission": "4-Automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-caravan-caravan-1987",
+            "modelId": "dodge-caravan",
+            "name": "Caravan (1987)",
+            "yearStart": 1987,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "dodge-caravan-caravan-1987-2-2l-5mt-fwd-98-hp",
+                "generationId": "dodge-caravan-caravan-1987",
+                "label": "2.2L 5MT FWD (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 98,
+                "torqueNm": 161,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1987-2-6l-5mt-fwd-114-hp",
+                "generationId": "dodge-caravan-caravan-1987",
+                "label": "2.6L 5MT FWD (114 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 114,
+                "torqueNm": 193,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-caravan-caravan-1983",
+            "modelId": "dodge-caravan",
+            "name": "Caravan (1983)",
+            "yearStart": 1983,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "dodge-caravan-caravan-1983-2-2l-5mt-fwd-101-hp",
+                "generationId": "dodge-caravan-caravan-1983",
+                "label": "2.2L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 102,
+                "torqueNm": 164,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1983-2-5l-turbo-3at-fwd-150-hp",
+                "generationId": "dodge-caravan-caravan-1983",
+                "label": "2.5L Turbo 3AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 152,
+                "torqueNm": 244,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1983-2-5l-turbo-5mt-fwd-150-hp",
+                "generationId": "dodge-caravan-caravan-1983",
+                "label": "2.5L Turbo 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2501,
+                "powerHp": 152,
+                "torqueNm": 244,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1983-2-6l-3at-fwd-104-hp",
+                "generationId": "dodge-caravan-caravan-1983",
+                "label": "2.6L 3AT FWD (104 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2555,
+                "powerHp": 106,
+                "torqueNm": 194,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-caravan-caravan-1983-3-0l-v6-3at-fwd-141-hp",
+                "generationId": "dodge-caravan-caravan-1983",
+                "label": "3.0L V6 3AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 143,
+                "torqueNm": 232,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-challenger",
+        "makeId": "dodge",
+        "name": "Challenger",
+        "yearStart": 1969,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "dodge-challenger-challenger-2014",
+            "modelId": "dodge-challenger",
+            "name": "Challenger (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "dodge-challenger-challenger-2014-3-6l-v6-8at-rwd-309-hp",
+                "generationId": "dodge-challenger-challenger-2014",
+                "label": "3.6L V6 8AT RWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2014-5-7l-v8-6at-rwd-380-hp",
+                "generationId": "dodge-challenger-challenger-2014",
+                "label": "5.7L V8 6AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 379,
+                "torqueNm": 555,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2014-5-7l-v8-8at-rwd-380-hp",
+                "generationId": "dodge-challenger-challenger-2014",
+                "label": "5.7L V8 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 379,
+                "torqueNm": 555,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2014-6-4l-v8-6mt-rwd-492-hp",
+                "generationId": "dodge-challenger-challenger-2014",
+                "label": "6.4L V8 6MT RWD (492 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6410,
+                "powerHp": 492,
+                "torqueNm": 644,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2014-6-4l-v8-8at-rwd-492-hp",
+                "generationId": "dodge-challenger-challenger-2014",
+                "label": "6.4L V8 8AT RWD (492 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6410,
+                "powerHp": 492,
+                "torqueNm": 644,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-challenger-challenger-2010",
+            "modelId": "dodge-challenger",
+            "name": "Challenger (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "dodge-challenger-challenger-2010-3-6l-v6-vvt-5at-rwd-309-hp",
+                "generationId": "dodge-challenger-challenger-2010",
+                "label": "3.6L V6 VVT 5AT RWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2010-3-6l-v6-vvt-6at-rwd-309-hp",
+                "generationId": "dodge-challenger-challenger-2010",
+                "label": "3.6L V6 VVT 6AT RWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2010-5-7l-hemi-v8-6at-rwd-381-hp",
+                "generationId": "dodge-challenger-challenger-2010",
+                "label": "5.7L Hemi V8 6AT RWD (381 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 381,
+                "torqueNm": 555,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2010-5-7l-hemi-v8-6mt-rwd-381-hp",
+                "generationId": "dodge-challenger-challenger-2010",
+                "label": "5.7L HEMI V8 6MT RWD (381 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 381,
+                "torqueNm": 555,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-challenger-challenger-2008",
+            "modelId": "dodge-challenger",
+            "name": "Challenger (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "dodge-challenger-challenger-2008-3-5l-v6-4at-rwd-250-hp",
+                "generationId": "dodge-challenger-challenger-2008",
+                "label": "3.5L V6 4AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 339,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2008-3-6l-v6-5at-rwd-309-hp",
+                "generationId": "dodge-challenger-challenger-2008",
+                "label": "3.6L V6 5AT RWD (309 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 309,
+                "torqueNm": 363,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2008-5-7l-hemi-v8-5at-rwd-372-hp",
+                "generationId": "dodge-challenger-challenger-2008",
+                "label": "5.7L HEMI V8 5AT RWD (372 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 377,
+                "torqueNm": 544,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2008-5-7l-hemi-v8-5at-rwd-377-hp",
+                "generationId": "dodge-challenger-challenger-2008",
+                "label": "5.7L HEMI V8 5AT RWD (377 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 377,
+                "torqueNm": 542,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-2008-5-7l-hemi-v8-6mt-rwd-381-hp",
+                "generationId": "dodge-challenger-challenger-2008",
+                "label": "5.7L HEMI V8 6MT RWD (381 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 381,
+                "torqueNm": 555,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-challenger-challenger-1969",
+            "modelId": "dodge-challenger",
+            "name": "Challenger (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "dodge-challenger-challenger-1969-3-2l-3at-rwd-105-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "3.2L 3AT RWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3249,
+                "powerHp": 106,
+                "torqueNm": 244,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-3-2l-3mt-rwd-105-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "3.2L 3MT RWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3249,
+                "powerHp": 106,
+                "torqueNm": 244,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-3-7l-3at-rwd-145-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "3.7L 3AT RWD (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3682,
+                "powerHp": 147,
+                "torqueNm": 292,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-3-7l-3mt-rwd-145-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "3.7L 3MT RWD (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3682,
+                "powerHp": 147,
+                "torqueNm": 292,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-2l-v8-3at-rwd-230-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.2L V8 3AT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 434,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-2l-v8-3mt-rwd-230-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.2L V8 3MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 434,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-2l-v8-4mt-rwd-230-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.2L V8 4MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 434,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-6l-v8-3at-rwd-275-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.6L V8 3AT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5563,
+                "powerHp": 278.8,
+                "torqueNm": 461,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-6l-v8-3mt-rwd-275-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.6L V8 3MT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5563,
+                "powerHp": 279,
+                "torqueNm": 461,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-6l-v8-4mt-rwd-275-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.6L V8 4MT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5563,
+                "powerHp": 279,
+                "torqueNm": 461,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-5-6l-v8-4mt-rwd-290-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "5.6L V8 4MT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5563,
+                "powerHp": 294,
+                "torqueNm": 468,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-6-3l-v8-3at-rwd-290-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "6.3L V8 3AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 294,
+                "torqueNm": 529,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-6-3l-v8-3at-rwd-330-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "6.3L V8 3AT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 335,
+                "torqueNm": 276,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-6-3l-v8-3mt-rwd-330-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "6.3L V8 3MT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 335,
+                "torqueNm": 276,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-6-3l-v8-4mt-rwd-330-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "6.3L V8 4MT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 335,
+                "torqueNm": 276,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-7-0l-v8-3at-rwd-425-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "7.0L V8 3AT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 431,
+                "torqueNm": 664,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-7-0l-v8-4mt-rwd-425-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "7.0L V8 4MT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 431,
+                "torqueNm": 664,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-7-2l-v8-3at-rwd-375-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "7.2L V8 3AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 380,
+                "torqueNm": 654,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-challenger-1969-7-2l-v8-4mt-rwd-375-hp",
+                "generationId": "dodge-challenger-challenger-1969",
+                "label": "7.2L V8 4MT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 380,
+                "torqueNm": 654,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-challenger-srt",
+        "makeId": "dodge",
+        "name": "Challenger SRT",
+        "yearStart": 2009,
+        "generations": [
+          {
+            "id": "dodge-challenger-srt-challenger-srt-2023",
+            "modelId": "dodge-challenger-srt",
+            "name": "Challenger SRT (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2023-6-2l-v8-8at-rwd-1039-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2023",
+                "label": "6.2L V8 8AT RWD (1039 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 912,
+                "torqueNm": 1098,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-challenger-srt-challenger-srt-2017",
+            "modelId": "dodge-challenger-srt",
+            "name": "Challenger SRT (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2017-6-2l-v8-8at-rwd-840-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2017",
+                "label": "6.2L V8 8AT RWD (840 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 840,
+                "torqueNm": 1044,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-challenger-srt-challenger-srt-2015",
+            "modelId": "dodge-challenger-srt",
+            "name": "Challenger SRT (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2015-6-2l-v8-hellcat-6mt-rwd-707-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2015",
+                "label": "6.2L V8 Hellcat 6MT RWD (707 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 717,
+                "torqueNm": 881,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2015-6-2l-v8-hellcat-8at-rwd-707-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2015",
+                "label": "6.2L V8 Hellcat 8AT RWD (707 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 717,
+                "torqueNm": 881,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2015-6-2l-v8-6mt-rwd-485-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2015",
+                "label": "6.2L V8 6MT RWD (485 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6410,
+                "powerHp": 492,
+                "torqueNm": 644,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2015-6-2l-v8-8at-rwd-485-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2015",
+                "label": "6.2L V8 8AT RWD (485 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6410,
+                "powerHp": 492,
+                "torqueNm": 644,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-challenger-srt-challenger-srt-2009",
+            "modelId": "dodge-challenger-srt",
+            "name": "Challenger SRT (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2009-6-1l-hemi-v8-5at-rwd-425-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2009",
+                "label": "6.1L HEMI V8 5AT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 431,
+                "torqueNm": 569,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2009-6-4l-hemi-v8-5at-rwd-471-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2009",
+                "label": "6.4L HEMI V8 5AT RWD (471 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 477,
+                "torqueNm": 637,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-challenger-srt-challenger-srt-2009-6-4l-hemi-v8-6mt-rwd-471-hp",
+                "generationId": "dodge-challenger-srt-challenger-srt-2009",
+                "label": "6.4L HEMI V8 6MT RWD (471 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 477,
+                "torqueNm": 637,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-charger",
+        "makeId": "dodge",
+        "name": "Charger",
+        "yearStart": 1966,
+        "generations": [
+          {
+            "id": "dodge-charger-charger-2024",
+            "modelId": "dodge-charger",
+            "name": "Charger (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-2024-r-t-100-5-kwh-awd-496-hp",
+                "generationId": "dodge-charger-charger-2024",
+                "label": "R/T 100.5 KWh AWD (496 HP)",
+                "fuelType": "Electric",
+                "powerHp": 496,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2024-scat-pack-100-5-kwh-awd-670-hp",
+                "generationId": "dodge-charger-charger-2024",
+                "label": "SCAT PACK 100.5 KWh AWD (670 HP)",
+                "fuelType": "Electric",
+                "powerHp": 670,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-2015",
+            "modelId": "dodge-charger",
+            "name": "Charger (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-2015-3-6l-v6-8at-awd-296-hp",
+                "generationId": "dodge-charger-charger-2015",
+                "label": "3.6L V6 8AT AWD (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2015-3-6l-v6-8at-rwd-296-hp",
+                "generationId": "dodge-charger-charger-2015",
+                "label": "3.6L V6 8AT RWD (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2015-5-7l-v8-8at-rwd-375-hp",
+                "generationId": "dodge-charger-charger-2015",
+                "label": "5.7L V8 8AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 375,
+                "torqueNm": 536,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-2010",
+            "modelId": "dodge-charger",
+            "name": "Charger (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-2010-3-6l-v6-awd-8at-296-hp",
+                "generationId": "dodge-charger-charger-2010",
+                "label": "3.6L V6 AWD 8AT (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "ZF 8HP45 AUTOMATIC EIGHT-SPEED WITH AUTO STICK",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2010-3-6l-v6-5at-296-hp",
+                "generationId": "dodge-charger-charger-2010",
+                "label": "3.6L V6 5AT (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "AUTOMATIC FIVE-SPEED OVERDRIVE WITH AUTO STICK",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2010-3-6l-v6-8at-296-hp",
+                "generationId": "dodge-charger-charger-2010",
+                "label": "3.6L V6 8AT (296 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 296,
+                "torqueNm": 353,
+                "transmission": "ZF 8HP45 AUTOMATIC EIGHT-SPEED WITH AUTO STICK",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2010-5-7l-v8-awd-8at-375-hp",
+                "generationId": "dodge-charger-charger-2010",
+                "label": "5.7L V8 AWD 8AT (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 375,
+                "torqueNm": 536,
+                "transmission": "ZF 8HP45 AUTOMATIC EIGHT-SPEED WITH AUTO STICK",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2010-5-7l-v8-8at-375-hp",
+                "generationId": "dodge-charger-charger-2010",
+                "label": "5.7L V8 8AT (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 375,
+                "torqueNm": 536,
+                "transmission": "ZF 8HP45 AUTOMATIC EIGHT-SPEED WITH AUTO STICK",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-2005",
+            "modelId": "dodge-charger",
+            "name": "Charger (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-2005-2-7l-v6-4at-rwd-190-hp",
+                "generationId": "dodge-charger-charger-2005",
+                "label": "2.7L V6 4AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 193,
+                "torqueNm": 258,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2005-3-5l-v6-5at-awd-250-hp",
+                "generationId": "dodge-charger-charger-2005",
+                "label": "3.5L V6 5AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2005-3-5l-v6-5at-rwd-250-hp",
+                "generationId": "dodge-charger-charger-2005",
+                "label": "3.5L V6 5AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2005-5-6l-v8-5mt-rwd-340-hp",
+                "generationId": "dodge-charger-charger-2005",
+                "label": "5.6L V8 5MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 345,
+                "torqueNm": 525,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2005-5-6l-v8-5mt-rwd-350-hp",
+                "generationId": "dodge-charger-charger-2005",
+                "label": "5.6L V8 5MT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 355,
+                "torqueNm": 525,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-2005-5-6l-v8-5mt-awd-370-hp",
+                "generationId": "dodge-charger-charger-2005",
+                "label": "5.6L V8 5MT AWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 375,
+                "torqueNm": 536,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1981",
+            "modelId": "dodge-charger",
+            "name": "Charger (1981)",
+            "yearStart": 1981,
+            "yearEnd": 1987,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1981-1-6l-4mt-fwd-62-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "1.6L 4MT FWD (62 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1592,
+                "powerHp": 62.9,
+                "torqueNm": 117,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-1-6l-5mt-fwd-62-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "1.6L 5MT FWD (62 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1592,
+                "powerHp": 62.9,
+                "torqueNm": 117,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-1-7l-4mt-fwd-63-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "1.7L 4MT FWD (63 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1716,
+                "powerHp": 63.9,
+                "torqueNm": 113,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-2-2l-3at-fwd-94-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "2.2L 3AT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 95.3,
+                "torqueNm": 151,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-2-2l-4mt-fwd-94-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "2.2L 4MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 95.3,
+                "torqueNm": 151,
+                "transmission": "4-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-2-2l-5mt-fwd-94-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "2.2L 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 95.3,
+                "torqueNm": 151,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-2-2l-5mt-fwd-107-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "2.2L 5MT FWD (107 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 108.5,
+                "torqueNm": 172,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1981-2-2l-turbo-5mt-fwd-146-hp",
+                "generationId": "dodge-charger-charger-1981",
+                "label": "2.2L Turbo 5MT FWD (146 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2213,
+                "powerHp": 148,
+                "torqueNm": 228,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1974",
+            "modelId": "dodge-charger",
+            "name": "Charger (1974)",
+            "yearStart": 1974,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1974-3-7l-3at-rwd-100-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "3.7L 3AT RWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3682,
+                "powerHp": 101.4,
+                "torqueNm": 230,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-3-7l-3mt-rwd-100-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "3.7L 3MT RWD (100 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3682,
+                "powerHp": 101.4,
+                "torqueNm": 230,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-5-2l-v8-3at-rwd-140-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "5.2L V8 3AT RWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 141.9,
+                "torqueNm": 339,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-5-2l-v8-3at-rwd-150-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "5.2L V8 3AT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 152.1,
+                "torqueNm": 346,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-5-2l-v8-3mt-rwd-150-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "5.2L V8 3MT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 152.1,
+                "torqueNm": 346,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-5-9l-v8-3at-rwd-175-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "5.9L V8 3AT RWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 177.4,
+                "torqueNm": 366,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-5-9l-v8-3at-rwd-190-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "5.9L V8 3AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 192.6,
+                "torqueNm": 366,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-6-5l-v8-3at-rwd-185-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "6.5L V8 3AT RWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6551,
+                "powerHp": 187.6,
+                "torqueNm": 386,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1974-6-5l-v8-3at-rwd-240-hp",
+                "generationId": "dodge-charger-charger-1974",
+                "label": "6.5L V8 3AT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6551,
+                "powerHp": 243.3,
+                "torqueNm": 441,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1971",
+            "modelId": "dodge-charger",
+            "name": "Charger (1971)",
+            "yearStart": 1971,
+            "yearEnd": 1972,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1971-3-7l-3at-rwd-110-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "3.7L 3AT RWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3682,
+                "powerHp": 111,
+                "torqueNm": 251,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-3-7l-3mt-rwd-110-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "3.7L 3MT RWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3682,
+                "powerHp": 111,
+                "torqueNm": 251,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-5-2l-v8-3at-rwd-150-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "5.2L V8 3AT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 152,
+                "torqueNm": 359,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-5-2l-v8-3mt-rwd-150-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "5.2L V8 3MT RWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 152,
+                "torqueNm": 359,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-5-2l-v8-3at-rwd-230-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "5.2L V8 3AT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 325,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-5-2l-v8-3mt-rwd-230-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "5.2L V8 3MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233.2,
+                "torqueNm": 325,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-5-9l-v8-3at-rwd-200-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "5.9L V8 3AT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 203,
+                "torqueNm": 393,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-5-9l-v8-4mt-rwd-200-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "5.9L V8 4MT RWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5898,
+                "powerHp": 203,
+                "torqueNm": 393,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-6-3l-v8-3at-rwd-275-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "6.3L V8 3AT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 279,
+                "torqueNm": 507,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-6-3l-v8-4mt-rwd-275-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "6.3L V8 4MT RWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 279,
+                "torqueNm": 507,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-6-5l-v8-3at-rwd-190-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "6.5L V8 3AT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6551,
+                "powerHp": 193,
+                "torqueNm": 421,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-6-5-v8-4mt-rwd-255-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "6.5 V8 4MT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6551,
+                "powerHp": 259,
+                "torqueNm": 461,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-6-5l-v8-3at-rwd-255-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "6.5L V8 3AT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6551,
+                "powerHp": 259,
+                "torqueNm": 461,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-7-0l-v8-3at-rwd-425-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "7.0L V8 3AT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 431,
+                "torqueNm": 664,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-7-0l-v8-4mt-rwd-425-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "7.0L V8 4MT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 431,
+                "torqueNm": 664,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-7-2l-v8-3at-rwd-370-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "7.2L V8 3AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 375,
+                "torqueNm": 651,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1971-7-2l-v8-4mt-rwd-370-hp",
+                "generationId": "dodge-charger-charger-1971",
+                "label": "7.2L V8 4MT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 375,
+                "torqueNm": 651,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1969",
+            "modelId": "dodge-charger",
+            "name": "Charger (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1969-7-0l-v8-3at-rwd-425-hp",
+                "generationId": "dodge-charger-charger-1969",
+                "label": "7.0L V8 3AT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 430.9,
+                "torqueNm": 664,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1969-7-0l-v8-4mt-rwd-425-hp",
+                "generationId": "dodge-charger-charger-1969",
+                "label": "7.0L V8 4MT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 430.9,
+                "torqueNm": 664,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1969-7-2l-v8-3at-rwd-375-hp",
+                "generationId": "dodge-charger-charger-1969",
+                "label": "7.2L V8 3AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 380.2,
+                "torqueNm": 651,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1969-2",
+            "modelId": "dodge-charger",
+            "name": "Charger (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1969,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1969-2-7-0l-v8-3at-rwd-425-hp",
+                "generationId": "dodge-charger-charger-1969-2",
+                "label": "7.0L V8 3AT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 430.9,
+                "torqueNm": 664,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1969-2-7-0l-v8-4mt-rwd-425-hp",
+                "generationId": "dodge-charger-charger-1969-2",
+                "label": "7.0L V8 4MT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 430.9,
+                "torqueNm": 664,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1969-2-7-2l-v8-3at-rwd-375-hp",
+                "generationId": "dodge-charger-charger-1969-2",
+                "label": "7.2L V8 3AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 380.2,
+                "torqueNm": 654,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1969-2-7-2l-v8-4mt-rwd-375-hp",
+                "generationId": "dodge-charger-charger-1969-2",
+                "label": "7.2L V8 4MT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 380.2,
+                "torqueNm": 654,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1968",
+            "modelId": "dodge-charger",
+            "name": "Charger (1968)",
+            "yearStart": 1968,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1968-3-7l-3at-rwd-145-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "3.7L 3AT RWD (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3687,
+                "powerHp": 147,
+                "torqueNm": 292,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-3-7l-3mt-rwd-145-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "3.7L 3MT RWD (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3687,
+                "powerHp": 147,
+                "torqueNm": 292,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-5-2l-v8-3at-rwd-230-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "5.2L V8 3AT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5211,
+                "powerHp": 233.2,
+                "torqueNm": 461,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-5-2l-v8-3mt-rwd-230-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "5.2L V8 3MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5211,
+                "powerHp": 233.2,
+                "torqueNm": 461,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-6-3l-v8-3at-rwd-290-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "6.3L V8 3AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 294,
+                "torqueNm": 529,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-6-3l-v8-4mt-rwd-290-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "6.3L V8 4MT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 294,
+                "torqueNm": 529,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-6-3-v8-4mt-rwd-330-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "6.3 V8 4MT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 334.6,
+                "torqueNm": 576,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-6-3l-v8-3at-rwd-330-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "6.3L V8 3AT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 334.6,
+                "torqueNm": 576,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1968-7-2l-v8-3at-rwd-375-hp",
+                "generationId": "dodge-charger-charger-1968",
+                "label": "7.2L V8 3AT RWD (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7206,
+                "powerHp": 380.2,
+                "torqueNm": 651,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-charger-1966",
+            "modelId": "dodge-charger",
+            "name": "Charger (1966)",
+            "yearStart": 1966,
+            "yearEnd": 1968,
+            "engines": [
+              {
+                "id": "dodge-charger-charger-1966-5-2l-v8-3at-230-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "5.2L V8 3AT (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 461,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-5-2l-v8-3mt-230-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "5.2L V8 3MT (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 461,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-5-2l-v8-4mt-230-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "5.2L V8 4MT (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5210,
+                "powerHp": 233,
+                "torqueNm": 461,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-5-9l-v8-3at-265-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "5.9L V8 3AT (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5913,
+                "powerHp": 269,
+                "torqueNm": 515,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-5-9l-v8-4mt-265-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "5.9L V8 4MT (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5913,
+                "powerHp": 269,
+                "torqueNm": 515,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-6-3l-v8-3at-325-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "6.3L V8 3AT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 330,
+                "torqueNm": 576,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-6-3l-v8-4mt-325-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "6.3L V8 4MT (325 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6277,
+                "powerHp": 330,
+                "torqueNm": 576,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-7-0l-v8-3at-425-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "7.0L V8 3AT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 431,
+                "torqueNm": 664,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-charger-1966-7-0l-v8-4mt-425-hp",
+                "generationId": "dodge-charger-charger-1966",
+                "label": "7.0L V8 4MT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6974,
+                "powerHp": 431,
+                "torqueNm": 664,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-charger-srt",
+        "makeId": "dodge",
+        "name": "Charger SRT",
+        "yearStart": 2006,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "dodge-charger-srt-charger-srt-2019",
+            "modelId": "dodge-charger-srt",
+            "name": "Charger SRT (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "dodge-charger-srt-charger-srt-2019-6-2l-v8-8at-rwd-707-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2019",
+                "label": "6.2L V8 8AT RWD (707 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6200,
+                "powerHp": 707,
+                "torqueNm": 881,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-srt-charger-srt-2015",
+            "modelId": "dodge-charger-srt",
+            "name": "Charger SRT (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "dodge-charger-srt-charger-srt-2015-6-2l-v8-hellcat-8at-rwd-707-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2015",
+                "label": "6.2L V8 Hellcat 8AT RWD (707 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 717,
+                "torqueNm": 881,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-srt-charger-srt-2015-6-4l-v8-8at-rwd-485-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2015",
+                "label": "6.4L V8 8AT RWD (485 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 492,
+                "torqueNm": 644,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-srt-charger-srt-2012",
+            "modelId": "dodge-charger-srt",
+            "name": "Charger SRT (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "dodge-charger-srt-charger-srt-2012-6-4-hemi-v8-5at-470-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2012",
+                "label": "6.4 HEMI V8 5AT (470 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 477,
+                "torqueNm": 637,
+                "transmission": "W5A580 FIVE-SPEED AUTOMATIC",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-charger-srt-charger-srt-2006",
+            "modelId": "dodge-charger-srt",
+            "name": "Charger SRT (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "dodge-charger-srt-charger-srt-2006-3-5l-v6-5at-rwd-250-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2006",
+                "label": "3.5L V6 5AT RWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3489,
+                "powerHp": 250,
+                "torqueNm": 529,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-srt-charger-srt-2006-5-7l-v8-5at-rwd-350-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2006",
+                "label": "5.7L V8 5AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 5689,
+                "powerHp": 350,
+                "torqueNm": 529,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-srt-charger-srt-2006-5-7l-v8-5at-rwd-340-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2006",
+                "label": "5.7L V8 5AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5698,
+                "powerHp": 340,
+                "torqueNm": 529,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-charger-srt-charger-srt-2006-6-1l-v8-5at-rwd-425-hp",
+                "generationId": "dodge-charger-srt-charger-srt-2006",
+                "label": "6.1L V8 5AT RWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 430.9,
+                "torqueNm": 569,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-dakota",
+        "makeId": "dodge",
+        "name": "Dakota",
+        "yearStart": 1996,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "dodge-dakota-dakota-1996",
+            "modelId": "dodge-dakota",
+            "name": "Dakota (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "dodge-dakota-dakota-1996-2-5l-5mt-awd-120-hp",
+                "generationId": "dodge-dakota-dakota-1996",
+                "label": "2.5L 5MT AWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2458,
+                "powerHp": 120,
+                "torqueNm": 201,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-dakota-dakota-1996-3-9l-v6-5mt-awd-175-hp",
+                "generationId": "dodge-dakota-dakota-1996",
+                "label": "3.9L V6 5MT AWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3900,
+                "powerHp": 175,
+                "torqueNm": 305,
+                "transmission": "5-speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-dakota-dakota-1996-4-7l-v8-5at-awd-235-hp",
+                "generationId": "dodge-dakota-dakota-1996",
+                "label": "4.7L V8 5AT AWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4700,
+                "powerHp": 235,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-dakota-dakota-1996-5-9l-v8-4at-awd-250-hp",
+                "generationId": "dodge-dakota-dakota-1996",
+                "label": "5.9L V8 4AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5900,
+                "powerHp": 250,
+                "torqueNm": 468,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-dakota-club-cab",
+        "makeId": "dodge",
+        "name": "Dakota Club Cab",
+        "yearStart": 2004,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "dodge-dakota-club-cab-dakota-club-cab-2004",
+            "modelId": "dodge-dakota-club-cab",
+            "name": "Dakota Club Cab (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "dodge-dakota-club-cab-dakota-club-cab-2004-3-7l-v6-6mt-awd-213-hp",
+                "generationId": "dodge-dakota-club-cab-dakota-club-cab-2004",
+                "label": "3.7L V6 6MT AWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3701,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-dakota-club-cab-dakota-club-cab-2004-4-7l-v8-6mt-rwd-231-hp",
+                "generationId": "dodge-dakota-club-cab-dakota-club-cab-2004",
+                "label": "4.7L V8 6MT RWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 231,
+                "torqueNm": 394,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-dakota-quad-cab",
+        "makeId": "dodge",
+        "name": "Dakota Quad Cab",
+        "yearStart": 2004,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "dodge-dakota-quad-cab-dakota-quad-cab-2004",
+            "modelId": "dodge-dakota-quad-cab",
+            "name": "Dakota Quad Cab (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "dodge-dakota-quad-cab-dakota-quad-cab-2004-3-7l-v6-6mt-rwd-213-hp",
+                "generationId": "dodge-dakota-quad-cab-dakota-quad-cab-2004",
+                "label": "3.7L V6 6MT RWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3701,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-dakota-quad-cab-dakota-quad-cab-2004-4-7l-v8-6mt-rwd-231-hp",
+                "generationId": "dodge-dakota-quad-cab-dakota-quad-cab-2004",
+                "label": "4.7L V8 6MT RWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 231,
+                "torqueNm": 394,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-dart",
+        "makeId": "dodge",
+        "name": "Dart",
+        "yearStart": 2012,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "dodge-dart-dart-2012",
+            "modelId": "dodge-dart",
+            "name": "Dart (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "dodge-dart-dart-2012-1-4l-turbo-6at-162-hp",
+                "generationId": "dodge-dart-dart-2012",
+                "label": "1.4L Turbo 6AT (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 162,
+                "torqueNm": 249,
+                "transmission": "SIX-SPEED DUAL DRY CLUTCH TRANMISSION",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-dart-dart-2012-1-4l-turbo-6mt-162-hp",
+                "generationId": "dodge-dart-dart-2012",
+                "label": "1.4L Turbo 6MT (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 162,
+                "torqueNm": 249,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-dart-dart-2012-2-4l-6at-188-hp",
+                "generationId": "dodge-dart-dart-2012",
+                "label": "2.4L 6AT (188 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1368,
+                "powerHp": 162,
+                "torqueNm": 249,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-dart-dart-2012-2-0l-6at-162-hp",
+                "generationId": "dodge-dart-dart-2012",
+                "label": "2.0L 6AT (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 162,
+                "torqueNm": 201,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-dart-dart-2012-2-0l-6mt-162-hp",
+                "generationId": "dodge-dart-dart-2012",
+                "label": "2.0L 6MT (162 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 162,
+                "torqueNm": 201,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-dart-dart-2012-2-4l-6mt-188-hp",
+                "generationId": "dodge-dart-dart-2012",
+                "label": "2.4L 6MT (188 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 188,
+                "torqueNm": 236,
+                "transmission": "6 speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-durango",
+        "makeId": "dodge",
+        "name": "Durango",
+        "yearStart": 1997,
+        "generations": [
+          {
+            "id": "dodge-durango-durango-2020",
+            "modelId": "dodge-durango",
+            "name": "Durango (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "dodge-durango-durango-2020-3-5l-v6-8at-rwd-293-hp-single-exhaust",
+                "generationId": "dodge-durango-durango-2020",
+                "label": "3.5L V6 8AT RWD (293 HP) Single exhaust",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 293,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2020-3-5l-v6-8at-rwd-295-hp-dual-exhaust",
+                "generationId": "dodge-durango-durango-2020",
+                "label": "3.5L V6 8AT RWD (295 HP) Dual exhaust",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 295,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2020-5-7l-hemi-v8-8at-rwd-360-hp",
+                "generationId": "dodge-durango-durango-2020",
+                "label": "5.7L HEMi V8 8AT RWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 360,
+                "torqueNm": 529,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-durango-durango-2013",
+            "modelId": "dodge-durango",
+            "name": "Durango (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dodge-durango-durango-2013-3-6l-v6-8at-awd-290-hp",
+                "generationId": "dodge-durango-durango-2013",
+                "label": "3.6L V6 8AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 294,
+                "torqueNm": 353,
+                "transmission": "7 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2013-3-6l-v6-8at-rwd-290-hp",
+                "generationId": "dodge-durango-durango-2013",
+                "label": "3.6L V6 8AT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 294,
+                "torqueNm": 353,
+                "transmission": "7 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2013-3-6l-v6-8at-awd-295-hp",
+                "generationId": "dodge-durango-durango-2013",
+                "label": "3.6L V6 8AT AWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 299,
+                "torqueNm": 353,
+                "transmission": "7 speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2013-3-6l-v6-8at-rwd-295-hp",
+                "generationId": "dodge-durango-durango-2013",
+                "label": "3.6L V6 8AT RWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 299,
+                "torqueNm": 353,
+                "transmission": "7 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2013-5-7l-v8-8at-awd-360-hp",
+                "generationId": "dodge-durango-durango-2013",
+                "label": "5.7L V8 8AT AWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 364,
+                "torqueNm": 529,
+                "transmission": "7 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2013-5-7l-v8-8at-rwd-360-hp",
+                "generationId": "dodge-durango-durango-2013",
+                "label": "5.7L V8 8AT RWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 364,
+                "torqueNm": 529,
+                "transmission": "7 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-durango-durango-2004",
+            "modelId": "dodge-durango",
+            "name": "Durango (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "dodge-durango-durango-2004-3-7l-v6-4at-rwd-213-hp",
+                "generationId": "dodge-durango-durango-2004",
+                "label": "3.7L V6 4AT RWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3701,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2004-4-7l-v8-5at-rwd-238-hp",
+                "generationId": "dodge-durango-durango-2004",
+                "label": "4.7L V8 5AT RWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 238,
+                "torqueNm": 393,
+                "transmission": "5 speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-2004-5-7l-v8-5at-awd-349-hp",
+                "generationId": "dodge-durango-durango-2004",
+                "label": "5.7L V8 5AT AWD (349 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 349,
+                "torqueNm": 509,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-durango-durango-1997",
+            "modelId": "dodge-durango",
+            "name": "Durango (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "dodge-durango-durango-1997-4-7",
+                "generationId": "dodge-durango-durango-1997",
+                "label": "4.7",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 238,
+                "torqueNm": 400,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-durango-1997-5-9",
+                "generationId": "dodge-durango-durango-1997",
+                "label": "5.9",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5896,
+                "powerHp": 249,
+                "torqueNm": 454,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-durango-srt",
+        "makeId": "dodge",
+        "name": "Durango SRT",
+        "yearStart": 2017,
+        "generations": [
+          {
+            "id": "dodge-durango-srt-durango-srt-2020",
+            "modelId": "dodge-durango-srt",
+            "name": "Durango SRT (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "dodge-durango-srt-durango-srt-2020-hellcat-6-2l-v8-hemi-8at-720-hp",
+                "generationId": "dodge-durango-srt-durango-srt-2020",
+                "label": "Hellcat 6.2L V8 HEMI 8AT (720 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6166,
+                "powerHp": 720,
+                "torqueNm": 637,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-durango-srt-durango-srt-2020-6-4l-v8-hemi-8at-475-hp",
+                "generationId": "dodge-durango-srt-durango-srt-2020",
+                "label": "6.4L V8 HEMI 8AT (475 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 475,
+                "torqueNm": 637,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-durango-srt-durango-srt-2017",
+            "modelId": "dodge-durango-srt",
+            "name": "Durango SRT (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dodge-durango-srt-durango-srt-2017-6-4l-v8-8at-475-hp",
+                "generationId": "dodge-durango-srt-durango-srt-2017",
+                "label": "6.4L V8 8AT (475 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6417,
+                "powerHp": 481.6,
+                "torqueNm": 637,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-hornet",
+        "makeId": "dodge",
+        "name": "Hornet",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "dodge-hornet-hornet-2022",
+            "modelId": "dodge-hornet",
+            "name": "Hornet (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "dodge-hornet-hornet-2022-gt-2-0l-9at-awd-272-hp",
+                "generationId": "dodge-hornet-hornet-2022",
+                "label": "GT 2.0L 9AT AWD (272 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 271.7,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-hornet-hornet-2022-r-t-phev-1-3l-turbo-6at-awd",
+                "generationId": "dodge-hornet-hornet-2022",
+                "label": "R/T PHEV 1.3L Turbo 6AT AWD (",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 292,
+                "torqueNm": 270,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-journey",
+        "makeId": "dodge",
+        "name": "Journey",
+        "yearStart": 2008,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "dodge-journey-journey-2014",
+            "modelId": "dodge-journey",
+            "name": "Journey (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "dodge-journey-journey-2014-2-4l-dohc-4at-fwd-173-hp",
+                "generationId": "dodge-journey-journey-2014",
+                "label": "2.4L DOHC 4AT FWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2014-3-6l-v6-6at-awd-283-hp",
+                "generationId": "dodge-journey-journey-2014",
+                "label": "3.6L V6 6AT AWD (283 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2014-3-6l-v6-6at-fwd-283-hp",
+                "generationId": "dodge-journey-journey-2014",
+                "label": "3.6L V6 6AT FWD (283 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3604,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-journey-journey-2011",
+            "modelId": "dodge-journey",
+            "name": "Journey (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "dodge-journey-journey-2011-2-4l-vvt-4at-175-hp",
+                "generationId": "dodge-journey-journey-2011",
+                "label": "2.4L VVT 4AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2011-3-6l-v6-awd-6at-287-hp",
+                "generationId": "dodge-journey-journey-2011",
+                "label": "3.6L V6 AWD 6AT (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2011-3-6l-v6-fwd-6at-287-hp",
+                "generationId": "dodge-journey-journey-2011",
+                "label": "3.6L V6 FWD 6AT (287 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3605,
+                "powerHp": 287,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-journey-journey-2008",
+            "modelId": "dodge-journey",
+            "name": "Journey (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "dodge-journey-journey-2008-2-0l-crd-6at-fwd-140-hp",
+                "generationId": "dodge-journey-journey-2008",
+                "label": "2.0L CRD 6AT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2008-2-0l-crd-6mt-fwd-140-hp",
+                "generationId": "dodge-journey-journey-2008",
+                "label": "2.0L CRD 6MT FWD (140 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1968,
+                "powerHp": 140,
+                "torqueNm": 310,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2008-2-4l-4at-fwd-170-hp",
+                "generationId": "dodge-journey-journey-2008",
+                "label": "2.4L 4AT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2008-2-4l-5mt-fwd-170-hp",
+                "generationId": "dodge-journey-journey-2008",
+                "label": "2.4L 5MT FWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2360,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-journey-journey-2008-2-7l-v6-6at-fwd-185-hp",
+                "generationId": "dodge-journey-journey-2008",
+                "label": "2.7L V6 6AT FWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 185,
+                "torqueNm": 256,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-magnum",
+        "makeId": "dodge",
+        "name": "Magnum",
+        "yearStart": 2004,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "dodge-magnum-magnum-2007",
+            "modelId": "dodge-magnum",
+            "name": "Magnum (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "dodge-magnum-magnum-2007-2-7l-v6-4at-fwd-194-hp",
+                "generationId": "dodge-magnum-magnum-2007",
+                "label": "2.7L V6 4AT FWD (194 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 193,
+                "torqueNm": 258,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2007-3-5l-v6-4at-fwd-253-hp",
+                "generationId": "dodge-magnum-magnum-2007",
+                "label": "3.5L V6 4AT FWD (253 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 340,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2007-5-7l-v8-5at-fwd-354-hp",
+                "generationId": "dodge-magnum-magnum-2007",
+                "label": "5.7L V8 5AT FWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 345,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-magnum-magnum-2004",
+            "modelId": "dodge-magnum",
+            "name": "Magnum (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "dodge-magnum-magnum-2004-2-7l-v6-4at-fwd-193-hp",
+                "generationId": "dodge-magnum-magnum-2004",
+                "label": "2.7L V6 4AT FWD (193 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 193,
+                "torqueNm": 258,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2004-3-5l-v6-4at-fwd-253-hp",
+                "generationId": "dodge-magnum-magnum-2004",
+                "label": "3.5L V6 4AT FWD (253 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3518,
+                "powerHp": 253,
+                "torqueNm": 340,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2004-3-5l-v6-4at-awd-253-hp",
+                "generationId": "dodge-magnum-magnum-2004",
+                "label": "3.5L V6 4AT AWD (253 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 345,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic, Sequential",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2004-5-7l-v8-5at-awd-345-hp",
+                "generationId": "dodge-magnum-magnum-2004",
+                "label": "5.7L V8 5AT AWD (345 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 345,
+                "torqueNm": 400,
+                "transmission": "5-speed automatic, Sequential",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2004-5-7l-v8-5at-fwd-345-hp",
+                "generationId": "dodge-magnum-magnum-2004",
+                "label": "5.7L V8 5AT FWD (345 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 345,
+                "torqueNm": 400,
+                "transmission": "5-Speed automatic, Sequential",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-magnum-magnum-2004-srt-8-6-1l-v8-5at-awd-425-hp",
+                "generationId": "dodge-magnum-magnum-2004",
+                "label": "SRT-8 6.1L V8 5AT AWD (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5999,
+                "powerHp": 425,
+                "torqueNm": 570,
+                "transmission": "5-speed automatic, Sequential",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-magnum-srt8",
+        "makeId": "dodge",
+        "name": "Magnum SRT8",
+        "yearStart": 2005,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "dodge-magnum-srt8-magnum-srt8-2007",
+            "modelId": "dodge-magnum-srt8",
+            "name": "Magnum SRT8 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "dodge-magnum-srt8-magnum-srt8-2007-6-1",
+                "generationId": "dodge-magnum-srt8-magnum-srt8-2007",
+                "label": "6.1",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 432,
+                "torqueNm": 569,
+                "transmission": "Sequential, 5 Speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-magnum-srt8-magnum-srt8-2005",
+            "modelId": "dodge-magnum-srt8",
+            "name": "Magnum SRT8 (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "dodge-magnum-srt8-magnum-srt8-2005-srt-8-6-1l-v8-5at-425-hp",
+                "generationId": "dodge-magnum-srt8-magnum-srt8-2005",
+                "label": "SRT-8 6.1L V8 5AT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6059,
+                "powerHp": 431,
+                "torqueNm": 570,
+                "transmission": "5-speed automatic, Sequential",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-neon",
+        "makeId": "dodge",
+        "name": "Neon",
+        "yearStart": 1994,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "dodge-neon-neon-2003",
+            "modelId": "dodge-neon",
+            "name": "Neon (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "dodge-neon-neon-2003-2-0l-5mt-fwd-152-hp",
+                "generationId": "dodge-neon-neon-2003",
+                "label": "2.0L 5MT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 152,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-2003-2-0l-smpi-5at-fwd-133-hp",
+                "generationId": "dodge-neon-neon-2003",
+                "label": "2.0L SMPI 5AT FWD (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 133,
+                "torqueNm": 178,
+                "transmission": "4 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-2003-2-0l-smpi-5mt-fwd-133-hp",
+                "generationId": "dodge-neon-neon-2003",
+                "label": "2.0L SMPI 5MT FWD (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 133,
+                "torqueNm": 178,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-neon-neon-2003-2",
+            "modelId": "dodge-neon",
+            "name": "Neon (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "dodge-neon-neon-2003-2-2-4l-turbo-5mt-fwd-215-hp",
+                "generationId": "dodge-neon-neon-2003-2",
+                "label": "2.4L Turbo 5MT FWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 215,
+                "torqueNm": 332,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-2003-2-2-4l-turbo-5mt-fwd-230-hp",
+                "generationId": "dodge-neon-neon-2003-2",
+                "label": "2.4L Turbo 5MT FWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 230,
+                "torqueNm": 339,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-neon-neon-1999",
+            "modelId": "dodge-neon",
+            "name": "Neon (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "dodge-neon-neon-1999-1-6l-5mt-fwd-116-hp",
+                "generationId": "dodge-neon-neon-1999",
+                "label": "1.6L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 116,
+                "torqueNm": 157,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-1999-2-0l-4at-fwd-133-hp",
+                "generationId": "dodge-neon-neon-1999",
+                "label": "2.0L 4AT FWD (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 133,
+                "torqueNm": 177,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-1999-2-0l-5mt-fwd-133-hp",
+                "generationId": "dodge-neon-neon-1999",
+                "label": "2.0L 5MT FWD (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 133,
+                "torqueNm": 177,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-1999-2-0l-4at-fwd-152-hp",
+                "generationId": "dodge-neon-neon-1999",
+                "label": "2.0L 4AT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 152,
+                "torqueNm": 183,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-1999-2-0l-5mt-fwd-152-hp",
+                "generationId": "dodge-neon-neon-1999",
+                "label": "2.0L 5MT FWD (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 152,
+                "torqueNm": 183,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-neon-neon-1994",
+            "modelId": "dodge-neon",
+            "name": "Neon (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1998,
+            "engines": [
+              {
+                "id": "dodge-neon-neon-1994-2-0l-5mt-fwd-130-hp",
+                "generationId": "dodge-neon-neon-1994",
+                "label": "2.0L 5MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 131,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-neon-neon-1994-2-0l-5mt-fwd-150-hp",
+                "generationId": "dodge-neon-neon-1994",
+                "label": "2.0L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 150,
+                "torqueNm": 180,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-nitro",
+        "makeId": "dodge",
+        "name": "Nitro",
+        "yearStart": 2006,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "dodge-nitro-nitro-2006",
+            "modelId": "dodge-nitro",
+            "name": "Nitro (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "dodge-nitro-nitro-2006-2-8l-crd-6mt-rwd-163-hp",
+                "generationId": "dodge-nitro-nitro-2006",
+                "label": "2.8L CRD 6MT RWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2776,
+                "powerHp": 163,
+                "torqueNm": 400,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-nitro-nitro-2006-2-8l-crd-5at-awd-163-hp",
+                "generationId": "dodge-nitro-nitro-2006",
+                "label": "2.8L CRD 5AT AWD (163 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 3700,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "5-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-nitro-nitro-2006-3-7l-v6-4at-rwd-213-hp",
+                "generationId": "dodge-nitro-nitro-2006",
+                "label": "3.7L V6 4AT RWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3700,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-nitro-nitro-2006-3-7l-v6-6mt-rwd-213-hp",
+                "generationId": "dodge-nitro-nitro-2006",
+                "label": "3.7L V6 6MT RWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3700,
+                "powerHp": 213,
+                "torqueNm": 319,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-nitro-nitro-2006-4-0l-5at-awd-258-hp",
+                "generationId": "dodge-nitro-nitro-2006",
+                "label": "4.0L 5AT AWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3952,
+                "powerHp": 258,
+                "torqueNm": 360,
+                "transmission": "5-speed automatic, Sequential",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-nitro-nitro-2006-4-0l-v6-5at-rwd-258-hp",
+                "generationId": "dodge-nitro-nitro-2006",
+                "label": "4.0L V6 5AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3952,
+                "powerHp": 258,
+                "torqueNm": 360,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-ram",
+        "makeId": "dodge",
+        "name": "Ram",
+        "yearStart": 1993,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "dodge-ram-ram-2009",
+            "modelId": "dodge-ram",
+            "name": "Ram (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "dodge-ram-ram-2009-6-7d-6at-awd-350-hp",
+                "generationId": "dodge-ram-ram-2009",
+                "label": "6.7d 6AT AWD (350 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6690,
+                "powerHp": 350,
+                "torqueNm": 881,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-2009-6-7d-6mt-awd-350-hp",
+                "generationId": "dodge-ram-ram-2009",
+                "label": "6.7d 6MT AWD (350 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 6690,
+                "powerHp": 350,
+                "torqueNm": 881,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-2009-3-7l-v6-4at-rwd-215-hp",
+                "generationId": "dodge-ram-ram-2009",
+                "label": "3.7L V6 4AT RWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3701,
+                "powerHp": 212,
+                "torqueNm": 319,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-2009-4-7l-v8-flex-fuel-5at-rwd-310-hp",
+                "generationId": "dodge-ram-ram-2009",
+                "label": "4.7L V8 Flex-Fuel 5AT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4701,
+                "powerHp": 314,
+                "torqueNm": 447,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-2009-5-7l-hemi-v8-5at-rwd-390-hp",
+                "generationId": "dodge-ram-ram-2009",
+                "label": "5.7L HEMI V8 5AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5654,
+                "powerHp": 396,
+                "torqueNm": 552,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-ram-ram-1993",
+            "modelId": "dodge-ram",
+            "name": "Ram (1993)",
+            "yearStart": 1993,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "dodge-ram-ram-1993-5-9l-5at-awd-160-hp",
+                "generationId": "dodge-ram-ram-1993",
+                "label": "5.9L 5AT AWD (160 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 5900,
+                "powerHp": 160,
+                "torqueNm": 540,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-1993-3-9l-v6-5mt-awd-175-hp",
+                "generationId": "dodge-ram-ram-1993",
+                "label": "3.9L V6 5MT AWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3900,
+                "powerHp": 175,
+                "torqueNm": 312,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-1993-5-2l-v8-5mt-awd-220-hp",
+                "generationId": "dodge-ram-ram-1993",
+                "label": "5.2L V8 5MT AWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5200,
+                "powerHp": 220,
+                "torqueNm": 407,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-1993-5-9l-v8-5mt-awd-215-hp",
+                "generationId": "dodge-ram-ram-1993",
+                "label": "5.9L V8 5MT AWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5900,
+                "powerHp": 215,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "dodge-ram-ram-1993-8-0l-v10-5mt-awd-300-hp",
+                "generationId": "dodge-ram-ram-1993",
+                "label": "8.0L V10 5MT AWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8000,
+                "powerHp": 300,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-stratus",
+        "makeId": "dodge",
+        "name": "Stratus",
+        "yearStart": 1994,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "dodge-stratus-stratus-2001",
+            "modelId": "dodge-stratus",
+            "name": "Stratus (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "dodge-stratus-stratus-2001-2-4l-4at-152-hp",
+                "generationId": "dodge-stratus-stratus-2001",
+                "label": "2.4l 4AT (152 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 152,
+                "torqueNm": 218,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-stratus-stratus-2001-2-7l-4at-203-hp",
+                "generationId": "dodge-stratus-stratus-2001",
+                "label": "2.7l 4AT (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2736,
+                "powerHp": 203,
+                "torqueNm": 258,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-stratus-stratus-coupe-2001",
+            "modelId": "dodge-stratus",
+            "name": "Stratus Coupe (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "dodge-stratus-stratus-coupe-2001-2-4l-4at-fwd-141-hp",
+                "generationId": "dodge-stratus-stratus-coupe-2001",
+                "label": "2.4L 4AT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 141,
+                "torqueNm": 210,
+                "transmission": "4 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-stratus-stratus-coupe-2001-2-4l-5mt-fwd-144-hp",
+                "generationId": "dodge-stratus-stratus-coupe-2001",
+                "label": "2.4L 5MT FWD (144 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2429,
+                "powerHp": 144,
+                "torqueNm": 214,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-stratus-stratus-coupe-2001-3-0l-v6-4at-fwd-203-hp",
+                "generationId": "dodge-stratus-stratus-coupe-2001",
+                "label": "3.0L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 203,
+                "torqueNm": 278,
+                "transmission": "4 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-stratus-stratus-coupe-2001-3-0l-v6-5mt-fwd-203-hp",
+                "generationId": "dodge-stratus-stratus-coupe-2001",
+                "label": "3.0L V6 5MT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2972,
+                "powerHp": 203,
+                "torqueNm": 278,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-stratus-stratus-1994",
+            "modelId": "dodge-stratus",
+            "name": "Stratus (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "dodge-stratus-stratus-1994-2-0l-5mt-fwd-130-hp",
+                "generationId": "dodge-stratus-stratus-1994",
+                "label": "2.0L 5MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1996,
+                "powerHp": 131,
+                "torqueNm": 174,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-stratus-stratus-1994-2-4l-4at-fwd-147-hp",
+                "generationId": "dodge-stratus-stratus-1994",
+                "label": "2.4L 4AT FWD (147 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2400,
+                "powerHp": 147,
+                "torqueNm": 226,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "dodge-stratus-stratus-1994-2-5l-v6-4at-170-hp",
+                "generationId": "dodge-stratus-stratus-1994",
+                "label": "2.5L V6 4AT (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2500,
+                "powerHp": 170,
+                "torqueNm": 230,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dodge-viper",
+        "makeId": "dodge",
+        "name": "Viper",
+        "yearStart": 1991,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "dodge-viper-viper-2012",
+            "modelId": "dodge-viper",
+            "name": "Viper (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-2012-8-4l-v10-6mt-650-hp",
+                "generationId": "dodge-viper-viper-2012",
+                "label": "8.4L V10 6MT (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8390,
+                "powerHp": 649,
+                "torqueNm": 813,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-viper-viper-2007",
+            "modelId": "dodge-viper",
+            "name": "Viper (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-2007-8-4l-v10-6mt-608-hp",
+                "generationId": "dodge-viper-viper-2007",
+                "label": "8.4L V10 6MT (608 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8382,
+                "powerHp": 608,
+                "torqueNm": 759,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-viper-viper-2007-2",
+            "modelId": "dodge-viper",
+            "name": "Viper (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-2007-2-8-4l-v10-6mt-rwd-608-hp",
+                "generationId": "dodge-viper-viper-2007-2",
+                "label": "8.4L V10 6MT RWD (608 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8382,
+                "powerHp": 616,
+                "torqueNm": 759,
+                "transmission": "6-manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-viper-viper-2005",
+            "modelId": "dodge-viper",
+            "name": "Viper (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-2005-8-3",
+                "generationId": "dodge-viper-viper-2005",
+                "label": "8.3",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8285,
+                "powerHp": 506,
+                "torqueNm": 712,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-viper-viper-2003",
+            "modelId": "dodge-viper",
+            "name": "Viper (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-2003-8-3l-v10-6mt-rwd-513-hp",
+                "generationId": "dodge-viper-viper-2003",
+                "label": "8.3L V10 6MT RWD (513 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8285,
+                "powerHp": 513,
+                "torqueNm": 712,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "dodge-viper-viper-2003-8-3l-v10-6mt-rwd-524-hp",
+                "generationId": "dodge-viper-viper-2003",
+                "label": "8.3L V10 6MT RWD (524 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 8285,
+                "powerHp": 524,
+                "torqueNm": 712,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-viper-viper-1996",
+            "modelId": "dodge-viper",
+            "name": "Viper (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-1996-8-0",
+                "generationId": "dodge-viper-viper-1996",
+                "label": "8.0",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 7990,
+                "powerHp": 455,
+                "torqueNm": 664,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "dodge-viper-viper-1991",
+            "modelId": "dodge-viper",
+            "name": "Viper (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "dodge-viper-viper-1991-8-0",
+                "generationId": "dodge-viper-viper-1991",
+                "label": "8.0",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 7990,
+                "powerHp": 455,
+                "torqueNm": 664,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

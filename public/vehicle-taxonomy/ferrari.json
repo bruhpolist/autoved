@@ -1,0 +1,3089 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ferrari",
+    "group": "ferrari",
+    "name": "Ferrari",
+    "models": [
+      {
+        "id": "ferrari-12cilindri",
+        "makeId": "ferrari",
+        "name": "12Cilindri",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "ferrari-12cilindri-12cilindri-2024",
+            "modelId": "ferrari-12cilindri",
+            "name": "12Cilindri (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "ferrari-12cilindri-12cilindri-2024-6-5l-v12-8at-830-hp",
+                "generationId": "ferrari-12cilindri-12cilindri-2024",
+                "label": "6.5L V12 8AT (830 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 830,
+                "torqueNm": 678,
+                "transmission": "8-speed automatic"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-12cilindri-12cilindri-spider-2024",
+            "modelId": "ferrari-12cilindri",
+            "name": "12Cilindri Spider (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "ferrari-12cilindri-12cilindri-spider-2024-6-5l-v12-8at-830-hp",
+                "generationId": "ferrari-12cilindri-12cilindri-spider-2024",
+                "label": "6.5L V12 8AT (830 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 830,
+                "torqueNm": 678,
+                "transmission": "8-speed automatic DCT"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-288-gto-f40-f50-enzo-laferrari",
+        "makeId": "ferrari",
+        "name": "288 GTO/F40/F50/Enzo/LaFerrari",
+        "yearStart": 1984,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-2013",
+            "modelId": "ferrari-288-gto-f40-f50-enzo-laferrari",
+            "name": "288 GTO/F40/F50/Enzo/LaFerrari (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-2013-6-3-v12-7at-963-hp",
+                "generationId": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-2013",
+                "label": "6.3 V12 7AT (963 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 800,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-2002",
+            "modelId": "ferrari-288-gto-f40-f50-enzo-laferrari",
+            "name": "288 GTO/F40/F50/Enzo/LaFerrari (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-2002-6-0-v12-6at-660-hp",
+                "generationId": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-2002",
+                "label": "6.0 V12 6AT (660 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 660,
+                "torqueNm": 657,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1995",
+            "modelId": "ferrari-288-gto-f40-f50-enzo-laferrari",
+            "name": "288 GTO/F40/F50/Enzo/LaFerrari (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1995-4-7l-v12-6mt-520-hp",
+                "generationId": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1995",
+                "label": "4.7L V12 6MT (520 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4698,
+                "powerHp": 520,
+                "torqueNm": 470,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1987",
+            "modelId": "ferrari-288-gto-f40-f50-enzo-laferrari",
+            "name": "288 GTO/F40/F50/Enzo/LaFerrari (1987)",
+            "yearStart": 1987,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1987-2-9l-v8-5mt-478-hp",
+                "generationId": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1987",
+                "label": "2.9L V8 5MT (478 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2936,
+                "powerHp": 478,
+                "torqueNm": 577,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1984",
+            "modelId": "ferrari-288-gto-f40-f50-enzo-laferrari",
+            "name": "288 GTO/F40/F50/Enzo/LaFerrari (1984)",
+            "yearStart": 1984,
+            "yearEnd": 1986,
+            "engines": [
+              {
+                "id": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1984-2-9l-v8-5mt-400-hp",
+                "generationId": "ferrari-288-gto-f40-f50-enzo-laferrari-288-gto-f40-f50-enzo-laferrari-1984",
+                "label": "2.9L V8 5MT (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2855,
+                "powerHp": 400,
+                "torqueNm": 496,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-296-gtb",
+        "makeId": "ferrari",
+        "name": "296 GTB",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "ferrari-296-gtb-296-gtb-2022",
+            "modelId": "ferrari-296-gtb",
+            "name": "296 GTB (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "ferrari-296-gtb-296-gtb-2022-3-0l-v6-phev-8at-rwd-830-hp",
+                "generationId": "ferrari-296-gtb-296-gtb-2022",
+                "label": "3.0L V6 PHEV 8AT RWD (830 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 663,
+                "torqueNm": 740,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-296-gts",
+        "makeId": "ferrari",
+        "name": "296 GTS",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "ferrari-296-gts-296-gts-2022",
+            "modelId": "ferrari-296-gts",
+            "name": "296 GTS (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "ferrari-296-gts-296-gts-2022-3-0l-v6-turbo-8at-rwd-830-hp",
+                "generationId": "ferrari-296-gts-296-gts-2022",
+                "label": "3.0L V6 Turbo 8AT RWD (830 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 663,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-296-speciale",
+        "makeId": "ferrari",
+        "name": "296 Speciale",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "ferrari-296-speciale-296-speciale-2025",
+            "modelId": "ferrari-296-speciale",
+            "name": "296 Speciale (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "ferrari-296-speciale-296-speciale-2025-3-0l-v6-phev-8at-rwd-880-hp",
+                "generationId": "ferrari-296-speciale-296-speciale-2025",
+                "label": "3.0L V6 PHEV 8AT RWD (880 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 700,
+                "torqueNm": 755,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-296-speciale-296-speciale-2025-2",
+            "modelId": "ferrari-296-speciale",
+            "name": "296 Speciale (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "ferrari-296-speciale-296-speciale-2025-2-3-0l-v6-phev-8at-rwd-880-hp",
+                "generationId": "ferrari-296-speciale-296-speciale-2025-2",
+                "label": "3.0L V6 PHEV 8AT RWD (880 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 700,
+                "torqueNm": 755,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-308-gtb-gts",
+        "makeId": "ferrari",
+        "name": "308 GTB/GTS",
+        "yearStart": 1975,
+        "yearEnd": 1985,
+        "generations": [
+          {
+            "id": "ferrari-308-gtb-gts-308-gtb-gts-1982",
+            "modelId": "ferrari-308-gtb-gts",
+            "name": "308 GTB/GTS (1982)",
+            "yearStart": 1982,
+            "yearEnd": 1985,
+            "engines": [
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1982-2-9l-v8-5mt-rwd-230-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1982",
+                "label": "2.9L V8 5MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 233.2,
+                "torqueNm": 255,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1982-2-9l-v8-5mt-rwd-240-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1982",
+                "label": "2.9L V8 5MT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 240,
+                "torqueNm": 260,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-308-gtb-gts-308-gtb-gts-1982-2",
+            "modelId": "ferrari-308-gtb-gts",
+            "name": "308 GTB/GTS (1982)",
+            "yearStart": 1982,
+            "yearEnd": 1985,
+            "engines": [
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1982-2-2-9l-v8-5mt-rwd-230-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1982-2",
+                "label": "2.9L V8 5MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 233.2,
+                "torqueNm": 255,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1982-2-2-9l-v8-5mt-rwd-240-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1982-2",
+                "label": "2.9L V8 5MT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 240,
+                "torqueNm": 260,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-308-gtb-gts-308-gtb-gts-1980",
+            "modelId": "ferrari-308-gtb-gts",
+            "name": "308 GTB/GTS (1980)",
+            "yearStart": 1980,
+            "yearEnd": 1982,
+            "engines": [
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1980-2-9l-v8-5mt-rwd-205-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1980",
+                "label": "2.9L V8 5MT RWD (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 207.8,
+                "torqueNm": 245,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1980-2-9l-v8-5mt-rwd-214-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1980",
+                "label": "2.9L V8 5MT RWD (214 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 214,
+                "torqueNm": 243,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-308-gtb-gts-308-gtb-gts-1980-2",
+            "modelId": "ferrari-308-gtb-gts",
+            "name": "308 GTB/GTS (1980)",
+            "yearStart": 1980,
+            "yearEnd": 1983,
+            "engines": [
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1980-2-2-9l-v8-5mt-rwd-205-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1980-2",
+                "label": "2.9L V8 5MT RWD (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 207.8,
+                "torqueNm": 245,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1980-2-2-9l-v8-5mt-rwd-214-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1980-2",
+                "label": "2.9L V8 5MT RWD (214 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 214,
+                "torqueNm": 243,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-308-gtb-gts-308-gtb-gts-1977",
+            "modelId": "ferrari-308-gtb-gts",
+            "name": "308 GTB/GTS (1977)",
+            "yearStart": 1977,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1977-2-9l-v8-5mt-rwd-240-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1977",
+                "label": "2.9L V8 5MT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 243.3,
+                "torqueNm": 264,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1977-2-9l-v8-5mt-rwd-255-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1977",
+                "label": "2.9L V8 5MT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 255,
+                "torqueNm": 294,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-308-gtb-gts-308-gtb-gts-1975",
+            "modelId": "ferrari-308-gtb-gts",
+            "name": "308 GTB/GTS (1975)",
+            "yearStart": 1975,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1975-2-9l-v8-5mt-rwd-240-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1975",
+                "label": "2.9L V8 5MT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 243.3,
+                "torqueNm": 264,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-308-gtb-gts-308-gtb-gts-1975-2-9l-v8-5mt-rwd-255-hp",
+                "generationId": "ferrari-308-gtb-gts-308-gtb-gts-1975",
+                "label": "2.9L V8 5MT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 255,
+                "torqueNm": 294,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-328-gtb-gts",
+        "makeId": "ferrari",
+        "name": "328 GTB/GTS",
+        "yearStart": 1985,
+        "yearEnd": 1989,
+        "generations": [
+          {
+            "id": "ferrari-328-gtb-gts-328-gtb-gts-1985",
+            "modelId": "ferrari-328-gtb-gts",
+            "name": "328 GTB/GTS (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "ferrari-328-gtb-gts-328-gtb-gts-1985-3-2l-v8-5mt-rwd-260-hp",
+                "generationId": "ferrari-328-gtb-gts-328-gtb-gts-1985",
+                "label": "3.2L V8 5MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 263.6,
+                "torqueNm": 289,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-328-gtb-gts-328-gtb-gts-1985-3-2l-v8-5mt-rwd-270-hp",
+                "generationId": "ferrari-328-gtb-gts-328-gtb-gts-1985",
+                "label": "3.2L V8 5MT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 270,
+                "torqueNm": 304,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-328-gtb-gts-328-gtb-gts-1985-2",
+            "modelId": "ferrari-328-gtb-gts",
+            "name": "328 GTB/GTS (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "ferrari-328-gtb-gts-328-gtb-gts-1985-2-3-2l-v8-5mt-rwd-260-hp",
+                "generationId": "ferrari-328-gtb-gts-328-gtb-gts-1985-2",
+                "label": "3.2L V8 5MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 263.6,
+                "torqueNm": 289,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-328-gtb-gts-328-gtb-gts-1985-2-3-2l-v8-5mt-rwd-270-hp",
+                "generationId": "ferrari-328-gtb-gts-328-gtb-gts-1985-2",
+                "label": "3.2L V8 5MT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 270,
+                "torqueNm": 304,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-348",
+        "makeId": "ferrari",
+        "name": "348",
+        "yearStart": 1989,
+        "yearEnd": 1995,
+        "generations": [
+          {
+            "id": "ferrari-348-348-1993",
+            "modelId": "ferrari-348",
+            "name": "348 (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "ferrari-348-348-1993-3-4-v8-5mt-320-hp",
+                "generationId": "ferrari-348-348-1993",
+                "label": "3.4 V8 5MT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 320,
+                "torqueNm": 324,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-348-348-1993-2",
+            "modelId": "ferrari-348",
+            "name": "348 (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "ferrari-348-348-1993-2-3-4-v8-5mt-320-hp",
+                "generationId": "ferrari-348-348-1993-2",
+                "label": "3.4 V8 5MT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 320,
+                "torqueNm": 324,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-348-348-spider-1993",
+            "modelId": "ferrari-348",
+            "name": "348 Spider (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "ferrari-348-348-spider-1993-3-4-v8-5mt-320-hp",
+                "generationId": "ferrari-348-348-spider-1993",
+                "label": "3.4 V8 5MT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 320,
+                "torqueNm": 324,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-348-348-1989",
+            "modelId": "ferrari-348",
+            "name": "348 (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "ferrari-348-348-1989-3-4-v8-5mt-300-hp",
+                "generationId": "ferrari-348-348-1989",
+                "label": "3.4 V8 5MT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 300,
+                "torqueNm": 323,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-348-348-1989-2",
+            "modelId": "ferrari-348",
+            "name": "348 (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "ferrari-348-348-1989-2-3-4-v8-5mt-300-hp",
+                "generationId": "ferrari-348-348-1989-2",
+                "label": "3.4 V8 5MT (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 300,
+                "torqueNm": 323,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-360",
+        "makeId": "ferrari",
+        "name": "360",
+        "yearStart": 2000,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "ferrari-360-360-spider-2000",
+            "modelId": "ferrari-360",
+            "name": "360 Spider (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "ferrari-360-360-spider-2000-4-0l-v8-6at-rwd-400-hp",
+                "generationId": "ferrari-360-360-spider-2000",
+                "label": "4.0L V8 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3586,
+                "powerHp": 400,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-360-360-spider-2000-4-0l-v8-6mt-rwd-400-hp",
+                "generationId": "ferrari-360-360-spider-2000",
+                "label": "4.0L V8 6MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3586,
+                "powerHp": 400,
+                "torqueNm": 373,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-360-challenge-stradale",
+        "makeId": "ferrari",
+        "name": "360 Challenge Stradale",
+        "yearStart": 2003,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "ferrari-360-challenge-stradale-360-challenge-stradale-2003",
+            "modelId": "ferrari-360-challenge-stradale",
+            "name": "360 Challenge Stradale (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "ferrari-360-challenge-stradale-360-challenge-stradale-2003-3-6l-v8-6at-425-hp",
+                "generationId": "ferrari-360-challenge-stradale-360-challenge-stradale-2003",
+                "label": "3.6L V8 6AT (425 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3586,
+                "powerHp": 425,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-360-modena",
+        "makeId": "ferrari",
+        "name": "360 Modena",
+        "yearStart": 1999,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "ferrari-360-modena-360-modena-1999",
+            "modelId": "ferrari-360-modena",
+            "name": "360 Modena (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "ferrari-360-modena-360-modena-1999-4-0l-v8-6at-rwd-400-hp",
+                "generationId": "ferrari-360-modena-360-modena-1999",
+                "label": "4.0L V8 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3586,
+                "powerHp": 400,
+                "torqueNm": 373,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-360-modena-360-modena-1999-4-0l-v8-6mt-rwd-400-hp",
+                "generationId": "ferrari-360-modena-360-modena-1999",
+                "label": "4.0L V8 6MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3586,
+                "powerHp": 400,
+                "torqueNm": 373,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-365",
+        "makeId": "ferrari",
+        "name": "365",
+        "yearStart": 1968,
+        "yearEnd": 1974,
+        "generations": [
+          {
+            "id": "ferrari-365-365-1969",
+            "modelId": "ferrari-365",
+            "name": "365 (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "ferrari-365-365-1969-4-4l-v12-5mt-rwd-352-hp",
+                "generationId": "ferrari-365-365-1969",
+                "label": "4.4L V12 5MT RWD (352 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4390,
+                "powerHp": 352,
+                "torqueNm": 432,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-365-365-1968",
+            "modelId": "ferrari-365",
+            "name": "365 (1968)",
+            "yearStart": 1968,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "ferrari-365-365-1968-4-4l-v12-5mt-352-hp",
+                "generationId": "ferrari-365-365-1968",
+                "label": "4.4L V12 5MT (352 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4390,
+                "powerHp": 352,
+                "torqueNm": 432,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-365gt4-bb-512bb-512-bbi",
+        "makeId": "ferrari",
+        "name": "365GT4 BB/ 512BB/ 512 BBi",
+        "yearStart": 1973,
+        "yearEnd": 1984,
+        "generations": [
+          {
+            "id": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973",
+            "modelId": "ferrari-365gt4-bb-512bb-512-bbi",
+            "name": "365GT4 BB/ 512BB/ 512 BBi (1973)",
+            "yearStart": 1973,
+            "yearEnd": 1984,
+            "engines": [
+              {
+                "id": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973-4-9l-b12i-5mt-rwd-340-hp",
+                "generationId": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973",
+                "label": "4.9L B12i 5MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4942,
+                "powerHp": 340,
+                "torqueNm": 452,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973-4-9l-b12-5mt-rwd-360-hp",
+                "generationId": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973",
+                "label": "4.9L B12 5MT RWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4942,
+                "powerHp": 360,
+                "torqueNm": 452,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973-4-4l-b12-5mt-rwd-580-hp",
+                "generationId": "ferrari-365gt4-bb-512bb-512-bbi-365gt4-bb-512bb-512-bbi-1973",
+                "label": "4.4L B12 5MT RWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4942,
+                "powerHp": 380,
+                "torqueNm": 422,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-400",
+        "makeId": "ferrari",
+        "name": "400",
+        "yearStart": 1976,
+        "yearEnd": 1989,
+        "generations": [
+          {
+            "id": "ferrari-400-400-1985",
+            "modelId": "ferrari-400",
+            "name": "400 (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "ferrari-400-400-1985-4-9l-v12-3at-rwd-340-hp",
+                "generationId": "ferrari-400-400-1985",
+                "label": "4.9L V12 3AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4943,
+                "powerHp": 340,
+                "torqueNm": 451,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-400-400-1985-4-9l-v12-5mt-rwd-340-hp",
+                "generationId": "ferrari-400-400-1985",
+                "label": "4.9L V12 5MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4943,
+                "powerHp": 340,
+                "torqueNm": 451,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-400-400-1979",
+            "modelId": "ferrari-400",
+            "name": "400 (1979)",
+            "yearStart": 1979,
+            "yearEnd": 1985,
+            "engines": [
+              {
+                "id": "ferrari-400-400-1979-4-8l-v12-3at-rwd-310-hp",
+                "generationId": "ferrari-400-400-1979",
+                "label": "4.8L V12 3AT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4823,
+                "powerHp": 310,
+                "torqueNm": 392,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-400-400-1979-4-8l-v12-5mt-rwd-310-hp",
+                "generationId": "ferrari-400-400-1979",
+                "label": "4.8L V12 5MT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4823,
+                "powerHp": 310,
+                "torqueNm": 392,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-400-400-1979-4-8l-v12-3at-rwd-315-hp",
+                "generationId": "ferrari-400-400-1979",
+                "label": "4.8L V12 3AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4823,
+                "powerHp": 315,
+                "torqueNm": 412,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-400-400-1979-4-8l-v12-5mt-rwd-315-hp",
+                "generationId": "ferrari-400-400-1979",
+                "label": "4.8L V12 5MT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4823,
+                "powerHp": 315,
+                "torqueNm": 412,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-400-400-1976",
+            "modelId": "ferrari-400",
+            "name": "400 (1976)",
+            "yearStart": 1976,
+            "yearEnd": 1979,
+            "engines": [
+              {
+                "id": "ferrari-400-400-1976-4-8l-v12-3at-rwd-340-hp",
+                "generationId": "ferrari-400-400-1976",
+                "label": "4.8L V12 3AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4823,
+                "powerHp": 340,
+                "torqueNm": 471,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-400-400-1976-4-8l-v12-5mt-rwd-340-hp",
+                "generationId": "ferrari-400-400-1976",
+                "label": "4.8L V12 5MT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4823,
+                "powerHp": 340,
+                "torqueNm": 471,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-456-gt",
+        "makeId": "ferrari",
+        "name": "456 GT",
+        "yearStart": 1992,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "ferrari-456-gt-456-gt-1998",
+            "modelId": "ferrari-456-gt",
+            "name": "456 GT (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "ferrari-456-gt-456-gt-1998-5-5-v12",
+                "generationId": "ferrari-456-gt-456-gt-1998",
+                "label": "5.5 V12",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5474,
+                "powerHp": 442,
+                "torqueNm": 550,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-456-gt-456-gt-1992",
+            "modelId": "ferrari-456-gt",
+            "name": "456 GT (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "ferrari-456-gt-456-gt-1992-5-5l-v12-4at-rwd-442-hp",
+                "generationId": "ferrari-456-gt-456-gt-1992",
+                "label": "5.5L V12 4AT RWD (442 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5474,
+                "powerHp": 442,
+                "torqueNm": 550,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-456-gt-456-gt-1992-5-5l-v12-6mt-rwd-442-hp",
+                "generationId": "ferrari-456-gt-456-gt-1992",
+                "label": "5.5L V12 6MT RWD (442 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5474,
+                "powerHp": 442,
+                "torqueNm": 550,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-458",
+        "makeId": "ferrari",
+        "name": "458",
+        "yearStart": 2011,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "ferrari-458-458-spider-2011",
+            "modelId": "ferrari-458",
+            "name": "458 Spider (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ferrari-458-458-spider-2011-4-5-7at-570-hp",
+                "generationId": "ferrari-458-458-spider-2011",
+                "label": "4.5 7AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4497,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-458-italia",
+        "makeId": "ferrari",
+        "name": "458 Italia",
+        "yearStart": 2009,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "ferrari-458-italia-458-italia-2009",
+            "modelId": "ferrari-458-italia",
+            "name": "458 Italia (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ferrari-458-italia-458-italia-2009-4-5-v8-7at-570-hp",
+                "generationId": "ferrari-458-italia-458-italia-2009",
+                "label": "4.5 V8 7AT (570 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4497,
+                "powerHp": 570,
+                "torqueNm": 540,
+                "transmission": "7-speed automatic (GETRAG)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-458-speciale",
+        "makeId": "ferrari",
+        "name": "458 Speciale",
+        "yearStart": 2013,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "ferrari-458-speciale-458-speciale-2013",
+            "modelId": "ferrari-458-speciale",
+            "name": "458 Speciale (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ferrari-458-speciale-458-speciale-2013-4-5l-v8-7at-605-hp",
+                "generationId": "ferrari-458-speciale-458-speciale-2013",
+                "label": "4.5L V8 7AT (605 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4497,
+                "powerHp": 605,
+                "torqueNm": 540,
+                "transmission": "7-speed F1 dual-clutch automatic transmission",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-458-speciale-a",
+        "makeId": "ferrari",
+        "name": "458 Speciale A",
+        "yearStart": 2014,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "ferrari-458-speciale-a-458-speciale-a-2014",
+            "modelId": "ferrari-458-speciale-a",
+            "name": "458 Speciale A (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ferrari-458-speciale-a-458-speciale-a-2014-4-5l-v8-7at-rwd-605-hp",
+                "generationId": "ferrari-458-speciale-a-458-speciale-a-2014",
+                "label": "4.5L V8 7AT RWD (605 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4497,
+                "powerHp": 605,
+                "torqueNm": 540,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-488",
+        "makeId": "ferrari",
+        "name": "488",
+        "yearStart": 2016,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "ferrari-488-488-spider-2016",
+            "modelId": "ferrari-488",
+            "name": "488 Spider (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "ferrari-488-488-spider-2016-3-9l-v8-7at-670-hp",
+                "generationId": "ferrari-488-488-spider-2016",
+                "label": "3.9L V8 7AT (670 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3902,
+                "powerHp": 670,
+                "torqueNm": 760,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-488-gtb",
+        "makeId": "ferrari",
+        "name": "488 GTB",
+        "yearStart": 2015,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "ferrari-488-gtb-488-gtb-2015",
+            "modelId": "ferrari-488-gtb",
+            "name": "488 GTB (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "ferrari-488-gtb-488-gtb-2015-3-9l-v8-7at-670-hp",
+                "generationId": "ferrari-488-gtb-488-gtb-2015",
+                "label": "3.9L V8 7AT (670 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3902,
+                "powerHp": 670,
+                "torqueNm": 760,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-488-pista",
+        "makeId": "ferrari",
+        "name": "488 Pista",
+        "yearStart": 2018,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "ferrari-488-pista-488-pista-2018",
+            "modelId": "ferrari-488-pista",
+            "name": "488 Pista (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "ferrari-488-pista-488-pista-2018-3-9l-v8-7at-720-hp",
+                "generationId": "ferrari-488-pista-488-pista-2018",
+                "label": "3.9L V8 7AT (720 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3902,
+                "powerHp": 720.1,
+                "torqueNm": 770,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-550-barchetta-575m-superamerica",
+        "makeId": "ferrari",
+        "name": "550 Barchetta/575M Superamerica",
+        "yearStart": 2000,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2005",
+            "modelId": "ferrari-550-barchetta-575m-superamerica",
+            "name": "550 Barchetta/575M Superamerica (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2005-5-7l-v12-6at-rwd-540-hp",
+                "generationId": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2005",
+                "label": "5.7L V12 6AT RWD (540 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5748,
+                "powerHp": 540,
+                "torqueNm": 589,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2005-5-7l-v12-6mt-rwd-540-hp",
+                "generationId": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2005",
+                "label": "5.7L V12 6MT RWD (540 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5748,
+                "powerHp": 540,
+                "torqueNm": 589,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2000",
+            "modelId": "ferrari-550-barchetta-575m-superamerica",
+            "name": "550 Barchetta/575M Superamerica (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2000-5-5l-v12-6mt-485-hp",
+                "generationId": "ferrari-550-barchetta-575m-superamerica-550-barchetta-575m-superamerica-2000",
+                "label": "5.5L V12 6MT (485 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5474,
+                "powerHp": 485,
+                "torqueNm": 568,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-550-575m-maranello",
+        "makeId": "ferrari",
+        "name": "550/575M Maranello",
+        "yearStart": 1996,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "ferrari-550-575m-maranello-550-575m-maranello-2002",
+            "modelId": "ferrari-550-575m-maranello",
+            "name": "550/575M Maranello (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "ferrari-550-575m-maranello-550-575m-maranello-2002-5-7-v12-6at-515-hp",
+                "generationId": "ferrari-550-575m-maranello-550-575m-maranello-2002",
+                "label": "5.7 V12 6AT (515 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5748,
+                "powerHp": 515,
+                "torqueNm": 589,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-550-575m-maranello-550-575m-maranello-2002-5-7-v12-6mt-515-hp",
+                "generationId": "ferrari-550-575m-maranello-550-575m-maranello-2002",
+                "label": "5.7 V12 6MT (515 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5748,
+                "powerHp": 515,
+                "torqueNm": 589,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-550-575m-maranello-550-575m-maranello-1996",
+            "modelId": "ferrari-550-575m-maranello",
+            "name": "550/575M Maranello (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "ferrari-550-575m-maranello-550-575m-maranello-1996-5-5l-v12-6mt-485-hp",
+                "generationId": "ferrari-550-575m-maranello-550-575m-maranello-1996",
+                "label": "5.5L V12 6MT (485 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5474,
+                "powerHp": 485,
+                "torqueNm": 568,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-599",
+        "makeId": "ferrari",
+        "name": "599",
+        "yearStart": 2006,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "ferrari-599-599-2010",
+            "modelId": "ferrari-599",
+            "name": "599 (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "ferrari-599-599-2010-6-0l-v12-6at-rwd-670-hp",
+                "generationId": "ferrari-599-599-2010",
+                "label": "6.0L V12 6AT RWD (670 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5999,
+                "powerHp": 670,
+                "torqueNm": 620,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-599-599-2006",
+            "modelId": "ferrari-599",
+            "name": "599 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "ferrari-599-599-2006-6-0l-v12-6at-rwd-620-hp",
+                "generationId": "ferrari-599-599-2006",
+                "label": "6.0L V12 6AT RWD (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5999,
+                "powerHp": 620,
+                "torqueNm": 608,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-599-599-2006-6-0l-v12-6mt-rwd-620-hp",
+                "generationId": "ferrari-599-599-2006",
+                "label": "6.0L V12 6MT RWD (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5999,
+                "powerHp": 620,
+                "torqueNm": 608,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-612-scaglietti",
+        "makeId": "ferrari",
+        "name": "612 Scaglietti",
+        "yearStart": 2004,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "ferrari-612-scaglietti-612-scaglietti-2004",
+            "modelId": "ferrari-612-scaglietti",
+            "name": "612 Scaglietti (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "ferrari-612-scaglietti-612-scaglietti-2004-5-7l-v12-6at-rwd-540-hp",
+                "generationId": "ferrari-612-scaglietti-612-scaglietti-2004",
+                "label": "5.7L V12 6AT RWD (540 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5748,
+                "powerHp": 540,
+                "torqueNm": 588,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-612-scaglietti-612-scaglietti-2004-5-7l-v12-6mt-rwd-540-hp",
+                "generationId": "ferrari-612-scaglietti-612-scaglietti-2004",
+                "label": "5.7L V12 6MT RWD (540 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5748,
+                "powerHp": 540,
+                "torqueNm": 588,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-812",
+        "makeId": "ferrari",
+        "name": "812",
+        "yearStart": 2017,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "ferrari-812-812-2019",
+            "modelId": "ferrari-812",
+            "name": "812 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "ferrari-812-812-2019-6-5l-v12-7at-800-hp",
+                "generationId": "ferrari-812-812-2019",
+                "label": "6.5L V12 7AT (800 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 800,
+                "torqueNm": 718,
+                "transmission": "7-automatic speed dual clutch",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-812-812-2017",
+            "modelId": "ferrari-812",
+            "name": "812 (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "ferrari-812-812-2017-6-5l-v12-7at-rwd-800-hp",
+                "generationId": "ferrari-812-812-2017",
+                "label": "6.5L V12 7AT RWD (800 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 799.5,
+                "torqueNm": 718,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-amalfi",
+        "makeId": "ferrari",
+        "name": "Amalfi",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "ferrari-amalfi-amalfi-spider-2026",
+            "modelId": "ferrari-amalfi",
+            "name": "Amalfi Spider (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "ferrari-amalfi-amalfi-spider-2026-3-9l-v8-8at-rwd-640-hp",
+                "generationId": "ferrari-amalfi-amalfi-spider-2026",
+                "label": "3.9L V8 8AT RWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 640,
+                "torqueNm": 760,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-amalfi-amalfi-2025",
+            "modelId": "ferrari-amalfi",
+            "name": "Amalfi (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "ferrari-amalfi-amalfi-2025-4-0l-v8-8at-rwd-640-hp",
+                "generationId": "ferrari-amalfi-amalfi-2025",
+                "label": "4.0L V8 8AT RWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 640,
+                "torqueNm": 760,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-california-t",
+        "makeId": "ferrari",
+        "name": "California T",
+        "yearStart": 2014,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "ferrari-california-t-california-t-2014",
+            "modelId": "ferrari-california-t",
+            "name": "California T (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "ferrari-california-t-california-t-2014-3-8l-v8-7at-560-hp",
+                "generationId": "ferrari-california-t-california-t-2014",
+                "label": "3.8L V8 7AT (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 560,
+                "torqueNm": 755,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-cz26",
+        "makeId": "ferrari",
+        "name": "CZ26",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "ferrari-cz26-cz26-2026",
+            "modelId": "ferrari-cz26",
+            "name": "CZ26 (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "ferrari-cz26-cz26-2026-4-0l-v8-phev-8at-986-hp",
+                "generationId": "ferrari-cz26-cz26-2026",
+                "label": "4.0L V8 PHEV 8AT (986 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 797,
+                "torqueNm": 804,
+                "transmission": "8-automatic speed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-daytona",
+        "makeId": "ferrari",
+        "name": "Daytona",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "ferrari-daytona-daytona-2021",
+            "modelId": "ferrari-daytona",
+            "name": "Daytona (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "ferrari-daytona-daytona-2021-6-5l-v12-7at-840-hp",
+                "generationId": "ferrari-daytona-daytona-2021",
+                "label": "6.5L V12 7AT (840 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 840,
+                "torqueNm": 697,
+                "transmission": "7-speed automatic F1 DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-dino",
+        "makeId": "ferrari",
+        "name": "Dino",
+        "yearStart": 1968,
+        "yearEnd": 1980,
+        "generations": [
+          {
+            "id": "ferrari-dino-dino-1975",
+            "modelId": "ferrari-dino",
+            "name": "Dino (1975)",
+            "yearStart": 1975,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "ferrari-dino-dino-1975-2-0l-v8-5mt-rwd-170-hp",
+                "generationId": "ferrari-dino-dino-1975",
+                "label": "2.0L V8 5MT RWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 1991,
+                "powerHp": 170,
+                "torqueNm": 186,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-dino-dino-1973",
+            "modelId": "ferrari-dino",
+            "name": "Dino (1973)",
+            "yearStart": 1973,
+            "yearEnd": 1980,
+            "engines": [
+              {
+                "id": "ferrari-dino-dino-1973-3-0l-v8-5mt-205-hp",
+                "generationId": "ferrari-dino-dino-1973",
+                "label": "3.0L V8 5MT (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 207.8,
+                "torqueNm": 283,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-dino-dino-1973-3-0l-v8-5mt-255-hp",
+                "generationId": "ferrari-dino-dino-1973",
+                "label": "3.0L V8 5MT (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 255,
+                "torqueNm": 284,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-dino-dino-1969",
+            "modelId": "ferrari-dino",
+            "name": "Dino (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "ferrari-dino-dino-1969-2-4-v6-5mt-196-hp",
+                "generationId": "ferrari-dino-dino-1969",
+                "label": "2.4 V6 5MT (196 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2419,
+                "powerHp": 195,
+                "torqueNm": 225,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-dino-dino-1968",
+            "modelId": "ferrari-dino",
+            "name": "Dino (1968)",
+            "yearStart": 1968,
+            "yearEnd": 1969,
+            "engines": [
+              {
+                "id": "ferrari-dino-dino-1968-2-0-v6-5mt-180-hp",
+                "generationId": "ferrari-dino-dino-1968",
+                "label": "2.0 V6 5MT (180 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1987,
+                "powerHp": 180,
+                "torqueNm": 186,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f12-berlinetta",
+        "makeId": "ferrari",
+        "name": "F12 Berlinetta",
+        "yearStart": 2012,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "ferrari-f12-berlinetta-f12-berlinetta-2012",
+            "modelId": "ferrari-f12-berlinetta",
+            "name": "F12 Berlinetta (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "ferrari-f12-berlinetta-f12-berlinetta-2012-6-3-v12-7at-741-hp",
+                "generationId": "ferrari-f12-berlinetta-f12-berlinetta-2012",
+                "label": "6.3 V12 7AT (741 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 740,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f12-trs",
+        "makeId": "ferrari",
+        "name": "F12 TRS",
+        "yearStart": 2014,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "ferrari-f12-trs-f12-trs-2014",
+            "modelId": "ferrari-f12-trs",
+            "name": "F12 TRS (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "ferrari-f12-trs-f12-trs-2014-6-3-v12-7at-740-hp",
+                "generationId": "ferrari-f12-trs-f12-trs-2014",
+                "label": "6.3 V12 7AT (740 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 740,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f12tdf",
+        "makeId": "ferrari",
+        "name": "F12tdf",
+        "yearStart": 2015,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "ferrari-f12tdf-f12tdf-2015",
+            "modelId": "ferrari-f12tdf",
+            "name": "F12tdf (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "ferrari-f12tdf-f12tdf-2015-6-3l-v12-7at-rwd-780-hp",
+                "generationId": "ferrari-f12tdf-f12tdf-2015",
+                "label": "6.3L V12 7AT RWD (780 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 780,
+                "torqueNm": 705,
+                "transmission": "7-speed automatic (F1 Dual-Clutch)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f149-california",
+        "makeId": "ferrari",
+        "name": "F149 California",
+        "yearStart": 2008,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "ferrari-f149-california-f149-california-2012",
+            "modelId": "ferrari-f149-california",
+            "name": "F149 California (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "ferrari-f149-california-f149-california-2012-4-3l-v8-7at-490-hp",
+                "generationId": "ferrari-f149-california-f149-california-2012",
+                "label": "4.3L V8 7AT (490 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4297,
+                "powerHp": 490,
+                "torqueNm": 504,
+                "transmission": "7-speed dual-clutch automated or 6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-f149-california-f149-california-2008",
+            "modelId": "ferrari-f149-california",
+            "name": "F149 California (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "ferrari-f149-california-f149-california-2008-4-3l-v8-6mt-rwd-460-hp",
+                "generationId": "ferrari-f149-california-f149-california-2008",
+                "label": "4.3L V8 6MT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4297,
+                "powerHp": 460,
+                "torqueNm": 485,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f149-california-f149-california-2008-4-3l-v8-7at-rwd-460-hp",
+                "generationId": "ferrari-f149-california-f149-california-2008",
+                "label": "4.3L V8 7AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4297,
+                "powerHp": 460,
+                "torqueNm": 485,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f149-california-f149-california-2008-4-3l-v8-7at-rwd-490-hp",
+                "generationId": "ferrari-f149-california-f149-california-2008",
+                "label": "4.3L V8 7AT RWD (490 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4297,
+                "powerHp": 490,
+                "torqueNm": 505,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f355",
+        "makeId": "ferrari",
+        "name": "F355",
+        "yearStart": 1994,
+        "yearEnd": 1999,
+        "generations": [
+          {
+            "id": "ferrari-f355-f355-1995",
+            "modelId": "ferrari-f355",
+            "name": "F355 (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "ferrari-f355-f355-1995-3-5l-v8-6at-rwd-380-hp",
+                "generationId": "ferrari-f355-f355-1995",
+                "label": "3.5L V8 6AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3495,
+                "powerHp": 380,
+                "torqueNm": 363,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f355-f355-1995-3-5l-v8-6mt-rwd-380-hp",
+                "generationId": "ferrari-f355-f355-1995",
+                "label": "3.5L V8 6MT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3495,
+                "powerHp": 380,
+                "torqueNm": 363,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-f355-f355-spider-1995",
+            "modelId": "ferrari-f355",
+            "name": "F355 Spider (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "ferrari-f355-f355-spider-1995-3-5l-v8-6at-380-hp",
+                "generationId": "ferrari-f355-f355-spider-1995",
+                "label": "3.5L V8 6AT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3496,
+                "powerHp": 380,
+                "torqueNm": 363,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f355-f355-spider-1995-3-5l-v8-6mt-380-hp",
+                "generationId": "ferrari-f355-f355-spider-1995",
+                "label": "3.5L V8 6MT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3496,
+                "powerHp": 380,
+                "torqueNm": 363,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-f355-f355-1994",
+            "modelId": "ferrari-f355",
+            "name": "F355 (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "ferrari-f355-f355-1994-3-5-v8-6at-380-hp",
+                "generationId": "ferrari-f355-f355-1994",
+                "label": "3.5 V8 6AT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3496,
+                "powerHp": 380,
+                "torqueNm": 363,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f355-f355-1994-3-5-v8-6mt-380-hp",
+                "generationId": "ferrari-f355-f355-1994",
+                "label": "3.5 V8 6MT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3496,
+                "powerHp": 380,
+                "torqueNm": 363,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f430",
+        "makeId": "ferrari",
+        "name": "F430",
+        "yearStart": 2004,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "ferrari-f430-f430-2007",
+            "modelId": "ferrari-f430",
+            "name": "F430 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "ferrari-f430-f430-2007-4-3l-v8-6at-510-hp",
+                "generationId": "ferrari-f430-f430-2007",
+                "label": "4.3L V8 6AT (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4308,
+                "powerHp": 510,
+                "torqueNm": 470,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-f430-f430-spider-2005",
+            "modelId": "ferrari-f430",
+            "name": "F430 Spider (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "ferrari-f430-f430-spider-2005-4-3l-v8-6at-490-hp",
+                "generationId": "ferrari-f430-f430-spider-2005",
+                "label": "4.3L V8 6AT (490 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4308,
+                "powerHp": 490,
+                "torqueNm": 465,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f430-f430-spider-2005-4-3l-v8-6mt-490-hp",
+                "generationId": "ferrari-f430-f430-spider-2005",
+                "label": "4.3L V8 6MT (490 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4308,
+                "powerHp": 490,
+                "torqueNm": 465,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-f430-f430-2004",
+            "modelId": "ferrari-f430",
+            "name": "F430 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "ferrari-f430-f430-2004-4-3l-v8-6at-490-hp",
+                "generationId": "ferrari-f430-f430-2004",
+                "label": "4.3L V8 6AT (490 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4308,
+                "powerHp": 489,
+                "torqueNm": 465,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-f430-f430-2004-4-3l-v8-6mt-490-hp",
+                "generationId": "ferrari-f430-f430-2004",
+                "label": "4.3L V8 6MT (490 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4308,
+                "powerHp": 489,
+                "torqueNm": 465,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f60-america",
+        "makeId": "ferrari",
+        "name": "F60 America",
+        "yearStart": 2014,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "ferrari-f60-america-f60-america-2014",
+            "modelId": "ferrari-f60-america",
+            "name": "F60 America (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ferrari-f60-america-f60-america-2014-6-3l-v12-7at-740-hp",
+                "generationId": "ferrari-f60-america-f60-america-2014",
+                "label": "6.3L V12 7AT (740 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 740,
+                "torqueNm": 690,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f8",
+        "makeId": "ferrari",
+        "name": "F8",
+        "yearStart": 2019,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "ferrari-f8-f8-2019",
+            "modelId": "ferrari-f8",
+            "name": "F8 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "ferrari-f8-f8-2019-3-9l-v8-7at-720-hp",
+                "generationId": "ferrari-f8-f8-2019",
+                "label": "3.9L V8 7AT (720 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3902,
+                "powerHp": 720,
+                "torqueNm": 770,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-f8-f8-2019-2",
+            "modelId": "ferrari-f8",
+            "name": "F8 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "ferrari-f8-f8-2019-2-v8-turbo-7at-rwd-710-hp",
+                "generationId": "ferrari-f8-f8-2019-2",
+                "label": "V8 Turbo 7AT RWD (710 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3902,
+                "powerHp": 710,
+                "torqueNm": 770,
+                "transmission": "7-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-f80",
+        "makeId": "ferrari",
+        "name": "F80",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "ferrari-f80-f80-2024",
+            "modelId": "ferrari-f80",
+            "name": "F80 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "ferrari-f80-f80-2024-3-0l-v6-8at-awd-1200-hp",
+                "generationId": "ferrari-f80-f80-2024",
+                "label": "3.0L V6 8AT AWD (1200 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 900,
+                "torqueNm": 850,
+                "transmission": "8-speed dual-clutch F1 DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-ff",
+        "makeId": "ferrari",
+        "name": "FF",
+        "yearStart": 2011,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "ferrari-ff-ff-2011",
+            "modelId": "ferrari-ff",
+            "name": "FF (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "ferrari-ff-ff-2011-6-3l-v12-7at-660-hp",
+                "generationId": "ferrari-ff-ff-2011",
+                "label": "6.3L V12 7AT (660 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 660,
+                "torqueNm": 683,
+                "transmission": "7-speed automatic (dual clutch)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-fxx",
+        "makeId": "ferrari",
+        "name": "FXX",
+        "yearStart": 2005,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "ferrari-fxx-fxx-2005",
+            "modelId": "ferrari-fxx",
+            "name": "FXX (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "ferrari-fxx-fxx-2005-6-3l-v12-6at-800-hp",
+                "generationId": "ferrari-fxx-fxx-2005",
+                "label": "6.3L V12 6AT (800 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 800,
+                "torqueNm": 686,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-gtc4lusso",
+        "makeId": "ferrari",
+        "name": "GTC4Lusso",
+        "yearStart": 2016,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "ferrari-gtc4lusso-gtc4lusso-2016",
+            "modelId": "ferrari-gtc4lusso",
+            "name": "GTC4Lusso (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "ferrari-gtc4lusso-gtc4lusso-2016-6-3l-v12-7at-awd-690-hp",
+                "generationId": "ferrari-gtc4lusso-gtc4lusso-2016",
+                "label": "6.3L V12 7AT AWD (690 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 690,
+                "torqueNm": 697,
+                "transmission": "7-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-gtc4lusso-t",
+        "makeId": "ferrari",
+        "name": "GTC4Lusso T",
+        "yearStart": 2016,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "ferrari-gtc4lusso-t-gtc4lusso-t-2016",
+            "modelId": "ferrari-gtc4lusso-t",
+            "name": "GTC4Lusso T (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "ferrari-gtc4lusso-t-gtc4lusso-t-2016-3-9-v8-7at-610-hp",
+                "generationId": "ferrari-gtc4lusso-t-gtc4lusso-t-2016",
+                "label": "3.9 V8 7AT (610 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 610,
+                "torqueNm": 760,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-laferrari",
+        "makeId": "ferrari",
+        "name": "LaFerrari",
+        "yearStart": 2016,
+        "yearEnd": 2018,
+        "generations": [
+          {
+            "id": "ferrari-laferrari-laferrari-2016",
+            "modelId": "ferrari-laferrari",
+            "name": "LaFerrari (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "ferrari-laferrari-laferrari-2016-6-3l-v12-7at-rwd-963-hp",
+                "generationId": "ferrari-laferrari-laferrari-2016",
+                "label": "6.3L V12 7AT RWD (963 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6262,
+                "powerHp": 800,
+                "torqueNm": 700,
+                "transmission": "7-speed automatic (DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-luce",
+        "makeId": "ferrari",
+        "name": "Luce",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "ferrari-luce-luce-2026",
+            "modelId": "ferrari-luce",
+            "name": "Luce (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "ferrari-luce-luce-2026-122-kwh-awd-1050-hp",
+                "generationId": "ferrari-luce-luce-2026",
+                "label": "122 kWh AWD (1050 HP)",
+                "fuelType": "Electric",
+                "powerHp": 1050,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-mondial",
+        "makeId": "ferrari",
+        "name": "Mondial",
+        "yearStart": 1980,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "ferrari-mondial-mondial-1989",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-1989-3-4l-v8-5mt-rwd-300-hp",
+                "generationId": "ferrari-mondial-mondial-1989",
+                "label": "3.4L V8 5MT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 300,
+                "torqueNm": 323,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-mondial-mondial-cabriolet-1989",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial Cabriolet (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-cabriolet-1989-3-4l-v8-5mt-rwd-300-hp",
+                "generationId": "ferrari-mondial-mondial-cabriolet-1989",
+                "label": "3.4L V8 5MT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3405,
+                "powerHp": 300,
+                "torqueNm": 323,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-mondial-mondial-1985",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1989,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-1985-3-2l-v8-5mt-rwd-260-hp",
+                "generationId": "ferrari-mondial-mondial-1985",
+                "label": "3.2L V8 5MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 263.6,
+                "torqueNm": 289,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-mondial-mondial-1985-3-2l-v8-5mt-rwd-270-hp",
+                "generationId": "ferrari-mondial-mondial-1985",
+                "label": "3.2L V8 5MT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 270,
+                "torqueNm": 304,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-mondial-mondial-cabriolet-1985",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial Cabriolet (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1988,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-cabriolet-1985-3-2l-v8-5mt-rwd-260-hp",
+                "generationId": "ferrari-mondial-mondial-cabriolet-1985",
+                "label": "3.2L V8 5MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 263.6,
+                "torqueNm": 289,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-mondial-mondial-cabriolet-1985-3-2l-v8-5mt-rwd-270-hp",
+                "generationId": "ferrari-mondial-mondial-cabriolet-1985",
+                "label": "3.2L V8 5MT RWD (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3185,
+                "powerHp": 270,
+                "torqueNm": 304,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-mondial-mondial-cabriolet-1983",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial Cabriolet (1983)",
+            "yearStart": 1983,
+            "yearEnd": 1985,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-cabriolet-1983-3-0-v8-5mt-240-hp",
+                "generationId": "ferrari-mondial-mondial-cabriolet-1983",
+                "label": "3.0 V8 5MT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 240,
+                "torqueNm": 260,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-mondial-mondial-1982",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial (1982)",
+            "yearStart": 1982,
+            "yearEnd": 1985,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-1982-3-0l-v8-5mt-rwd-230-hp",
+                "generationId": "ferrari-mondial-mondial-1982",
+                "label": "3.0L V8 5MT RWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 233.2,
+                "torqueNm": 255,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-mondial-mondial-1982-3-0l-v8-5mt-rwd-240-hp",
+                "generationId": "ferrari-mondial-mondial-1982",
+                "label": "3.0L V8 5MT RWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 240,
+                "torqueNm": 260,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-mondial-mondial-1980",
+            "modelId": "ferrari-mondial",
+            "name": "Mondial (1980)",
+            "yearStart": 1980,
+            "yearEnd": 1982,
+            "engines": [
+              {
+                "id": "ferrari-mondial-mondial-1980-3-0l-v8-5mt-rwd-205-hp",
+                "generationId": "ferrari-mondial-mondial-1980",
+                "label": "3.0L V8 5MT RWD (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 207.8,
+                "torqueNm": 245,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ferrari-mondial-mondial-1980-3-0l-v8-5mt-rwd-214-hp",
+                "generationId": "ferrari-mondial-mondial-1980",
+                "label": "3.0L V8 5MT RWD (214 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 2927,
+                "powerHp": 214,
+                "torqueNm": 243,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-monza",
+        "makeId": "ferrari",
+        "name": "Monza",
+        "yearStart": 2018,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "ferrari-monza-monza-2018",
+            "modelId": "ferrari-monza",
+            "name": "Monza (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "ferrari-monza-monza-2018-6-5l-v12-7at-rwd-810-hp",
+                "generationId": "ferrari-monza-monza-2018",
+                "label": "6.5L V12 7AT RWD (810 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 820,
+                "torqueNm": 719,
+                "transmission": "7-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-monza-monza-2018-2",
+            "modelId": "ferrari-monza",
+            "name": "Monza (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "ferrari-monza-monza-2018-2-6-5l-v12-7at-810-hp",
+                "generationId": "ferrari-monza-monza-2018-2",
+                "label": "6.5L V12 7AT (810 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 820,
+                "torqueNm": 719,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-portofino",
+        "makeId": "ferrari",
+        "name": "Portofino",
+        "yearStart": 2017,
+        "generations": [
+          {
+            "id": "ferrari-portofino-portofino-2020",
+            "modelId": "ferrari-portofino",
+            "name": "Portofino (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "ferrari-portofino-portofino-2020-3-9l-v8-8at-620-hp",
+                "generationId": "ferrari-portofino-portofino-2020",
+                "label": "3.9L V8 8AT (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 620,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-portofino-portofino-2017",
+            "modelId": "ferrari-portofino",
+            "name": "Portofino (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "ferrari-portofino-portofino-2017-3-9l-v8-600-hp",
+                "generationId": "ferrari-portofino-portofino-2017",
+                "label": "3.9L V8 (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 600,
+                "torqueNm": 760,
+                "transmission": "7-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-purosangue",
+        "makeId": "ferrari",
+        "name": "Purosangue",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "ferrari-purosangue-purosangue-2022",
+            "modelId": "ferrari-purosangue",
+            "name": "Purosangue (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "ferrari-purosangue-purosangue-2022-6-5l-v12-8at-awd-725-hp",
+                "generationId": "ferrari-purosangue-purosangue-2022",
+                "label": "6.5L V12 8AT AWD (725 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 6496,
+                "powerHp": 725,
+                "torqueNm": 716,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-roma",
+        "makeId": "ferrari",
+        "name": "Roma",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "ferrari-roma-roma-convertible-2023",
+            "modelId": "ferrari-roma",
+            "name": "Roma Convertible (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "ferrari-roma-roma-convertible-2023-4-0l-v8-8at-rwd-620-hp",
+                "generationId": "ferrari-roma-roma-convertible-2023",
+                "label": "4.0L V8 8AT RWD (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 620,
+                "torqueNm": 760,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-roma-roma-2019",
+            "modelId": "ferrari-roma",
+            "name": "Roma (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "ferrari-roma-roma-2019-4-0l-v8-8at-rwd-620-hp",
+                "generationId": "ferrari-roma-roma-2019",
+                "label": "4.0L V8 8AT RWD (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3855,
+                "powerHp": 620,
+                "torqueNm": 760,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-scuderia",
+        "makeId": "ferrari",
+        "name": "Scuderia",
+        "yearStart": 2008,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "ferrari-scuderia-scuderia-spider-2008",
+            "modelId": "ferrari-scuderia",
+            "name": "Scuderia Spider (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "ferrari-scuderia-scuderia-spider-2008-4-3l-v8-6mt-rwd-510-hp",
+                "generationId": "ferrari-scuderia-scuderia-spider-2008",
+                "label": "4.3L V8 6MT RWD (510 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4308,
+                "powerHp": 510,
+                "torqueNm": 470,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-sf90",
+        "makeId": "ferrari",
+        "name": "SF90",
+        "yearStart": 2019,
+        "generations": [
+          {
+            "id": "ferrari-sf90-sf90-2023",
+            "modelId": "ferrari-sf90",
+            "name": "SF90 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "ferrari-sf90-sf90-2023-4-0l-v8-8at-awd-797-hp",
+                "generationId": "ferrari-sf90-sf90-2023",
+                "label": "4.0L V8 8AT AWD (797 HP",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 797,
+                "torqueNm": 804,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-sf90-sf90-2023-2",
+            "modelId": "ferrari-sf90",
+            "name": "SF90 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "ferrari-sf90-sf90-2023-2-4-0l-v8-8at-awd-797-hp",
+                "generationId": "ferrari-sf90-sf90-2023-2",
+                "label": "4.0L V8 8AT AWD (797 HP",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 797,
+                "torqueNm": 804,
+                "transmission": "8-speed automatic F1 DCT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-sf90-sf90-2020",
+            "modelId": "ferrari-sf90",
+            "name": "SF90 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "ferrari-sf90-sf90-2020-4-0l-v8-8at-awd-780-hp",
+                "generationId": "ferrari-sf90-sf90-2020",
+                "label": "4.0L V8 8AT AWD (780 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 780,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-sf90-sf90-2019",
+            "modelId": "ferrari-sf90",
+            "name": "SF90 (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "ferrari-sf90-sf90-2019-4-0l-v8-8at-awd-1000-hp",
+                "generationId": "ferrari-sf90-sf90-2019",
+                "label": "4.0L V8 8AT AWD (1000 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 1000,
+                "torqueNm": 800,
+                "transmission": "8-speed automatic F1 dual-clutch transmission",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-testarossa",
+        "makeId": "ferrari",
+        "name": "Testarossa",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "ferrari-testarossa-testarossa-spider-2025",
+            "modelId": "ferrari-testarossa",
+            "name": "Testarossa Spider (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "ferrari-testarossa-testarossa-spider-2025-4-0l-v8-phev-8at-awd-1050-hp",
+                "generationId": "ferrari-testarossa-testarossa-spider-2025",
+                "label": "4.0L V8 PHEV 8AT AWD (1050 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 830,
+                "torqueNm": 842,
+                "transmission": "8-speed automatic DCT F1",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ferrari-testarossa-512-tr-512m",
+        "makeId": "ferrari",
+        "name": "Testarossa/512 TR/512M",
+        "yearStart": 1984,
+        "generations": [
+          {
+            "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-2025",
+            "modelId": "ferrari-testarossa-512-tr-512m",
+            "name": "Testarossa/512 TR/512M (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-2025-4-0l-v8-phev-8at-awd-1050-hp",
+                "generationId": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-2025",
+                "label": "4.0L V8 PHEV 8AT AWD (1050 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 8,
+                "displacementCc": 3990,
+                "powerHp": 830,
+                "torqueNm": 842,
+                "transmission": "8-speed automatic DCT F1",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1994",
+            "modelId": "ferrari-testarossa-512-tr-512m",
+            "name": "Testarossa/512 TR/512M (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1994-4-9l-v12-5mt-440-hp",
+                "generationId": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1994",
+                "label": "4.9L V12 5MT (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4943,
+                "powerHp": 440,
+                "torqueNm": 500,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1992",
+            "modelId": "ferrari-testarossa-512-tr-512m",
+            "name": "Testarossa/512 TR/512M (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1992-4-9l-v12-5mt-rwd-430-hp",
+                "generationId": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1992",
+                "label": "4.9L V12 5MT RWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4943,
+                "powerHp": 428,
+                "torqueNm": 491,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1984",
+            "modelId": "ferrari-testarossa-512-tr-512m",
+            "name": "Testarossa/512 TR/512M (1984)",
+            "yearStart": 1984,
+            "yearEnd": 1991,
+            "engines": [
+              {
+                "id": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1984-4-9l-b12-5mt-390-hp",
+                "generationId": "ferrari-testarossa-512-tr-512m-testarossa-512-tr-512m-1984",
+                "label": "4.9L B12 5MT (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 4942,
+                "powerHp": 390,
+                "torqueNm": 490,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

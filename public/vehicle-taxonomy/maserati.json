@@ -1,0 +1,1641 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "maserati",
+    "group": "maserati",
+    "name": "Maserati",
+    "models": [
+      {
+        "id": "maserati-bora",
+        "makeId": "maserati",
+        "name": "Bora",
+        "yearStart": 1971,
+        "yearEnd": 1978,
+        "generations": [
+          {
+            "id": "maserati-bora-bora-1971",
+            "modelId": "maserati-bora",
+            "name": "Bora (1971)",
+            "yearStart": 1971,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "maserati-bora-bora-1971-4-7l-v8-5mt-310-hp",
+                "generationId": "maserati-bora-bora-1971",
+                "label": "4.7L V8 5MT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4719,
+                "powerHp": 310,
+                "torqueNm": 460,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-bora-bora-1971-4-9l-v8-5mt-280-hp",
+                "generationId": "maserati-bora-bora-1971",
+                "label": "4.9L V8 5MT (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4930,
+                "powerHp": 283.9,
+                "torqueNm": 418,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-bora-bora-1971-4-9l-v8-5mt-320-hp",
+                "generationId": "maserati-bora-bora-1971",
+                "label": "4.9L V8 5MT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4930,
+                "powerHp": 320,
+                "torqueNm": 481,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-coupe",
+        "makeId": "maserati",
+        "name": "Coupe",
+        "yearStart": 1998,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "maserati-coupe-coupe-2002",
+            "modelId": "maserati-coupe",
+            "name": "Coupe (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "maserati-coupe-coupe-2002-4-2l-v8-6mt-rwd-390-hp",
+                "generationId": "maserati-coupe-coupe-2002",
+                "label": "4.2L V8 6MT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 390,
+                "torqueNm": 451,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-coupe-coupe-2002-4-2l-v8-cambiocorsa-6at-rwd-390-hp",
+                "generationId": "maserati-coupe-coupe-2002",
+                "label": "4.2L V8 Cambiocorsa 6AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 390,
+                "torqueNm": 451,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-coupe-coupe-2002-4-2l-v8-gransport-6mt-rwd-400-hp",
+                "generationId": "maserati-coupe-coupe-2002",
+                "label": "4.2L V8 GranSport 6MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 400,
+                "torqueNm": 452,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-coupe-coupe-1998",
+            "modelId": "maserati-coupe",
+            "name": "Coupe (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "maserati-coupe-coupe-1998-3-2l-v8-4at-rwd-370-hp",
+                "generationId": "maserati-coupe-coupe-1998",
+                "label": "3.2L V8 4AT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3217,
+                "powerHp": 370,
+                "torqueNm": 491,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-coupe-coupe-1998-3-2l-v8-6mt-rwd-370-hp",
+                "generationId": "maserati-coupe-coupe-1998",
+                "label": "3.2L V8 6MT RWD (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3217,
+                "powerHp": 370,
+                "torqueNm": 491,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-ghibli",
+        "makeId": "maserati",
+        "name": "Ghibli",
+        "yearStart": 1967,
+        "generations": [
+          {
+            "id": "maserati-ghibli-ghibli-2020",
+            "modelId": "maserati-ghibli",
+            "name": "Ghibli (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "maserati-ghibli-ghibli-2020-2-0l-ebooster-48v-8at-rwd-330-hp",
+                "generationId": "maserati-ghibli-ghibli-2020",
+                "label": "2.0L eBooster 48V 8AT RWD (330 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 330,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-ghibli-ghibli-2020-2",
+            "modelId": "maserati-ghibli",
+            "name": "Ghibli (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "maserati-ghibli-ghibli-2020-2-3-8l-v8-8at-rwd-580-hp",
+                "generationId": "maserati-ghibli-ghibli-2020-2",
+                "label": "3.8L V8 8AT RWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 580,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-ghibli-ghibli-2017",
+            "modelId": "maserati-ghibli",
+            "name": "Ghibli (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "maserati-ghibli-ghibli-2017-3-0d-v6-8at-rwd-250-hp",
+                "generationId": "maserati-ghibli-ghibli-2017",
+                "label": "3.0d V6 8AT RWD (250 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 250,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2017-3-0d-v6-8at-rwd-275-hp",
+                "generationId": "maserati-ghibli-ghibli-2017",
+                "label": "3.0d V6 8AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 275,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2017-3-0l-v6-8at-rwd-350-hp",
+                "generationId": "maserati-ghibli-ghibli-2017",
+                "label": "3.0L V6 8AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 350,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2017-s-q4-3-0l-v6-8at-awd-430-hp",
+                "generationId": "maserati-ghibli-ghibli-2017",
+                "label": "S Q4 3.0L V6 8AT AWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 430,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2017-s-3-0l-v6-8at-rwd-430-hp",
+                "generationId": "maserati-ghibli-ghibli-2017",
+                "label": "S 3.0L V6 8AT RWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 430,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-ghibli-ghibli-2017-2",
+            "modelId": "maserati-ghibli",
+            "name": "Ghibli (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "maserati-ghibli-ghibli-2017-2-3-0l-v6-8at-rwd-350-hp",
+                "generationId": "maserati-ghibli-ghibli-2017-2",
+                "label": "3.0L V6 8AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 350,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2017-2-3-0l-v6-8at-rwd-430-hp",
+                "generationId": "maserati-ghibli-ghibli-2017-2",
+                "label": "3.0L V6 8AT RWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 430,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-ghibli-ghibli-2013",
+            "modelId": "maserati-ghibli",
+            "name": "Ghibli (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "maserati-ghibli-ghibli-2013-3-0d-v6-8at-rwd-250-hp",
+                "generationId": "maserati-ghibli-ghibli-2013",
+                "label": "3.0d V6 8AT RWD (250 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 250,
+                "torqueNm": 569,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2013-3-0d-v6-8at-rwd-275-hp",
+                "generationId": "maserati-ghibli-ghibli-2013",
+                "label": "3.0d V6 8AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 275,
+                "torqueNm": 569,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2013-3-0l-v6-8at-rwd-330-hp",
+                "generationId": "maserati-ghibli-ghibli-2013",
+                "label": "3.0L V6 8AT RWD (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 330,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2013-s-q4-3-0l-v6-8at-awd-410-hp",
+                "generationId": "maserati-ghibli-ghibli-2013",
+                "label": "S Q4 3.0L V6 8AT AWD (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 410,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-2013-s-3-0l-v6-8at-rwd-410-hp",
+                "generationId": "maserati-ghibli-ghibli-2013",
+                "label": "S 3.0L V6 8AT RWD (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 410,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-ghibli-ghibli-1967",
+            "modelId": "maserati-ghibli",
+            "name": "Ghibli (1967)",
+            "yearStart": 1967,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "maserati-ghibli-ghibli-1967-4-7-v8",
+                "generationId": "maserati-ghibli-ghibli-1967",
+                "label": "4.7 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4719,
+                "powerHp": 330,
+                "torqueNm": 393,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-ghibli-ghibli-1967-4-9-v8-ss",
+                "generationId": "maserati-ghibli-ghibli-1967",
+                "label": "4.9 V8 SS",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4930,
+                "powerHp": 335,
+                "torqueNm": 480,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-grancabrio",
+        "makeId": "maserati",
+        "name": "GranCabrio",
+        "yearStart": 2010,
+        "generations": [
+          {
+            "id": "maserati-grancabrio-grancabrio-2024",
+            "modelId": "maserati-grancabrio",
+            "name": "GranCabrio (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "maserati-grancabrio-grancabrio-2024-3-0l-v6-rwd-542-hp",
+                "generationId": "maserati-grancabrio-grancabrio-2024",
+                "label": "3.0L V6 RWD (542 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 542,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-grancabrio-grancabrio-2024-2",
+            "modelId": "maserati-grancabrio",
+            "name": "GranCabrio (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "maserati-grancabrio-grancabrio-2024-2-92-5-kwh-awd-829-hp",
+                "generationId": "maserati-grancabrio-grancabrio-2024-2",
+                "label": "92.5 KWh AWD (829 HP)",
+                "fuelType": "Electric",
+                "powerHp": 761,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-grancabrio-grancabrio-2017",
+            "modelId": "maserati-grancabrio",
+            "name": "GranCabrio (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "maserati-grancabrio-grancabrio-2017-mc-4-7l-v8-6at-rwd-460-hp",
+                "generationId": "maserati-grancabrio-grancabrio-2017",
+                "label": "MC 4.7L V8 6AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 460,
+                "torqueNm": 520,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-grancabrio-grancabrio-2017-sport-4-7l-v8-6at-rwd-460-hp",
+                "generationId": "maserati-grancabrio-grancabrio-2017",
+                "label": "Sport 4.7L V8 6AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 460,
+                "torqueNm": 520,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-grancabrio-grancabrio-2010",
+            "modelId": "maserati-grancabrio",
+            "name": "GranCabrio (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "maserati-grancabrio-grancabrio-2010-4-7-v8-6at-440-hp",
+                "generationId": "maserati-grancabrio-grancabrio-2010",
+                "label": "4.7 V8 6AT (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 440,
+                "torqueNm": 489,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-gransport",
+        "makeId": "maserati",
+        "name": "GranSport",
+        "yearStart": 2004,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "maserati-gransport-gransport-2004",
+            "modelId": "maserati-gransport",
+            "name": "GranSport (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "maserati-gransport-gransport-2004-4-2l-v8-6at-400-hp",
+                "generationId": "maserati-gransport-gransport-2004",
+                "label": "4.2L V8 6AT (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 400,
+                "torqueNm": 452,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-granturismo",
+        "makeId": "maserati",
+        "name": "GranTurismo",
+        "yearStart": 2007,
+        "generations": [
+          {
+            "id": "maserati-granturismo-granturismo-2022",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2022-3-0l-v6-8at-rwd-496-hp",
+                "generationId": "maserati-granturismo-granturismo-2022",
+                "label": "3.0L V6 8AT RWD (496 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 496,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-granturismo-granturismo-2022-2",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2022-2-3-0l-v6-8at-rwd-558-hp",
+                "generationId": "maserati-granturismo-granturismo-2022-2",
+                "label": "3.0L V6 8AT RWD (558 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2992,
+                "powerHp": 558,
+                "torqueNm": 650,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-granturismo-granturismo-2022-3",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2022-3-92-5-kwh-awd-762-hp",
+                "generationId": "maserati-granturismo-granturismo-2022-3",
+                "label": "92.5 KWh AWD (762 HP)",
+                "fuelType": "Electric",
+                "powerHp": 762,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-granturismo-granturismo-2017",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2017-mc-4-7l-v8-6at-rwd-460-hp",
+                "generationId": "maserati-granturismo-granturismo-2017",
+                "label": "MC 4.7L V8 6AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 460,
+                "torqueNm": 520,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-granturismo-granturismo-2017-sport-4-7l-v8-6at-rwd-460-hp",
+                "generationId": "maserati-granturismo-granturismo-2017",
+                "label": "Sport 4.7L V8 6AT RWD (460 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 460,
+                "torqueNm": 520,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-granturismo-granturismo-2011",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2011-4-7l-v8-6at-rwd-450-hp",
+                "generationId": "maserati-granturismo-granturismo-2011",
+                "label": "4.7L V8 6AT RWD (450 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 450,
+                "torqueNm": 510,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-granturismo-granturismo-2008",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2008-4-7l-v8-6at-rwd-440-hp",
+                "generationId": "maserati-granturismo-granturismo-2008",
+                "label": "4.7L V8 6AT RWD (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 439,
+                "torqueNm": 490,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-granturismo-granturismo-2008-4-7l-v8-6mt-rwd-440-hp",
+                "generationId": "maserati-granturismo-granturismo-2008",
+                "label": "4.7L V8 6MT RWD (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 439,
+                "torqueNm": 490,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-granturismo-granturismo-2007",
+            "modelId": "maserati-granturismo",
+            "name": "GranTurismo (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "maserati-granturismo-granturismo-2007-4-3l-v8-6at-rwd-405-hp",
+                "generationId": "maserati-granturismo-granturismo-2007",
+                "label": "4.3L V8 6AT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 405,
+                "torqueNm": 460,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-grecale",
+        "makeId": "maserati",
+        "name": "Grecale",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "maserati-grecale-grecale-2023",
+            "modelId": "maserati-grecale",
+            "name": "Grecale (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "maserati-grecale-grecale-2023-105-kwh",
+                "generationId": "maserati-grecale-grecale-2023",
+                "label": "105 KWh",
+                "fuelType": "Electric",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-grecale-grecale-2022",
+            "modelId": "maserati-grecale",
+            "name": "Grecale (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-grecale-grecale-2022-2-0l-mhev-awd-8at-325-hp",
+                "generationId": "maserati-grecale-grecale-2022",
+                "label": "2.0L MHEV AWD 8AT (325 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 325,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-grecale-grecale-2022-2",
+            "modelId": "maserati-grecale",
+            "name": "Grecale (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-grecale-grecale-2022-2-2-0l-mhev-awd-8at-296-hp",
+                "generationId": "maserati-grecale-grecale-2022-2",
+                "label": "2.0L MHEV AWD 8AT (296 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 296,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-grecale-trofeo",
+        "makeId": "maserati",
+        "name": "Grecale Trofeo",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "maserati-grecale-trofeo-grecale-trofeo-2022",
+            "modelId": "maserati-grecale-trofeo",
+            "name": "Grecale Trofeo (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-grecale-trofeo-grecale-trofeo-2022-3-0l-v6-awd-8at-530-hp",
+                "generationId": "maserati-grecale-trofeo-grecale-trofeo-2022",
+                "label": "3.0L V6 AWD 8AT (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 530,
+                "torqueNm": 620,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-gt2-stradale",
+        "makeId": "maserati",
+        "name": "GT2 Stradale",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "maserati-gt2-stradale-gt2-stradale-2024",
+            "modelId": "maserati-gt2-stradale",
+            "name": "GT2 Stradale (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "maserati-gt2-stradale-gt2-stradale-2024-3-0l-v6-8at-rwd-640-hp",
+                "generationId": "maserati-gt2-stradale-gt2-stradale-2024",
+                "label": "3.0L V6 8AT RWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 640,
+                "torqueNm": 720,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-indy",
+        "makeId": "maserati",
+        "name": "Indy",
+        "yearStart": 1969,
+        "yearEnd": 1974,
+        "generations": [
+          {
+            "id": "maserati-indy-indy-1969",
+            "modelId": "maserati-indy",
+            "name": "Indy (1969)",
+            "yearStart": 1969,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "maserati-indy-indy-1969-4-2l-v8-5mt-rwd-260-hp",
+                "generationId": "maserati-indy-indy-1969",
+                "label": "4.2L V8 5MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4136,
+                "powerHp": 260,
+                "torqueNm": 362,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-indy-indy-1969-4-7l-v8-5mt-rwd-290-hp",
+                "generationId": "maserati-indy-indy-1969",
+                "label": "4.7L V8 5MT RWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4719,
+                "powerHp": 290,
+                "torqueNm": 382,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-indy-indy-1969-4-9l-v8-5mt-rwd-321-hp",
+                "generationId": "maserati-indy-indy-1969",
+                "label": "4.9L V8 5MT RWD (321 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4930,
+                "powerHp": 321,
+                "torqueNm": 480,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-levante",
+        "makeId": "maserati",
+        "name": "Levante",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "maserati-levante-levante-2020",
+            "modelId": "maserati-levante",
+            "name": "Levante (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "maserati-levante-levante-2020-3-8l-v8-8at-awd-580-hp",
+                "generationId": "maserati-levante-levante-2020",
+                "label": "3.8L V8 8AT AWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 580,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-levante-levante-2020-3-8l-v8-8at-awd-590-hp",
+                "generationId": "maserati-levante-levante-2020",
+                "label": "3.8L V8 8AT AWD (590 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 590,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-levante-levante-2018",
+            "modelId": "maserati-levante",
+            "name": "Levante (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "maserati-levante-levante-2018-3-8l-v8-8at-awd-590-hp",
+                "generationId": "maserati-levante-levante-2018",
+                "label": "3.8L V8 8AT AWD (590 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 590,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-levante-levante-2016",
+            "modelId": "maserati-levante",
+            "name": "Levante (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "maserati-levante-levante-2016-3-0l-v6-8at-awd-275-hp",
+                "generationId": "maserati-levante-levante-2016",
+                "label": "3.0L V6 8AT AWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 275,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-levante-levante-2016-3-0l-v6-8at-awd-350-hp",
+                "generationId": "maserati-levante-levante-2016",
+                "label": "3.0L V6 8AT AWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 350,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-levante-levante-2016-3-0l-v6-s-8at-awd-430-hp",
+                "generationId": "maserati-levante-levante-2016",
+                "label": "3.0L V6 S 8AT AWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 430,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-levante-levante-2016-gts-3-8l-v8-8at-awd-550-hp",
+                "generationId": "maserati-levante-levante-2016",
+                "label": "GTS 3.8L V8 8AT AWD (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 550,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-levante-levante-2016-2-0l-gdi-48v-8at-awd-330-hp",
+                "generationId": "maserati-levante-levante-2016",
+                "label": "2.0L GDI 48V 8AT AWD (330 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1995,
+                "powerHp": 330,
+                "torqueNm": 450,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-mc-12",
+        "makeId": "maserati",
+        "name": "MC 12",
+        "yearStart": 2004,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "maserati-mc-12-mc-12-2004",
+            "modelId": "maserati-mc-12",
+            "name": "MC 12 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "maserati-mc-12-mc-12-2004-6-0l-v12-6at-rwd-630-hp",
+                "generationId": "maserati-mc-12-mc-12-2004",
+                "label": "6.0L V12 6AT RWD (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5998,
+                "powerHp": 632,
+                "torqueNm": 652,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-mc20",
+        "makeId": "maserati",
+        "name": "MC20",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "maserati-mc20-mc20-2022",
+            "modelId": "maserati-mc20",
+            "name": "MC20 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "maserati-mc20-mc20-2022-3-0l-v6-rwd-630-hp",
+                "generationId": "maserati-mc20-mc20-2022",
+                "label": "3.0L V6 RWD (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2998,
+                "powerHp": 630,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-mc20-mc20-2020",
+            "modelId": "maserati-mc20",
+            "name": "MC20 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "maserati-mc20-mc20-2020-3-0l-v6-8at-630-hp",
+                "generationId": "maserati-mc20-mc20-2020",
+                "label": "3.0L V6 8AT (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 630,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-mcpura",
+        "makeId": "maserati",
+        "name": "MCPura",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "maserati-mcpura-mcpura-2025",
+            "modelId": "maserati-mcpura",
+            "name": "MCPura (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "maserati-mcpura-mcpura-2025-3-0l-v6-twin-turbo-rwd-630-hp",
+                "generationId": "maserati-mcpura-mcpura-2025",
+                "label": "3.0L V6 Twin Turbo RWD (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 630,
+                "torqueNm": 720,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-mcpura-cielo",
+        "makeId": "maserati",
+        "name": "MCPura Cielo",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "maserati-mcpura-cielo-mcpura-cielo-2025",
+            "modelId": "maserati-mcpura-cielo",
+            "name": "MCPura Cielo (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "maserati-mcpura-cielo-mcpura-cielo-2025-3-0l-v6-twin-turbo-rwd-630-hp",
+                "generationId": "maserati-mcpura-cielo-mcpura-cielo-2025",
+                "label": "3.0L V6 Twin Turbo RWD (630 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3000,
+                "powerHp": 630,
+                "torqueNm": 720,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-merak",
+        "makeId": "maserati",
+        "name": "Merak",
+        "yearStart": 1974,
+        "yearEnd": 1982,
+        "generations": [
+          {
+            "id": "maserati-merak-merak-1974",
+            "modelId": "maserati-merak",
+            "name": "Merak (1974)",
+            "yearStart": 1974,
+            "yearEnd": 1982,
+            "engines": [
+              {
+                "id": "maserati-merak-merak-1974-2-0l-v6-5mt-rwd-160-hp",
+                "generationId": "maserati-merak-merak-1974",
+                "label": "2.0L V6 5MT RWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1999,
+                "powerHp": 160,
+                "torqueNm": 177,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-merak-merak-1974-3-0l-v6-5mt-rwd-190-hp",
+                "generationId": "maserati-merak-merak-1974",
+                "label": "3.0L V6 5MT RWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2965,
+                "powerHp": 190,
+                "torqueNm": 255,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-merak-merak-1974-3-0l-v6-ss-5mt-rwd-210-hp",
+                "generationId": "maserati-merak-merak-1974",
+                "label": "3.0L V6 SS 5MT RWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2965,
+                "powerHp": 211,
+                "torqueNm": 255,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-quattroporte",
+        "makeId": "maserati",
+        "name": "Quattroporte",
+        "yearStart": 1963,
+        "generations": [
+          {
+            "id": "maserati-quattroporte-quattroporte-2020",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-2020-3-8l-v8-8at-580-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2020",
+                "label": "3.8L V8 8AT (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 580,
+                "torqueNm": 730,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-2016",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-2016-3-0l-v6-8at-rwd-250-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2016",
+                "label": "3.0L V6 8AT RWD (250 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 250,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2016-3-0l-v6-8at-rwd-275-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2016",
+                "label": "3.0L V6 8AT RWD (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 275,
+                "torqueNm": 600,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2016-3-0l-v6-8at-rwd-350-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2016",
+                "label": "3.0L V6 8AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 350,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2016-3-0l-v6-8at-awd-430-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2016",
+                "label": "3.0L V6 8AT AWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 430,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2016-3-0l-v6-8at-rwd-430-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2016",
+                "label": "3.0L V6 8AT RWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2979,
+                "powerHp": 430,
+                "torqueNm": 580,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2016-3-8l-v8-8at-rwd-530-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2016",
+                "label": "3.8L V8 8AT RWD (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 530,
+                "torqueNm": 710,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-2013",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-2013-3-0l-v6-rwd-8at-275-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2013",
+                "label": "3.0L V6 RWD 8AT (275 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "displacementCc": 2987,
+                "powerHp": 409,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2013-3-0l-v6-awd-8at-410-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2013",
+                "label": "3.0L V6 AWD 8AT (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 409,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2013-3-0l-v6-rwd-8at-410-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2013",
+                "label": "3.0L V6 RWD 8AT (410 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2999,
+                "powerHp": 409,
+                "torqueNm": 550,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2013-3-8l-v8-rwd-8at-530-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2013",
+                "label": "3.8L V8 RWD 8AT (530 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3799,
+                "powerHp": 530,
+                "torqueNm": 710,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-2008",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-2008-4-7l-v8-440-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2008",
+                "label": "4.7L V8 (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 439,
+                "torqueNm": 590,
+                "transmission": "Sequential, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-2003",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-2003-4-2l-v8-6at-rwd-400-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2003",
+                "label": "4.2L V8 6AT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 401,
+                "torqueNm": 451,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-2003-4-2l-v8-6mt-rwd-400-hp",
+                "generationId": "maserati-quattroporte-quattroporte-2003",
+                "label": "4.2L V8 6MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 401,
+                "torqueNm": 451,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-1994",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (1994)",
+            "yearStart": 1994,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-1994-2-8l-v6-biturbo-6mt-280-hp",
+                "generationId": "maserati-quattroporte-quattroporte-1994",
+                "label": "2.8L V6 Biturbo 6MT (280 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2790,
+                "powerHp": 280,
+                "torqueNm": 397,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-1994-3-2l-v8-biturbo-6mt-336-hp",
+                "generationId": "maserati-quattroporte-quattroporte-1994",
+                "label": "3.2L V8 Biturbo 6MT (336 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3217,
+                "powerHp": 336,
+                "torqueNm": 450,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-1976",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (1976)",
+            "yearStart": 1976,
+            "yearEnd": 1990,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-1976-4-1-v8",
+                "generationId": "maserati-quattroporte-quattroporte-1976",
+                "label": "4.1 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4136,
+                "powerHp": 254,
+                "torqueNm": 392,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-1976-4-9-v8",
+                "generationId": "maserati-quattroporte-quattroporte-1976",
+                "label": "4.9 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4930,
+                "powerHp": 280,
+                "torqueNm": 392,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-1974",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (1974)",
+            "yearStart": 1974,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-1974-3-0-v6-5mt-190-hp",
+                "generationId": "maserati-quattroporte-quattroporte-1974",
+                "label": "3.0 V6 5MT (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2965,
+                "powerHp": 190,
+                "torqueNm": 255,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-quattroporte-quattroporte-1963",
+            "modelId": "maserati-quattroporte",
+            "name": "Quattroporte (1963)",
+            "yearStart": 1963,
+            "yearEnd": 1969,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-quattroporte-1963-4-1l-v8-5mt-260-hp",
+                "generationId": "maserati-quattroporte-quattroporte-1963",
+                "label": "4.1L V8 5MT (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4136,
+                "powerHp": 260,
+                "torqueNm": 362,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "maserati-quattroporte-quattroporte-1963-4-7l-v8-5mt-260-hp",
+                "generationId": "maserati-quattroporte-quattroporte-1963",
+                "label": "4.7L V8 5MT (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4136,
+                "powerHp": 260,
+                "torqueNm": 362,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-quattroporte-sport-gt-s",
+        "makeId": "maserati",
+        "name": "Quattroporte Sport GT S",
+        "yearStart": 2009,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "maserati-quattroporte-sport-gt-s-quattroporte-sport-gt-s-2009",
+            "modelId": "maserati-quattroporte-sport-gt-s",
+            "name": "Quattroporte Sport GT S (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "maserati-quattroporte-sport-gt-s-quattroporte-sport-gt-s-2009-4-7l-v8-6at-rwd-440-hp",
+                "generationId": "maserati-quattroporte-sport-gt-s-quattroporte-sport-gt-s-2009",
+                "label": "4.7L V8 6AT RWD (440 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4691,
+                "powerHp": 439,
+                "torqueNm": 490,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maserati-spyder",
+        "makeId": "maserati",
+        "name": "Spyder",
+        "yearStart": 2001,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "maserati-spyder-spyder-2006",
+            "modelId": "maserati-spyder",
+            "name": "Spyder (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "maserati-spyder-spyder-2006-4-2l-gt-v8-6mt-rwd-390-hp",
+                "generationId": "maserati-spyder-spyder-2006",
+                "label": "4.2L GT V8 6MT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 390,
+                "torqueNm": 451,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-spyder-spyder-2006-4-2l-v8-cambiocorsa-6at-rwd-390-hp",
+                "generationId": "maserati-spyder-spyder-2006",
+                "label": "4.2L V8 Cambiocorsa 6AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 390,
+                "torqueNm": 451,
+                "transmission": "6-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maserati-spyder-spyder-2001",
+            "modelId": "maserati-spyder",
+            "name": "Spyder (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "maserati-spyder-spyder-2001-4-2l-v8-cambiocorsa-6at-rwd-390-hp",
+                "generationId": "maserati-spyder-spyder-2001",
+                "label": "4.2L V8 Cambiocorsa 6AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 390,
+                "torqueNm": 451,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "maserati-spyder-spyder-2001-4-2l-v8-gt-6mt-rwd-390-hp",
+                "generationId": "maserati-spyder-spyder-2001",
+                "label": "4.2L V8 GT 6MT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4244,
+                "powerHp": 390,
+                "torqueNm": 451,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

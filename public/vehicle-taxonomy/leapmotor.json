@@ -1,0 +1,44 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "leapmotor",
+    "group": "leapmotor",
+    "name": "Leapmotor",
+    "models": [
+      {
+        "id": "leapmotor-c01",
+        "makeId": "leapmotor",
+        "name": "C01",
+        "yearStart": 2022,
+        "generations": []
+      },
+      {
+        "id": "leapmotor-c10",
+        "makeId": "leapmotor",
+        "name": "C10",
+        "yearStart": 2024,
+        "generations": []
+      },
+      {
+        "id": "leapmotor-c11",
+        "makeId": "leapmotor",
+        "name": "C11",
+        "yearStart": 2021,
+        "generations": []
+      },
+      {
+        "id": "leapmotor-t03",
+        "makeId": "leapmotor",
+        "name": "T03",
+        "yearStart": 2020,
+        "generations": []
+      }
+    ]
+  }
+}

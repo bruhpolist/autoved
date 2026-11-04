@@ -1,0 +1,190 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "maybach",
+    "group": "maybach",
+    "name": "Maybach",
+    "models": [
+      {
+        "id": "maybach-57",
+        "makeId": "maybach",
+        "name": "57",
+        "yearStart": 2002,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "maybach-57-57-2009",
+            "modelId": "maybach-57",
+            "name": "57 (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-57-57-2009-6-0l-v12-biturbo-5at-rwd-640-hp",
+                "generationId": "maybach-57-57-2009",
+                "label": "6.0L V12 Biturbo 5AT RWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 640,
+                "torqueNm": 1001,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maybach-57-57-2006",
+            "modelId": "maybach-57",
+            "name": "57 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-57-57-2006-6-0l-v12-5at-612-hp",
+                "generationId": "maybach-57-57-2006",
+                "label": "6.0L V12 5AT (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 612,
+                "torqueNm": 1000,
+                "transmission": "5-Speed Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maybach-57-57-2002",
+            "modelId": "maybach-57",
+            "name": "57 (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-57-57-2002-5-5l-v12-5at-550-hp",
+                "generationId": "maybach-57-57-2002",
+                "label": "5.5L V12 5AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5513,
+                "powerHp": 550,
+                "torqueNm": 900,
+                "transmission": "5-Speed Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maybach-62",
+        "makeId": "maybach",
+        "name": "62",
+        "yearStart": 2002,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "maybach-62-62-2009",
+            "modelId": "maybach-62",
+            "name": "62 (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-62-62-2009-6-0l-v12-biturbo-5mt-rwd-640-hp",
+                "generationId": "maybach-62-62-2009",
+                "label": "6.0L V12 Biturbo 5MT RWD (640 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 640,
+                "torqueNm": 1001,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maybach-62-62-2006",
+            "modelId": "maybach-62",
+            "name": "62 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-62-62-2006-6-0l-v12-5at-612-hp",
+                "generationId": "maybach-62-62-2006",
+                "label": "6.0L V12 5AT (612 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 612,
+                "torqueNm": 1000,
+                "transmission": "5-Speed Automatic (AMG Speedshift)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "maybach-62-62-2002",
+            "modelId": "maybach-62",
+            "name": "62 (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-62-62-2002-5-5l-v12-5at-550-hp",
+                "generationId": "maybach-62-62-2002",
+                "label": "5.5L V12 5AT (550 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5513,
+                "powerHp": 550,
+                "torqueNm": 900,
+                "transmission": "5-Speed Automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maybach-landaulet",
+        "makeId": "maybach",
+        "name": "Landaulet",
+        "yearStart": 2008,
+        "yearEnd": 2012,
+        "generations": [
+          {
+            "id": "maybach-landaulet-landaulet-2008",
+            "modelId": "maybach-landaulet",
+            "name": "Landaulet (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "maybach-landaulet-landaulet-2008-6-0l-v12-5at-rwd-620-hp",
+                "generationId": "maybach-landaulet-landaulet-2008",
+                "label": "6.0L V12 5AT RWD (620 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 5980,
+                "powerHp": 620,
+                "torqueNm": 1001,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

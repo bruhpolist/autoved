@@ -1,0 +1,48 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "yugo",
+    "group": "yugo",
+    "name": "Yugo",
+    "models": [
+      {
+        "id": "yugo-45",
+        "makeId": "yugo",
+        "name": "45",
+        "yearStart": 1980,
+        "yearEnd": 1992,
+        "generations": []
+      },
+      {
+        "id": "yugo-55",
+        "makeId": "yugo",
+        "name": "55",
+        "yearStart": 1981,
+        "yearEnd": 1992,
+        "generations": []
+      },
+      {
+        "id": "yugo-gv",
+        "makeId": "yugo",
+        "name": "GV",
+        "yearStart": 1985,
+        "yearEnd": 1992,
+        "generations": []
+      },
+      {
+        "id": "yugo-tempo",
+        "makeId": "yugo",
+        "name": "Tempo",
+        "yearStart": 1985,
+        "yearEnd": 2000,
+        "generations": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,3334 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "lexus",
+    "group": "lexus",
+    "name": "Lexus",
+    "models": [
+      {
+        "id": "lexus-ct",
+        "makeId": "lexus",
+        "name": "CT",
+        "yearStart": 2011,
+        "yearEnd": 2022,
+        "generations": [
+          {
+            "id": "lexus-ct-ct-2017",
+            "modelId": "lexus-ct",
+            "name": "CT (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "lexus-ct-ct-2017-200h-136-hp",
+                "generationId": "lexus-ct-ct-2017",
+                "label": "200h (136 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 99,
+                "torqueNm": 142,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ct-ct-2014",
+            "modelId": "lexus-ct",
+            "name": "CT (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lexus-ct-ct-2014-1-8l-e-cvt-136-hp",
+                "generationId": "lexus-ct-ct-2014",
+                "label": "1.8L e-CVT (136 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 99,
+                "torqueNm": 142,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ct-ct-2011",
+            "modelId": "lexus-ct",
+            "name": "CT (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "lexus-ct-ct-2011-200h-f-sport-e-cvt-fwd-99-hp",
+                "generationId": "lexus-ct-ct-2011",
+                "label": "200h F Sport e-CVT FWD (99 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 99,
+                "torqueNm": 142,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-ct-ct-2011-200h-e-cvt-fwd-136-hp",
+                "generationId": "lexus-ct-ct-2011",
+                "label": "200h e-CVT FWD (136 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1798,
+                "powerHp": 99,
+                "torqueNm": 142,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-es",
+        "makeId": "lexus",
+        "name": "ES",
+        "yearStart": 2002,
+        "generations": [
+          {
+            "id": "lexus-es-es-2025",
+            "modelId": "lexus-es",
+            "name": "ES (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "lexus-es-es-2025-300h-cvt-fwd-197-hp",
+                "generationId": "lexus-es-es-2025",
+                "label": "300h CVT FWD (197 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 197,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2025-300h-cvt-fwd-201-hp",
+                "generationId": "lexus-es-es-2025",
+                "label": "300h CVT FWD (201 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 201,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2025-350h-cvt-awd-247-hp",
+                "generationId": "lexus-es-es-2025",
+                "label": "350h CVT AWD (247 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 247,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2025-350h-cvt-fwd-247-hp",
+                "generationId": "lexus-es-es-2025",
+                "label": "350h CVT FWD (247 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 247,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2023",
+            "modelId": "lexus-es",
+            "name": "ES (2023)",
+            "yearStart": 2023,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "lexus-es-es-2023-250-8at-awd-203-hp",
+                "generationId": "lexus-es-es-2023",
+                "label": "250 8AT AWD (203 HP)",
+                "fuelType": "Gasoline",
+                "powerHp": 203
+              },
+              {
+                "id": "lexus-es-es-2023-350-v6-8at-fwd-306-hp",
+                "generationId": "lexus-es-es-2023",
+                "label": "350 V6 8AT FWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 306,
+                "torqueNm": 362,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2023-300h-e-cvt-fwd-215-hp",
+                "generationId": "lexus-es-es-2023",
+                "label": "300h e-CVT FWD (215 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "powerHp": 215
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2021",
+            "modelId": "lexus-es",
+            "name": "ES (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "lexus-es-es-2021-250-8at-awd-203-hp",
+                "generationId": "lexus-es-es-2021",
+                "label": "250 8AT AWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2487,
+                "powerHp": 203,
+                "torqueNm": 249,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2021-350-v6-8at-fwd-306-hp",
+                "generationId": "lexus-es-es-2021",
+                "label": "350 V6 8AT FWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 306.2,
+                "torqueNm": 362,
+                "transmission": "8-speed automatic DCT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2021-300h-e-cvt-fwd-215-hp",
+                "generationId": "lexus-es-es-2021",
+                "label": "300h e-CVT FWD (215 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2487,
+                "powerHp": 176,
+                "torqueNm": 221,
+                "transmission": "e-CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2018",
+            "modelId": "lexus-es",
+            "name": "ES (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "lexus-es-es-2018-250-8at-fwd-215-hp",
+                "generationId": "lexus-es-es-2018",
+                "label": "250 8AT FWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2449,
+                "powerHp": 215,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2018-350-v6-8at-fwd-248-hp",
+                "generationId": "lexus-es-es-2018",
+                "label": "350 V6 8AT FWD (248 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 248.8,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2018-350-f-sport-8at-fwd-302-hp",
+                "generationId": "lexus-es-es-2018",
+                "label": "350 F Sport 8AT FWD (302 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3696,
+                "powerHp": 302,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2018-300h-ecvt-fwd-218-hp",
+                "generationId": "lexus-es-es-2018",
+                "label": "300h eCVT FWD (218 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2487,
+                "powerHp": 178,
+                "torqueNm": 221,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2016",
+            "modelId": "lexus-es",
+            "name": "ES (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "lexus-es-es-2016-350-6at-fwd-268-hp",
+                "generationId": "lexus-es-es-2016",
+                "label": "350 6AT FWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 271.7,
+                "torqueNm": 336,
+                "transmission": "6-speed automatic (ECT-i)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2016-300h-ecvt-fwd-200-hp",
+                "generationId": "lexus-es-es-2016",
+                "label": "300h eCVT FWD (200 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 202.8,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2012",
+            "modelId": "lexus-es",
+            "name": "ES (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "lexus-es-es-2012-250-6at-fwd-184-hp",
+                "generationId": "lexus-es-es-2012",
+                "label": "250 6AT FWD (184 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 184,
+                "torqueNm": 235,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2012-350-6at-fwd-268-hp",
+                "generationId": "lexus-es-es-2012",
+                "label": "350 6AT FWD (268 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3458,
+                "powerHp": 268,
+                "torqueNm": 336,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2012-300h-cvt-fwd-200-hp",
+                "generationId": "lexus-es-es-2012",
+                "label": "300h CVT FWD (200 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 160,
+                "torqueNm": 213,
+                "transmission": "Continuously variable automatic transmission",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2006",
+            "modelId": "lexus-es",
+            "name": "ES (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lexus-es-es-2006-350-6at-276-hp",
+                "generationId": "lexus-es-es-2006",
+                "label": "350 6AT (276 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 276,
+                "torqueNm": 344,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-es-es-2002",
+            "modelId": "lexus-es",
+            "name": "ES (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "lexus-es-es-2002-300-v6-5at-fwd-213-hp",
+                "generationId": "lexus-es-es-2002",
+                "label": "300 V6 5AT FWD (213 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 213,
+                "torqueNm": 299,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-es-es-2002-330-v6-5at-fwd-228-hp",
+                "generationId": "lexus-es-es-2002",
+                "label": "330 V6 5AT FWD (228 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3311,
+                "powerHp": 228,
+                "torqueNm": 325,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-gs",
+        "makeId": "lexus",
+        "name": "GS",
+        "yearStart": 1993,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "lexus-gs-gs-2015",
+            "modelId": "lexus-gs",
+            "name": "GS (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-2015-200t-8at-rwd-244-hp",
+                "generationId": "lexus-gs-gs-2015",
+                "label": "200t 8AT RWD (244 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 244,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2015-350-8at-awd-315-hp",
+                "generationId": "lexus-gs-gs-2015",
+                "label": "350 8AT AWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 315,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2015-350-8at-rwd-315-hp",
+                "generationId": "lexus-gs-gs-2015",
+                "label": "350 8AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 315,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2015-450h-v6-ecvt-rwd-345-hp",
+                "generationId": "lexus-gs-gs-2015",
+                "label": "450h V6 eCVT RWD (345 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 293,
+                "torqueNm": 352,
+                "transmission": "e-CVT",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2015-300h-ecvt-rwd-223-hp",
+                "generationId": "lexus-gs-gs-2015",
+                "label": "300h eCVT RWD (223 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 181,
+                "torqueNm": 221,
+                "transmission": "e-CVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gs-gs-2012",
+            "modelId": "lexus-gs",
+            "name": "GS (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-2012-250-6at-rwd-209-hp",
+                "generationId": "lexus-gs-gs-2012",
+                "label": "250 6AT RWD (209 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2500,
+                "powerHp": 209,
+                "torqueNm": 254,
+                "transmission": "6-speed automatic (ECT-i)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2012-350-awd-6at-310-hp",
+                "generationId": "lexus-gs-gs-2012",
+                "label": "350 AWD 6AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "6-speed automatic (ECT-i)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2012-350-rwd-6at-310-hp",
+                "generationId": "lexus-gs-gs-2012",
+                "label": "350 RWD 6AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "6-speed automatic (ECT-i)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2012-460-8at-rwd-347-hp",
+                "generationId": "lexus-gs-gs-2012",
+                "label": "460 8AT RWD (347 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 347,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic (ECT-i)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2012-300h-ecvt-rwd-223-hp",
+                "generationId": "lexus-gs-gs-2012",
+                "label": "300h eCVT RWD (223 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 181,
+                "torqueNm": 221,
+                "transmission": "eCVT",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2012-450h-ecvt-rwd-345-hp",
+                "generationId": "lexus-gs-gs-2012",
+                "label": "450h eCVT RWD (345 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 290,
+                "torqueNm": 344,
+                "transmission": "eCVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gs-gs-2008",
+            "modelId": "lexus-gs",
+            "name": "GS (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-2008-300-v6-6at-rwd-249-hp",
+                "generationId": "lexus-gs-gs-2008",
+                "label": "300 V6 6AT RWD (249 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 249,
+                "torqueNm": 309,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2008-350-v6-6at-awd-305-hp",
+                "generationId": "lexus-gs-gs-2008",
+                "label": "350 V6 6AT AWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 305,
+                "torqueNm": 367,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2008-350-v6-6at-rwd-305-hp",
+                "generationId": "lexus-gs-gs-2008",
+                "label": "350 V6 6AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 305,
+                "torqueNm": 367,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2008-460-v8-8at-rwd-347-hp",
+                "generationId": "lexus-gs-gs-2008",
+                "label": "460 V8 8AT RWD (347 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 347,
+                "torqueNm": 460,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2008-450h-v6-ecvt-rwd-345-hp",
+                "generationId": "lexus-gs-gs-2008",
+                "label": "450h V6 eCVT RWD (345 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 296,
+                "torqueNm": 367,
+                "transmission": "ECVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gs-gs-2005",
+            "modelId": "lexus-gs",
+            "name": "GS (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-2005-300-v6-6at-rwd-231-hp",
+                "generationId": "lexus-gs-gs-2005",
+                "label": "300 V6 6AT RWD (231 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 231,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2005-300-v6-6at-rwd-249-hp",
+                "generationId": "lexus-gs-gs-2005",
+                "label": "300 V6 6AT RWD (249 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 249,
+                "torqueNm": 300,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2005-350-v6-6at-rwd-315-hp",
+                "generationId": "lexus-gs-gs-2005",
+                "label": "350 V6 6AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 315,
+                "torqueNm": 377,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2005-430-v8-6at-rwd-305-hp",
+                "generationId": "lexus-gs-gs-2005",
+                "label": "430 V8 6AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4292,
+                "powerHp": 282.9,
+                "torqueNm": 417,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2005-430-v8-6at-rwd-283-hp",
+                "generationId": "lexus-gs-gs-2005",
+                "label": "430 V8 6AT RWD (283 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4292,
+                "powerHp": 283,
+                "torqueNm": 417,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2005-350h-v6-cvt-rwd-339-hp",
+                "generationId": "lexus-gs-gs-2005",
+                "label": "350H V6 CVT RWD (339 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 292,
+                "torqueNm": 362,
+                "transmission": "CVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gs-gs-2000",
+            "modelId": "lexus-gs",
+            "name": "GS (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-2000-300-5at-rwd-220-hp",
+                "generationId": "lexus-gs-gs-2000",
+                "label": "300 5AT RWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 220,
+                "torqueNm": 294,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-2000-430-v8-5at-rwd-283-hp",
+                "generationId": "lexus-gs-gs-2000",
+                "label": "430 V8 5AT RWD (283 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4293,
+                "powerHp": 283,
+                "torqueNm": 417,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gs-gs-1997",
+            "modelId": "lexus-gs",
+            "name": "GS (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-1997-300-5at-rwd-222-hp",
+                "generationId": "lexus-gs-gs-1997",
+                "label": "300 5AT RWD (222 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 222,
+                "torqueNm": 298,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-gs-gs-1997-400-v8-5at-rwd-294-hp",
+                "generationId": "lexus-gs-gs-1997",
+                "label": "400 V8 5AT RWD (294 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3969,
+                "powerHp": 294,
+                "torqueNm": 420,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gs-gs-1993",
+            "modelId": "lexus-gs",
+            "name": "GS (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "lexus-gs-gs-1993-300-l6-4at-rwd-212-hp",
+                "generationId": "lexus-gs-gs-1993",
+                "label": "300 L6 4AT RWD (212 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 212,
+                "torqueNm": 275,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-gs-f",
+        "makeId": "lexus",
+        "name": "GS F",
+        "yearStart": 2015,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "lexus-gs-f-gs-f-2015",
+            "modelId": "lexus-gs-f",
+            "name": "GS F (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "lexus-gs-f-gs-f-2015-5-0l-v8-8at-rwd-467-hp",
+                "generationId": "lexus-gs-f-gs-f-2015",
+                "label": "5.0L V8 8AT RWD (467 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 467,
+                "torqueNm": 527,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-gx",
+        "makeId": "lexus",
+        "name": "GX",
+        "yearStart": 2003,
+        "generations": [
+          {
+            "id": "lexus-gx-gx-2023",
+            "modelId": "lexus-gx",
+            "name": "GX (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "lexus-gx-gx-2023-3-5l-v6-10at-354-hp",
+                "generationId": "lexus-gx-gx-2023",
+                "label": "3.5L V6 10AT (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 354,
+                "transmission": "10-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gx-gx-2019",
+            "modelId": "lexus-gx",
+            "name": "GX (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "lexus-gx-gx-2019-4-6l-v8-301-hp",
+                "generationId": "lexus-gx-gx-2019",
+                "label": "4.6L V8 (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 301,
+                "torqueNm": 446,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gx-gx-2013",
+            "modelId": "lexus-gx",
+            "name": "GX (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lexus-gx-gx-2013-4-6-v8-6at-305-hp",
+                "generationId": "lexus-gx-gx-2013",
+                "label": "4.6 V8 6AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4600,
+                "powerHp": 305,
+                "torqueNm": 445,
+                "transmission": "6-speed, Automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gx-gx-2010",
+            "modelId": "lexus-gx",
+            "name": "GX (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lexus-gx-gx-2010-460-6at-305-hp",
+                "generationId": "lexus-gx-gx-2010",
+                "label": "460 6AT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 301,
+                "torqueNm": 446,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-gx-gx-2003",
+            "modelId": "lexus-gx",
+            "name": "GX (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "lexus-gx-gx-2003-470-v8-5at-awd-235-hp",
+                "generationId": "lexus-gx-gx-2003",
+                "label": "470 V8 5AT AWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4664,
+                "powerHp": 235,
+                "torqueNm": 434,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-hs",
+        "makeId": "lexus",
+        "name": "HS",
+        "yearStart": 2009,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "lexus-hs-hs-2009",
+            "modelId": "lexus-hs",
+            "name": "HS (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lexus-hs-hs-2009-2-4l-hybrid-cvt-fwd-190-hp",
+                "generationId": "lexus-hs-hs-2009",
+                "label": "2.4L Hybrid CVT FWD (190 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 150,
+                "torqueNm": 187,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-is",
+        "makeId": "lexus",
+        "name": "IS",
+        "yearStart": 1998,
+        "generations": [
+          {
+            "id": "lexus-is-is-2025",
+            "modelId": "lexus-is",
+            "name": "IS (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "lexus-is-is-2025-3-5l-v6-6at-awd-315-hp",
+                "generationId": "lexus-is-is-2025",
+                "label": "3.5L V6 6AT AWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 315,
+                "torqueNm": 380,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2025-3-5l-v6-8at-rwd-315-hp",
+                "generationId": "lexus-is-is-2025",
+                "label": "3.5L V6 8AT RWD (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 315,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic Sport direct shift",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2025-300h-rwd-e-cvt-220-hp",
+                "generationId": "lexus-is-is-2025",
+                "label": "300h RWD e-CVT (220 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2493,
+                "powerHp": 178,
+                "torqueNm": 211,
+                "transmission": "e-CVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2020",
+            "modelId": "lexus-is",
+            "name": "IS (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "lexus-is-is-2020-2-0l-8at-rwd-241-hp",
+                "generationId": "lexus-is-is-2020",
+                "label": "2.0L 8AT RWD (241 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 241,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2020-f-sport-5-0l-v8-8at-rwd-472-hp",
+                "generationId": "lexus-is-is-2020",
+                "label": "F Sport 5.0L V8 8AT RWD (472 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "powerHp": 472,
+                "torqueNm": 536,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2020-3-5l-v6-8at-awd-260-hp",
+                "generationId": "lexus-is-is-2020",
+                "label": "3.5L V6 8AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1998,
+                "powerHp": 241,
+                "torqueNm": 320,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2020-3-5l-v6-8at-awd-311-hp",
+                "generationId": "lexus-is-is-2020",
+                "label": "3.5L V6 8AT AWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 311,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2020-3-5l-v6-8at-rwd-311-hp",
+                "generationId": "lexus-is-is-2020",
+                "label": "3.5L V6 8AT RWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 311,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2016",
+            "modelId": "lexus-is",
+            "name": "IS (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "lexus-is-is-2016-200t-8at-awd-241-hp",
+                "generationId": "lexus-is-is-2016",
+                "label": "200t 8AT AWD (241 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 244,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2016-200t-8at-rwd-241-hp",
+                "generationId": "lexus-is-is-2016",
+                "label": "200t 8AT RWD (241 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 244,
+                "torqueNm": 350,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2016-300-6at-awd-255-hp",
+                "generationId": "lexus-is-is-2016",
+                "label": "300 6AT AWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3499,
+                "powerHp": 259,
+                "torqueNm": 320,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2016-350-8at-awd-306-hp",
+                "generationId": "lexus-is-is-2016",
+                "label": "350 8AT AWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3499,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2016-350-8at-rwd-306-hp",
+                "generationId": "lexus-is-is-2016",
+                "label": "350 8AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3499,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2016-300h-ecvt-223-hp",
+                "generationId": "lexus-is-is-2016",
+                "label": "300h eCVT (223 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 223,
+                "torqueNm": 221,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2013",
+            "modelId": "lexus-is",
+            "name": "IS (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "lexus-is-is-2013-250-v6-awd-6at-204-hp-us",
+                "generationId": "lexus-is-is-2013",
+                "label": "250 V6 AWD 6AT (204 HP) (US)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 204,
+                "torqueNm": 251,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2013-250-v6-rwd-6at-204-hp-us",
+                "generationId": "lexus-is-is-2013",
+                "label": "250 V6 RWD 6AT (204 HP) (US)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 204,
+                "torqueNm": 251,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2013-250-v6-rwd-6at-207-hp-eu",
+                "generationId": "lexus-is-is-2013",
+                "label": "250 V6 RWD 6AT (207 HP) (EU)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2494,
+                "powerHp": 207,
+                "torqueNm": 249,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2013-350-v6-awd-8at-310-hp",
+                "generationId": "lexus-is-is-2013",
+                "label": "350 V6 AWD 8AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3499,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2013-350-v6-rwd-8at-310-hp",
+                "generationId": "lexus-is-is-2013",
+                "label": "350 V6 RWD 8AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3499,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2013-300h",
+                "generationId": "lexus-is-is-2013",
+                "label": "300h",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 181,
+                "torqueNm": 216,
+                "transmission": "e-CVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2012",
+            "modelId": "lexus-is",
+            "name": "IS (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "lexus-is-is-2012-5-0l-v8-8at-422-hp",
+                "generationId": "lexus-is-is-2012",
+                "label": "5.0L V8 8AT (422 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4965,
+                "powerHp": 422,
+                "torqueNm": 503,
+                "transmission": "8-speed direct shift automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2009",
+            "modelId": "lexus-is",
+            "name": "IS (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lexus-is-is-2009-250-6at-rwd-204-hp",
+                "generationId": "lexus-is-is-2009",
+                "label": "250 6AT RWD (204 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2500,
+                "powerHp": 207,
+                "torqueNm": 251,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2009-350-6at-rwd-306-hp",
+                "generationId": "lexus-is-is-2009",
+                "label": "350 6AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3500,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2008",
+            "modelId": "lexus-is",
+            "name": "IS (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lexus-is-is-2008-5-0l-v8-8at-rwd-423-hp",
+                "generationId": "lexus-is-is-2008",
+                "label": "5.0L V8 8AT RWD (423 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 423,
+                "torqueNm": 505,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2005",
+            "modelId": "lexus-is",
+            "name": "IS (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lexus-is-is-2005-220-d-6mt-rwd-177-hp",
+                "generationId": "lexus-is-is-2005",
+                "label": "220 D 6MT RWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 177,
+                "torqueNm": 400,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2005-250-v6-6mt-rwd-208-hp",
+                "generationId": "lexus-is-is-2005",
+                "label": "250 V6 6MT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2499,
+                "powerHp": 208,
+                "torqueNm": 251,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2005-350-v6-6at-rwd-310-hp",
+                "generationId": "lexus-is-is-2005",
+                "label": "350 V6 6AT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "6-automatic speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-2001",
+            "modelId": "lexus-is",
+            "name": "IS (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "lexus-is-is-2001-200-6mt-rwd-155-hp",
+                "generationId": "lexus-is-is-2001",
+                "label": "200 6MT RWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1988,
+                "powerHp": 155,
+                "torqueNm": 195,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-2001-300-5at-rwd-214-hp",
+                "generationId": "lexus-is-is-2001",
+                "label": "300 5AT RWD (214 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 213,
+                "torqueNm": 288,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-is-is-1998",
+            "modelId": "lexus-is",
+            "name": "IS (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "lexus-is-is-1998-220d-6at-rwd-177-hp",
+                "generationId": "lexus-is-is-1998",
+                "label": "220d 6AT RWD (177 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 177,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-1998-200-6mt-rwd-155-hp",
+                "generationId": "lexus-is-is-1998",
+                "label": "200 6MT RWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1988,
+                "powerHp": 155,
+                "torqueNm": 195,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-1998-250-6at-rwd-207-hp",
+                "generationId": "lexus-is-is-1998",
+                "label": "250 6AT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 207,
+                "torqueNm": 252,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-1998-250-6mt-rwd-207-hp",
+                "generationId": "lexus-is-is-1998",
+                "label": "250 6MT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2231,
+                "powerHp": 207,
+                "torqueNm": 252,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-is-is-1998-300-5at-rwd-215-hp",
+                "generationId": "lexus-is-is-1998",
+                "label": "300 5AT RWD (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 213,
+                "torqueNm": 288,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-lbx",
+        "makeId": "lexus",
+        "name": "LBX",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "lexus-lbx-lbx-2023",
+            "modelId": "lexus-lbx",
+            "name": "LBX (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "lexus-lbx-lbx-2023-morizo-rr-1-6l-6mt-awd-304-hp",
+                "generationId": "lexus-lbx-lbx-2023",
+                "label": "Morizo RR 1.6L 6MT AWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1618,
+                "powerHp": 304,
+                "torqueNm": 400,
+                "transmission": "6-manual speed iMT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-lbx-lbx-2023-morizo-rr-1-6l-8at-awd-304-hp",
+                "generationId": "lexus-lbx-lbx-2023",
+                "label": "Morizo RR 1.6L 8AT AWD (304 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1618,
+                "powerHp": 304,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic Direct shift",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-lbx-lbx-2023-1-5l-e-four-e-cvt-awd-136-hp",
+                "generationId": "lexus-lbx-lbx-2023",
+                "label": "1.5L E-Four e-CVT AWD (136 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1490,
+                "powerHp": 91,
+                "torqueNm": 120,
+                "transmission": "e-CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-lbx-lbx-2023-1-5l-e-cvt-fwd-136-hp",
+                "generationId": "lexus-lbx-lbx-2023",
+                "label": "1.5L e-CVT FWD (136 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1490,
+                "powerHp": 91,
+                "torqueNm": 120,
+                "transmission": "e-CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-lc",
+        "makeId": "lexus",
+        "name": "LC",
+        "yearStart": 2016,
+        "generations": [
+          {
+            "id": "lexus-lc-lc-2021",
+            "modelId": "lexus-lc",
+            "name": "LC (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "lexus-lc-lc-2021-5-0l-v8-10at-rwd-471-hp",
+                "generationId": "lexus-lc-lc-2021",
+                "label": "5.0L V8 10AT RWD (471 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4998,
+                "powerHp": 471,
+                "torqueNm": 540,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-lc-lc-2016",
+            "modelId": "lexus-lc",
+            "name": "LC (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "lexus-lc-lc-2016-500-v8-10at-rwd-475-hp",
+                "generationId": "lexus-lc-lc-2016",
+                "label": "500 V8 10AT RWD (475 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4968,
+                "powerHp": 475,
+                "torqueNm": 530,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-lc-lc-2016-500h-ecvt-4at-rwd-360-hp",
+                "generationId": "lexus-lc-lc-2016",
+                "label": "500h eCVT+4AT RWD (360 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 300,
+                "torqueNm": 348,
+                "transmission": "eCVT+4AT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-lfa",
+        "makeId": "lexus",
+        "name": "LFA",
+        "yearStart": 2010,
+        "yearEnd": 2013,
+        "generations": [
+          {
+            "id": "lexus-lfa-lfa-2010",
+            "modelId": "lexus-lfa",
+            "name": "LFA (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "lexus-lfa-lfa-2010-4-8l-v10-6at-rwd-560-hp",
+                "generationId": "lexus-lfa-lfa-2010",
+                "label": "4.8L V10 6AT RWD (560 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 10,
+                "displacementCc": 4805,
+                "powerHp": 560,
+                "torqueNm": 480,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-lm",
+        "makeId": "lexus",
+        "name": "LM",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "lexus-lm-lm-2023",
+            "modelId": "lexus-lm",
+            "name": "LM (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "lexus-lm-lm-2023-2-5l-awd-250-hp",
+                "generationId": "lexus-lm-lm-2023",
+                "label": "2.5L AWD (250 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2487,
+                "powerHp": 250,
+                "torqueNm": 239,
+                "transmission": "Hybrid transaxle",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-ls",
+        "makeId": "lexus",
+        "name": "LS",
+        "yearStart": 1989,
+        "generations": [
+          {
+            "id": "lexus-ls-ls-2020",
+            "modelId": "lexus-ls",
+            "name": "LS (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2020-500-3-5l-v6-10at-awd-416-hp",
+                "generationId": "lexus-ls-ls-2020",
+                "label": "500 3.5L V6 10AT AWD (416 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3455,
+                "powerHp": 416,
+                "torqueNm": 599,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2020-500-3-5l-v6-10at-rwd-416-hp",
+                "generationId": "lexus-ls-ls-2020",
+                "label": "500 3.5L V6 10AT RWD (416 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3455,
+                "powerHp": 416,
+                "torqueNm": 599,
+                "transmission": "10-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-2017",
+            "modelId": "lexus-ls",
+            "name": "LS (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2017-3-5l-v6-10at-416-hp-awd",
+                "generationId": "lexus-ls-ls-2017",
+                "label": "3.5L V6 10AT (416 HP) AWD",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 416,
+                "torqueNm": 599,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2017-3-5l-v6-10at-416-hp-rwd",
+                "generationId": "lexus-ls-ls-2017",
+                "label": "3.5L V6 10AT (416 HP) RWD",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 416,
+                "torqueNm": 599,
+                "transmission": "10-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2017-500h-v6-4at-awd-369-hp",
+                "generationId": "lexus-ls-ls-2017",
+                "label": "500h V6 4AT AWD (369 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 299,
+                "torqueNm": 350,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2017-500h-v6-4at-354-hp-awd",
+                "generationId": "lexus-ls-ls-2017",
+                "label": "500h V6 4AT (354 HP) AWD",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 354,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2017-500h-v6-4at-354-hp-rwd",
+                "generationId": "lexus-ls-ls-2017",
+                "label": "500h V6 4AT (354 HP) RWD",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 354,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-2012",
+            "modelId": "lexus-ls",
+            "name": "LS (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2012-460-f-v8-sport-awd-360-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "460 F V8 SPORT AWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 360,
+                "torqueNm": 470,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2012-460-l-v8-8at-awd-360-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "460 L V8 8AT AWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 360,
+                "torqueNm": 470,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2012-460-v8-8at-awd-360-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "460 V8 8AT AWD (360 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 360,
+                "torqueNm": 470,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2012-460-f-sport-8at-rwd-390-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "460 F SPORT 8AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 390,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2012-460-l-v8-8at-rwd-390-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "460 L V8 8AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 390,
+                "torqueNm": 500,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2012-460-v8-8at-rwd-390-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "460 V8 8AT RWD (390 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 390,
+                "torqueNm": 500,
+                "transmission": "Eight-speed sequential-shift automatic Electronically Controlled Transmission with intelligence (ECT-i)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2012-600h-l-cvt-awd-445-hp",
+                "generationId": "lexus-ls-ls-2012",
+                "label": "600h L CVT AWD (445 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 394,
+                "torqueNm": 522,
+                "transmission": "lectronically controlled Continuously Variable Transmission (ECVT) with two-speed reduction and Snow mode",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-2009",
+            "modelId": "lexus-ls",
+            "name": "LS (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2009-460-8at-rwd-380-hp",
+                "generationId": "lexus-ls-ls-2009",
+                "label": "460 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 379,
+                "torqueNm": 498,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2009-460-long-8at-rwd-380-hp",
+                "generationId": "lexus-ls-ls-2009",
+                "label": "460 Long 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 379,
+                "torqueNm": 498,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2009-600h-ecvt-awd-445-hp",
+                "generationId": "lexus-ls-ls-2009",
+                "label": "600h eCVT AWD (445 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 394,
+                "torqueNm": 521,
+                "transmission": "ECVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2009-600h-long-ecvt-awd-445-hp",
+                "generationId": "lexus-ls-ls-2009",
+                "label": "600h Long eCVT AWD (445 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 394,
+                "torqueNm": 521,
+                "transmission": "ECVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-2006",
+            "modelId": "lexus-ls",
+            "name": "LS (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2006-460-lwb-v8-8at-rwd-380-hp",
+                "generationId": "lexus-ls-ls-2006",
+                "label": "460 (LWB) V8 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 381,
+                "torqueNm": 493,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2006-460-v8-8at-rwd-380-hp",
+                "generationId": "lexus-ls-ls-2006",
+                "label": "460 V8 8AT RWD (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4608,
+                "powerHp": 381,
+                "torqueNm": 493,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2006-600h-lwb-v8-8at-rwd-445-hp",
+                "generationId": "lexus-ls-ls-2006",
+                "label": "600h (LWB) V8 8AT RWD (445 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 394,
+                "torqueNm": 521,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-ls-ls-2006-600h-v8-8at-rwd-445-hp",
+                "generationId": "lexus-ls-ls-2006",
+                "label": "600h V8 8AT RWD (445 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 394,
+                "torqueNm": 521,
+                "transmission": "8-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-2003",
+            "modelId": "lexus-ls",
+            "name": "LS (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2003-430-6at-242-hp",
+                "generationId": "lexus-ls-ls-2003",
+                "label": "430 6AT (242 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4293,
+                "powerHp": 282,
+                "torqueNm": 417,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-2000",
+            "modelId": "lexus-ls",
+            "name": "LS (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-2000-430-v8-5at-281-hp",
+                "generationId": "lexus-ls-ls-2000",
+                "label": "430 V8 5AT (281 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4293,
+                "powerHp": 281,
+                "torqueNm": 417,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-1997",
+            "modelId": "lexus-ls",
+            "name": "LS (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-1997-400-v8-5at-284-hp",
+                "generationId": "lexus-ls-ls-1997",
+                "label": "400 V8 5AT (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3969,
+                "powerHp": 284,
+                "torqueNm": 398,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-1995",
+            "modelId": "lexus-ls",
+            "name": "LS (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-1995-400-v8-4at-264-hp",
+                "generationId": "lexus-ls-ls-1995",
+                "label": "400 V8 4AT (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3969,
+                "powerHp": 264,
+                "torqueNm": 365,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ls-ls-1989",
+            "modelId": "lexus-ls",
+            "name": "LS (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "lexus-ls-ls-1989-400-4at-v8-245-hp",
+                "generationId": "lexus-ls-ls-1989",
+                "label": "400 4AT V8 (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3969,
+                "powerHp": 245,
+                "torqueNm": 350,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-lx",
+        "makeId": "lexus",
+        "name": "LX",
+        "yearStart": 1996,
+        "generations": [
+          {
+            "id": "lexus-lx-lx-2021",
+            "modelId": "lexus-lx",
+            "name": "LX (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "lexus-lx-lx-2021-3-3l-v6-10at-295-hp",
+                "generationId": "lexus-lx-lx-2021",
+                "label": "3.3L V6 10AT (295 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 6,
+                "powerHp": 295,
+                "torqueNm": 700,
+                "transmission": "10-speed automatic"
+              },
+              {
+                "id": "lexus-lx-lx-2021-3-5l-v6-10at-409-hp",
+                "generationId": "lexus-lx-lx-2021",
+                "label": "3.5L V6 10AT (409 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 409,
+                "torqueNm": 649,
+                "transmission": "10-speed automatic"
+              }
+            ]
+          },
+          {
+            "id": "lexus-lx-lx-2015",
+            "modelId": "lexus-lx",
+            "name": "LX (2015)",
+            "yearStart": 2015,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "lexus-lx-lx-2015-450d-6at-awd-272-hp",
+                "generationId": "lexus-lx-lx-2015",
+                "label": "450d 6AT AWD (272 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 8,
+                "displacementCc": 4461,
+                "powerHp": 272,
+                "torqueNm": 650,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-lx-lx-2015-570-8at-awd-367-hp",
+                "generationId": "lexus-lx-lx-2015",
+                "label": "570 8AT AWD (367 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5663,
+                "powerHp": 367,
+                "torqueNm": 530,
+                "transmission": "8-speed automatic (ECT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-lx-lx-2015-570-8at-awd-383-hp",
+                "generationId": "lexus-lx-lx-2015",
+                "label": "570 8AT AWD (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5663,
+                "powerHp": 388,
+                "torqueNm": 546,
+                "transmission": "8-speed automatic (ECT)",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-lx-lx-2012",
+            "modelId": "lexus-lx",
+            "name": "LX (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "lexus-lx-lx-2012-570-v8-6at-awd-383-hp",
+                "generationId": "lexus-lx-lx-2012",
+                "label": "570 V8 6AT AWD (383 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5663,
+                "powerHp": 388.3,
+                "torqueNm": 546,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-lx-lx-2008",
+            "modelId": "lexus-lx",
+            "name": "LX (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lexus-lx-lx-2008-570-6at-380-hp",
+                "generationId": "lexus-lx-lx-2008",
+                "label": "570 6AT (380 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5663,
+                "powerHp": 383,
+                "torqueNm": 546,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-lx-lx-1997",
+            "modelId": "lexus-lx",
+            "name": "LX (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "lexus-lx-lx-1997-470-v8-4at-235-hp",
+                "generationId": "lexus-lx-lx-1997",
+                "label": "470 V8 4AT (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4664,
+                "powerHp": 235,
+                "torqueNm": 422,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-lx-lx-1996",
+            "modelId": "lexus-lx",
+            "name": "LX (1996)",
+            "yearStart": 1996,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "lexus-lx-lx-1996-450-v8-5mt-215-hp",
+                "generationId": "lexus-lx-lx-1996",
+                "label": "450 V8 5MT (215 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4477,
+                "powerHp": 215,
+                "torqueNm": 373,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-nx",
+        "makeId": "lexus",
+        "name": "NX",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "lexus-nx-nx-2026",
+            "modelId": "lexus-nx",
+            "name": "NX (2026)",
+            "yearStart": 2026,
+            "engines": []
+          },
+          {
+            "id": "lexus-nx-nx-2021",
+            "modelId": "lexus-nx",
+            "name": "NX (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2026,
+            "engines": [
+              {
+                "id": "lexus-nx-nx-2021-250-2-5l-8at-awd-203-hp",
+                "generationId": "lexus-nx-nx-2021",
+                "label": "250 2.5L 8AT AWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 203,
+                "torqueNm": 249,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2021-250-2-5l-8at-fwd-203-hp",
+                "generationId": "lexus-nx-nx-2021",
+                "label": "250 2.5L 8AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 203,
+                "torqueNm": 249,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2021-350-2-4l-8at-awd-275-hp",
+                "generationId": "lexus-nx-nx-2021",
+                "label": "350 2.4L 8AT AWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 275,
+                "torqueNm": 430,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2021-350h-2-5l-cvt-awd-239-hp",
+                "generationId": "lexus-nx-nx-2021",
+                "label": "350h 2.5L CVT AWD (239 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 239,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2021-450h-2-5l-cvt-awd-302-hp",
+                "generationId": "lexus-nx-nx-2021",
+                "label": "450h+ 2.5L CVT AWD (302 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 302,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-nx-nx-2017",
+            "modelId": "lexus-nx",
+            "name": "NX (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "lexus-nx-nx-2017-300-6at-awd-235-hp",
+                "generationId": "lexus-nx-nx-2017",
+                "label": "300 6AT AWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 238,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2017-300-6at-fwd-235-hp",
+                "generationId": "lexus-nx-nx-2017",
+                "label": "300 6AT FWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 238,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2017-300h-ecvt-awd-197-hp",
+                "generationId": "lexus-nx-nx-2017",
+                "label": "300h eCVT AWD (197 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 155,
+                "torqueNm": 210,
+                "transmission": "eCVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2017-300h-ecvt-fwd-197-hp",
+                "generationId": "lexus-nx-nx-2017",
+                "label": "300h eCVT FWD (197 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 155,
+                "torqueNm": 210,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-nx-nx-2014",
+            "modelId": "lexus-nx",
+            "name": "NX (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "lexus-nx-nx-2014-200t-6at-awd-238-hp",
+                "generationId": "lexus-nx-nx-2014",
+                "label": "200t 6AT AWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 238,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2014-200t-6at-fwd-238-hp",
+                "generationId": "lexus-nx-nx-2014",
+                "label": "200t 6AT FWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1999,
+                "powerHp": 238,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2014-300h-cvt-awd-197-hp",
+                "generationId": "lexus-nx-nx-2014",
+                "label": "300h CVT AWD (197 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 155,
+                "torqueNm": 210,
+                "transmission": "e-CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-nx-nx-2014-300h-cvt-fwd-197-hp",
+                "generationId": "lexus-nx-nx-2014",
+                "label": "300h CVT FWD (197 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 155,
+                "torqueNm": 210,
+                "transmission": "e-CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-rc",
+        "makeId": "lexus",
+        "name": "RC",
+        "yearStart": 2014,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "lexus-rc-rc-2018",
+            "modelId": "lexus-rc",
+            "name": "RC (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "lexus-rc-rc-2018-350-v6-8at-awd-311-hp",
+                "generationId": "lexus-rc-rc-2018",
+                "label": "350 V6 8AT AWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 311,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rc-rc-2018-350-v6-8at-rwd-311-hp",
+                "generationId": "lexus-rc-rc-2018",
+                "label": "350 V6 8AT RWD (311 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 311,
+                "torqueNm": 380,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-rc-rc-2018-5-0l-v8-8at-rwd-467-hp",
+                "generationId": "lexus-rc-rc-2018",
+                "label": "5.0L V8 8AT RWD (467 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 467,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-rc-rc-2018-300h-cvt-rwd-223-hp",
+                "generationId": "lexus-rc-rc-2018",
+                "label": "300h CVT RWD (223 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2494,
+                "powerHp": 185,
+                "torqueNm": 221,
+                "transmission": "CVT",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rc-rc-2014",
+            "modelId": "lexus-rc",
+            "name": "RC (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "lexus-rc-rc-2014-350-3-5l-v6-8at-awd-310-hp",
+                "generationId": "lexus-rc-rc-2014",
+                "label": "350 3.5L V6 8AT AWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rc-rc-2014-350-3-5l-v6-8at-rwd-310-hp",
+                "generationId": "lexus-rc-rc-2014",
+                "label": "350 3.5L V6 8AT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 310,
+                "torqueNm": 376,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-rc-rc-2014-5-0l-v8-6at-rwd-477-hp",
+                "generationId": "lexus-rc-rc-2014",
+                "label": "5.0L V8 6AT RWD (477 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 477,
+                "torqueNm": 530,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-rc-f",
+        "makeId": "lexus",
+        "name": "RC F",
+        "yearStart": 2014,
+        "yearEnd": 2025,
+        "generations": [
+          {
+            "id": "lexus-rc-f-rc-f-2014",
+            "modelId": "lexus-rc-f",
+            "name": "RC F (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "lexus-rc-f-rc-f-2014-5-0-v8-8at-467-hp",
+                "generationId": "lexus-rc-f-rc-f-2014",
+                "label": "5.0 V8 8AT (467 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4969,
+                "powerHp": 467,
+                "torqueNm": 530,
+                "transmission": "8-speed direct shift automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-rx",
+        "makeId": "lexus",
+        "name": "RX",
+        "yearStart": 1998,
+        "generations": [
+          {
+            "id": "lexus-rx-rx-2022",
+            "modelId": "lexus-rx",
+            "name": "RX (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-2022-350-2-4l-8at-awd-279-hp",
+                "generationId": "lexus-rx-rx-2022",
+                "label": "350 2.4L 8AT AWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 279,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2022-350h-2-5l-cvt-awd-245-hp",
+                "generationId": "lexus-rx-rx-2022",
+                "label": "350h 2.5L CVT AWD (245 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 245,
+                "transmission": "Hybrid transaxle CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2022-450h-2-5l-phev-cvt-awd-306-hp",
+                "generationId": "lexus-rx-rx-2022",
+                "label": "450h+ 2.5L PHEV CVT AWD (306 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 245,
+                "transmission": "Hybrid transaxle CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2022-500h-2-4l-6at-awd-371-hp",
+                "generationId": "lexus-rx-rx-2022",
+                "label": "500h 2.4L 6AT AWD (371 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 371,
+                "transmission": "6-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rx-rx-2019",
+            "modelId": "lexus-rx",
+            "name": "RX (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-2019-350l-3-5l-v6-8at-awd-290-hp",
+                "generationId": "lexus-rx-rx-2019",
+                "label": "350L 3.5L V6 8AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 290,
+                "torqueNm": 357,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2019-350-3-5l-v6-8at-awd-295-hp",
+                "generationId": "lexus-rx-rx-2019",
+                "label": "350 3.5L V6 8AT AWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 295,
+                "torqueNm": 362,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2019-350-3-5l-v6-8at-fwd-295-hp",
+                "generationId": "lexus-rx-rx-2019",
+                "label": "350 3.5L V6 8AT FWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 295,
+                "torqueNm": 362,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2019-450h-ecvt-awd-308-hp",
+                "generationId": "lexus-rx-rx-2019",
+                "label": "450h eCVT AWD (308 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 308,
+                "torqueNm": 363,
+                "transmission": "e-CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rx-rx-2016",
+            "modelId": "lexus-rx",
+            "name": "RX (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-2016-200t-6at-awd-238-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "200t 6AT AWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 238,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-200t-6at-fwd-238-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "200t 6AT FWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 238,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-3-5l-v6-8at-awd-290-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "3.5L V6 8AT AWD (290 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 290,
+                "torqueNm": 363,
+                "transmission": "8-automatic speed, e-CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-350-v6-8at-awd-295-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "350 V6 8AT AWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 299,
+                "torqueNm": 363,
+                "transmission": "8-speed automatic (ECT)",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-350-v6-8at-fwd-295-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "350 V6 8AT FWD (295 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 299,
+                "torqueNm": 363,
+                "transmission": "8-speed automatic (ECT)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-450h-v6-ecvt-awd-313-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "450h V6 eCVT AWD (313 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 263,
+                "torqueNm": 335,
+                "transmission": "e-CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-450h-v6-ecvt-fwd-313-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "450h V6 eCVT FWD (313 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 263,
+                "torqueNm": 335,
+                "transmission": "e-CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2016-450h-v6-ecvt-awd-308-hp",
+                "generationId": "lexus-rx-rx-2016",
+                "label": "450h V6 eCVT AWD (308 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 308,
+                "torqueNm": 363,
+                "transmission": "8-automatic speed, e-CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rx-rx-2012",
+            "modelId": "lexus-rx",
+            "name": "RX (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-2012-270-fwd-6at-188-hp",
+                "generationId": "lexus-rx-rx-2012",
+                "label": "270 FWD 6AT (188 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2671,
+                "powerHp": 188,
+                "torqueNm": 252,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2012-350-awd-6at-273-hp",
+                "generationId": "lexus-rx-rx-2012",
+                "label": "350 AWD 6AT (273 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 273,
+                "torqueNm": 336,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2012-350-f-sport-awd-8at-273-hp",
+                "generationId": "lexus-rx-rx-2012",
+                "label": "350 F SPORT AWD 8AT (273 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 273,
+                "torqueNm": 336,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2012-350-fwd-6at-273-hp",
+                "generationId": "lexus-rx-rx-2012",
+                "label": "350 FWD 6AT (273 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 273,
+                "torqueNm": 336,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2012-450h-v6-awd-cvt-299-hp",
+                "generationId": "lexus-rx-rx-2012",
+                "label": "450h V6 AWD CVT (299 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 249,
+                "torqueNm": 317,
+                "transmission": "eCVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2012-450h-v6-fwd-cvt-299-hp",
+                "generationId": "lexus-rx-rx-2012",
+                "label": "450h V6 FWD CVT (299 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 249,
+                "torqueNm": 317,
+                "transmission": "eCVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rx-rx-2008",
+            "modelId": "lexus-rx",
+            "name": "RX (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-2008-350-6at-awd-277-hp",
+                "generationId": "lexus-rx-rx-2008",
+                "label": "350 6AT AWD (277 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 277,
+                "torqueNm": 348,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2008-350-6at-fwd-277-hp",
+                "generationId": "lexus-rx-rx-2008",
+                "label": "350 6AT FWD (277 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 277,
+                "torqueNm": 346,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2008-450h-cvt-awd-299-hp",
+                "generationId": "lexus-rx-rx-2008",
+                "label": "450h CVT AWD (299 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 249,
+                "torqueNm": 317,
+                "transmission": "eCVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2008-450h-cvt-fwd-299-hp",
+                "generationId": "lexus-rx-rx-2008",
+                "label": "450h CVT FWD (299 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 249,
+                "torqueNm": 317,
+                "transmission": "eCVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rx-rx-2004",
+            "modelId": "lexus-rx",
+            "name": "RX (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-2004-300-v6-5at-fwd-204-hp",
+                "generationId": "lexus-rx-rx-2004",
+                "label": "300 V6 5AT FWD (204 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 204,
+                "torqueNm": 283,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2004-330-v6-5at-fwd-223-hp",
+                "generationId": "lexus-rx-rx-2004",
+                "label": "330 V6 5AT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3309,
+                "powerHp": 226,
+                "torqueNm": 323,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2004-350-v6-5at-awd-272-hp",
+                "generationId": "lexus-rx-rx-2004",
+                "label": "350 V6 5AT AWD (272 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 275,
+                "torqueNm": 342,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2004-400h-v6-cvt-awd-210-hp",
+                "generationId": "lexus-rx-rx-2004",
+                "label": "400h V6 CVT AWD (210 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3311,
+                "powerHp": 210,
+                "torqueNm": 287,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-2004-400h-v6-cvt-fwd-210-hp",
+                "generationId": "lexus-rx-rx-2004",
+                "label": "400h V6 CVT FWD (210 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 6,
+                "displacementCc": 3456,
+                "powerHp": 270,
+                "torqueNm": 342,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rx-rx-1998",
+            "modelId": "lexus-rx",
+            "name": "RX (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "lexus-rx-rx-1998-300-4at-fwd-240-hp",
+                "generationId": "lexus-rx-rx-1998",
+                "label": "300 4AT FWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 221,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-rx-rx-1998-300-v6-4at-awd-220-hp",
+                "generationId": "lexus-rx-rx-1998",
+                "label": "300 V6 4AT AWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2995,
+                "powerHp": 220,
+                "torqueNm": 304,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-rz",
+        "makeId": "lexus",
+        "name": "RZ",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "lexus-rz-rz-2025",
+            "modelId": "lexus-rz",
+            "name": "RZ (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "lexus-rz-rz-2025-77-kwh-awd-408-hp",
+                "generationId": "lexus-rz-rz-2025",
+                "label": "77 KWh AWD (408 HP)",
+                "fuelType": "Electric",
+                "powerHp": 408,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-rz-rz-2022",
+            "modelId": "lexus-rz",
+            "name": "RZ (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "lexus-rz-rz-2022-450e-71-4-kwh-331-hp",
+                "generationId": "lexus-rz-rz-2022",
+                "label": "450e 71.4 KWh (331 HP)",
+                "fuelType": "Electric",
+                "powerHp": 313,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-sc",
+        "makeId": "lexus",
+        "name": "SC",
+        "yearStart": 1991,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "lexus-sc-sc-2005",
+            "modelId": "lexus-sc",
+            "name": "SC (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "lexus-sc-sc-2005-4-3l-v8-6at-rwd-288-hp",
+                "generationId": "lexus-sc-sc-2005",
+                "label": "4.3L V8 6AT RWD (288 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4293,
+                "powerHp": 286,
+                "torqueNm": 419,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-sc-sc-2001",
+            "modelId": "lexus-sc",
+            "name": "SC (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "lexus-sc-sc-2001-430-v8-5at-286-hp",
+                "generationId": "lexus-sc-sc-2001",
+                "label": "430 V8 5AT (286 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4293,
+                "powerHp": 286,
+                "torqueNm": 419,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-sc-sc-1991",
+            "modelId": "lexus-sc",
+            "name": "SC (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "lexus-sc-sc-1991-300-5mt-rwd-228-hp",
+                "generationId": "lexus-sc-sc-1991",
+                "label": "300 5MT RWD (228 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2997,
+                "powerHp": 228,
+                "torqueNm": 285,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-sc-sc-1991-400-v8-4at-rwd-254-hp",
+                "generationId": "lexus-sc-sc-1991",
+                "label": "400 V8 4AT RWD (254 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3969,
+                "powerHp": 254,
+                "torqueNm": 353,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "lexus-sc-sc-1991-400-v8-4at-rwd-264-hp",
+                "generationId": "lexus-sc-sc-1991",
+                "label": "400 V8 4AT RWD (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3969,
+                "powerHp": 264,
+                "torqueNm": 370,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-tx",
+        "makeId": "lexus",
+        "name": "TX",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "lexus-tx-tx-2023",
+            "modelId": "lexus-tx",
+            "name": "TX (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "lexus-tx-tx-2023-350-2-4l-8at-awd-275-hp",
+                "generationId": "lexus-tx-tx-2023",
+                "label": "350 2.4L 8AT AWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 275,
+                "torqueNm": 430,
+                "transmission": "8-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-tx-tx-2023-350-2-4l-8at-fwd-275-hp",
+                "generationId": "lexus-tx-tx-2023",
+                "label": "350 2.4L 8AT FWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 275,
+                "torqueNm": 430,
+                "transmission": "8-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-tx-tx-2023-500h-2-4l-6at-awd-366-hp",
+                "generationId": "lexus-tx-tx-2023",
+                "label": "500h 2.4L 6AT AWD (366 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "powerHp": 366,
+                "torqueNm": 555,
+                "transmission": "6-automatic speed",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-tx-tx-2023-550h-3-5l-v6-cvt-awd-406-hp",
+                "generationId": "lexus-tx-tx-2023",
+                "label": "550h+ 3.5L V6 CVT AWD (406 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 6,
+                "powerHp": 406,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-tz",
+        "makeId": "lexus",
+        "name": "TZ",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "lexus-tz-tz-2026",
+            "modelId": "lexus-tz",
+            "name": "TZ (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "lexus-tz-tz-2026-95-82-kwh-awd-408-hp",
+                "generationId": "lexus-tz-tz-2026",
+                "label": "95.82 kWh AWD (408 HP)",
+                "fuelType": "Electric",
+                "powerHp": 408,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lexus-ux",
+        "makeId": "lexus",
+        "name": "UX",
+        "yearStart": 2018,
+        "yearEnd": 2023,
+        "generations": [
+          {
+            "id": "lexus-ux-ux-2020",
+            "modelId": "lexus-ux",
+            "name": "UX (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2022,
+            "engines": [
+              {
+                "id": "lexus-ux-ux-2020-54-3-kwh-204-hp",
+                "generationId": "lexus-ux-ux-2020",
+                "label": "54.3 KWh (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "transmission": "Single speed automayic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "lexus-ux-ux-2018",
+            "modelId": "lexus-ux",
+            "name": "UX (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "lexus-ux-ux-2018-300e-150-kw-204-hp",
+                "generationId": "lexus-ux-ux-2018",
+                "label": "300e 150 Kw (204 HP)",
+                "fuelType": "Electric",
+                "cylinders": 4,
+                "powerHp": 203.9,
+                "torqueNm": 300,
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "lexus-ux-ux-2018-200-2-0l-cvt-fwd-169-hp",
+                "generationId": "lexus-ux-ux-2018",
+                "label": "200 2.0L CVT FWD (169 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1987,
+                "powerHp": 169,
+                "torqueNm": 205,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "lexus-ux-ux-2018-250h-2-0l-cvt-awd-181-hp",
+                "generationId": "lexus-ux-ux-2018",
+                "label": "250h 2.0L CVT AWD (181 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1987,
+                "powerHp": 181,
+                "transmission": "CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

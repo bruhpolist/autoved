@@ -1,0 +1,256 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "xpeng",
+    "group": "xpeng",
+    "name": "XPeng",
+    "models": [
+      {
+        "id": "xpeng-g3",
+        "makeId": "xpeng",
+        "name": "G3",
+        "yearStart": 2018,
+        "generations": [
+          {
+            "id": "xpeng-g3-g3-2021",
+            "modelId": "xpeng-g3",
+            "name": "G3 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "xpeng-g3-g3-2021-460-55-kwh-fwd-197-hp",
+                "generationId": "xpeng-g3-g3-2021",
+                "label": "460 55 KWh FWD (197 HP)",
+                "fuelType": "Electric",
+                "powerHp": 197,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "xpeng-g3-g3-2021-520-66-kwh-fwd-197-hp",
+                "generationId": "xpeng-g3-g3-2021",
+                "label": "520 66 kWh FWD (197 HP)",
+                "fuelType": "Electric",
+                "powerHp": 197,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "xpeng-g3-g3-2018",
+            "modelId": "xpeng-g3",
+            "name": "G3 (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "xpeng-g3-g3-2018-47-1-kwh-fwd-197-hp",
+                "generationId": "xpeng-g3-g3-2018",
+                "label": "47.1 KWh FWD (197 HP)",
+                "fuelType": "Electric",
+                "powerHp": 197,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "xpeng-g3-g3-2018-47-6-kwh-fwd-197-hp",
+                "generationId": "xpeng-g3-g3-2018",
+                "label": "47.6 kWh FWD (197 HP)",
+                "fuelType": "Electric",
+                "powerHp": 197,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "xpeng-g6",
+        "makeId": "xpeng",
+        "name": "G6",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "xpeng-g6-g6-2023",
+            "modelId": "xpeng-g6",
+            "name": "G6 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "xpeng-g6-g6-2023-single-motor-rwd-296-hp",
+                "generationId": "xpeng-g6-g6-2023",
+                "label": "Single motor RWD (296 HP)",
+                "fuelType": "Electric",
+                "powerHp": 296,
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "xpeng-g6-g6-2023-dual-motor-awd-480-hp",
+                "generationId": "xpeng-g6-g6-2023",
+                "label": "Dual-Motor AWD (480 HP)",
+                "fuelType": "Electric",
+                "powerHp": 480,
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "xpeng-g9",
+        "makeId": "xpeng",
+        "name": "G9",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "xpeng-g9-g9-2021",
+            "modelId": "xpeng-g9",
+            "name": "G9 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "xpeng-g9-g9-2021-long-range-98-kwh-rwd-313-hp",
+                "generationId": "xpeng-g9-g9-2021",
+                "label": "Long Range 98 kWh RWD (313 HP)",
+                "fuelType": "Electric",
+                "powerHp": 313,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "xpeng-g9-g9-2021-standard-78-2-kwh-rwd-313-hp",
+                "generationId": "xpeng-g9-g9-2021",
+                "label": "Standard 78.2 kWh RWD (313 HP)",
+                "fuelType": "Electric",
+                "powerHp": 313,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "xpeng-g9-g9-2021-performance-98-kwh-awd-551-hp",
+                "generationId": "xpeng-g9-g9-2021",
+                "label": "Performance 98 kWh AWD (551 HP)",
+                "fuelType": "Electric",
+                "powerHp": 551,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "xpeng-p5",
+        "makeId": "xpeng",
+        "name": "P5",
+        "yearStart": 2021,
+        "generations": [
+          {
+            "id": "xpeng-p5-p5-2021",
+            "modelId": "xpeng-p5",
+            "name": "P5 (2021)",
+            "yearStart": 2021,
+            "engines": [
+              {
+                "id": "xpeng-p5-p5-2021-460-55-9-kwh-fwd-211-hp",
+                "generationId": "xpeng-p5-p5-2021",
+                "label": "460 55.9 kWh FWD (211 HP)",
+                "fuelType": "Electric",
+                "powerHp": 211,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "xpeng-p5-p5-2021-510-61-3-kwh-fwd-211-hp",
+                "generationId": "xpeng-p5-p5-2021",
+                "label": "510 61.3 kWh FWD (211 HP)",
+                "fuelType": "Electric",
+                "powerHp": 211,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "xpeng-p5-p5-2021-550-66-2-kwh-fwd-211-hp",
+                "generationId": "xpeng-p5-p5-2021",
+                "label": "550 66.2 kWh FWD (211 HP)",
+                "fuelType": "Electric",
+                "powerHp": 211,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "xpeng-p5-p5-2021-600-71-4-kwh-fwd-211-hp",
+                "generationId": "xpeng-p5-p5-2021",
+                "label": "600 71.4 kWh FWD (211 HP)",
+                "fuelType": "Electric",
+                "powerHp": 211,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "xpeng-p7",
+        "makeId": "xpeng",
+        "name": "P7",
+        "yearStart": 2020,
+        "generations": [
+          {
+            "id": "xpeng-p7-p7-2020",
+            "modelId": "xpeng-p7",
+            "name": "P7 (2020)",
+            "yearStart": 2020,
+            "engines": [
+              {
+                "id": "xpeng-p7-p7-2020-long-range-70-8-kwh-rwd-267-hp",
+                "generationId": "xpeng-p7-p7-2020",
+                "label": "Long Range 70.8 kWh RWD (267 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 267,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "xpeng-p7-p7-2020-standard-range-60-2-kwh-rwd-267-hp",
+                "generationId": "xpeng-p7-p7-2020",
+                "label": "Standard Range 60.2 KWh RWD (267 HP)",
+                "fuelType": "Electric",
+                "powerHp": 267,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "xpeng-p7-p7-2020-super-long-range-80-kwh-rwd-267-hp",
+                "generationId": "xpeng-p7-p7-2020",
+                "label": "Super Long Range 80 KWh RWD (267 HP)",
+                "fuelType": "Electric",
+                "powerHp": 267,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "xpeng-p7-p7-2020-high-performance-80-kwh-4wd-430-hp",
+                "generationId": "xpeng-p7-p7-2020",
+                "label": "High Performance 80 kWh 4WD (430 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 430,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

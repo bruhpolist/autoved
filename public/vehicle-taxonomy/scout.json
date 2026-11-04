@@ -1,0 +1,46 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "scout",
+    "group": "scout",
+    "name": "Scout",
+    "models": [
+      {
+        "id": "scout-motors-terra",
+        "makeId": "scout",
+        "name": "MOTORS Terra",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "scout-motors-terra-motors-terra-2024",
+            "modelId": "scout-motors-terra",
+            "name": "MOTORS Terra (2024)",
+            "yearStart": 2024,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "scout-motors-traveler",
+        "makeId": "scout",
+        "name": "MOTORS Traveler",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "scout-motors-traveler-motors-traveler-2024",
+            "modelId": "scout-motors-traveler",
+            "name": "MOTORS Traveler (2024)",
+            "yearStart": 2024,
+            "engines": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "byd",
+    "group": "byd",
+    "name": "BYD",
+    "models": [
+      {
+        "id": "byd-atto-2",
+        "makeId": "byd",
+        "name": "ATTO 2",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "byd-atto-2-atto-2-2025",
+            "modelId": "byd-atto-2",
+            "name": "ATTO 2 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "byd-atto-2-atto-2-2025-45-12-kwh-fwd-177-hp",
+                "generationId": "byd-atto-2-atto-2-2025",
+                "label": "45.12 KWh FWD (177 HP)",
+                "fuelType": "Electric",
+                "powerHp": 177,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-atto-2-atto-2-2025-51-1-kwh-fwd-177-hp",
+                "generationId": "byd-atto-2-atto-2-2025",
+                "label": "51.1 KWh FWD (177 HP)",
+                "fuelType": "Electric",
+                "powerHp": 177,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-atto-2-atto-2-2025-64-8-kwh-fwd-204-hp",
+                "generationId": "byd-atto-2-atto-2-2025",
+                "label": "64.8 KWh FWD (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-atto-2-atto-2-2025-dm-i-1-5l-18-kwh-phev-fwd-212-hp",
+                "generationId": "byd-atto-2-atto-2-2025",
+                "label": "DM-i 1.5L 18 kWh PHEV FWD (212 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 98,
+                "transmission": "e-CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-atto-2-atto-2-2025-dm-i-1-5l-7-8-kwh-phev-fwd-166-hp",
+                "generationId": "byd-atto-2-atto-2-2025",
+                "label": "DM-i 1.5L 7.8 kWh PHEV FWD (166 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 98,
+                "transmission": "e-CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "byd-atto-3",
+        "makeId": "byd",
+        "name": "ATTO 3",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "byd-atto-3-atto-3-2025",
+            "modelId": "byd-atto-3",
+            "name": "ATTO 3 (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "byd-atto-3-atto-3-2025-74-8-kwh-rwd-313-hp",
+                "generationId": "byd-atto-3-atto-3-2025",
+                "label": "74.8 KWh RWD (313 HP)",
+                "fuelType": "Electric",
+                "powerHp": 313,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "byd-atto-3-atto-3-2025-74-8-kwh-awd-449-hp",
+                "generationId": "byd-atto-3-atto-3-2025",
+                "label": "74.8 KWh AWD (449 HP)",
+                "fuelType": "Electric",
+                "powerHp": 449,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "byd-atto-3-atto-3-2022",
+            "modelId": "byd-atto-3",
+            "name": "ATTO 3 (2022)",
+            "yearStart": 2022,
+            "yearEnd": 2025,
+            "engines": [
+              {
+                "id": "byd-atto-3-atto-3-2022-extended-range-60-48-kwh-fwd-204-hp",
+                "generationId": "byd-atto-3-atto-3-2022",
+                "label": "Extended Range 60.48 kWh FWD (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-atto-3-atto-3-2022-standard-range-49-92-kwh-fwd-204-hp",
+                "generationId": "byd-atto-3-atto-3-2022",
+                "label": "Standard Range 49.92 kWh FWD (204 HP)",
+                "fuelType": "Electric",
+                "powerHp": 204,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "byd-dolphin",
+        "makeId": "byd",
+        "name": "DOLPHIN",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "byd-dolphin-dolphin-2026",
+            "modelId": "byd-dolphin",
+            "name": "DOLPHIN (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "byd-dolphin-dolphin-2026-1-5l-7-42-kwh-phev-fwd-e-cvt-176-hp",
+                "generationId": "byd-dolphin-dolphin-2026",
+                "label": "1.5L 7.42 kWh PHEV FWD E-CVT (176 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "powerHp": 95,
+                "torqueNm": 120,
+                "transmission": "E-CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-dolphin-dolphin-2026-1-5l-phev-18-3-kwh-fwd-e-cvt-212-hp",
+                "generationId": "byd-dolphin-dolphin-2026",
+                "label": "1.5L PHEV 18.3 kWh FWD E-CVT (212 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "powerHp": 95,
+                "torqueNm": 120,
+                "transmission": "E-CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "byd-dolphin-dolphin-2025",
+            "modelId": "byd-dolphin",
+            "name": "DOLPHIN (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "byd-dolphin-dolphin-2025-30-kwh-fwd-88-hp",
+                "generationId": "byd-dolphin-dolphin-2025",
+                "label": "30 KWh FWD (88 HP)",
+                "fuelType": "Electric",
+                "powerHp": 88,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-dolphin-dolphin-2025-43-2-kwh-fwd-88-hp",
+                "generationId": "byd-dolphin-dolphin-2025",
+                "label": "43.2 KWh FWD (88 HP)",
+                "fuelType": "Electric",
+                "powerHp": 88,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "byd-dolphin-dolphin-2025-43-2-kwh-fwd-156-hp",
+                "generationId": "byd-dolphin-dolphin-2025",
+                "label": "43.2 KWh FWD (156 HP)",
+                "fuelType": "Electric",
+                "powerHp": 156,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "byd-sealion-7",
+        "makeId": "byd",
+        "name": "Sealion 7",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "byd-sealion-7-sealion-7-2024",
+            "modelId": "byd-sealion-7",
+            "name": "Sealion 7 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "byd-sealion-7-sealion-7-2024-82-5-kwh-rwd-313-hp",
+                "generationId": "byd-sealion-7-sealion-7-2024",
+                "label": "82.5 KWh RWD (313 HP)",
+                "fuelType": "Electric",
+                "powerHp": 313,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "byd-sealion-7-sealion-7-2024-82-5-kwh-awd-530-hp",
+                "generationId": "byd-sealion-7-sealion-7-2024",
+                "label": "82.5 KWh AWD (530 HP)",
+                "fuelType": "Electric",
+                "powerHp": 530,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "byd-sealion-7-sealion-7-2024-91-3-kwh-awd-530-hp",
+                "generationId": "byd-sealion-7-sealion-7-2024",
+                "label": "91.3 KWh AWD (530 HP)",
+                "fuelType": "Electric",
+                "powerHp": 530,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "byd-shark",
+        "makeId": "byd",
+        "name": "Shark",
+        "yearStart": 2026,
+        "generations": [
+          {
+            "id": "byd-shark-shark-2026",
+            "modelId": "byd-shark",
+            "name": "Shark (2026)",
+            "yearStart": 2026,
+            "engines": [
+              {
+                "id": "byd-shark-shark-2026-1-5t-phev-32-2-kwh-e-cvt-awd-436-hp",
+                "generationId": "byd-shark-shark-2026",
+                "label": "1.5T PHEV 32.2 kWh E-CVT AWD (436 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 150,
+                "torqueNm": 240,
+                "transmission": "E-CVT",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

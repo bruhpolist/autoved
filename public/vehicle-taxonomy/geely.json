@@ -1,0 +1,255 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "geely",
+    "group": "geely",
+    "name": "Geely",
+    "models": [
+      {
+        "id": "geely-ck",
+        "makeId": "geely",
+        "name": "CK",
+        "yearStart": 2005,
+        "yearEnd": 2016,
+        "generations": [
+          {
+            "id": "geely-ck-ck-2005",
+            "modelId": "geely-ck",
+            "name": "CK (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "geely-ck-ck-2005-1-3l-5mt-fwd-84-hp",
+                "generationId": "geely-ck-ck-2005",
+                "label": "1.3L 5MT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1342,
+                "powerHp": 84,
+                "torqueNm": 110,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "geely-ck-ck-2005-1-5l-4at-fwd-92-hp",
+                "generationId": "geely-ck-ck-2005",
+                "label": "1.5L 4AT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 92,
+                "torqueNm": 127,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geely-emgrand-ec7",
+        "makeId": "geely",
+        "name": "Emgrand EC7",
+        "yearStart": 2009,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "geely-emgrand-ec7-emgrand-ec7-2009",
+            "modelId": "geely-emgrand-ec7",
+            "name": "Emgrand EC7 (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "geely-emgrand-ec7-emgrand-ec7-2009-1-8l-5mt-137-hp",
+                "generationId": "geely-emgrand-ec7-emgrand-ec7-2009",
+                "label": "1.8L 5MT (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1792,
+                "powerHp": 137,
+                "torqueNm": 172,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geely-galaxy",
+        "makeId": "geely",
+        "name": "Galaxy",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "geely-galaxy-galaxy-2023",
+            "modelId": "geely-galaxy",
+            "name": "Galaxy (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "geely-galaxy-galaxy-2023-1-5l-phev-3at-fwd-163-hp",
+                "generationId": "geely-galaxy-galaxy-2023",
+                "label": "1.5L PHEV 3AT FWD (163 HP)",
+                "fuelType": "Plug-in Hybrid",
+                "cylinders": 4,
+                "powerHp": 163,
+                "transmission": "3-automatic speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geely-galaxy-m9",
+        "makeId": "geely",
+        "name": "Galaxy M9",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "geely-galaxy-m9-galaxy-m9-2025",
+            "modelId": "geely-galaxy-m9",
+            "name": "Galaxy M9 (2025)",
+            "yearStart": 2025,
+            "engines": []
+          }
+        ]
+      },
+      {
+        "id": "geely-lc",
+        "makeId": "geely",
+        "name": "LC",
+        "yearStart": 2009,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "geely-lc-lc-2011",
+            "modelId": "geely-lc",
+            "name": "LC (2011)",
+            "yearStart": 2011,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "geely-lc-lc-2011-1-3l-5mt-fwd-84-hp",
+                "generationId": "geely-lc-lc-2011",
+                "label": "1.3L 5MT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1342,
+                "powerHp": 84,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "geely-lc-lc-2011-1-5l-5mt-fwd-101-hp",
+                "generationId": "geely-lc-lc-2011",
+                "label": "1.5L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 101,
+                "torqueNm": 136,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "geely-lc-lc-2009",
+            "modelId": "geely-lc",
+            "name": "LC (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "geely-lc-lc-2009-1-3l-5mt-84-hp",
+                "generationId": "geely-lc-lc-2009",
+                "label": "1.3L 5MT (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1342,
+                "powerHp": 84,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "geely-mk",
+        "makeId": "geely",
+        "name": "MK",
+        "yearStart": 2006,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "geely-mk-mk-2010",
+            "modelId": "geely-mk",
+            "name": "MK (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "geely-mk-mk-2010-1-5l-5mt-92-hp",
+                "generationId": "geely-mk-mk-2010",
+                "label": "1.5L 5MT (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 92,
+                "torqueNm": 127,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "geely-mk-mk-2006",
+            "modelId": "geely-mk",
+            "name": "MK (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "geely-mk-mk-2006-1-5l-5mt-fwd-92-hp",
+                "generationId": "geely-mk-mk-2006",
+                "label": "1.5L 5MT FWD (92 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 94,
+                "torqueNm": 127,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "geely-mk-mk-2006-1-6l-5mt-fwd-106-hp",
+                "generationId": "geely-mk-mk-2006",
+                "label": "1.6L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1587,
+                "powerHp": 106,
+                "torqueNm": 137,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

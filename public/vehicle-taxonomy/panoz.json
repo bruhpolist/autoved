@@ -1,0 +1,173 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "panoz",
+    "group": "panoz",
+    "name": "Panoz",
+    "models": [
+      {
+        "id": "panoz-avezzano",
+        "makeId": "panoz",
+        "name": "Avezzano",
+        "yearStart": 2017,
+        "generations": [
+          {
+            "id": "panoz-avezzano-avezzano-2017",
+            "modelId": "panoz-avezzano",
+            "name": "Avezzano (2017)",
+            "yearStart": 2017,
+            "engines": [
+              {
+                "id": "panoz-avezzano-avezzano-2017-6-2l-v8-6mt-rwd-430-hp",
+                "generationId": "panoz-avezzano-avezzano-2017",
+                "label": "6.2L V8 6MT RWD (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 430,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "panoz-avezzano-avezzano-2017-6-2l-v8-6mt-rwd-580-hp",
+                "generationId": "panoz-avezzano-avezzano-2017",
+                "label": "6.2L V8 6MT RWD (580 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6162,
+                "powerHp": 580,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "panoz-esperante",
+        "makeId": "panoz",
+        "name": "Esperante",
+        "yearStart": 1999,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "panoz-esperante-esperante-1999",
+            "modelId": "panoz-esperante",
+            "name": "Esperante (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "panoz-esperante-esperante-1999-4-6-v8-5mt-320-hp",
+                "generationId": "panoz-esperante-esperante-1999",
+                "label": "4.6 V8 5MT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 320,
+                "torqueNm": 430,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "panoz-esperante-gt",
+        "makeId": "panoz",
+        "name": "Esperante GT",
+        "yearStart": 2000,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "panoz-esperante-gt-esperante-gt-2000",
+            "modelId": "panoz-esperante-gt",
+            "name": "Esperante GT (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "panoz-esperante-gt-esperante-gt-2000-4-6l-v8-5mt-305-hp",
+                "generationId": "panoz-esperante-gt-esperante-gt-2000",
+                "label": "4.6L V8 5MT (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 305,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "panoz-esperante-gtlm",
+        "makeId": "panoz",
+        "name": "Esperante GTLM",
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "panoz-esperante-gtlm-esperante-gtlm-2003",
+            "modelId": "panoz-esperante-gtlm",
+            "name": "Esperante GTLM (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "panoz-esperante-gtlm-esperante-gtlm-2003-4-6l-v8-5mt-320-hp",
+                "generationId": "panoz-esperante-gtlm-esperante-gtlm-2003",
+                "label": "4.6L V8 5MT (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4601,
+                "powerHp": 320,
+                "torqueNm": 430,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "panoz-roadster",
+        "makeId": "panoz",
+        "name": "Roadster",
+        "yearStart": 1992,
+        "yearEnd": 1995,
+        "generations": [
+          {
+            "id": "panoz-roadster-roadster-1992",
+            "modelId": "panoz-roadster",
+            "name": "Roadster (1992)",
+            "yearStart": 1992,
+            "yearEnd": 1995,
+            "engines": [
+              {
+                "id": "panoz-roadster-roadster-1992-4-6l-v8-5mt-430-hp",
+                "generationId": "panoz-roadster-roadster-1992",
+                "label": "4.6L V8 5MT (430 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4604,
+                "powerHp": 430,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

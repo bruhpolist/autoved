@@ -1,0 +1,163 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "ac",
+    "group": "ac",
+    "name": "AC",
+    "models": [
+      {
+        "id": "ac-ace",
+        "makeId": "ac",
+        "name": "Ace",
+        "yearStart": 1993,
+        "yearEnd": 1996,
+        "generations": [
+          {
+            "id": "ac-ace-ace-1993",
+            "modelId": "ac-ace",
+            "name": "Ace (1993)",
+            "yearStart": 1993,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "ac-ace-ace-1993-4-9l-v8-4at-rwd-260-hp",
+                "generationId": "ac-ace-ace-1993",
+                "label": "4.9L V8 4AT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4942,
+                "powerHp": 260,
+                "torqueNm": 434,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ac-aceca",
+        "makeId": "ac",
+        "name": "Aceca",
+        "yearStart": 1998,
+        "yearEnd": 2000,
+        "generations": [
+          {
+            "id": "ac-aceca-aceca-1998",
+            "modelId": "ac-aceca",
+            "name": "Aceca (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "ac-aceca-aceca-1998-3-5l-v8-32v-turbo-6mt-rwd-354-hp",
+                "generationId": "ac-aceca-aceca-1998",
+                "label": "3.5L V8 32V Turbo 6MT RWD (354 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3506,
+                "powerHp": 350,
+                "torqueNm": 407,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ac-aceca-aceca-1998-4-6l-v8-5mt-rwd-326-hp",
+                "generationId": "ac-aceca-aceca-1998",
+                "label": "4.6L V8 5MT RWD (326 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 3506,
+                "powerHp": 350,
+                "torqueNm": 407,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ac-frua",
+        "makeId": "ac",
+        "name": "Frua",
+        "yearStart": 1966,
+        "yearEnd": 1973,
+        "generations": [
+          {
+            "id": "ac-frua-frua-convertible-1966",
+            "modelId": "ac-frua",
+            "name": "Frua Convertible (1966)",
+            "yearStart": 1966,
+            "yearEnd": 1971,
+            "engines": [
+              {
+                "id": "ac-frua-frua-convertible-1966-7-0l-v8-3at-350-hp",
+                "generationId": "ac-frua-frua-convertible-1966",
+                "label": "7.0L V8 3AT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7017,
+                "powerHp": 350,
+                "torqueNm": 626,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ac-frua-frua-convertible-1966-7-0l-v8-4mt-350-hp",
+                "generationId": "ac-frua-frua-convertible-1966",
+                "label": "7.0L V8 4MT (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7017,
+                "powerHp": 350,
+                "torqueNm": 626,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "ac-frua-frua-coupe-1966",
+            "modelId": "ac-frua",
+            "name": "Frua Coupe (1966)",
+            "yearStart": 1966,
+            "yearEnd": 1973,
+            "engines": [
+              {
+                "id": "ac-frua-frua-coupe-1966-7-0l-v8-3at-rwd-350-hp",
+                "generationId": "ac-frua-frua-coupe-1966",
+                "label": "7.0L V8 3AT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7017,
+                "powerHp": 350,
+                "torqueNm": 626,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "ac-frua-frua-coupe-1966-7-0l-v8-4mt-rwd-350-hp",
+                "generationId": "ac-frua-frua-coupe-1966",
+                "label": "7.0L V8 4MT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7017,
+                "powerHp": 350,
+                "torqueNm": 626,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

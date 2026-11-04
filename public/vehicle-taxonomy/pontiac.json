@@ -1,0 +1,2202 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "pontiac",
+    "group": "pontiac",
+    "name": "Pontiac",
+    "models": [
+      {
+        "id": "pontiac-aztek",
+        "makeId": "pontiac",
+        "name": "Aztek",
+        "yearStart": 2000,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "pontiac-aztek-aztek-2000",
+            "modelId": "pontiac-aztek",
+            "name": "Aztek (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "pontiac-aztek-aztek-2000-3-4l-v6-4at-awd-185-hp",
+                "generationId": "pontiac-aztek-aztek-2000",
+                "label": "3.4L V6 4AT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 187.6,
+                "torqueNm": 285,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "pontiac-aztek-aztek-2000-3-4l-v6-4at-fwd-185-hp",
+                "generationId": "pontiac-aztek-aztek-2000",
+                "label": "3.4L V6 4AT FWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 187.6,
+                "torqueNm": 285,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-bonneville",
+        "makeId": "pontiac",
+        "name": "Bonneville",
+        "yearStart": 1958,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "pontiac-bonneville-bonneville-2004",
+            "modelId": "pontiac-bonneville",
+            "name": "Bonneville (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "pontiac-bonneville-bonneville-2004-3-8l-v6-4at-fwd-210-hp",
+                "generationId": "pontiac-bonneville-bonneville-2004",
+                "label": "3.8L V6 4AT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3800,
+                "powerHp": 212.9,
+                "torqueNm": 312,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-2004-4-6l-v8-4at-fwd-275-hp",
+                "generationId": "pontiac-bonneville-bonneville-2004",
+                "label": "4.6L V8 4AT FWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 278.8,
+                "torqueNm": 407,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-bonneville-bonneville-2000",
+            "modelId": "pontiac-bonneville",
+            "name": "Bonneville (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "pontiac-bonneville-bonneville-2000-3-8l-v6-supercharged-4at-fwd-240-hp",
+                "generationId": "pontiac-bonneville-bonneville-2000",
+                "label": "3.8L V6 Supercharged 4AT FWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 243.3,
+                "torqueNm": 380,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-2000-3-8l-v6-4at-fwd-210-hp",
+                "generationId": "pontiac-bonneville-bonneville-2000",
+                "label": "3.8L V6 4AT FWD (210 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3800,
+                "powerHp": 212.9,
+                "torqueNm": 312,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-bonneville-bonneville-1961",
+            "modelId": "pontiac-bonneville",
+            "name": "Bonneville (1961)",
+            "yearStart": 1961,
+            "yearEnd": 1964,
+            "engines": [
+              {
+                "id": "pontiac-bonneville-bonneville-1961-6-4l-v8-3at-rwd-235-hp",
+                "generationId": "pontiac-bonneville-bonneville-1961",
+                "label": "6.4L V8 3AT RWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6375,
+                "powerHp": 238.3,
+                "torqueNm": 402,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1961-6-4l-v8-3mt-rwd-235-hp",
+                "generationId": "pontiac-bonneville-bonneville-1961",
+                "label": "6.4L V8 3MT RWD (235 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6375,
+                "powerHp": 238.3,
+                "torqueNm": 402,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1961-6-4l-v8-3at-rwd-306-hp",
+                "generationId": "pontiac-bonneville-bonneville-1961",
+                "label": "6.4L V8 3AT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6375,
+                "powerHp": 310.2,
+                "torqueNm": 420,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1961-6-4l-v8-3mt-rwd-306-hp",
+                "generationId": "pontiac-bonneville-bonneville-1961",
+                "label": "6.4L V8 3MT RWD (306 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6375,
+                "powerHp": 310.2,
+                "torqueNm": 420,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1961-6-9l-v8-3at-rwd-405-hp",
+                "generationId": "pontiac-bonneville-bonneville-1961",
+                "label": "6.9L V8 3AT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6899,
+                "powerHp": 410.6,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1961-6-9l-v8-3mt-rwd-405-hp",
+                "generationId": "pontiac-bonneville-bonneville-1961",
+                "label": "6.9L V8 3MT RWD (405 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6899,
+                "powerHp": 410.6,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-bonneville-bonneville-1959",
+            "modelId": "pontiac-bonneville",
+            "name": "Bonneville (1959)",
+            "yearStart": 1959,
+            "yearEnd": 1960,
+            "engines": [
+              {
+                "id": "pontiac-bonneville-bonneville-1959-6-4l-v8-3mt-rwd-260-hp",
+                "generationId": "pontiac-bonneville-bonneville-1959",
+                "label": "6.4L V8 3MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6375,
+                "powerHp": 263.6,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1959-6-4l-v8-3at-rwd-300-hp",
+                "generationId": "pontiac-bonneville-bonneville-1959",
+                "label": "6.4L V8 3AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6375,
+                "powerHp": 304,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-bonneville-bonneville-1958",
+            "modelId": "pontiac-bonneville",
+            "name": "Bonneville (1958)",
+            "yearStart": 1958,
+            "yearEnd": 1958,
+            "engines": [
+              {
+                "id": "pontiac-bonneville-bonneville-1958-6-0l-v8-2at-rwd-255-hp",
+                "generationId": "pontiac-bonneville-bonneville-1958",
+                "label": "6.0L V8 2AT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6063,
+                "powerHp": 228.1,
+                "transmission": "2-speed automatic (Super Hydra-Matic)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1958-6-0l-v8-3mt-rwd-255-hp",
+                "generationId": "pontiac-bonneville-bonneville-1958",
+                "label": "6.0L V8 3MT RWD (255 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6063,
+                "powerHp": 228.1,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1958-6-0l-v8-2at-rwd-300-hp",
+                "generationId": "pontiac-bonneville-bonneville-1958",
+                "label": "6.0L V8 2AT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6063,
+                "powerHp": 304.2,
+                "transmission": "2-speed automatic (Super Hydra-Matic)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1958-6-0l-v8-3mt-rwd-300-hp",
+                "generationId": "pontiac-bonneville-bonneville-1958",
+                "label": "6.0L V8 3MT RWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6063,
+                "powerHp": 304.2,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1958-6-0l-v8-2at-rwd-310-hp",
+                "generationId": "pontiac-bonneville-bonneville-1958",
+                "label": "6.0L V8 2AT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6063,
+                "powerHp": 314.3,
+                "transmission": "2-speed automatic (Super Hydra-Matic)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-bonneville-bonneville-1958-6-0l-v8-3mt-rwd-310-hp",
+                "generationId": "pontiac-bonneville-bonneville-1958",
+                "label": "6.0L V8 3MT RWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6063,
+                "powerHp": 314.3,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-fiero",
+        "makeId": "pontiac",
+        "name": "Fiero",
+        "yearStart": 1985,
+        "yearEnd": 1988,
+        "generations": [
+          {
+            "id": "pontiac-fiero-fiero-1985",
+            "modelId": "pontiac-fiero",
+            "name": "Fiero (1985)",
+            "yearStart": 1985,
+            "yearEnd": 1988,
+            "engines": [
+              {
+                "id": "pontiac-fiero-fiero-1985-2-5l-5mt-fwd-94-hp",
+                "generationId": "pontiac-fiero-fiero-1985",
+                "label": "2.5L 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2471,
+                "powerHp": 94,
+                "torqueNm": 182,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-fiero-fiero-1985-2-8l-v6-4mt-fwd-143-hp",
+                "generationId": "pontiac-fiero-fiero-1985",
+                "label": "2.8L V6 4MT FWD (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2827,
+                "powerHp": 143,
+                "torqueNm": 230,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-fiero-fiero-1985-2-8l-v6-4at-fwd-137-hp",
+                "generationId": "pontiac-fiero-fiero-1985",
+                "label": "2.8L V6 4AT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2837,
+                "powerHp": 137,
+                "torqueNm": 182,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-firebird",
+        "makeId": "pontiac",
+        "name": "Firebird",
+        "yearStart": 1967,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "pontiac-firebird-firebird-2000",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-2000-3-8l-v6-5mt-205-hp",
+                "generationId": "pontiac-firebird-firebird-2000",
+                "label": "3.8L V6 5MT (205 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 205,
+                "torqueNm": 305,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-2000-5-7l-v8-4at-315-hp",
+                "generationId": "pontiac-firebird-firebird-2000",
+                "label": "5.7L V8 4AT (315 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5670,
+                "powerHp": 315,
+                "torqueNm": 461,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-2000-2",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-2000-2-3-8-v6",
+                "generationId": "pontiac-firebird-firebird-2000-2",
+                "label": "3.8 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 205,
+                "torqueNm": 305,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-2000-2-5-7-v8",
+                "generationId": "pontiac-firebird-firebird-2000-2",
+                "label": "5.7 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5670,
+                "powerHp": 315,
+                "torqueNm": 461,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-1995",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (1995)",
+            "yearStart": 1995,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-1995-3-4l-v6-4at-148-hp",
+                "generationId": "pontiac-firebird-firebird-1995",
+                "label": "3.4L V6 4AT (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3353,
+                "powerHp": 148,
+                "torqueNm": 257,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1995-3-8l-v6-5mt-196-hp",
+                "generationId": "pontiac-firebird-firebird-1995",
+                "label": "3.8L V6 5MT (196 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 196,
+                "torqueNm": 302,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-1994",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-1994-3-4-v6",
+                "generationId": "pontiac-firebird-firebird-1994",
+                "label": "3.4 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3353,
+                "powerHp": 148,
+                "torqueNm": 257,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1994-3-8-v6",
+                "generationId": "pontiac-firebird-firebird-1994",
+                "label": "3.8 V6",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 196,
+                "torqueNm": 302,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1994-5-7-v8",
+                "generationId": "pontiac-firebird-firebird-1994",
+                "label": "5.7 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5733,
+                "powerHp": 269,
+                "torqueNm": 427,
+                "transmission": "Manual, 6 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-1990",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-1990-3-1l-v6-4at-rwd-140-hp",
+                "generationId": "pontiac-firebird-firebird-1990",
+                "label": "3.1L V6 4AT RWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3129,
+                "powerHp": 140,
+                "torqueNm": 250,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1990-5-0l-v8-4at-rwd-209-hp",
+                "generationId": "pontiac-firebird-firebird-1990",
+                "label": "5.0L V8 4AT RWD (209 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4998,
+                "powerHp": 209,
+                "torqueNm": 387,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-1982",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (1982)",
+            "yearStart": 1982,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-1982-2-5l-5mt-rwd-90-hp",
+                "generationId": "pontiac-firebird-firebird-1982",
+                "label": "2.5L 5MT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2471,
+                "powerHp": 90,
+                "torqueNm": 179,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1982-5-0l-v8-5mt-rwd-192-hp",
+                "generationId": "pontiac-firebird-firebird-1982",
+                "label": "5.0L V8 5MT RWD (192 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5013,
+                "powerHp": 192,
+                "torqueNm": 325,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1982-5-0i-v8-5mt-rwd-208-hp",
+                "generationId": "pontiac-firebird-firebird-1982",
+                "label": "5.0i V8 5MT RWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5013,
+                "powerHp": 208,
+                "torqueNm": 365,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1982-5-7l-v8-5mt-rwd-238-hp",
+                "generationId": "pontiac-firebird-firebird-1982",
+                "label": "5.7L V8 5MT RWD (238 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5733,
+                "powerHp": 238,
+                "torqueNm": 447,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-1970",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (1970)",
+            "yearStart": 1970,
+            "yearEnd": 1978,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-1970-4-1l-l6-3at-rwd-111-hp",
+                "generationId": "pontiac-firebird-firebird-1970",
+                "label": "4.1L L6 3AT RWD (111 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4093,
+                "powerHp": 111,
+                "torqueNm": 251,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1970-6-6l-v8-3at-rwd-177-hp",
+                "generationId": "pontiac-firebird-firebird-1970",
+                "label": "6.6L V8 3AT RWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6555,
+                "powerHp": 177,
+                "torqueNm": 420,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1970-7-4l-v8",
+                "generationId": "pontiac-firebird-firebird-1970",
+                "label": "7.4L V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7456,
+                "torqueNm": 563,
+                "transmission": "Manual, 4 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1970-7-5l-v8-3at-rwd-340-hp",
+                "generationId": "pontiac-firebird-firebird-1970",
+                "label": "7.5L V8 3AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7467,
+                "powerHp": 340,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-firebird-firebird-1967",
+            "modelId": "pontiac-firebird",
+            "name": "Firebird (1967)",
+            "yearStart": 1967,
+            "yearEnd": 1969,
+            "engines": [
+              {
+                "id": "pontiac-firebird-firebird-1967-3-8l-l6-4mt-rwd-220-hp",
+                "generationId": "pontiac-firebird-firebird-1967",
+                "label": "3.8L L6 4MT RWD (220 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3770,
+                "powerHp": 220,
+                "torqueNm": 325,
+                "transmission": "4-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-firebird-firebird-1967-6-6l-v8-3at-rwd-340-hp",
+                "generationId": "pontiac-firebird-firebird-1967",
+                "label": "6.6L V8 3AT RWD (340 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6548,
+                "powerHp": 340,
+                "torqueNm": 583,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-g3",
+        "makeId": "pontiac",
+        "name": "G3",
+        "yearStart": 2009,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "pontiac-g3-g3-2009",
+            "modelId": "pontiac-g3",
+            "name": "G3 (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "pontiac-g3-g3-2009-1-6l-ecotec-5mt-106-hp",
+                "generationId": "pontiac-g3-g3-2009",
+                "label": "1.6l Ecotec 5MT (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-g5",
+        "makeId": "pontiac",
+        "name": "G5",
+        "yearStart": 2004,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "pontiac-g5-g5-2007",
+            "modelId": "pontiac-g5",
+            "name": "G5 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-g5-g5-2007-2-2l-5mt-fwd-150-hp",
+                "generationId": "pontiac-g5-g5-2007",
+                "label": "2.2L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 150,
+                "torqueNm": 206,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g5-g5-2007-2-2l-5at-fwd-150-hp",
+                "generationId": "pontiac-g5-g5-2007",
+                "label": "2.2L 5AT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 175,
+                "torqueNm": 221,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g5-g5-2007-2-4l-5mt-fwd-175-hp",
+                "generationId": "pontiac-g5-g5-2007",
+                "label": "2.4L 5MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 175,
+                "torqueNm": 221,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-g5-g5-2004",
+            "modelId": "pontiac-g5",
+            "name": "G5 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-g5-g5-2004-2-2l-5mt-145-hp",
+                "generationId": "pontiac-g5-g5-2004",
+                "label": "2.2L 5MT (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2196,
+                "powerHp": 145,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g5-g5-2004-2-4l-5mt-171-hp",
+                "generationId": "pontiac-g5-g5-2004",
+                "label": "2.4L 5MT (171 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2376,
+                "powerHp": 171,
+                "torqueNm": 221,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-g6",
+        "makeId": "pontiac",
+        "name": "G6",
+        "yearStart": 2004,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "pontiac-g6-g6-2008",
+            "modelId": "pontiac-g6",
+            "name": "G6 (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-g6-g6-2008-2-4l-4at-fwd-164-hp",
+                "generationId": "pontiac-g6-g6-2008",
+                "label": "2.4L 4AT FWD (164 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 166,
+                "torqueNm": 212,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2008-3-5l-v6-4at-fwd-219-hp",
+                "generationId": "pontiac-g6-g6-2008",
+                "label": "3.5L V6 4AT FWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 3510,
+                "powerHp": 222,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2008-3-6l-v6-gxp-6at-fwd-252-hp",
+                "generationId": "pontiac-g6-g6-2008",
+                "label": "3.6L V6 GXP 6AT FWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 3564,
+                "powerHp": 255,
+                "torqueNm": 342,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-g6-g6-convertible-2008",
+            "modelId": "pontiac-g6",
+            "name": "G6 Convertible (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-g6-g6-convertible-2008-3-5l-v6-4at-fwd-219-hp",
+                "generationId": "pontiac-g6-g6-convertible-2008",
+                "label": "3.5L V6 4AT FWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3510,
+                "powerHp": 222,
+                "torqueNm": 340,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-convertible-2008-3-9l-v6-4at-fwd-222-hp",
+                "generationId": "pontiac-g6-g6-convertible-2008",
+                "label": "3.9L V6 4AT FWD (222 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 3880,
+                "powerHp": 225,
+                "torqueNm": 323,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-g6-g6-coupe-2008",
+            "modelId": "pontiac-g6",
+            "name": "G6 Coupe (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-g6-g6-coupe-2008-3-5l-v6-gt-4at-fwd-219-hp",
+                "generationId": "pontiac-g6-g6-coupe-2008",
+                "label": "3.5L V6 GT 4AT FWD (219 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 3510,
+                "powerHp": 222,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-coupe-2008-3-5l-v6-gxp-6at-fwd-252-hp",
+                "generationId": "pontiac-g6-g6-coupe-2008",
+                "label": "3.5L V6 GXP 6AT FWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 3564,
+                "powerHp": 256,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-g6-g6-2006",
+            "modelId": "pontiac-g6",
+            "name": "G6 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "pontiac-g6-g6-2006-2-4l-4at-fwd-167-hp",
+                "generationId": "pontiac-g6-g6-2006",
+                "label": "2.4L 4AT FWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2376,
+                "powerHp": 167,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2006-3-5l-v6-4at-fwd-201-hp",
+                "generationId": "pontiac-g6-g6-2006",
+                "label": "3.5L V6 4AT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 201,
+                "torqueNm": 302,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2006-3-9l-v6-5at-fwd-240-hp",
+                "generationId": "pontiac-g6-g6-2006",
+                "label": "3.9L V6 5AT FWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3880,
+                "powerHp": 240,
+                "torqueNm": 332,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-g6-g6-2006-2",
+            "modelId": "pontiac-g6",
+            "name": "G6 (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "pontiac-g6-g6-2006-2-2-4l-4at-167-hp",
+                "generationId": "pontiac-g6-g6-2006-2",
+                "label": "2.4L 4AT (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2376,
+                "powerHp": 167,
+                "torqueNm": 220,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2006-2-3-5l-v6-4at-201-hp",
+                "generationId": "pontiac-g6-g6-2006-2",
+                "label": "3.5L V6 4AT (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 201,
+                "torqueNm": 302,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2006-2-3-9l-v6-4at-240-hp",
+                "generationId": "pontiac-g6-g6-2006-2",
+                "label": "3.9L V6 4AT (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3880,
+                "powerHp": 240,
+                "torqueNm": 332,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-g6-g6-2004",
+            "modelId": "pontiac-g6",
+            "name": "G6 (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "pontiac-g6-g6-2004-2-4l-4at-fwd-167-hp",
+                "generationId": "pontiac-g6-g6-2004",
+                "label": "2.4L 4AT FWD (167 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2376,
+                "powerHp": 167,
+                "torqueNm": 220,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2004-3-5l-v6-4at-fwd-201-hp",
+                "generationId": "pontiac-g6-g6-2004",
+                "label": "3.5L V6 4AT FWD (201 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 201,
+                "torqueNm": 302,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-g6-g6-2004-3-9l-v6-5at-fwd-245-hp",
+                "generationId": "pontiac-g6-g6-2004",
+                "label": "3.9L V6 5AT FWD (245 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3880,
+                "powerHp": 240,
+                "torqueNm": 332,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-g8",
+        "makeId": "pontiac",
+        "name": "G8",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "pontiac-g8-g8-2007",
+            "modelId": "pontiac-g8",
+            "name": "G8 (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pontiac-g8-g8-2007-3-6l-v6-5at-261-hp",
+                "generationId": "pontiac-g8-g8-2007",
+                "label": "3.6L V6 5AT (261 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 261,
+                "torqueNm": 339,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-g8-g8-2007-6-0l-v8-6at-370-hp",
+                "generationId": "pontiac-g8-g8-2007",
+                "label": "6.0L V8 6AT (370 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5967,
+                "powerHp": 370,
+                "torqueNm": 530,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-grand-am",
+        "makeId": "pontiac",
+        "name": "Grand Am",
+        "yearStart": 1998,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "pontiac-grand-am-grand-am-1998",
+            "modelId": "pontiac-grand-am",
+            "name": "Grand Am (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "pontiac-grand-am-grand-am-1998-2-2l-5mt-fwd-141-hp",
+                "generationId": "pontiac-grand-am-grand-am-1998",
+                "label": "2.2L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 141,
+                "torqueNm": 203,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-am-grand-am-1998-3-4l-v6-4at-fwd-173-hp",
+                "generationId": "pontiac-grand-am-grand-am-1998",
+                "label": "3.4L V6 4AT FWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 173,
+                "torqueNm": 264,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-grand-am-grand-am-1998-2",
+            "modelId": "pontiac-grand-am",
+            "name": "Grand Am (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "pontiac-grand-am-grand-am-1998-2-2-2l-5mt-fwd-141-hp",
+                "generationId": "pontiac-grand-am-grand-am-1998-2",
+                "label": "2.2L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 141,
+                "torqueNm": 203,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-am-grand-am-1998-2-3-4l-v6-4at-fwd-173-hp",
+                "generationId": "pontiac-grand-am-grand-am-1998-2",
+                "label": "3.4L V6 4AT FWD (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 173,
+                "torqueNm": 264,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-grand-prix",
+        "makeId": "pontiac",
+        "name": "Grand Prix",
+        "yearStart": 1990,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "pontiac-grand-prix-grand-prix-2003",
+            "modelId": "pontiac-grand-prix",
+            "name": "Grand Prix (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "pontiac-grand-prix-grand-prix-2003-3-8l-v6-4at-fwd-203-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-2003",
+                "label": "3.8L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3800,
+                "powerHp": 203,
+                "torqueNm": 310,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-prix-grand-prix-2003-3-8l-v6-4at-fwd-263-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-2003",
+                "label": "3.8L V6 4AT FWD (263 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3800,
+                "powerHp": 264,
+                "torqueNm": 378,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-prix-grand-prix-2003-5-3l-v8-4at-fwd-307-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-2003",
+                "label": "5.3L V8 4AT FWD (307 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5300,
+                "powerHp": 307,
+                "torqueNm": 438,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-grand-prix-grand-prix-1997",
+            "modelId": "pontiac-grand-prix",
+            "name": "Grand Prix (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "pontiac-grand-prix-grand-prix-1997-3-1l-v6-4at-fwd-177-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1997",
+                "label": "3.1L V6 4AT FWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3135,
+                "powerHp": 177,
+                "torqueNm": 263,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-prix-grand-prix-1997-3-8l-v6-4at-fwd-203-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1997",
+                "label": "3.8L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 203,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-prix-grand-prix-1997-3-8l-v6-supercharged-4at-fwd-243-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1997",
+                "label": "3.8L V6 Supercharged 4AT FWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 243,
+                "torqueNm": 380,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-grand-prix-grand-prix-1996",
+            "modelId": "pontiac-grand-prix",
+            "name": "Grand Prix (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "pontiac-grand-prix-grand-prix-1996-3-8l-v6-4at-fwd-203-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1996",
+                "label": "3.8L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 203,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-grand-prix-grand-prix-1996-3-8l-v6-supercharged-4at-fwd-243-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1996",
+                "label": "3.8L V6 Supercharged 4AT FWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 243,
+                "torqueNm": 380,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-grand-prix-grand-prix-1990",
+            "modelId": "pontiac-grand-prix",
+            "name": "Grand Prix (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1992,
+            "engines": [
+              {
+                "id": "pontiac-grand-prix-grand-prix-1990-3-1l-v6-4at-fwd-129-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1990",
+                "label": "3.1L V6 4AT FWD (129 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3135,
+                "powerHp": 129,
+                "torqueNm": 251,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-grand-prix-grand-prix-1990-2",
+            "modelId": "pontiac-grand-prix",
+            "name": "Grand Prix (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1994,
+            "engines": [
+              {
+                "id": "pontiac-grand-prix-grand-prix-1990-2-3-1l-v6-4at-fwd-129-hp",
+                "generationId": "pontiac-grand-prix-grand-prix-1990-2",
+                "label": "3.1L V6 4AT FWD (129 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3135,
+                "powerHp": 129,
+                "torqueNm": 251,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-gto",
+        "makeId": "pontiac",
+        "name": "GTO",
+        "yearStart": 1964,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "pontiac-gto-gto-2003",
+            "modelId": "pontiac-gto",
+            "name": "GTO (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "pontiac-gto-gto-2003-5-7l-v8-6mt-rwd-350-hp",
+                "generationId": "pontiac-gto-gto-2003",
+                "label": "5.7L V8 6MT RWD (350 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5665,
+                "powerHp": 355,
+                "torqueNm": 495,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-gto-gto-2003-6-0l-v8-6mt-rwd-400-hp",
+                "generationId": "pontiac-gto-gto-2003",
+                "label": "6.0L V8 6MT RWD (400 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5970,
+                "powerHp": 400,
+                "torqueNm": 542,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-gto-gto-1970",
+            "modelId": "pontiac-gto",
+            "name": "GTO (1970)",
+            "yearStart": 1970,
+            "yearEnd": 1974,
+            "engines": [
+              {
+                "id": "pontiac-gto-gto-1970-6-5-v8",
+                "generationId": "pontiac-gto-gto-1970",
+                "label": "6.5 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6548,
+                "powerHp": 350,
+                "torqueNm": 603,
+                "transmission": "Manual, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-gto-gto-1970-7-5-v8",
+                "generationId": "pontiac-gto-gto-1970",
+                "label": "7.5 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7462,
+                "powerHp": 364,
+                "torqueNm": 678,
+                "transmission": "Manual, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-gto-gto-1968",
+            "modelId": "pontiac-gto",
+            "name": "GTO (1968)",
+            "yearStart": 1968,
+            "yearEnd": 1970,
+            "engines": [
+              {
+                "id": "pontiac-gto-gto-1968-6-5-v8",
+                "generationId": "pontiac-gto-gto-1968",
+                "label": "6.5 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6548,
+                "powerHp": 350,
+                "torqueNm": 603,
+                "transmission": "Manual, 3 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-gto-gto-1967",
+            "modelId": "pontiac-gto",
+            "name": "GTO (1967)",
+            "yearStart": 1967,
+            "yearEnd": 1968,
+            "engines": [
+              {
+                "id": "pontiac-gto-gto-1967-6-4-v8",
+                "generationId": "pontiac-gto-gto-1967",
+                "label": "6.4 V8",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6362,
+                "powerHp": 375,
+                "torqueNm": 575,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-gto-gto-1965",
+            "modelId": "pontiac-gto",
+            "name": "GTO (1965)",
+            "yearStart": 1965,
+            "yearEnd": 1968,
+            "engines": [
+              {
+                "id": "pontiac-gto-gto-1965-6-4l-v8-3mt-375-hp",
+                "generationId": "pontiac-gto-gto-1965",
+                "label": "6.4L V8 3MT (375 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6362,
+                "powerHp": 375,
+                "torqueNm": 575,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-gto-gto-1964",
+            "modelId": "pontiac-gto",
+            "name": "GTO (1964)",
+            "yearStart": 1964,
+            "yearEnd": 1965,
+            "engines": [
+              {
+                "id": "pontiac-gto-gto-1964-6-4l-v8-3mt-330-hp",
+                "generationId": "pontiac-gto-gto-1964",
+                "label": "6.4L V8 3MT (330 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6362,
+                "powerHp": 330,
+                "torqueNm": 580,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-montana",
+        "makeId": "pontiac",
+        "name": "Montana",
+        "yearStart": 2000,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "pontiac-montana-montana-2005",
+            "modelId": "pontiac-montana",
+            "name": "Montana (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pontiac-montana-montana-2005-3-5l-v6-swb-4at-awd-200-hp",
+                "generationId": "pontiac-montana-montana-2005",
+                "label": "3.5L V6 SWB 4AT AWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 203,
+                "torqueNm": 298,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "pontiac-montana-montana-2005-3-5l-v6-swb-4at-fwd-200-hp",
+                "generationId": "pontiac-montana-montana-2005",
+                "label": "3.5L V6 SWB 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 203,
+                "torqueNm": 298,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-montana-montana-2005-3-9l-v6-lwb-4at-awd-240-hp",
+                "generationId": "pontiac-montana-montana-2005",
+                "label": "3.9L V6 LWB 4AT AWD (240 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 241,
+                "torqueNm": 325,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-montana-montana-2000",
+            "modelId": "pontiac-montana",
+            "name": "Montana (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "pontiac-montana-montana-2000-3-4l-v6-4at-186-hp",
+                "generationId": "pontiac-montana-montana-2000",
+                "label": "3.4L V6 4AT (186 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 186,
+                "torqueNm": 285,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-solstice",
+        "makeId": "pontiac",
+        "name": "Solstice",
+        "yearStart": 2005,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "pontiac-solstice-solstice-2008",
+            "modelId": "pontiac-solstice",
+            "name": "Solstice (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pontiac-solstice-solstice-2008-2-0l-ecotec-turbo-5at-rwd-264-hp",
+                "generationId": "pontiac-solstice-solstice-2008",
+                "label": "2.0L ECOTEC Turbo 5AT RWD (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 264,
+                "torqueNm": 353,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-solstice-solstice-2008-2-0l-ecotec-turbo-5mt-rwd-264-hp",
+                "generationId": "pontiac-solstice-solstice-2008",
+                "label": "2.0L ECOTEC Turbo 5MT RWD (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 264,
+                "torqueNm": 353,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-solstice-solstice-2008-2-4l-ecotec-5at-rwd-176-hp",
+                "generationId": "pontiac-solstice-solstice-2008",
+                "label": "2.4L ECOTEC 5AT RWD (176 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-solstice-solstice-2008-2-4l-ecotec-5mt-rwd-176-hp",
+                "generationId": "pontiac-solstice-solstice-2008",
+                "label": "2.4L ECOTEC 5MT RWD (176 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 175,
+                "torqueNm": 225,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-solstice-solstice-2005",
+            "modelId": "pontiac-solstice",
+            "name": "Solstice (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pontiac-solstice-solstice-2005-2-0l-turbo-5at-rwd-260-hp",
+                "generationId": "pontiac-solstice-solstice-2005",
+                "label": "2.0L Turbo 5AT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 264,
+                "torqueNm": 353,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-solstice-solstice-2005-2-0l-turbo-5mt-rwd-260-hp",
+                "generationId": "pontiac-solstice-solstice-2005",
+                "label": "2.0L Turbo 5MT RWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 264,
+                "torqueNm": 353,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "pontiac-solstice-solstice-2005-2-4l-5mt-rwd-177-hp",
+                "generationId": "pontiac-solstice-solstice-2005",
+                "label": "2.4L 5MT RWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2376,
+                "powerHp": 179,
+                "torqueNm": 224,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-sunfire",
+        "makeId": "pontiac",
+        "name": "Sunfire",
+        "yearStart": 1994,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "pontiac-sunfire-sunfire-coupe-2001",
+            "modelId": "pontiac-sunfire",
+            "name": "Sunfire Coupe (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "pontiac-sunfire-sunfire-coupe-2001-2-2l-4at-fwd-140-hp",
+                "generationId": "pontiac-sunfire-sunfire-coupe-2001",
+                "label": "2.2L 4AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 141,
+                "torqueNm": 203,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-sunfire-sunfire-coupe-2000",
+            "modelId": "pontiac-sunfire",
+            "name": "Sunfire Coupe (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "pontiac-sunfire-sunfire-coupe-2000-2-2l-5mt-fwd-116-hp",
+                "generationId": "pontiac-sunfire-sunfire-coupe-2000",
+                "label": "2.2L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 117,
+                "torqueNm": 183,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-sunfire-coupe-2000-2-2l-ecotec-5mt-fwd-190-hp",
+                "generationId": "pontiac-sunfire-sunfire-coupe-2000",
+                "label": "2.2L Ecotec 5MT FWD (190 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2189,
+                "powerHp": 141,
+                "torqueNm": 203,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-sunfire-coupe-2000-2-4l-5mt-fwd-150-hp",
+                "generationId": "pontiac-sunfire-sunfire-coupe-2000",
+                "label": "2.4L 5MT FWD (150 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2392,
+                "powerHp": 150,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-sunfire-sunfire-sedan-1999",
+            "modelId": "pontiac-sunfire",
+            "name": "Sunfire Sedan (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "pontiac-sunfire-sunfire-sedan-1999-2-4i-16v-5mt-fwd-154-hp",
+                "generationId": "pontiac-sunfire-sunfire-sedan-1999",
+                "label": "2.4i 16V 5MT FWD (154 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2392,
+                "powerHp": 154.1,
+                "torqueNm": 210,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-sunfire-sunfire-sedan-1994",
+            "modelId": "pontiac-sunfire",
+            "name": "Sunfire Sedan (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "pontiac-sunfire-sunfire-sedan-1994-2-2i-5mt-fwd-118-hp",
+                "generationId": "pontiac-sunfire-sunfire-sedan-1994",
+                "label": "2.2i 5MT FWD (118 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2190,
+                "powerHp": 118.6,
+                "torqueNm": 183,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-sunfire-sedan-1994-2-2i-5mt-fwd-124-hp",
+                "generationId": "pontiac-sunfire-sunfire-sedan-1994",
+                "label": "2.2i 5MT FWD (124 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2190,
+                "powerHp": 123.7,
+                "torqueNm": 176,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-sunfire-sedan-1994-2-2i-3at-fwd-124-hp",
+                "generationId": "pontiac-sunfire-sunfire-sedan-1994",
+                "label": "2.2i 3AT FWD (124 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2190,
+                "powerHp": 124,
+                "torqueNm": 176,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-sunfire-sedan-1994-2-3i-16v-4at-fwd-149-hp",
+                "generationId": "pontiac-sunfire-sunfire-sedan-1994",
+                "label": "2.3i 16V 4AT FWD (149 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2260,
+                "powerHp": 149,
+                "torqueNm": 190,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-sunfire-sedan-1994-2-3i-16v-5mt-fwd-149-hp",
+                "generationId": "pontiac-sunfire-sunfire-sedan-1994",
+                "label": "2.3i 16V 5MT FWD (149 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2260,
+                "powerHp": 149,
+                "torqueNm": 190,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-sunfire-cabrio",
+        "makeId": "pontiac",
+        "name": "Sunfire Cabrio",
+        "yearStart": 1994,
+        "yearEnd": 1999,
+        "generations": [
+          {
+            "id": "pontiac-sunfire-cabrio-sunfire-cabrio-1994",
+            "modelId": "pontiac-sunfire-cabrio",
+            "name": "Sunfire Cabrio (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "pontiac-sunfire-cabrio-sunfire-cabrio-1994-2-2i-4at-fwd-119-hp",
+                "generationId": "pontiac-sunfire-cabrio-sunfire-cabrio-1994",
+                "label": "2.2i 4AT FWD (119 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2190,
+                "powerHp": 118.6,
+                "torqueNm": 183,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-cabrio-sunfire-cabrio-1994-2-2i-3at-fwd-124-hp",
+                "generationId": "pontiac-sunfire-cabrio-sunfire-cabrio-1994",
+                "label": "2.2i 3AT FWD (124 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2190,
+                "powerHp": 123.7,
+                "torqueNm": 176,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-sunfire-cabrio-sunfire-cabrio-1994-2-4i-16v-4at-fwd-154-hp",
+                "generationId": "pontiac-sunfire-cabrio-sunfire-cabrio-1994",
+                "label": "2.4i 16V 4AT FWD (154 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2392,
+                "powerHp": 154.1,
+                "torqueNm": 210,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-torrent",
+        "makeId": "pontiac",
+        "name": "Torrent",
+        "yearStart": 2005,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "pontiac-torrent-torrent-2005",
+            "modelId": "pontiac-torrent",
+            "name": "Torrent (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "pontiac-torrent-torrent-2005-3-4l-v6-5at-awd-185-hp",
+                "generationId": "pontiac-torrent-torrent-2005",
+                "label": "3.4L V6 5AT AWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 188,
+                "torqueNm": 285,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "pontiac-torrent-torrent-2005-3-4l-v6-5at-185-hp",
+                "generationId": "pontiac-torrent-torrent-2005",
+                "label": "3.4L V6 5AT (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 188,
+                "torqueNm": 285,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-torrent-torrent-2005-3-6l-v6-6at-awd-265-hp",
+                "generationId": "pontiac-torrent-torrent-2005",
+                "label": "3.6L V6 6AT AWD (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 268,
+                "torqueNm": 339,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "pontiac-torrent-torrent-2005-3-6l-v6-6at-265-hp",
+                "generationId": "pontiac-torrent-torrent-2005",
+                "label": "3.6L V6 6AT (265 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 268,
+                "torqueNm": 339,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-trans-sport",
+        "makeId": "pontiac",
+        "name": "Trans Sport",
+        "yearStart": 1990,
+        "yearEnd": 1996,
+        "generations": [
+          {
+            "id": "pontiac-trans-sport-trans-sport-1990",
+            "modelId": "pontiac-trans-sport",
+            "name": "Trans Sport (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "pontiac-trans-sport-trans-sport-1990-2-3i-16v-5mt-fwd-137-hp",
+                "generationId": "pontiac-trans-sport-trans-sport-1990",
+                "label": "2.3i 16V 5MT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2260,
+                "powerHp": 137,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-trans-sport-trans-sport-1990-3-1l-v6-3at-fwd-120-hp",
+                "generationId": "pontiac-trans-sport-trans-sport-1990",
+                "label": "3.1L V6 3AT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3135,
+                "powerHp": 120,
+                "torqueNm": 235,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-trans-sport-trans-sport-1990-3-8i-v6-4at-fwd-175-hp",
+                "generationId": "pontiac-trans-sport-trans-sport-1990",
+                "label": "3.8i V6 4AT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 175,
+                "torqueNm": 305,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pontiac-vibe",
+        "makeId": "pontiac",
+        "name": "Vibe",
+        "yearStart": 2002,
+        "yearEnd": 2010,
+        "generations": [
+          {
+            "id": "pontiac-vibe-vibe-2008",
+            "modelId": "pontiac-vibe",
+            "name": "Vibe (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-vibe-vibe-2008-2-4l-dohc-5at-fwd-160-hp",
+                "generationId": "pontiac-vibe-vibe-2008",
+                "label": "2.4L DOHC 5AT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-vibe-vibe-2008-2",
+            "modelId": "pontiac-vibe",
+            "name": "Vibe (2008)",
+            "yearStart": 2008,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-vibe-vibe-2008-2-1-8l-dohc-4at-fwd-130-hp",
+                "generationId": "pontiac-vibe-vibe-2008-2",
+                "label": "1.8L DOHC 4AT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1794,
+                "powerHp": 130,
+                "torqueNm": 174,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-vibe-vibe-2008-2-1-8l-dohc-5mt-fwd-130-hp",
+                "generationId": "pontiac-vibe-vibe-2008-2",
+                "label": "1.8L DOHC 5MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1794,
+                "powerHp": 130,
+                "torqueNm": 174,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-vibe-vibe-2008-2-2-4l-dohc-5at-awd-160-hp",
+                "generationId": "pontiac-vibe-vibe-2008-2",
+                "label": "2.4L DOHC 5AT AWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "pontiac-vibe-vibe-2008-2-2-4l-dohc-5at-fwd-160-hp",
+                "generationId": "pontiac-vibe-vibe-2008-2",
+                "label": "2.4L DOHC 5AT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "pontiac-vibe-vibe-2008-2-2-4l-dohc-5mt-fwd-160-hp",
+                "generationId": "pontiac-vibe-vibe-2008-2",
+                "label": "2.4L DOHC 5MT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2362,
+                "powerHp": 160,
+                "torqueNm": 220,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-vibe-vibe-2003",
+            "modelId": "pontiac-vibe",
+            "name": "Vibe (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "pontiac-vibe-vibe-2003-1-8-vvtl-i-6mt-fwd-175-hp",
+                "generationId": "pontiac-vibe-vibe-2003",
+                "label": "1.8 VVTL-i 6MT FWD (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 175,
+                "torqueNm": 176,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "pontiac-vibe-vibe-2002",
+            "modelId": "pontiac-vibe",
+            "name": "Vibe (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "pontiac-vibe-vibe-2002-1-8l-vvtl-i-4at-awd-125-hp",
+                "generationId": "pontiac-vibe-vibe-2002",
+                "label": "1.8L VVTL-i 4AT AWD (125 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1795,
+                "powerHp": 125,
+                "torqueNm": 160,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "pontiac-vibe-vibe-2002-1-8l-vvtl-i-5mt-fwd-130-hp",
+                "generationId": "pontiac-vibe-vibe-2002",
+                "label": "1.8L VVTL-i 5MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1795,
+                "powerHp": 132,
+                "torqueNm": 169,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

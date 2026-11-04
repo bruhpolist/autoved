@@ -1,0 +1,72 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "gordon-murray-automotive",
+    "group": "gordon-murray-automotive",
+    "name": "Gordon Murray Automotive",
+    "models": [
+      {
+        "id": "gordon-murray-automotive-t-33",
+        "makeId": "gordon-murray-automotive",
+        "name": "T.33",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "gordon-murray-automotive-t-33-t-33-2022",
+            "modelId": "gordon-murray-automotive-t-33",
+            "name": "T.33 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "gordon-murray-automotive-t-33-t-33-2022-3-9l-v12-6mt-rwd-600-hp",
+                "generationId": "gordon-murray-automotive-t-33-t-33-2022",
+                "label": "3.9L V12 6MT RWD (600 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3994,
+                "powerHp": 600,
+                "torqueNm": 451,
+                "transmission": "6- H manual speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "gordon-murray-automotive-t-50",
+        "makeId": "gordon-murray-automotive",
+        "name": "T.50",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "gordon-murray-automotive-t-50-t-50-2022",
+            "modelId": "gordon-murray-automotive-t-50",
+            "name": "T.50 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "gordon-murray-automotive-t-50-t-50-2022-3-9l-v12-6mt-rwd-650-hp",
+                "generationId": "gordon-murray-automotive-t-50-t-50-2022",
+                "label": "3.9L V12 6MT RWD (650 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 12,
+                "displacementCc": 3994,
+                "powerHp": 650,
+                "torqueNm": 467,
+                "transmission": "6-speed H pattern (manual)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

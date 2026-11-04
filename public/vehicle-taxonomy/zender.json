@@ -1,0 +1,52 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "zender",
+    "group": "zender",
+    "name": "Zender",
+    "models": [
+      {
+        "id": "zender-escape-6",
+        "makeId": "zender",
+        "name": "Escape 6",
+        "generations": []
+      },
+      {
+        "id": "zender-fact-4",
+        "makeId": "zender",
+        "name": "Fact 4",
+        "generations": []
+      },
+      {
+        "id": "zender-fact-4-biturbo",
+        "makeId": "zender",
+        "name": "Fact 4 BiTurbo",
+        "generations": []
+      },
+      {
+        "id": "zender-progetto-5",
+        "makeId": "zender",
+        "name": "Progetto 5",
+        "generations": []
+      },
+      {
+        "id": "zender-straight-8",
+        "makeId": "zender",
+        "name": "Straight 8",
+        "generations": []
+      },
+      {
+        "id": "zender-thirty-7",
+        "makeId": "zender",
+        "name": "Thirty 7",
+        "generations": []
+      }
+    ]
+  }
+}

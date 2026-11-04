@@ -1,0 +1,385 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "kgm",
+    "group": "kgm",
+    "name": "KGM",
+    "models": [
+      {
+        "id": "kgm-actyon",
+        "makeId": "kgm",
+        "name": "Actyon",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "kgm-actyon-actyon-2024",
+            "modelId": "kgm-actyon",
+            "name": "Actyon (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "kgm-actyon-actyon-2024-1-5l-gdi-6at-awd-163-hp",
+                "generationId": "kgm-actyon-actyon-2024",
+                "label": "1.5L GDI 6AT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-actyon-actyon-2024-1-5l-gdi-6at-fwd-163-hp",
+                "generationId": "kgm-actyon-actyon-2024",
+                "label": "1.5L GDI 6AT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-actyon-actyon-2024-1-5l-gdi-6mt-fwd-163-hp",
+                "generationId": "kgm-actyon-actyon-2024",
+                "label": "1.5L GDI 6MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-actyon-actyon-2024-1-5l-6at-fwd-150-hp",
+                "generationId": "kgm-actyon-actyon-2024",
+                "label": "1.5L 6AT FWD (150 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 150,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kgm-korando",
+        "makeId": "kgm",
+        "name": "Korando",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "kgm-korando-korando-2023",
+            "modelId": "kgm-korando",
+            "name": "Korando (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "kgm-korando-korando-2023-e-motion-61-5-kwh-fwd-190-hp",
+                "generationId": "kgm-korando-korando-2023",
+                "label": "e-Motion 61.5 kWh FWD (190 HP)",
+                "fuelType": "Electric",
+                "powerHp": 190,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-korando-korando-2023-1-5l-t-gdi-6at-awd-163-hp",
+                "generationId": "kgm-korando-korando-2023",
+                "label": "1.5L T-GDI 6AT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-korando-korando-2023-1-5l-t-gdi-6mt-awd-163-hp",
+                "generationId": "kgm-korando-korando-2023",
+                "label": "1.5L T-GDI 6MT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-korando-korando-2023-1-5l-t-gdi-6at-fwd-163-hp",
+                "generationId": "kgm-korando-korando-2023",
+                "label": "1.5L T-GDI 6AT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-korando-korando-2023-1-5l-t-gdi-6mt-fwd-163-hp",
+                "generationId": "kgm-korando-korando-2023",
+                "label": "1.5L T-GDI 6MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kgm-musso",
+        "makeId": "kgm",
+        "name": "Musso",
+        "yearStart": 2025,
+        "generations": [
+          {
+            "id": "kgm-musso-musso-2025",
+            "modelId": "kgm-musso",
+            "name": "Musso (2025)",
+            "yearStart": 2025,
+            "engines": [
+              {
+                "id": "kgm-musso-musso-2025-80-6-kwh-fwd-207-hp",
+                "generationId": "kgm-musso-musso-2025",
+                "label": "80.6 kWh FWD (207 HP)",
+                "fuelType": "Electric",
+                "powerHp": 207,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-musso-musso-2025-80-6-kwh-awd-414-hp",
+                "generationId": "kgm-musso-musso-2025",
+                "label": "80.6 kWh AWD (414 HP)",
+                "fuelType": "Electric",
+                "powerHp": 414,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kgm-rexton",
+        "makeId": "kgm",
+        "name": "Rexton",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "kgm-rexton-rexton-2023",
+            "modelId": "kgm-rexton",
+            "name": "Rexton (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "kgm-rexton-rexton-2023-2-2l-e-xdi-8at-awd-202-hp-5-seat",
+                "generationId": "kgm-rexton-rexton-2023",
+                "label": "2.2L e-XDi 8AT AWD (202 HP) 5 seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 202,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-rexton-rexton-2023-2-2l-e-xdi-8at-awd-202-hp-7-seat",
+                "generationId": "kgm-rexton-rexton-2023",
+                "label": "2.2L e-XDi 8AT AWD (202 HP) 7 seat",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 2157,
+                "powerHp": 202,
+                "torqueNm": 441,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kgm-tivoli",
+        "makeId": "kgm",
+        "name": "Tivoli",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "kgm-tivoli-tivoli-2023",
+            "modelId": "kgm-tivoli",
+            "name": "Tivoli (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "kgm-tivoli-tivoli-2023-1-5l-t-gdi-6mt-fwd-135-hp",
+                "generationId": "kgm-tivoli-tivoli-2023",
+                "label": "1.5L T-GDI 6MT FWD (135 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 135,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-tivoli-tivoli-2023-1-5l-t-gdi-6at-awd-163-hp",
+                "generationId": "kgm-tivoli-tivoli-2023",
+                "label": "1.5L T-GDI 6AT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-tivoli-tivoli-2023-1-5l-t-gdi-6mt-awd-163-hp",
+                "generationId": "kgm-tivoli-tivoli-2023",
+                "label": "1.5L T-GDI 6MT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-tivoli-tivoli-2023-1-5l-t-gdi-6at-fwd-163-hp",
+                "generationId": "kgm-tivoli-tivoli-2023",
+                "label": "1.5L T-GDI 6AT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-tivoli-tivoli-2023-1-5l-t-gdi-6mt-fwd-163-hp",
+                "generationId": "kgm-tivoli-tivoli-2023",
+                "label": "1.5L T-GDI 6MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1497,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kgm-torres",
+        "makeId": "kgm",
+        "name": "Torres",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "kgm-torres-torres-2023",
+            "modelId": "kgm-torres",
+            "name": "Torres (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "kgm-torres-torres-2023-evx-73-4-kwh-fwd-207-hp",
+                "generationId": "kgm-torres-torres-2023",
+                "label": "EVX 73.4 kWh FWD (207 HP)",
+                "fuelType": "Electric",
+                "powerHp": 207,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-torres-torres-2023-evx-80-6-kwh-fwd-207-hp",
+                "generationId": "kgm-torres-torres-2023",
+                "label": "EVX 80.6 kWh FWD (207 HP)",
+                "fuelType": "Electric",
+                "powerHp": 207,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-torres-torres-2023-1-5l-t-gdi-6at-awd-163-hp",
+                "generationId": "kgm-torres-torres-2023",
+                "label": "1.5L T-GDI 6AT AWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "kgm-torres-torres-2023-1-5l-t-gdi-6at-fwd-163-hp",
+                "generationId": "kgm-torres-torres-2023",
+                "label": "1.5L T-GDI 6AT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-torres-torres-2023-1-5l-t-gdi-6mt-fwd-163-hp",
+                "generationId": "kgm-torres-torres-2023",
+                "label": "1.5L T-GDI 6MT FWD (163 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 163,
+                "torqueNm": 280,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "kgm-torres-torres-2023-1-5l-t-gdi-fhev-e-dht-fwd-204-hp",
+                "generationId": "kgm-torres-torres-2023",
+                "label": "1.5L T-GDI FHEV e-DHT FWD (204 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 150,
+                "torqueNm": 200,
+                "transmission": "automatic transmission e-DHT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

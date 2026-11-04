@@ -1,0 +1,1787 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "buick",
+    "group": "buick",
+    "name": "Buick",
+    "models": [
+      {
+        "id": "buick-cascada",
+        "makeId": "buick",
+        "name": "Cascada",
+        "yearStart": 2016,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "buick-cascada-cascada-2016",
+            "modelId": "buick-cascada",
+            "name": "Cascada (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "buick-cascada-cascada-2016-1-6l-ecotec-6at-fwd-200-hp",
+                "generationId": "buick-cascada-cascada-2016",
+                "label": "1.6L Ecotec 6AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 203,
+                "torqueNm": 281,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-century",
+        "makeId": "buick",
+        "name": "Century",
+        "yearStart": 1939,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "buick-century-century-1996",
+            "modelId": "buick-century",
+            "name": "Century (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "buick-century-century-1996-3-1l-v6-4at-160-hp",
+                "generationId": "buick-century-century-1996",
+                "label": "3.1L V6 4AT (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3136,
+                "powerHp": 162.2,
+                "torqueNm": 251,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-century-century-1996-3-1l-v6-4at-175-hp",
+                "generationId": "buick-century-century-1996",
+                "label": "3.1L V6 4AT (175 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3136,
+                "powerHp": 177.4,
+                "torqueNm": 264,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-century-century-1989",
+            "modelId": "buick-century",
+            "name": "Century (1989)",
+            "yearStart": 1989,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "buick-century-century-1989-2-5l-3at-fwd-110-hp",
+                "generationId": "buick-century-century-1989",
+                "label": "2.5L 3AT FWD (110 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2471,
+                "powerHp": 111,
+                "torqueNm": 183,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-century-century-1989-3-3l-v6-3at-fwd-160-hp",
+                "generationId": "buick-century-century-1989",
+                "label": "3.3L V6 3AT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3340,
+                "powerHp": 162,
+                "torqueNm": 251,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-century-century-1989-3-3l-v6-4at-fwd-160-hp",
+                "generationId": "buick-century-century-1989",
+                "label": "3.3L V6 4AT FWD (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3340,
+                "powerHp": 162,
+                "torqueNm": 251,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-century-century-1939",
+            "modelId": "buick-century",
+            "name": "Century (1939)",
+            "yearStart": 1939,
+            "yearEnd": 1942,
+            "engines": [
+              {
+                "id": "buick-century-century-1939-5-2l-3mt-143-hp",
+                "generationId": "buick-century-century-1939",
+                "label": "5.2L 3MT (143 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5231,
+                "powerHp": 143,
+                "transmission": "3-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-enclave",
+        "makeId": "buick",
+        "name": "Enclave",
+        "yearStart": 2007,
+        "generations": [
+          {
+            "id": "buick-enclave-enclave-2024",
+            "modelId": "buick-enclave",
+            "name": "Enclave (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "buick-enclave-enclave-2024-2-5l-turbo-8at-awd-333-hp",
+                "generationId": "buick-enclave-enclave-2024",
+                "label": "2.5L Turbo 8AT AWD (333 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 333,
+                "torqueNm": 442,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-enclave-enclave-2024-2-5l-turbo-8at-fwd-333-hp",
+                "generationId": "buick-enclave-enclave-2024",
+                "label": "2.5L Turbo 8AT FWD (333 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 333,
+                "torqueNm": 442,
+                "transmission": "8-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-enclave-enclave-2021",
+            "modelId": "buick-enclave",
+            "name": "Enclave (2021)",
+            "yearStart": 2021,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "buick-enclave-enclave-2021-3-6l-v6-9at-310-hp",
+                "generationId": "buick-enclave-enclave-2021",
+                "label": "3.6L V6 9AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 310
+              }
+            ]
+          },
+          {
+            "id": "buick-enclave-enclave-2017",
+            "modelId": "buick-enclave",
+            "name": "Enclave (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "buick-enclave-enclave-2017-3-6l-v6-9at-fwd-301-hp",
+                "generationId": "buick-enclave-enclave-2017",
+                "label": "3.6L V6 9AT FWD (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3649,
+                "powerHp": 305,
+                "torqueNm": 353,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-enclave-enclave-2017-3-6l-v6-awd-9at-301-hp",
+                "generationId": "buick-enclave-enclave-2017",
+                "label": "3.6L V6 AWD 9AT (301 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3649,
+                "powerHp": 305,
+                "torqueNm": 353,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-enclave-enclave-2012",
+            "modelId": "buick-enclave",
+            "name": "Enclave (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "buick-enclave-enclave-2012-3-6l-v6-6at-awd-292-hp",
+                "generationId": "buick-enclave-enclave-2012",
+                "label": "3.6L V6 6AT AWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3556,
+                "powerHp": 262,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-enclave-enclave-2012-3-6l-v6-6at-fwd-292-hp",
+                "generationId": "buick-enclave-enclave-2012",
+                "label": "3.6L V6 6AT FWD (292 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3556,
+                "powerHp": 262,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-enclave-enclave-2007",
+            "modelId": "buick-enclave",
+            "name": "Enclave (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "buick-enclave-enclave-2007-3-6l-v6-6at-awd-275-hp",
+                "generationId": "buick-enclave-enclave-2007",
+                "label": "3.6L V6 6AT AWD (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 275,
+                "torqueNm": 340,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-enclave-enclave-2007-3-6l-v6-6at-275-hp",
+                "generationId": "buick-enclave-enclave-2007",
+                "label": "3.6L V6 6AT (275 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 275,
+                "torqueNm": 340,
+                "transmission": "6-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-enclave-enclave-2007-3-6l-v6-6at-awd-288-hp",
+                "generationId": "buick-enclave-enclave-2007",
+                "label": "3.6L V6 6AT AWD (288 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 288,
+                "torqueNm": 366,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-enclave-enclave-2007-3-6l-v6-6at-288-hp",
+                "generationId": "buick-enclave-enclave-2007",
+                "label": "3.6L V6 6AT (288 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 288,
+                "torqueNm": 366,
+                "transmission": "Automatic, 6 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-encore",
+        "makeId": "buick",
+        "name": "Encore",
+        "yearStart": 2013,
+        "generations": [
+          {
+            "id": "buick-encore-encore-2023",
+            "modelId": "buick-encore",
+            "name": "Encore (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "buick-encore-encore-2023-1-2l-ecotec-cvt-fwd-139-hp",
+                "generationId": "buick-encore-encore-2023",
+                "label": "1.2L Ecotec CVT FWD (139 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 139,
+                "torqueNm": 219,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2023-1-3l-ecotec-9at-awd-157-hp",
+                "generationId": "buick-encore-encore-2023",
+                "label": "1.3L Ecotec 9AT AWD (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 157,
+                "torqueNm": 236,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2023-1-3l-ecotec-cvt-fwd-157-hp",
+                "generationId": "buick-encore-encore-2023",
+                "label": "1.3L Ecotec CVT FWD (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 157,
+                "torqueNm": 236,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-encore-encore-2019",
+            "modelId": "buick-encore",
+            "name": "Encore (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "buick-encore-encore-2019-1-2l-ecotec-cvt-fwd-137-hp",
+                "generationId": "buick-encore-encore-2019",
+                "label": "1.2L ECOTEC CVT FWD (137 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 137,
+                "torqueNm": 219,
+                "transmission": "CVT",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2019-1-3l-ecotec-9at-awd-155-hp",
+                "generationId": "buick-encore-encore-2019",
+                "label": "1.3L ECOTEC 9AT AWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 155,
+                "torqueNm": 236,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2019-1-3l-ecotec-9at-fwd-155-hp",
+                "generationId": "buick-encore-encore-2019",
+                "label": "1.3L ECOTEC 9AT FWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 155,
+                "torqueNm": 236,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-encore-encore-2016",
+            "modelId": "buick-encore",
+            "name": "Encore (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "buick-encore-encore-2016-1-4l-6at-awd-140-hp",
+                "generationId": "buick-encore-encore-2016",
+                "label": "1.4L 6AT AWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 140,
+                "torqueNm": 200,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2016-1-4l-6at-fwd-140-hp",
+                "generationId": "buick-encore-encore-2016",
+                "label": "1.4L 6AT FWD (140 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 140,
+                "torqueNm": 200,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2016-1-4l-6at-start-and-stop-awd-155-hp-2",
+                "generationId": "buick-encore-encore-2016",
+                "label": "1.4L 6AT Start&Stop AWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 155,
+                "torqueNm": 239,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2016-1-4l-6at-start-and-stop-awd-155-hp",
+                "generationId": "buick-encore-encore-2016",
+                "label": "1.4L 6AT Start&Stop AWD (155 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 155,
+                "torqueNm": 239,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-encore-encore-2013",
+            "modelId": "buick-encore",
+            "name": "Encore (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "buick-encore-encore-2013-1-4l-turbo-awd-6at-138-hp",
+                "generationId": "buick-encore-encore-2013",
+                "label": "1.4L Turbo AWD 6AT (138 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 137,
+                "torqueNm": 201,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-encore-encore-2013-1-4l-turbo-fwd-6at-138-hp",
+                "generationId": "buick-encore-encore-2013",
+                "label": "1.4L Turbo FWD 6AT (138 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1364,
+                "powerHp": 137,
+                "torqueNm": 201,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-envision",
+        "makeId": "buick",
+        "name": "Envision",
+        "yearStart": 2014,
+        "generations": [
+          {
+            "id": "buick-envision-envision-2023",
+            "modelId": "buick-envision",
+            "name": "Envision (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "buick-envision-envision-2023-2-0l-turbo-ecotec-9at-awd-228-hp",
+                "generationId": "buick-envision-envision-2023",
+                "label": "2.0L Turbo ECOTEC 9AT AWD (228 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 228,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-envision-envision-2020",
+            "modelId": "buick-envision",
+            "name": "Envision (2020)",
+            "yearStart": 2020,
+            "yearEnd": 2023,
+            "engines": [
+              {
+                "id": "buick-envision-envision-2020-2-0l-turbo-ecotec-9at-awd-234-hp",
+                "generationId": "buick-envision-envision-2020",
+                "label": "2.0L Turbo ECOTEC 9AT AWD (234 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 234,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2020-2-0l-turbo-ecotec-9at-fwd-234-hp",
+                "generationId": "buick-envision-envision-2020",
+                "label": "2.0L Turbo ECOTEC 9AT FWD (234 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 234.2,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2020-plus-552t-mhev-9at-fwd-214-hp",
+                "generationId": "buick-envision-envision-2020",
+                "label": "Plus 552T MHEV 9AT FWD (214 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "powerHp": 213.9,
+                "torqueNm": 270,
+                "transmission": "9-speed automatic HYDRA-MATIC",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2020-plus-652t-mhev-9at-fwd-240-hp",
+                "generationId": "buick-envision-envision-2020",
+                "label": "Plus 652T MHEV 9AT FWD (240 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 240,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic HYDRA-MATIC",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2020-plus-652t-mhev-9at-awd-240-hp",
+                "generationId": "buick-envision-envision-2020",
+                "label": "Plus 652T MHEV 9AT AWD (240 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 240.3,
+                "torqueNm": 350,
+                "transmission": "9-speed automatic HYDRA-MATIC",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-envision-envision-2018",
+            "modelId": "buick-envision",
+            "name": "Envision (2018)",
+            "yearStart": 2018,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "buick-envision-envision-2018-2-5l-6at-awd-197-hp",
+                "generationId": "buick-envision-envision-2018",
+                "label": "2.5L 6AT AWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 197,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2018-2-5l-6at-fwd-197-hp",
+                "generationId": "buick-envision-envision-2018",
+                "label": "2.5L 6AT FWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 197,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2018-2-0l-9at-awd-252-hp",
+                "generationId": "buick-envision-envision-2018",
+                "label": "2.0L 9AT AWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 252,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2018-2-0t-7at-awd-169-hp",
+                "generationId": "buick-envision-envision-2018",
+                "label": "2.0T 7AT AWD (169 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 169,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2018-2-0t-7at-fwd-169-hp",
+                "generationId": "buick-envision-envision-2018",
+                "label": "2.0T 7AT FWD (169 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1490,
+                "powerHp": 169,
+                "torqueNm": 250,
+                "transmission": "7-speed automatic DSG",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2018-2-0t-9at-awd-260-hp",
+                "generationId": "buick-envision-envision-2018",
+                "label": "2.0T 9AT AWD (260 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 260,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-envision-envision-2014",
+            "modelId": "buick-envision",
+            "name": "Envision (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2018,
+            "engines": [
+              {
+                "id": "buick-envision-envision-2014-2-0-6at-awd-252-hp",
+                "generationId": "buick-envision-envision-2014",
+                "label": "2.0 6AT AWD (252 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 255.5,
+                "torqueNm": 353,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2014-2-5-6at-awd-197-hp",
+                "generationId": "buick-envision-envision-2014",
+                "label": "2.5 6AT AWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 199.7,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-envision-envision-2014-2-5-6at-fwd-197-hp",
+                "generationId": "buick-envision-envision-2014",
+                "label": "2.5 6AT FWD (197 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2457,
+                "powerHp": 199.7,
+                "torqueNm": 260,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-envista",
+        "makeId": "buick",
+        "name": "Envista",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "buick-envista-envista-2023",
+            "modelId": "buick-envista",
+            "name": "Envista (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "buick-envista-envista-2023-1-2l-vvt-turbo-6at-fwd-138-hp",
+                "generationId": "buick-envista-envista-2023",
+                "label": "1.2L VVT Turbo 6AT FWD (138 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "powerHp": 138,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-gran-sport",
+        "makeId": "buick",
+        "name": "Gran Sport",
+        "yearStart": 1970,
+        "yearEnd": 1971,
+        "generations": [
+          {
+            "id": "buick-gran-sport-gran-sport-1970",
+            "modelId": "buick-gran-sport",
+            "name": "Gran Sport (1970)",
+            "yearStart": 1970,
+            "yearEnd": 1971,
+            "engines": [
+              {
+                "id": "buick-gran-sport-gran-sport-1970-7-5l-v8-4mt-rwd-355-hp",
+                "generationId": "buick-gran-sport-gran-sport-1970",
+                "label": "7.5L V8 4MT RWD (355 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 7466,
+                "powerHp": 355,
+                "torqueNm": 691,
+                "transmission": "4-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-lacrosse",
+        "makeId": "buick",
+        "name": "LaCrosse",
+        "yearStart": 2004,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "buick-lacrosse-lacrosse-2017",
+            "modelId": "buick-lacrosse",
+            "name": "LaCrosse (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "buick-lacrosse-lacrosse-2017-3-6-v6-9at-310-hp",
+                "generationId": "buick-lacrosse-lacrosse-2017",
+                "label": "3.6 V6 9AT (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3556,
+                "powerHp": 314.3,
+                "torqueNm": 363,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-lacrosse-lacrosse-2016",
+            "modelId": "buick-lacrosse",
+            "name": "LaCrosse (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "buick-lacrosse-lacrosse-2016-3-6l-v6-8at-awd-305-hp",
+                "generationId": "buick-lacrosse-lacrosse-2016",
+                "label": "3.6L V6 8AT AWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3649,
+                "powerHp": 309.2,
+                "torqueNm": 363,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-lacrosse-lacrosse-2009",
+            "modelId": "buick-lacrosse",
+            "name": "LaCrosse (2009)",
+            "yearStart": 2009,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "buick-lacrosse-lacrosse-2009-2-4l-ecotec-6at-fwd-185-hp",
+                "generationId": "buick-lacrosse-lacrosse-2009",
+                "label": "2.4L Ecotec 6AT FWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 185,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic (Hydra-Matic)",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2009-3-0l-v6-6at-fwd-258-hp",
+                "generationId": "buick-lacrosse-lacrosse-2009",
+                "label": "3.0L V6 6AT FWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2994,
+                "powerHp": 258,
+                "torqueNm": 286,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2009-3-6l-v6-6at-fwd-284-hp",
+                "generationId": "buick-lacrosse-lacrosse-2009",
+                "label": "3.6L V6 6AT FWD (284 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 284,
+                "torqueNm": 354,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2009-3-6l-v6-awd-6at-303-hp",
+                "generationId": "buick-lacrosse-lacrosse-2009",
+                "label": "3.6L V6 AWD 6AT (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 307,
+                "torqueNm": 358,
+                "transmission": "6-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2009-3-6l-v6-6at-fwd-303-hp",
+                "generationId": "buick-lacrosse-lacrosse-2009",
+                "label": "3.6L V6 6AT FWD (303 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 307,
+                "torqueNm": 358,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2009-2-4l-6at-fwd-197-hp",
+                "generationId": "buick-lacrosse-lacrosse-2009",
+                "label": "2.4L 6AT FWD (197 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 200,
+                "torqueNm": 279,
+                "transmission": "6-speed automatic (Hydra-Matic)",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-lacrosse-lacrosse-2004",
+            "modelId": "buick-lacrosse",
+            "name": "LaCrosse (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "buick-lacrosse-lacrosse-2004-3-6l-4at-fwd-243-hp",
+                "generationId": "buick-lacrosse-lacrosse-2004",
+                "label": "3.6L 4AT FWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 243,
+                "torqueNm": 305,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2004-3-8l-4at-fwd-203-hp",
+                "generationId": "buick-lacrosse-lacrosse-2004",
+                "label": "3.8L 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 203,
+                "torqueNm": 312,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lacrosse-lacrosse-2004-5-3i-v8-16v-4at-fwd-300-hp",
+                "generationId": "buick-lacrosse-lacrosse-2004",
+                "label": "5.3i V8 16V 4AT FWD (300 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5327,
+                "powerHp": 300,
+                "torqueNm": 438,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-lesabre",
+        "makeId": "buick",
+        "name": "LeSabre",
+        "yearStart": 1991,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "buick-lesabre-lesabre-1999",
+            "modelId": "buick-lesabre",
+            "name": "LeSabre (1999)",
+            "yearStart": 1999,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "buick-lesabre-lesabre-1999-3-8l-v6-4at-208-hp",
+                "generationId": "buick-lesabre-lesabre-1999",
+                "label": "3.8L V6 4AT (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 208,
+                "torqueNm": 312,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-lesabre-lesabre-1991",
+            "modelId": "buick-lesabre",
+            "name": "LeSabre (1991)",
+            "yearStart": 1991,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "buick-lesabre-lesabre-1991-3-8l-v6-4at-173-hp",
+                "generationId": "buick-lesabre-lesabre-1991",
+                "label": "3.8L V6 4AT (173 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 173,
+                "torqueNm": 305,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-lucerne",
+        "makeId": "buick",
+        "name": "Lucerne",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "buick-lucerne-lucerne-2005",
+            "modelId": "buick-lucerne",
+            "name": "Lucerne (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "buick-lucerne-lucerne-2005-3-8l-v6-4at-fwd-200-hp",
+                "generationId": "buick-lucerne-lucerne-2005",
+                "label": "3.8L V6 4AT FWD (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 200,
+                "torqueNm": 308,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lucerne-lucerne-2005-3-9l-v6-4at-fwd-227-hp",
+                "generationId": "buick-lucerne-lucerne-2005",
+                "label": "3.9L V6 4AT FWD (227 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3880,
+                "powerHp": 230,
+                "torqueNm": 321,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-lucerne-lucerne-2005-4-6l-v8-4at-fwd-209-hp",
+                "generationId": "buick-lucerne-lucerne-2005",
+                "label": "4.6L V8 4AT FWD (209 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 4565,
+                "powerHp": 279,
+                "torqueNm": 407,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-model-26",
+        "makeId": "buick",
+        "name": "Model 26",
+        "generations": []
+      },
+      {
+        "id": "buick-model-27",
+        "makeId": "buick",
+        "name": "Model 27",
+        "generations": []
+      },
+      {
+        "id": "buick-model-32",
+        "makeId": "buick",
+        "name": "Model 32",
+        "generations": []
+      },
+      {
+        "id": "buick-model-33",
+        "makeId": "buick",
+        "name": "Model 33",
+        "generations": []
+      },
+      {
+        "id": "buick-model-38",
+        "makeId": "buick",
+        "name": "Model 38",
+        "generations": []
+      },
+      {
+        "id": "buick-model-39",
+        "makeId": "buick",
+        "name": "Model 39",
+        "generations": []
+      },
+      {
+        "id": "buick-model-41",
+        "makeId": "buick",
+        "name": "Model 41",
+        "generations": []
+      },
+      {
+        "id": "buick-model-c",
+        "makeId": "buick",
+        "name": "Model C",
+        "generations": []
+      },
+      {
+        "id": "buick-park-avenue",
+        "makeId": "buick",
+        "name": "Park Avenue",
+        "yearStart": 1991,
+        "yearEnd": 2005,
+        "generations": [
+          {
+            "id": "buick-park-avenue-park-avenue-1997",
+            "modelId": "buick-park-avenue",
+            "name": "Park Avenue (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "buick-park-avenue-park-avenue-1997-3-8l-v6-4at-fwd-208-hp",
+                "generationId": "buick-park-avenue-park-avenue-1997",
+                "label": "3.8L V6 4AT FWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 208,
+                "torqueNm": 312,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-park-avenue-park-avenue-1997-3-8l-supercharged-v6-4at-fwd-243-hp",
+                "generationId": "buick-park-avenue-park-avenue-1997",
+                "label": "3.8L Supercharged V6 4AT FWD (243 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 243,
+                "torqueNm": 380,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-park-avenue-park-avenue-1991",
+            "modelId": "buick-park-avenue",
+            "name": "Park Avenue (1991)",
+            "yearStart": 1991,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "buick-park-avenue-park-avenue-1991-3-8l-v6-4at-fwd-208-hp",
+                "generationId": "buick-park-avenue-park-avenue-1991",
+                "label": "3.8L V6 4AT FWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 208,
+                "torqueNm": 260,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-rainier",
+        "makeId": "buick",
+        "name": "Rainier",
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "buick-rainier-rainier-2003",
+            "modelId": "buick-rainier",
+            "name": "Rainier (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "buick-rainier-rainier-2003-4-2l-4at-rwd-279-hp",
+                "generationId": "buick-rainier-rainier-2003",
+                "label": "4.2L 4AT RWD (279 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 4160,
+                "powerHp": 279,
+                "torqueNm": 373,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "buick-rainier-rainier-2003-5-3l-4at-awd-305-hp",
+                "generationId": "buick-rainier-rainier-2003",
+                "label": "5.3L 4AT AWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 305,
+                "torqueNm": 447,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-rainier-rainier-2003-5-3l-4at-rwd-305-hp",
+                "generationId": "buick-rainier-rainier-2003",
+                "label": "5.3L 4AT RWD (305 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5328,
+                "powerHp": 305,
+                "torqueNm": 447,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-reatta",
+        "makeId": "buick",
+        "name": "Reatta",
+        "yearStart": 1988,
+        "yearEnd": 1991,
+        "generations": [
+          {
+            "id": "buick-reatta-reatta-1988",
+            "modelId": "buick-reatta",
+            "name": "Reatta (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1991,
+            "engines": [
+              {
+                "id": "buick-reatta-reatta-1988-3-8",
+                "generationId": "buick-reatta-reatta-1988",
+                "label": "3.8",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 167,
+                "torqueNm": 285,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-regal",
+        "makeId": "buick",
+        "name": "Regal",
+        "yearStart": 1988,
+        "yearEnd": 2020,
+        "generations": [
+          {
+            "id": "buick-regal-regal-2017",
+            "modelId": "buick-regal",
+            "name": "Regal (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "buick-regal-regal-2017-3-6l-v6-9at-awd-310-hp",
+                "generationId": "buick-regal-regal-2017",
+                "label": "3.6L V6 9AT AWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3556,
+                "powerHp": 314,
+                "torqueNm": 353,
+                "transmission": "9-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-regal-regal-sportback-2017",
+            "modelId": "buick-regal",
+            "name": "Regal Sportback (2017)",
+            "yearStart": 2017,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "buick-regal-regal-sportback-2017-2-0l-vvt-8at-awd-250-hp",
+                "generationId": "buick-regal-regal-sportback-2017",
+                "label": "2.0L VVT 8AT AWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 250,
+                "torqueNm": 400,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-sportback-2017-2-0l-vvt-9at-fwd-250-hp",
+                "generationId": "buick-regal-regal-sportback-2017",
+                "label": "2.0L VVT 9AT FWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "powerHp": 250,
+                "torqueNm": 400,
+                "transmission": "9-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-sportback-2017-3-6l-v6-8at-awd-310-hp",
+                "generationId": "buick-regal-regal-sportback-2017",
+                "label": "3.6L V6 8AT AWD (310 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "powerHp": 310,
+                "torqueNm": 353,
+                "transmission": "8-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-regal-regal-2013",
+            "modelId": "buick-regal",
+            "name": "Regal (2013)",
+            "yearStart": 2013,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "buick-regal-regal-2013-2-4l-ecotec-6at-182-hp",
+                "generationId": "buick-regal-regal-2013",
+                "label": "2.4L ECOTEC 6AT (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 182,
+                "torqueNm": 232,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-regal-regal-2012",
+            "modelId": "buick-regal",
+            "name": "Regal (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "buick-regal-regal-2012-2-0l-6at-270-hp",
+                "generationId": "buick-regal-regal-2012",
+                "label": "2.0L 6AT (270 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 273,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-regal-regal-2010",
+            "modelId": "buick-regal",
+            "name": "Regal (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2013,
+            "engines": [
+              {
+                "id": "buick-regal-regal-2010-1-6l-lpg-6mt-fwd-112-hp",
+                "generationId": "buick-regal-regal-2010",
+                "label": "1.6L LPG 6MT FWD (112 HP)",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 112,
+                "torqueNm": 147,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-2010-2-0l-turbo-6at-fwd-223-hp",
+                "generationId": "buick-regal-regal-2010",
+                "label": "2.0L Turbo 6AT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 223,
+                "torqueNm": 350,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-2010-2-0l-turbo-6mt-fwd-223-hp",
+                "generationId": "buick-regal-regal-2010",
+                "label": "2.0L Turbo 6MT FWD (223 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 223,
+                "torqueNm": 350,
+                "transmission": "6-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-2010-2-0l-turbo-6at-fwd-259-hp",
+                "generationId": "buick-regal-regal-2010",
+                "label": "2.0L Turbo 6AT FWD (259 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 262,
+                "torqueNm": 400,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-2010-2-4l-6at-fwd-185-hp",
+                "generationId": "buick-regal-regal-2010",
+                "label": "2.4L 6AT FWD (185 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 182,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-2010-2-4l-eassist-start-and-stop-6at-fwd-185-hp",
+                "generationId": "buick-regal-regal-2010",
+                "label": "2.4L eAssist Start & Stop 6AT FWD (185 HP)",
+                "fuelType": "Mild Hybrid",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 182,
+                "torqueNm": 233,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-regal-regal-1997",
+            "modelId": "buick-regal",
+            "name": "Regal (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "buick-regal-regal-1997-3-8-supercharged",
+                "generationId": "buick-regal-regal-1997",
+                "label": "3.8 Supercharged",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3781,
+                "powerHp": 243,
+                "torqueNm": 380,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-1997-3-8",
+                "generationId": "buick-regal-regal-1997",
+                "label": "3.8",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 203,
+                "torqueNm": 310,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-regal-regal-1988",
+            "modelId": "buick-regal",
+            "name": "Regal (1988)",
+            "yearStart": 1988,
+            "yearEnd": 1996,
+            "engines": [
+              {
+                "id": "buick-regal-regal-1988-3-1",
+                "generationId": "buick-regal-regal-1988",
+                "label": "3.1",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3128,
+                "powerHp": 137,
+                "torqueNm": 244,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-regal-regal-1988-3-8",
+                "generationId": "buick-regal-regal-1988",
+                "label": "3.8",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 172,
+                "torqueNm": 298,
+                "transmission": "Automatic, 4 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-rendezvous",
+        "makeId": "buick",
+        "name": "Rendezvous",
+        "yearStart": 2002,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "buick-rendezvous-rendezvous-2002",
+            "modelId": "buick-rendezvous",
+            "name": "Rendezvous (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "buick-rendezvous-rendezvous-2002-3-4l-v6-4at-fwd-208-hp",
+                "generationId": "buick-rendezvous-rendezvous-2002",
+                "label": "3.4L V6 4AT FWD (208 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3350,
+                "powerHp": 188,
+                "torqueNm": 285,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-rendezvous-rendezvous-2002-3-5l-4at-awd-198-hp",
+                "generationId": "buick-rendezvous-rendezvous-2002",
+                "label": "3.5L 4AT AWD (198 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 198,
+                "torqueNm": 289,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-rendezvous-rendezvous-2002-3-6l-4at-awd-247-hp",
+                "generationId": "buick-rendezvous-rendezvous-2002",
+                "label": "3.6L 4AT AWD (247 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3564,
+                "powerHp": 246,
+                "torqueNm": 315,
+                "transmission": "4-Speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-riviera",
+        "makeId": "buick",
+        "name": "Riviera",
+        "yearStart": 1963,
+        "yearEnd": 1993,
+        "generations": [
+          {
+            "id": "buick-riviera-riviera-1986",
+            "modelId": "buick-riviera",
+            "name": "Riviera (1986)",
+            "yearStart": 1986,
+            "yearEnd": 1993,
+            "engines": [
+              {
+                "id": "buick-riviera-riviera-1986-3-8",
+                "generationId": "buick-riviera-riviera-1986",
+                "label": "3.8",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 172,
+                "torqueNm": 298,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-riviera-riviera-1963",
+            "modelId": "buick-riviera",
+            "name": "Riviera (1963)",
+            "yearStart": 1963,
+            "yearEnd": 1965,
+            "engines": [
+              {
+                "id": "buick-riviera-riviera-1963-6-6l-v8-3at-rwd-329-hp",
+                "generationId": "buick-riviera-riviera-1963",
+                "label": "6.6L V8 3AT RWD (329 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 6555,
+                "powerHp": 329,
+                "torqueNm": 603,
+                "transmission": "3-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-skylark",
+        "makeId": "buick",
+        "name": "Skylark",
+        "yearStart": 1953,
+        "yearEnd": 1997,
+        "generations": [
+          {
+            "id": "buick-skylark-skylark-1991",
+            "modelId": "buick-skylark",
+            "name": "Skylark (1991)",
+            "yearStart": 1991,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "buick-skylark-skylark-1991-3-3",
+                "generationId": "buick-skylark-skylark-1991",
+                "label": "3.3",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3344,
+                "powerHp": 160,
+                "transmission": "Automatic, 3 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "buick-skylark-skylark-1953",
+            "modelId": "buick-skylark",
+            "name": "Skylark (1953)",
+            "yearStart": 1953,
+            "yearEnd": 1954,
+            "engines": [
+              {
+                "id": "buick-skylark-skylark-1953-5-3l-v8-3at-200-hp",
+                "generationId": "buick-skylark-skylark-1953",
+                "label": "5.3L V8 3AT (200 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5277,
+                "powerHp": 200,
+                "transmission": "3-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-terraza",
+        "makeId": "buick",
+        "name": "Terraza",
+        "yearStart": 2005,
+        "yearEnd": 2007,
+        "generations": [
+          {
+            "id": "buick-terraza-terraza-2005",
+            "modelId": "buick-terraza",
+            "name": "Terraza (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "buick-terraza-terraza-2005-3-5l-v6-4at-awd-203-hp",
+                "generationId": "buick-terraza-terraza-2005",
+                "label": "3.5L V6 4AT AWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 203,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "buick-terraza-terraza-2005-3-5l-v6-4at-fwd-203-hp",
+                "generationId": "buick-terraza-terraza-2005",
+                "label": "3.5L V6 4AT FWD (203 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3498,
+                "powerHp": 203,
+                "torqueNm": 298,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-terraza-terraza-2005-3-9l-v6-4at-fwd-237-hp",
+                "generationId": "buick-terraza-terraza-2005",
+                "label": "3.9L V6 4AT FWD (237 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3880,
+                "powerHp": 237,
+                "torqueNm": 324,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "buick-verano",
+        "makeId": "buick",
+        "name": "Verano",
+        "yearStart": 2012,
+        "yearEnd": 2017,
+        "generations": [
+          {
+            "id": "buick-verano-verano-2012",
+            "modelId": "buick-verano",
+            "name": "Verano (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "buick-verano-verano-2012-2-0l-turbo-6at-fwd-250-hp",
+                "generationId": "buick-verano-verano-2012",
+                "label": "2.0L Turbo 6AT FWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 254,
+                "torqueNm": 353,
+                "transmission": "6 speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-verano-verano-2012-2-0l-turbo-6mt-fwd-250-hp",
+                "generationId": "buick-verano-verano-2012",
+                "label": "2.0L Turbo 6MT FWD (250 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 254,
+                "torqueNm": 353,
+                "transmission": "six speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "buick-verano-verano-2012-2-4l-ecotec-fwd-182-hp",
+                "generationId": "buick-verano-verano-2012",
+                "label": "2.4L EcoTec FWD (182 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2384,
+                "powerHp": 182,
+                "torqueNm": 232,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

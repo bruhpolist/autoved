@@ -1,0 +1,1594 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "daewoo",
+    "group": "daewoo",
+    "name": "Daewoo",
+    "models": [
+      {
+        "id": "daewoo-cielo",
+        "makeId": "daewoo",
+        "name": "Cielo",
+        "yearStart": 1994,
+        "yearEnd": 1997,
+        "generations": [
+          {
+            "id": "daewoo-cielo-cielo-1994",
+            "modelId": "daewoo-cielo",
+            "name": "Cielo (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "daewoo-cielo-cielo-1994-1-5l-5mt-75-hp",
+                "generationId": "daewoo-cielo-cielo-1994",
+                "label": "1.5L 5MT (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 75,
+                "torqueNm": 124,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-1994-1-5l-4at-90-hp",
+                "generationId": "daewoo-cielo-cielo-1994",
+                "label": "1.5L 4AT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 90,
+                "torqueNm": 137,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-1994-1-5l-5mt-90-hp",
+                "generationId": "daewoo-cielo-cielo-1994",
+                "label": "1.5L 5MT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 90,
+                "torqueNm": 137,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-1994-1-5l-cng-5mt-71-hp",
+                "generationId": "daewoo-cielo-cielo-1994",
+                "label": "1.5L CNG 5MT (71 HP)",
+                "fuelType": "Hybrid",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 71,
+                "torqueNm": 110,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-cielo-cielo-hatchback-3-doors-1994",
+            "modelId": "daewoo-cielo",
+            "name": "Cielo Hatchback 3 Doors (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "daewoo-cielo-cielo-hatchback-3-doors-1994-1-5l-4at-90-hp",
+                "generationId": "daewoo-cielo-cielo-hatchback-3-doors-1994",
+                "label": "1.5L 4AT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 75,
+                "torqueNm": 124,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-hatchback-3-doors-1994-1-5l-5mt-75-hp",
+                "generationId": "daewoo-cielo-cielo-hatchback-3-doors-1994",
+                "label": "1.5L 5MT (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 75,
+                "torqueNm": 124,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-hatchback-3-doors-1994-1-5l-5mt-90-hp",
+                "generationId": "daewoo-cielo-cielo-hatchback-3-doors-1994",
+                "label": "1.5L 5MT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 90,
+                "torqueNm": 137,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-cielo-cielo-hatchback-5-doors-1994",
+            "modelId": "daewoo-cielo",
+            "name": "Cielo Hatchback 5 Doors (1994)",
+            "yearStart": 1994,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "daewoo-cielo-cielo-hatchback-5-doors-1994-1-5l-5mt-75-hp",
+                "generationId": "daewoo-cielo-cielo-hatchback-5-doors-1994",
+                "label": "1.5L 5MT (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 75,
+                "torqueNm": 123,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-hatchback-5-doors-1994-1-5l-4at-90-hp",
+                "generationId": "daewoo-cielo-cielo-hatchback-5-doors-1994",
+                "label": "1.5L 4AT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 90,
+                "torqueNm": 137,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-cielo-cielo-hatchback-5-doors-1994-1-5l-5mt-90-hp",
+                "generationId": "daewoo-cielo-cielo-hatchback-5-doors-1994",
+                "label": "1.5L 5MT (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 90,
+                "torqueNm": 137,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-damas-ii",
+        "makeId": "daewoo",
+        "name": "Damas II",
+        "yearStart": 2003,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "daewoo-damas-ii-damas-ii-2003",
+            "modelId": "daewoo-damas-ii",
+            "name": "Damas II (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "daewoo-damas-ii-damas-ii-2003-0-8-lpg",
+                "generationId": "daewoo-damas-ii-damas-ii-2003",
+                "label": "0.8 LPG",
+                "fuelType": "Hybrid",
+                "cylinders": 3,
+                "displacementCc": 796,
+                "powerHp": 38,
+                "torqueNm": 62,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-espero",
+        "makeId": "daewoo",
+        "name": "Espero",
+        "yearStart": 1990,
+        "yearEnd": 1997,
+        "generations": [
+          {
+            "id": "daewoo-espero-espero-1990",
+            "modelId": "daewoo-espero",
+            "name": "Espero (1990)",
+            "yearStart": 1990,
+            "yearEnd": 1997,
+            "engines": [
+              {
+                "id": "daewoo-espero-espero-1990-1-5l-5mt-fwd-90-hp",
+                "generationId": "daewoo-espero-espero-1990",
+                "label": "1.5L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 90,
+                "torqueNm": 137,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-espero-espero-1990-1-8l-5mt-fwd-95-hp",
+                "generationId": "daewoo-espero-espero-1990",
+                "label": "1.8L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 95,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-espero-espero-1990-2-0l-5mt-fwd-105-hp",
+                "generationId": "daewoo-espero-espero-1990",
+                "label": "2.0L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 105,
+                "torqueNm": 164,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-g2x",
+        "makeId": "daewoo",
+        "name": "G2X",
+        "yearStart": 2006,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "daewoo-g2x-g2x-2006",
+            "modelId": "daewoo-g2x",
+            "name": "G2X (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "daewoo-g2x-g2x-2006-2-0l-5mt-264-hp",
+                "generationId": "daewoo-g2x-g2x-2006",
+                "label": "2.0L 5MT (264 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 264,
+                "torqueNm": 353,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-gentra",
+        "makeId": "daewoo",
+        "name": "Gentra",
+        "yearStart": 2005,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "daewoo-gentra-gentra-2005",
+            "modelId": "daewoo-gentra",
+            "name": "Gentra (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "daewoo-gentra-gentra-2005-1-2l-5mt-fwd-73-hp",
+                "generationId": "daewoo-gentra-gentra-2005",
+                "label": "1.2L 5MT FWD (73 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1150,
+                "powerHp": 73,
+                "torqueNm": 104,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-gentra-gentra-2005-1-4l-5mt-fwd-90-hp",
+                "generationId": "daewoo-gentra-gentra-2005",
+                "label": "1.4L 5MT FWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 95,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-gentra-gentra-2005-1-6l-5mt-fwd-105-hp",
+                "generationId": "daewoo-gentra-gentra-2005",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-lacetti",
+        "makeId": "daewoo",
+        "name": "Lacetti",
+        "yearStart": 2002,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "daewoo-lacetti-lacetti-5-doors-2003",
+            "modelId": "daewoo-lacetti",
+            "name": "Lacetti 5 doors (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-2-0l-d-5at-fwd-121-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "2.0L D 5AT FWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 121,
+                "torqueNm": 280,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-2-0l-d-5mt-fwd-121-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "2.0L D 5MT FWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 121,
+                "torqueNm": 280,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-1-5l-4at-fwd-106-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "1.5L 4AT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 140,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-1-5l-5mt-fwd-106-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "1.5L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 140,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-1-6l-4at-fwd-109-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "1.6L 4AT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 109,
+                "torqueNm": 142,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-1-6l-5mt-fwd-109-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "1.6L 5MT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 109,
+                "torqueNm": 142,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-1-8l-5mt-fwd-121-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "1.8L 5MT FWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 121,
+                "torqueNm": 169,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-5-doors-2003-2-0l-5mt-fwd-120-hp",
+                "generationId": "daewoo-lacetti-lacetti-5-doors-2003",
+                "label": "2.0L 5MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 120,
+                "torqueNm": 171,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-lacetti-lacetti-wagon-2003",
+            "modelId": "daewoo-lacetti",
+            "name": "Lacetti Wagon (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "daewoo-lacetti-lacetti-wagon-2003-1-6l-5mt-fwd-109-hp",
+                "generationId": "daewoo-lacetti-lacetti-wagon-2003",
+                "label": "1.6L 5MT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-wagon-2003-1-8l-4at-fwd-122-hp",
+                "generationId": "daewoo-lacetti-lacetti-wagon-2003",
+                "label": "1.8L 4AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1799,
+                "powerHp": 122,
+                "torqueNm": 165,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-wagon-2003-1-8l-5mt-fwd-122-hp",
+                "generationId": "daewoo-lacetti-lacetti-wagon-2003",
+                "label": "1.8L 5MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1799,
+                "powerHp": 122,
+                "torqueNm": 165,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-lacetti-lacetti-2002",
+            "modelId": "daewoo-lacetti",
+            "name": "Lacetti (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "daewoo-lacetti-lacetti-2002-2-0l-d-5mt-fwd-121-hp",
+                "generationId": "daewoo-lacetti-lacetti-2002",
+                "label": "2.0L D 5MT FWD (121 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 121,
+                "torqueNm": 280,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-2002-1-4l-5mt-fwd-95-hp",
+                "generationId": "daewoo-lacetti-lacetti-2002",
+                "label": "1.4L 5MT FWD (95 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1399,
+                "powerHp": 95,
+                "torqueNm": 131,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-2002-1-5l-5mt-fwd-107-hp",
+                "generationId": "daewoo-lacetti-lacetti-2002",
+                "label": "1.5L 5MT FWD (107 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 106,
+                "torqueNm": 139,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-2002-1-6l-5mt-fwd-109-hp",
+                "generationId": "daewoo-lacetti-lacetti-2002",
+                "label": "1.6L 5MT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 109,
+                "torqueNm": 150,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-2002-1-8l-5mt-fwd-121-hp",
+                "generationId": "daewoo-lacetti-lacetti-2002",
+                "label": "1.8L 5MT FWD (121 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 121,
+                "torqueNm": 169,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lacetti-lacetti-2002-2-0l-5mt-fwd-120-hp",
+                "generationId": "daewoo-lacetti-lacetti-2002",
+                "label": "2.0L 5MT FWD (120 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 120,
+                "torqueNm": 171,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-lanos",
+        "makeId": "daewoo",
+        "name": "Lanos",
+        "yearStart": 1996,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "daewoo-lanos-lanos-1996",
+            "modelId": "daewoo-lanos",
+            "name": "Lanos (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daewoo-lanos-lanos-1996-1-3l-5mt-fwd-75-hp",
+                "generationId": "daewoo-lanos-lanos-1996",
+                "label": "1.3L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1349,
+                "powerHp": 75,
+                "torqueNm": 115,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lanos-lanos-1996-1-5l-5mt-fwd-86-hp",
+                "generationId": "daewoo-lanos-lanos-1996",
+                "label": "1.5L 5MT FWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 86,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lanos-lanos-1996-1-6l-5mt-fwd-106-hp",
+                "generationId": "daewoo-lanos-lanos-1996",
+                "label": "1.6L 5MT FWD (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 145,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-lanos-lanos-hatchback-3-doors-1996",
+            "modelId": "daewoo-lanos",
+            "name": "Lanos Hatchback 3 Doors (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daewoo-lanos-lanos-hatchback-3-doors-1996-1-3l-5mt-fwd-75-hp",
+                "generationId": "daewoo-lanos-lanos-hatchback-3-doors-1996",
+                "label": "1.3L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1349,
+                "powerHp": 75,
+                "torqueNm": 115,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lanos-lanos-hatchback-3-doors-1996-1-5l-5mt-fwd-86-hp",
+                "generationId": "daewoo-lanos-lanos-hatchback-3-doors-1996",
+                "label": "1.5L 5MT FWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 86,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lanos-lanos-hatchback-3-doors-1996-1-6l-5mt-fwd-107-hp",
+                "generationId": "daewoo-lanos-lanos-hatchback-3-doors-1996",
+                "label": "1.6L 5MT FWD (107 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 107,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-lanos-lanos-hatchback-5-doors-1996",
+            "modelId": "daewoo-lanos",
+            "name": "Lanos Hatchback 5 Doors (1996)",
+            "yearStart": 1996,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daewoo-lanos-lanos-hatchback-5-doors-1996-1-3l-5mt-fwd-75-hp",
+                "generationId": "daewoo-lanos-lanos-hatchback-5-doors-1996",
+                "label": "1.3L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1349,
+                "powerHp": 75,
+                "torqueNm": 115,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lanos-lanos-hatchback-5-doors-1996-1-5l-5mt-fwd-86-hp",
+                "generationId": "daewoo-lanos-lanos-hatchback-5-doors-1996",
+                "label": "1.5L 5MT FWD (86 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1498,
+                "powerHp": 86,
+                "torqueNm": 130,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-lanos-lanos-hatchback-5-doors-1996-1-6l-5mt-fwd-107-hp",
+                "generationId": "daewoo-lanos-lanos-hatchback-5-doors-1996",
+                "label": "1.6L 5MT FWD (107 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 107,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-leganza",
+        "makeId": "daewoo",
+        "name": "Leganza",
+        "yearStart": 1997,
+        "yearEnd": 2002,
+        "generations": [
+          {
+            "id": "daewoo-leganza-leganza-1997",
+            "modelId": "daewoo-leganza",
+            "name": "Leganza (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "daewoo-leganza-leganza-1997-1-8l-4at-fwd-105-hp",
+                "generationId": "daewoo-leganza-leganza-1997",
+                "label": "1.8L 4AT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 105,
+                "torqueNm": 151,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-leganza-leganza-1997-1-8l-5mt-fwd-105-hp",
+                "generationId": "daewoo-leganza-leganza-1997",
+                "label": "1.8L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1796,
+                "powerHp": 105,
+                "torqueNm": 151,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-leganza-leganza-1997-2-0l-4at-fwd-146-hp",
+                "generationId": "daewoo-leganza-leganza-1997",
+                "label": "2.0L 4AT FWD (146 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 146,
+                "torqueNm": 197,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-leganza-leganza-1997-2-0l-5mt-fwd-146-hp",
+                "generationId": "daewoo-leganza-leganza-1997",
+                "label": "2.0L 5MT FWD (146 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 146,
+                "torqueNm": 197,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-leganza-leganza-1997-2-2l-4at-fwd-136-hp",
+                "generationId": "daewoo-leganza-leganza-1997",
+                "label": "2.2L 4AT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 136,
+                "torqueNm": 191,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-leganza-leganza-1997-2-2l-5mt-fwd-136-hp",
+                "generationId": "daewoo-leganza-leganza-1997",
+                "label": "2.2L 5MT FWD (136 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2198,
+                "powerHp": 136,
+                "torqueNm": 191,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-magnus",
+        "makeId": "daewoo",
+        "name": "Magnus",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "daewoo-magnus-magnus-2002",
+            "modelId": "daewoo-magnus",
+            "name": "Magnus (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "daewoo-magnus-magnus-2002-2-0l-4at-fwd-116-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.0L 4AT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 116,
+                "torqueNm": 178,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-magnus-magnus-2002-2-0l-5mt-fwd-116-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.0L 5MT FWD (116 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 116,
+                "torqueNm": 178,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-magnus-magnus-2002-2-0l-4at-fwd-130-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.0L 4AT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 130,
+                "torqueNm": 181,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-magnus-magnus-2002-2-0l-5mt-fwd-130-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.0L 5MT FWD (130 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 130,
+                "torqueNm": 181,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-magnus-magnus-2002-2-0l-4at-fwd-148-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.0L 4AT FWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 192,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-magnus-magnus-2002-2-0l-5mt-fwd-148-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.0L 5MT FWD (148 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 148,
+                "torqueNm": 192,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-magnus-magnus-2002-2-5l-4at-fwd-157-hp",
+                "generationId": "daewoo-magnus-magnus-2002",
+                "label": "2.5L 4AT FWD (157 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2492,
+                "powerHp": 157,
+                "torqueNm": 240,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-matiz",
+        "makeId": "daewoo",
+        "name": "Matiz",
+        "yearStart": 1998,
+        "yearEnd": 2009,
+        "generations": [
+          {
+            "id": "daewoo-matiz-matiz-2005",
+            "modelId": "daewoo-matiz",
+            "name": "Matiz (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2009,
+            "engines": [
+              {
+                "id": "daewoo-matiz-matiz-2005-0-8l-5mt-fwd-52-hp",
+                "generationId": "daewoo-matiz-matiz-2005",
+                "label": "0.8L 5MT FWD (52 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 769,
+                "powerHp": 52,
+                "torqueNm": 72,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-matiz-matiz-2005-1-0l-5mt-fwd-67-hp",
+                "generationId": "daewoo-matiz-matiz-2005",
+                "label": "1.0L 5MT FWD (67 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 995,
+                "powerHp": 67,
+                "torqueNm": 91,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-matiz-matiz-2001",
+            "modelId": "daewoo-matiz",
+            "name": "Matiz (2001)",
+            "yearStart": 2001,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "daewoo-matiz-matiz-2001-0-8l-5mt-fwd-52-hp",
+                "generationId": "daewoo-matiz-matiz-2001",
+                "label": "0.8L 5MT FWD (52 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 796,
+                "powerHp": 52,
+                "torqueNm": 69,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-matiz-matiz-2001-1-0l-5mt-fwd-64-hp",
+                "generationId": "daewoo-matiz-matiz-2001",
+                "label": "1.0L 5MT FWD (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 995,
+                "powerHp": 64,
+                "torqueNm": 87,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-matiz-matiz-1998",
+            "modelId": "daewoo-matiz",
+            "name": "Matiz (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "daewoo-matiz-matiz-1998-0-8l-5mt-fwd-52-hp",
+                "generationId": "daewoo-matiz-matiz-1998",
+                "label": "0.8L 5MT FWD (52 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 796,
+                "powerHp": 52,
+                "torqueNm": 69,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-matiz-matiz-1998-1-0l-5mt-fwd-64-hp",
+                "generationId": "daewoo-matiz-matiz-1998",
+                "label": "1.0L 5MT FWD (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 995,
+                "powerHp": 64,
+                "torqueNm": 87,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-nubira",
+        "makeId": "daewoo",
+        "name": "Nubira",
+        "yearStart": 1997,
+        "yearEnd": 2004,
+        "generations": [
+          {
+            "id": "daewoo-nubira-nubira-2000",
+            "modelId": "daewoo-nubira",
+            "name": "Nubira (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "daewoo-nubira-nubira-2000-1-6l-5mt-106-hp",
+                "generationId": "daewoo-nubira-nubira-2000",
+                "label": "1.6L 5MT (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 145,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-2000-2-0l-5mt-133-hp",
+                "generationId": "daewoo-nubira-nubira-2000",
+                "label": "2.0L 5MT (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-nubira-nubira-estate-2000",
+            "modelId": "daewoo-nubira",
+            "name": "Nubira Estate (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "daewoo-nubira-nubira-estate-2000-1-6",
+                "generationId": "daewoo-nubira-nubira-estate-2000",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 107,
+                "torqueNm": 145,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-estate-2000-2-0",
+                "generationId": "daewoo-nubira-nubira-estate-2000",
+                "label": "2.0",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-nubira-nubira-hatchback-2000",
+            "modelId": "daewoo-nubira",
+            "name": "Nubira Hatchback (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "daewoo-nubira-nubira-hatchback-2000-1-6",
+                "generationId": "daewoo-nubira-nubira-hatchback-2000",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 107,
+                "torqueNm": 145,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-hatchback-2000-2-0",
+                "generationId": "daewoo-nubira-nubira-hatchback-2000",
+                "label": "2.0",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-nubira-nubira-1997",
+            "modelId": "daewoo-nubira",
+            "name": "Nubira (1997)",
+            "yearStart": 1997,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "daewoo-nubira-nubira-1997-1-6l-16v-5mt-106-hp",
+                "generationId": "daewoo-nubira-nubira-1997",
+                "label": "1.6L 16V 5MT (106 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 145,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-1997-2-0l-4at-133-hp",
+                "generationId": "daewoo-nubira-nubira-1997",
+                "label": "2.0L 4AT (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-1997-2-0l-5mt-133-hp",
+                "generationId": "daewoo-nubira-nubira-1997",
+                "label": "2.0L 5MT (133 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "5-speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-nubira-nubira-estate-1997",
+            "modelId": "daewoo-nubira",
+            "name": "Nubira Estate (1997)",
+            "yearStart": 1997,
+            "yearEnd": 2000,
+            "engines": [
+              {
+                "id": "daewoo-nubira-nubira-estate-1997-1-6",
+                "generationId": "daewoo-nubira-nubira-estate-1997",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 145,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-estate-1997-2-0",
+                "generationId": "daewoo-nubira-nubira-estate-1997",
+                "label": "2.0",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-nubira-nubira-hatchback-1997",
+            "modelId": "daewoo-nubira",
+            "name": "Nubira Hatchback (1997)",
+            "yearStart": 1997,
+            "yearEnd": 1999,
+            "engines": [
+              {
+                "id": "daewoo-nubira-nubira-hatchback-1997-1-6",
+                "generationId": "daewoo-nubira-nubira-hatchback-1997",
+                "label": "1.6",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 106,
+                "torqueNm": 145,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-nubira-nubira-hatchback-1997-2-0",
+                "generationId": "daewoo-nubira-nubira-hatchback-1997",
+                "label": "2.0",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 133,
+                "torqueNm": 184,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-statesman",
+        "makeId": "daewoo",
+        "name": "Statesman",
+        "yearStart": 2003,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "daewoo-statesman-statesman-2003",
+            "modelId": "daewoo-statesman",
+            "name": "Statesman (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "daewoo-statesman-statesman-2003-3-6l-v6-5at-rwd-258-hp",
+                "generationId": "daewoo-statesman-statesman-2003",
+                "label": "3.6L V6 5AT RWD (258 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3565,
+                "powerHp": 258,
+                "torqueNm": 340,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "daewoo-statesman-statesman-2003-3-8l-v6-4at-rwd-207-hp",
+                "generationId": "daewoo-statesman-statesman-2003",
+                "label": "3.8L V6 4AT RWD (207 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 207,
+                "torqueNm": 305,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "daewoo-statesman-statesman-2003-3-8l-v6-4at-rwd-232-hp",
+                "generationId": "daewoo-statesman-statesman-2003",
+                "label": "3.8L V6 4AT RWD (232 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3791,
+                "powerHp": 232,
+                "torqueNm": 375,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "daewoo-statesman-statesman-2003-5-7l-v8-4at-rwd-320-hp",
+                "generationId": "daewoo-statesman-statesman-2003",
+                "label": "5.7L V8 4AT RWD (320 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5667,
+                "powerHp": 320,
+                "torqueNm": 460,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "daewoo-statesman-statesman-2003-5-7l-v8-4at-rwd-333-hp",
+                "generationId": "daewoo-statesman-statesman-2003",
+                "label": "5.7L V8 4AT RWD (333 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 8,
+                "displacementCc": 5667,
+                "powerHp": 333,
+                "torqueNm": 465,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-tacuma",
+        "makeId": "daewoo",
+        "name": "Tacuma",
+        "yearStart": 2000,
+        "yearEnd": 2008,
+        "generations": [
+          {
+            "id": "daewoo-tacuma-tacuma-2004",
+            "modelId": "daewoo-tacuma",
+            "name": "Tacuma (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2008,
+            "engines": [
+              {
+                "id": "daewoo-tacuma-tacuma-2004-1-6l-5mt-fwd-107-hp",
+                "generationId": "daewoo-tacuma-tacuma-2004",
+                "label": "1.6L 5MT FWD (107 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 107,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tacuma-tacuma-2004-1-8l-4at-fwd-101-hp",
+                "generationId": "daewoo-tacuma-tacuma-2004",
+                "label": "1.8L 4AT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1761,
+                "powerHp": 101,
+                "torqueNm": 146,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tacuma-tacuma-2004-1-8l-5mt-fwd-101-hp",
+                "generationId": "daewoo-tacuma-tacuma-2004",
+                "label": "1.8L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1761,
+                "powerHp": 101,
+                "torqueNm": 146,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tacuma-tacuma-2004-2-0l-4at-fwd-122-hp",
+                "generationId": "daewoo-tacuma-tacuma-2004",
+                "label": "2.0L 4AT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 122,
+                "torqueNm": 178,
+                "transmission": "4-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tacuma-tacuma-2004-2-0l-5mt-fwd-122-hp",
+                "generationId": "daewoo-tacuma-tacuma-2004",
+                "label": "2.0L 5MT FWD (122 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 122,
+                "torqueNm": 178,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "daewoo-tacuma-tacuma-2000",
+            "modelId": "daewoo-tacuma",
+            "name": "Tacuma (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "daewoo-tacuma-tacuma-2000-1-6l-5mt-fwd-105-hp",
+                "generationId": "daewoo-tacuma-tacuma-2000",
+                "label": "1.6L 5MT FWD (105 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1598,
+                "powerHp": 105,
+                "torqueNm": 142,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tacuma-tacuma-2000-1-8l-5mt-fwd-101-hp",
+                "generationId": "daewoo-tacuma-tacuma-2000",
+                "label": "1.8L 5MT FWD (101 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1761,
+                "powerHp": 101,
+                "torqueNm": 152,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tacuma-tacuma-2000-2-0l-5mt-fwd-127-hp",
+                "generationId": "daewoo-tacuma-tacuma-2000",
+                "label": "2.0L 5MT FWD (127 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1998,
+                "powerHp": 128,
+                "torqueNm": 176,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-tico",
+        "makeId": "daewoo",
+        "name": "Tico",
+        "yearStart": 1991,
+        "yearEnd": 2001,
+        "generations": [
+          {
+            "id": "daewoo-tico-tico-1991",
+            "modelId": "daewoo-tico",
+            "name": "Tico (1991)",
+            "yearStart": 1991,
+            "yearEnd": 2001,
+            "engines": [
+              {
+                "id": "daewoo-tico-tico-1991-0-8",
+                "generationId": "daewoo-tico-tico-1991",
+                "label": "0.8",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 796,
+                "powerHp": 41,
+                "torqueNm": 59,
+                "transmission": "Manual, 5 Speed",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-tosca",
+        "makeId": "daewoo",
+        "name": "Tosca",
+        "yearStart": 2006,
+        "yearEnd": 2015,
+        "generations": [
+          {
+            "id": "daewoo-tosca-tosca-2006",
+            "modelId": "daewoo-tosca",
+            "name": "Tosca (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2015,
+            "engines": [
+              {
+                "id": "daewoo-tosca-tosca-2006-2-0l-d-5mt-150-hp",
+                "generationId": "daewoo-tosca-tosca-2006",
+                "label": "2.0L D 5MT (150 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 150,
+                "torqueNm": 320,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tosca-tosca-2006-2-0l-5mt-145-hp",
+                "generationId": "daewoo-tosca-tosca-2006",
+                "label": "2.0L 5MT (145 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1993,
+                "powerHp": 145,
+                "torqueNm": 187,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-tosca-tosca-2006-2-5l-5at-160-hp",
+                "generationId": "daewoo-tosca-tosca-2006",
+                "label": "2.5L 5AT (160 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 2492,
+                "powerHp": 159,
+                "torqueNm": 235,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daewoo-winstorm",
+        "makeId": "daewoo",
+        "name": "Winstorm",
+        "yearStart": 2006,
+        "yearEnd": 2011,
+        "generations": [
+          {
+            "id": "daewoo-winstorm-winstorm-2006",
+            "modelId": "daewoo-winstorm",
+            "name": "Winstorm (2006)",
+            "yearStart": 2006,
+            "yearEnd": 2011,
+            "engines": [
+              {
+                "id": "daewoo-winstorm-winstorm-2006-2-0l-d-5at-awd-152-hp",
+                "generationId": "daewoo-winstorm-winstorm-2006",
+                "label": "2.0L D 5AT AWD (152 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 152,
+                "torqueNm": 310,
+                "transmission": "5-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daewoo-winstorm-winstorm-2006-2-0l-d-5mt-awd-152-hp",
+                "generationId": "daewoo-winstorm-winstorm-2006",
+                "label": "2.0L D 5MT AWD (152 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 4,
+                "displacementCc": 1991,
+                "powerHp": 152,
+                "torqueNm": 310,
+                "transmission": "5-Speed manual",
+                "drivetrain": "All Wheel Drive"
+              },
+              {
+                "id": "daewoo-winstorm-winstorm-2006-2-4l-5mt-fwd-141-hp",
+                "generationId": "daewoo-winstorm-winstorm-2006",
+                "label": "2.4L 5MT FWD (141 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 2405,
+                "powerHp": 141,
+                "torqueNm": 212,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "daewoo-winstorm-winstorm-2006-3-2l-v6-5at-fwd-230-hp",
+                "generationId": "daewoo-winstorm-winstorm-2006",
+                "label": "3.2L V6 5AT FWD (230 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 3195,
+                "powerHp": 230,
+                "torqueNm": 297,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

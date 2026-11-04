@@ -1,0 +1,1351 @@
+{
+  "source": {
+    "name": "gor3a/vehicle-makes-models",
+    "url": "https://github.com/gor3a/vehicle-makes-models",
+    "datasetUrl": "https://raw.githubusercontent.com/gor3a/vehicle-makes-models/main/data/json/all.json",
+    "license": "ODbL-1.0",
+    "generatedAt": "2026-09-29T10:37:21.792Z"
+  },
+  "make": {
+    "id": "smart",
+    "group": "smart",
+    "name": "Smart",
+    "models": [
+      {
+        "id": "smart-1",
+        "makeId": "smart",
+        "name": "1",
+        "yearStart": 2022,
+        "generations": [
+          {
+            "id": "smart-1-1-2022",
+            "modelId": "smart-1",
+            "name": "1 (2022)",
+            "yearStart": 2022,
+            "engines": [
+              {
+                "id": "smart-1-1-2022-66-kwh-rwd-272-hp",
+                "generationId": "smart-1-1-2022",
+                "label": "66 kWh RWD (272 Hp)",
+                "fuelType": "Electric",
+                "powerHp": 272,
+                "transmission": "1-Speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-3",
+        "makeId": "smart",
+        "name": "3",
+        "yearStart": 2023,
+        "generations": [
+          {
+            "id": "smart-3-3-2023",
+            "modelId": "smart-3",
+            "name": "3 (2023)",
+            "yearStart": 2023,
+            "engines": [
+              {
+                "id": "smart-3-3-2023-66-kwh-rwd-272-hp",
+                "generationId": "smart-3-3-2023",
+                "label": "66 KWh RWD (272 HP)",
+                "fuelType": "Electric",
+                "powerHp": 272,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-3-3-2023-66-kwh-awd-428-hp",
+                "generationId": "smart-3-3-2023",
+                "label": "66 KWh AWD (428 HP)",
+                "fuelType": "Electric",
+                "powerHp": 428,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-5",
+        "makeId": "smart",
+        "name": "5",
+        "yearStart": 2024,
+        "generations": [
+          {
+            "id": "smart-5-5-2024",
+            "modelId": "smart-5",
+            "name": "5 (2024)",
+            "yearStart": 2024,
+            "engines": [
+              {
+                "id": "smart-5-5-2024-76-kwh-rwd-340-hp",
+                "generationId": "smart-5-5-2024",
+                "label": "76 KWh RWD (340 HP)",
+                "fuelType": "Electric",
+                "powerHp": 340,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-5-5-2024-100-kwh-rwd-363-hp",
+                "generationId": "smart-5-5-2024",
+                "label": "100 KWh RWD (363 HP)",
+                "fuelType": "Electric",
+                "powerHp": 363,
+                "transmission": "1-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-5-5-2024-100-kwh-awd-587-hp",
+                "generationId": "smart-5-5-2024",
+                "label": "100 KWh AWD (587 HP)",
+                "fuelType": "Electric",
+                "powerHp": 587,
+                "transmission": "1-speed automatic",
+                "drivetrain": "All Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-crossblade",
+        "makeId": "smart",
+        "name": "crossblade",
+        "yearStart": 2002,
+        "yearEnd": 2003,
+        "generations": [
+          {
+            "id": "smart-crossblade-crossblade-2002",
+            "modelId": "smart-crossblade",
+            "name": "crossblade (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2003,
+            "engines": [
+              {
+                "id": "smart-crossblade-crossblade-2002-0-6l-6at-70-hp",
+                "generationId": "smart-crossblade-crossblade-2002",
+                "label": "0.6L 6AT (70 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 70,
+                "torqueNm": 108,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-electric-drive",
+        "makeId": "smart",
+        "name": "Electric Drive",
+        "yearStart": 2012,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "smart-electric-drive-electric-drive-2016",
+            "modelId": "smart-electric-drive",
+            "name": "Electric Drive (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "smart-electric-drive-electric-drive-2016-17-6-kwh-81-hp",
+                "generationId": "smart-electric-drive-electric-drive-2016",
+                "label": "17.6 kWh (81 HP)",
+                "fuelType": "Electric",
+                "powerHp": 81.6,
+                "torqueNm": 160,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-electric-drive-electric-drive-2016-2",
+            "modelId": "smart-electric-drive",
+            "name": "Electric Drive (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2020,
+            "engines": [
+              {
+                "id": "smart-electric-drive-electric-drive-2016-2-17-6-kwh-81-hp",
+                "generationId": "smart-electric-drive-electric-drive-2016-2",
+                "label": "17.6 kWh (81 HP)",
+                "fuelType": "Electric",
+                "powerHp": 81.6,
+                "torqueNm": 160,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-electric-drive-electric-drive-2016-3",
+            "modelId": "smart-electric-drive",
+            "name": "Electric Drive (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "smart-electric-drive-electric-drive-2016-3-17-6-kwh-rwd-81-hp",
+                "generationId": "smart-electric-drive-electric-drive-2016-3",
+                "label": "17.6 kWh RWD (81 HP)",
+                "fuelType": "Electric",
+                "powerHp": 81.6,
+                "torqueNm": 160,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-electric-drive-electric-drive-2012",
+            "modelId": "smart-electric-drive",
+            "name": "Electric Drive (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2017,
+            "engines": [
+              {
+                "id": "smart-electric-drive-electric-drive-2012-electric-drive-75-hp",
+                "generationId": "smart-electric-drive-electric-drive-2012",
+                "label": "Electric drive (75 HP)",
+                "fuelType": "Electric",
+                "powerHp": 75,
+                "torqueNm": 130,
+                "transmission": "single gear",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-forfour",
+        "makeId": "smart",
+        "name": "forfour",
+        "yearStart": 2003,
+        "yearEnd": 2021,
+        "generations": [
+          {
+            "id": "smart-forfour-forfour-2019",
+            "modelId": "smart-forfour",
+            "name": "forfour (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2021,
+            "engines": [
+              {
+                "id": "smart-forfour-forfour-2019-41-kw-82-hp",
+                "generationId": "smart-forfour-forfour-2019",
+                "label": "41 Kw (82 HP)",
+                "fuelType": "Electric",
+                "powerHp": 81.6,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-forfour-forfour-2014",
+            "modelId": "smart-forfour",
+            "name": "forfour (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "smart-forfour-forfour-2014-0-9l-5mt-rwd-90-hp",
+                "generationId": "smart-forfour-forfour-2014",
+                "label": "0.9L 5MT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2014-0-9l-6at-rwd-90-hp",
+                "generationId": "smart-forfour-forfour-2014",
+                "label": "0.9L 6AT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2014-1-0l-5mt-rwd-60-hp",
+                "generationId": "smart-forfour-forfour-2014",
+                "label": "1.0L 5MT RWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 60,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2014-1-0l-5mt-rwd-71-hp",
+                "generationId": "smart-forfour-forfour-2014",
+                "label": "1.0L 5MT RWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2014-1-0l-6at-rwd-71-hp",
+                "generationId": "smart-forfour-forfour-2014",
+                "label": "1.0L 6AT RWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 91,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-forfour-forfour-2003",
+            "modelId": "smart-forfour",
+            "name": "forfour (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "smart-forfour-forfour-2003-1-5l-cdi-5mt-fwd-67-hp",
+                "generationId": "smart-forfour-forfour-2003",
+                "label": "1.5L CDi 5MT FWD (67 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1493,
+                "powerHp": 68,
+                "torqueNm": 160,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2003-1-5l-cdi-5mt-fwd-95-hp",
+                "generationId": "smart-forfour-forfour-2003",
+                "label": "1.5L CDi 5MT FWD (95 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 1493,
+                "powerHp": 95,
+                "torqueNm": 210,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2003-1-1l-5mt-fwd-64-hp",
+                "generationId": "smart-forfour-forfour-2003",
+                "label": "1.1L 5MT FWD (64 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1124,
+                "powerHp": 64,
+                "torqueNm": 92,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2003-1-1l-5mt-fwd-75-hp",
+                "generationId": "smart-forfour-forfour-2003",
+                "label": "1.1L 5MT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 1124,
+                "powerHp": 75,
+                "torqueNm": 100,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2003-1-3l-5mt-fwd-94-hp",
+                "generationId": "smart-forfour-forfour-2003",
+                "label": "1.3L 5MT FWD (94 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1332,
+                "powerHp": 95,
+                "torqueNm": 125,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              },
+              {
+                "id": "smart-forfour-forfour-2003-1-5l-5mt-fwd-109-hp",
+                "generationId": "smart-forfour-forfour-2003",
+                "label": "1.5L 5MT FWD (109 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1499,
+                "powerHp": 109,
+                "torqueNm": 145,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-forfour-brabus",
+        "makeId": "smart",
+        "name": "forfour Brabus",
+        "yearStart": 2005,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "smart-forfour-brabus-forfour-brabus-2005",
+            "modelId": "smart-forfour-brabus",
+            "name": "forfour Brabus (2005)",
+            "yearStart": 2005,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "smart-forfour-brabus-forfour-brabus-2005-1-5l-16v-5mt-fwd-177-hp",
+                "generationId": "smart-forfour-brabus-forfour-brabus-2005",
+                "label": "1.5L 16V 5MT FWD (177 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 4,
+                "displacementCc": 1468,
+                "powerHp": 177,
+                "torqueNm": 230,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Front Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-fortwo",
+        "makeId": "smart",
+        "name": "fortwo",
+        "yearStart": 1998,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "smart-fortwo-fortwo-2019",
+            "modelId": "smart-fortwo",
+            "name": "fortwo (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "smart-fortwo-fortwo-2019-41-kw-82-hp",
+                "generationId": "smart-fortwo-fortwo-2019",
+                "label": "41 Kw (82 HP)",
+                "fuelType": "Electric",
+                "powerHp": 81.6,
+                "torqueNm": 160,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-fortwo-2014",
+            "modelId": "smart-fortwo",
+            "name": "fortwo (2014)",
+            "yearStart": 2014,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "smart-fortwo-fortwo-2014-0-9l-5mt-rwd-90-hp",
+                "generationId": "smart-fortwo-fortwo-2014",
+                "label": "0.9L 5MT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2014-0-9l-6at-rwd-90-hp",
+                "generationId": "smart-fortwo-fortwo-2014",
+                "label": "0.9L 6AT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 136,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2014-1-0l-5mt-rwd-60-hp",
+                "generationId": "smart-fortwo-fortwo-2014",
+                "label": "1.0L 5MT RWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 60,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2014-1-0l-5mt-rwd-71-hp",
+                "generationId": "smart-fortwo-fortwo-2014",
+                "label": "1.0L 5MT RWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2014-1-0l-6at-rwd-71-hp",
+                "generationId": "smart-fortwo-fortwo-2014",
+                "label": "1.0L 6AT RWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 91,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-fortwo-2012",
+            "modelId": "smart-fortwo",
+            "name": "fortwo (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "smart-fortwo-fortwo-2012-0-8l-cdi-5at-fwd-54-hp",
+                "generationId": "smart-fortwo-fortwo-2012",
+                "label": "0.8L CDI 5AT FWD (54 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 54,
+                "torqueNm": 130,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2012-1-0l-5at-fwd-61-hp",
+                "generationId": "smart-fortwo-fortwo-2012",
+                "label": "1.0L 5AT FWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 61,
+                "torqueNm": 89,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2012-1-0l-5at-fwd-84-hp",
+                "generationId": "smart-fortwo-fortwo-2012",
+                "label": "1.0L 5AT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 84,
+                "torqueNm": 121,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2012-1-0l-micro-hybrid-drive-71-hp",
+                "generationId": "smart-fortwo-fortwo-2012",
+                "label": "1.0L micro hybrid drive (71 HP)",
+                "fuelType": "Hybrid Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 92,
+                "transmission": "Automated manual 5-speed transmission with kickdown function",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-fortwo-2007",
+            "modelId": "smart-fortwo",
+            "name": "fortwo (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "smart-fortwo-fortwo-2007-0-8l-cdi-5mt-fwd-45-hp",
+                "generationId": "smart-fortwo-fortwo-2007",
+                "label": "0.8L CDI 5MT FWD (45 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 45,
+                "torqueNm": 110,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2007-1-0l-5mt-fwd-61-hp",
+                "generationId": "smart-fortwo-fortwo-2007",
+                "label": "1.0L 5MT FWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 61,
+                "torqueNm": 89,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2007-1-0l-5mt-fwd-71-hp",
+                "generationId": "smart-fortwo-fortwo-2007",
+                "label": "1.0L 5MT FWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 92,
+                "transmission": "Sequential, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2007-1-0l-5mt-fwd-84-hp",
+                "generationId": "smart-fortwo-fortwo-2007",
+                "label": "1.0L 5MT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 84,
+                "torqueNm": 116,
+                "transmission": "Sequential, 5 Speed",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-fortwo-2003",
+            "modelId": "smart-fortwo",
+            "name": "fortwo (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "smart-fortwo-fortwo-2003-0-8l-cdi-6mt-fwd-41-hp",
+                "generationId": "smart-fortwo-fortwo-2003",
+                "label": "0.8L CDi 6MT FWD (41 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 41,
+                "torqueNm": 100,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2003-0-7l-6mt-fwd-50-hp",
+                "generationId": "smart-fortwo-fortwo-2003",
+                "label": "0.7L 6MT FWD (50 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 50,
+                "torqueNm": 80,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-2003-0-7l-6mt-fwd-61-hp",
+                "generationId": "smart-fortwo-fortwo-2003",
+                "label": "0.7L 6MT FWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 61,
+                "torqueNm": 95,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-fortwo-1998",
+            "modelId": "smart-fortwo",
+            "name": "fortwo (1998)",
+            "yearStart": 1998,
+            "yearEnd": 2002,
+            "engines": [
+              {
+                "id": "smart-fortwo-fortwo-1998-0-8l-cdi-6at-fwd-41-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.8L CDi 6AT FWD (41 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 41,
+                "torqueNm": 100,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-1998-0-6l-6at-fwd-45-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.6L 6AT FWD (45 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 45,
+                "torqueNm": 70,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-1998-0-6l-6mt-fwd-45-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.6L 6MT FWD (45 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 45,
+                "torqueNm": 70,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-1998-0-6l-6at-fwd-55-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.6L 6AT FWD (55 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 54,
+                "torqueNm": 80,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-1998-0-6l-6mt-fwd-55-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.6L 6MT FWD (55 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 54,
+                "torqueNm": 80,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-1998-0-6l-6at-fwd-70-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.6L 6AT FWD (70 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 70,
+                "torqueNm": 100,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-fortwo-1998-0-6l-6at-fwd-62-hp",
+                "generationId": "smart-fortwo-fortwo-1998",
+                "label": "0.6L 6AT FWD (62 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 61,
+                "torqueNm": 80,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-fortwo-brabus",
+        "makeId": "smart",
+        "name": "fortwo Brabus",
+        "yearStart": 2003,
+        "yearEnd": 2019,
+        "generations": [
+          {
+            "id": "smart-fortwo-brabus-fortwo-brabus-2012",
+            "modelId": "smart-fortwo-brabus",
+            "name": "fortwo Brabus (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "smart-fortwo-brabus-fortwo-brabus-2012-1-0l-brabus-102-hp",
+                "generationId": "smart-fortwo-brabus-fortwo-brabus-2012",
+                "label": "1.0L Brabus (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 102,
+                "torqueNm": 146,
+                "transmission": "Automated manual 5-speed transmission with kickdown function",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-brabus-fortwo-brabus-2007",
+            "modelId": "smart-fortwo-brabus",
+            "name": "fortwo Brabus (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "smart-fortwo-brabus-fortwo-brabus-2007-1-0-5mt-98-hp",
+                "generationId": "smart-fortwo-brabus-fortwo-brabus-2007",
+                "label": "1.0: 5MT (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 98,
+                "torqueNm": 140,
+                "transmission": "5-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-brabus-fortwo-brabus-2003",
+            "modelId": "smart-fortwo-brabus",
+            "name": "fortwo Brabus (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "smart-fortwo-brabus-fortwo-brabus-2003-0-7l-6at-74-hp",
+                "generationId": "smart-fortwo-brabus-fortwo-brabus-2003",
+                "label": "0.7L 6AT (74 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 74,
+                "torqueNm": 110,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-fortwo-cabrio",
+        "makeId": "smart",
+        "name": "fortwo Cabrio",
+        "yearStart": 2000,
+        "yearEnd": 2024,
+        "generations": [
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2019",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2019)",
+            "yearStart": 2019,
+            "yearEnd": 2024,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2019-41-kw-82-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2019",
+                "label": "41 Kw (82 HP)",
+                "fuelType": "Electric",
+                "powerHp": 81.6,
+                "torqueNm": 160,
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2016",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2016)",
+            "yearStart": 2016,
+            "yearEnd": 2019,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2016-0-9l-turbo-5mt-rwd-90-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2016",
+                "label": "0.9L Turbo 5MT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 135,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2016-0-9l-turbo-6at-rwd-90-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2016",
+                "label": "0.9L Turbo 6AT RWD (90 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 898,
+                "powerHp": 90,
+                "torqueNm": 135,
+                "transmission": "6-speed automatic (DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2016-1-0l-5mt-rwd-71-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2016",
+                "label": "1.0L 5MT RWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 91,
+                "transmission": "5-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2016-1-0l-6at-rwd-71-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2016",
+                "label": "1.0L 6AT RWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 91,
+                "transmission": "6-speed automatic (DCT)",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2012",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2016,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2012-0-8l-cdi-5at-54-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2012",
+                "label": "0.8L CDI 5AT (54 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 54,
+                "torqueNm": 130,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2012-1-0l-5at-71-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2012",
+                "label": "1.0L 5AT (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 92,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2010",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2010)",
+            "yearStart": 2010,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2010-0-8l-cdi-5at-54-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2010",
+                "label": "0.8L CDI 5AT (54 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 54,
+                "torqueNm": 130,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2010-1-0l-5at-71-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2010",
+                "label": "1.0L 5AT (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 92,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2010-1-0l-5at-84-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2010",
+                "label": "1.0L 5AT (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 84,
+                "torqueNm": 120,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2007",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2010,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2007-0-8l-cdi-5at-fwd-45-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2007",
+                "label": "0.8L CDI 5AT FWD (45 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 45,
+                "torqueNm": 110,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2007-0-8l-cdi-5at-fwd-54-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2007",
+                "label": "0.8L CDI 5AT FWD (54 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 54,
+                "torqueNm": 130,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2007-1-0l-5at-fwd-71-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2007",
+                "label": "1.0L 5AT FWD (71 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 71,
+                "torqueNm": 92,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2007-1-0l-5at-fwd-84-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2007",
+                "label": "1.0L 5AT FWD (84 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 84,
+                "torqueNm": 116,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2004",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2004)",
+            "yearStart": 2004,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2004-0-8l-cdi-6at-fwd-41-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2004",
+                "label": "0.8L CDi 6AT FWD (41 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 41,
+                "torqueNm": 100,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2004-0-7l-6at-fwd-61-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2004",
+                "label": "0.7L 6AT FWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 61,
+                "torqueNm": 95,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-fortwo-cabrio-2000",
+            "modelId": "smart-fortwo-cabrio",
+            "name": "fortwo Cabrio (2000)",
+            "yearStart": 2000,
+            "yearEnd": 2004,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2000-0-8l-cdi-6at-fwd-40-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2000",
+                "label": "0.8L CDi 6AT FWD (40 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 40,
+                "torqueNm": 100,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2000-0-8l-cdi-6mt-fwd-40-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2000",
+                "label": "0.8L CDi 6MT FWD (40 HP)",
+                "fuelType": "Diesel",
+                "cylinders": 3,
+                "displacementCc": 799,
+                "powerHp": 40,
+                "torqueNm": 100,
+                "transmission": "6-speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2000-0-6l-6at-fwd-55-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2000",
+                "label": "0.6L 6AT FWD (55 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 599,
+                "powerHp": 55,
+                "torqueNm": 80,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2000-0-7l-6at-fwd-61-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2000",
+                "label": "0.7L 6AT FWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 61,
+                "torqueNm": 95,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-fortwo-cabrio-fortwo-cabrio-2000-0-7l-6at-fwd-75-hp",
+                "generationId": "smart-fortwo-cabrio-fortwo-cabrio-2000",
+                "label": "0.7L 6AT FWD (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 75,
+                "torqueNm": 110,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-fortwo-cabrio-brabus",
+        "makeId": "smart",
+        "name": "fortwo Cabrio Brabus",
+        "yearStart": 2003,
+        "yearEnd": 2014,
+        "generations": [
+          {
+            "id": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2012",
+            "modelId": "smart-fortwo-cabrio-brabus",
+            "name": "fortwo Cabrio Brabus (2012)",
+            "yearStart": 2012,
+            "yearEnd": 2014,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2012-1-0-5at-102-hp",
+                "generationId": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2012",
+                "label": "1.0 5AT (102 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 102,
+                "torqueNm": 147,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2007",
+            "modelId": "smart-fortwo-cabrio-brabus",
+            "name": "fortwo Cabrio Brabus (2007)",
+            "yearStart": 2007,
+            "yearEnd": 2012,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2007-1-0-5at-98-hp",
+                "generationId": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2007",
+                "label": "1.0 5AT (98 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 999,
+                "powerHp": 98,
+                "torqueNm": 140,
+                "transmission": "5-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2003",
+            "modelId": "smart-fortwo-cabrio-brabus",
+            "name": "fortwo Cabrio Brabus (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2007,
+            "engines": [
+              {
+                "id": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2003-0-7-6at-75-hp",
+                "generationId": "smart-fortwo-cabrio-brabus-fortwo-cabrio-brabus-2003",
+                "label": "0.7 6AT (75 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 75,
+                "torqueNm": 110,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-roadster",
+        "makeId": "smart",
+        "name": "Roadster",
+        "yearStart": 2002,
+        "yearEnd": 2006,
+        "generations": [
+          {
+            "id": "smart-roadster-roadster-coupe-2003",
+            "modelId": "smart-roadster",
+            "name": "Roadster Coupe (2003)",
+            "yearStart": 2003,
+            "yearEnd": 2006,
+            "engines": [
+              {
+                "id": "smart-roadster-roadster-coupe-2003-0-7l-6at-rwd-61-hp",
+                "generationId": "smart-roadster-roadster-coupe-2003",
+                "label": "0.7L 6AT RWD (61 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 61,
+                "torqueNm": 95,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-roadster-roadster-coupe-2003-0-7l-6at-rwd-80-hp",
+                "generationId": "smart-roadster-roadster-coupe-2003",
+                "label": "0.7L 6AT RWD (80 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 82,
+                "torqueNm": 110,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-roadster-roadster-coupe-2003-1-4l-v6-6at-rwd-170-hp",
+                "generationId": "smart-roadster-roadster-coupe-2003",
+                "label": "1.4L V6 6AT RWD (170 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 6,
+                "displacementCc": 1390,
+                "powerHp": 170,
+                "torqueNm": 220,
+                "transmission": "6-speed automatic",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          },
+          {
+            "id": "smart-roadster-roadster-2002",
+            "modelId": "smart-roadster",
+            "name": "Roadster (2002)",
+            "yearStart": 2002,
+            "yearEnd": 2005,
+            "engines": [
+              {
+                "id": "smart-roadster-roadster-2002-0-7l-6mt-rwd-60-hp",
+                "generationId": "smart-roadster-roadster-2002",
+                "label": "0.7L 6MT RWD (60 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 61,
+                "torqueNm": 95,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              },
+              {
+                "id": "smart-roadster-roadster-2002-0-7l-6mt-rwd-80-hp",
+                "generationId": "smart-roadster-roadster-2002",
+                "label": "0.7L 6MT RWD (80 HP)",
+                "fuelType": "Gasoline",
+                "cylinders": 3,
+                "displacementCc": 698,
+                "powerHp": 82,
+                "torqueNm": 110,
+                "transmission": "6-Speed manual",
+                "drivetrain": "Rear Wheel Drive"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "smart-roadster-brabus",
+        "makeId": "smart",
+        "name": "Roadster Brabus",
+        "generations": []
+      },
+      {
+        "id": "smart-roadster-coupe-brabus",
+        "makeId": "smart",
+        "name": "Roadster Coupe Brabus",
+        "generations": []
+      }
+    ]
+  }
+}
