@@ -2,15 +2,16 @@
 
 import React, { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import CustomSelect from '@/components/CustomSelect'
 import {
   stockCars,
   deliveredCars,
   blogPosts,
-  calculateImport,
-  calculateOwnership,
   budgetCarsData,
 } from '@/lib/cars'
+import { calculateImport } from '@/lib/domain/calculators/import'
+import { calculateOwnership } from '@/lib/domain/calculators/ownership'
 
 const yearOptions = [2018, 2019, 2020, 2021, 2022, 2023, 2024].map((year) => ({
   value: String(year),
@@ -22,130 +23,142 @@ const engineOptions = [998, 1197, 1390, 1498, 1598, 1984, 2000, 2497, 2967].map(
   label: `${cc} cc (${cc < 1000 ? '1.0' : (cc / 1000).toFixed(1)})`,
 }))
 
-// ── Hero + Search (combined) ──────────────────────────────────────────────────
+// ── Hero ──────────────────────────────────────────────────────────────────────
 
 function HeroSection() {
   const [query, setQuery] = useState('')
   const chips = [
-    'Кроссовер для семьи до $30 000',
-    'Дизель с полным приводом',
+    'Кроссовер до $30 000',
+    'Для семьи',
+    'Полный привод',
     'Экономичный для города',
-    'Что-нибудь практичное',
+  ]
+  const businessLinks = [
+    { href: '/cars', eyebrow: 'Авто уже здесь', label: 'Купить из наличия' },
+    { href: '/import', eyebrow: 'Европа и Россия', label: 'Привезти под заказ' },
+    { href: '/sell', eyebrow: 'Оценка онлайн', label: 'Продать свой' },
   ]
 
   return (
-    <section className="bg-sand overflow-hidden relative">
-      {/* Image: absolutely positioned, fills the right portion of the section, bleeds to viewport edge */}
-      <div className="hidden lg:block absolute top-0 bottom-0 right-0 overflow-hidden" style={{ left: '48%' }}>
-        <img
-          src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1100&h=900&fit=crop&auto=format&q=80"
-          alt="Автомобиль"
-          className="w-full h-full object-cover object-center"
-        />
-      </div>
+    <section className="bg-sand pt-16">
+      <div className="mx-auto max-w-[1320px] px-5 md:px-8">
+        <div className="pt-9 md:pt-12 lg:pt-14">
+          <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">
+            Минск, Беларусь · Авто в наличии и под заказ
+          </span>
 
-      <div className="max-w-[1320px] mx-auto px-5 md:px-8 relative z-10">
-        <div className="lg:max-w-[56%] xl:max-w-[54%]">
-          {/* Mobile image */}
-          <div className="lg:hidden aspect-[16/10] overflow-hidden bg-mist -mx-5 mb-8 mt-20">
-            <img
-              src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900&h=560&fit=crop&auto=format"
-              alt="Автомобиль"
-              className="w-full h-full object-cover"
-            />
-          </div>
-
-          {/* Content */}
-          <div className="pb-16 lg:pb-24 pt-8 lg:pt-36 xl:pt-40">
-            <span className="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-7">
-              Минск, Беларусь · Авто в наличии и под заказ
-            </span>
-            <h1 className="text-[clamp(2.6rem,4.8vw,4.25rem)] font-extrabold text-ink leading-[1.05] tracking-tight mb-6">
-              Автомобиль,<br />
-              который подходит<br />
-              <span className="text-navy">именно вам.</span>
+          <div className="mt-7 grid gap-7 lg:grid-cols-[minmax(0,0.63fr)_minmax(340px,0.37fr)] lg:items-end">
+            <h1 className="max-w-4xl text-[clamp(2.8rem,6vw,5.45rem)] font-extrabold leading-[0.98] tracking-tight text-ink">
+              Автомобиль, который<br className="hidden sm:block" />
+              {' '}подходит <span className="text-navy">именно вам.</span>
             </h1>
-            <p className="text-[1.0625rem] text-stone leading-relaxed max-w-lg mb-8">
-              Авто в наличии, подбор и пригон из Европы и России.
-              Помогаем выбрать, рассчитать стоимость и проверить автомобиль
-              до покупки.
-            </p>
 
-            <div className="flex flex-wrap gap-3 mb-10">
-              <Link
-                href="/select"
-                className="bg-navy text-sand px-6 py-3.5 text-sm font-semibold hover:bg-navy-dark transition-colors duration-150"
-              >
-                Подобрать автомобиль
-              </Link>
-              <Link
-                href="/cars"
-                className="border border-slate text-ink px-6 py-3.5 text-sm font-semibold hover:border-ink hover:bg-mist transition-colors duration-150"
-              >
-                Смотреть авто в наличии
-              </Link>
-            </div>
+            <div className="max-w-[520px] lg:pb-2">
+              <p className="text-[1.0625rem] leading-relaxed text-stone md:text-lg">
+                Авто в наличии, подбор и пригон из Европы и России.
+                Помогаем выбрать, рассчитать стоимость и проверить автомобиль
+                до покупки.
+              </p>
 
-            {/* Three paths — lightweight, editorial */}
-            <div className="flex divide-x divide-slate border-y border-slate mb-8 py-1">
-              {[
-                { path: '/cars', label: 'Купить из наличия', sub: 'Авто уже здесь' },
-                { path: '/import', label: 'Привезти под заказ', sub: 'Европа и Россия' },
-                { path: '/sell', label: 'Продать свой', sub: 'Оценка онлайн' },
-              ].map(({ path, label, sub }) => (
-                <Link
-                  key={label}
-                  href={path}
-                  className="group flex-1 py-3 px-4 hover:bg-mist transition-colors duration-150 text-left"
-                >
-                  <div className="text-[10px] font-medium text-stone/60 mb-0.5 uppercase tracking-wide">{sub}</div>
-                  <div className="text-xs font-semibold text-ink group-hover:text-navy transition-colors leading-tight">
-                    {label} <span className="opacity-0 group-hover:opacity-100 transition-opacity">→</span>
-                  </div>
-                </Link>
-              ))}
-            </div>
-
-            {/* NLP Search — flows naturally in the content column */}
-            <div>
-              <p className="text-xs font-semibold text-stone mb-1">Какой автомобиль вы ищете?</p>
-              <p className="text-xs text-stone/60 mb-3">Можно написать своими словами — необязательно знать точную модель.</p>
-              <div className="relative mb-3">
-                <textarea
-                  rows={2}
-                  value={query}
-                  onChange={e => setQuery(e.target.value)}
-                  onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) e.preventDefault() }}
-                  placeholder="Кроссовер для семьи до $30 000, желательно полный привод..."
-                  className="w-full bg-snow border border-slate text-ink placeholder:text-stone/40 px-4 py-3.5 pr-12 text-sm leading-relaxed focus:border-navy/40 transition-colors duration-150 resize-none"
-                />
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
                 <Link
                   href="/select"
-                  className="absolute right-3 bottom-3 bg-navy text-sand p-1.5 hover:bg-navy-dark transition-colors"
-                  aria-label="Подобрать"
+                  className="bg-navy px-6 py-3.5 text-center text-sm font-semibold text-sand transition-colors duration-150 hover:bg-navy-dark"
                 >
-                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2">
-                    <path d="M3 8h10M9 4l4 4-4 4" strokeLinecap="round" strokeLinejoin="round"/>
-                  </svg>
+                  Подобрать автомобиль
+                </Link>
+                <Link
+                  href="/cars"
+                  className="border border-slate px-6 py-3.5 text-center text-sm font-semibold text-ink transition-colors duration-150 hover:border-ink hover:bg-mist"
+                >
+                  Смотреть авто в наличии
                 </Link>
               </div>
-              <div className="flex flex-wrap gap-2">
-                {chips.map(c => (
-                  <button
-                    key={c}
-                    onClick={() => setQuery(c)}
-                    className={`text-xs font-medium px-3 py-1.5 border transition-all duration-150 ${
-                      query === c
-                        ? 'border-navy/40 text-navy bg-navy/5'
-                        : 'border-slate text-stone hover:border-ink hover:text-ink'
-                    }`}
-                  >
-                    {c}
-                  </button>
+            </div>
+          </div>
+
+          <div className="mt-9 md:mt-10 lg:mt-12">
+            <div className="mb-4">
+              <p className="text-sm font-extrabold text-ink">Какой автомобиль вы ищете?</p>
+              <p className="mt-1 text-xs text-stone">
+                Можно описать своими словами — необязательно знать точную модель.
+              </p>
+            </div>
+
+            <div className="relative">
+              <textarea
+                rows={1}
+                value={query}
+                onChange={e => setQuery(e.target.value)}
+                onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) e.preventDefault() }}
+                placeholder="Кроссовер для семьи до $30 000, желательно полный привод..."
+                className="min-h-16 w-full resize-none border border-slate bg-snow px-4 py-5 pr-16 text-base leading-relaxed text-ink transition-colors duration-150 placeholder:text-stone/45 focus:border-navy/40 md:min-h-[72px] md:px-5 md:py-5"
+              />
+              <Link
+                href="/select"
+                className="absolute right-3 top-1/2 -translate-y-1/2 bg-navy p-3 text-sand transition-colors hover:bg-navy-dark"
+                aria-label="Подобрать"
+              >
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2">
+                  <path d="M3 8h10M9 4l4 4-4 4" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </Link>
+            </div>
+
+            <div className="-mx-5 mt-3 flex gap-2 overflow-x-auto px-5 pb-1 md:mx-0 md:flex-wrap md:px-0">
+              {chips.map(c => (
+                <button
+                  key={c}
+                  onClick={() => setQuery(c)}
+                  className={`shrink-0 border px-3 py-1.5 text-xs font-medium transition-all duration-150 ${
+                    query === c
+                      ? 'border-navy/40 bg-navy/5 text-navy'
+                      : 'border-slate text-stone hover:border-ink hover:text-ink'
+                  }`}
+                >
+                  {c}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-8 md:mt-10 lg:mt-11">
+            <div className="overflow-hidden bg-pitch">
+              <div className="relative aspect-[4/3] sm:aspect-[3/2] md:aspect-auto md:h-[420px] lg:h-[430px] xl:h-[440px]">
+                <Image
+                  src="/images/autoved-hero-car.jpeg"
+                  alt="Синий Volvo XC60 у современной городской архитектуры"
+                  className="h-full w-full object-cover object-[50%_62%] md:object-[50%_65%] lg:object-[50%_66%]"
+                  fill
+                  loading="eager"
+                  fetchPriority="high"
+                  sizes="(max-width: 768px) 100vw, 1320px"
+                />
+              </div>
+
+              <div className="grid divide-y divide-sand/15 bg-pitch text-sand md:grid-cols-3 md:divide-x md:divide-y-0">
+                {businessLinks.map(({ href, eyebrow, label }) => (
+                <Link
+                    key={label}
+                    href={href}
+                    className="group block px-5 py-4 text-left transition-colors duration-150 hover:bg-navy-dark md:px-6 md:py-5"
+                >
+                    <div className="mb-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-sand/55">
+                      {eyebrow}
+                    </div>
+                    <div className="flex items-center justify-between gap-4 text-base font-semibold text-sand md:text-lg">
+                      <span>{label}</span>
+                      <span aria-hidden="true" className="transition-transform duration-150 group-hover:translate-x-1">
+                        →
+                      </span>
+                    </div>
+                  </Link>
                 ))}
               </div>
             </div>
           </div>
+
+          <div className="pb-8 md:pb-10" />
         </div>
       </div>
     </section>
@@ -158,7 +171,7 @@ function StockSection() {
   const [hovered, setHovered] = useState<string | null>(null)
 
   return (
-    <section id="stock" className="bg-snow py-20 md:py-28">
+    <section id="stock" className="bg-snow py-18 md:py-24">
       <div className="max-w-[1320px] mx-auto px-5 md:px-8">
         <div className="flex justify-between items-end mb-12 gap-4">
           <div>
@@ -174,29 +187,31 @@ function StockSection() {
           </Link>
         </div>
 
-        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+        <div className="grid gap-x-6 gap-y-10 md:grid-cols-2 xl:grid-cols-3">
           {stockCars.slice(0, 6).map(car => (
             <Link
               key={car.id}
               href={`/cars/${car.id}`}
-              className="group block bg-sand hover:bg-mist transition-colors duration-200"
+              className="group block"
               onMouseEnter={() => setHovered(car.id)}
               onMouseLeave={() => setHovered(null)}
             >
-              <div className="aspect-[16/10] overflow-hidden bg-mist">
-                <img
+              <div className="relative aspect-[16/10] overflow-hidden bg-mist">
+                <Image
                   src={car.image}
                   alt={`${car.make} ${car.model}`}
                   className={`w-full h-full object-cover transition-transform duration-500 ${hovered === car.id ? 'scale-105' : 'scale-100'}`}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                 />
               </div>
-              <div className="px-4 pt-4 pb-5">
-                <div className="flex gap-2 mb-2">
+              <div className="border-b border-slate px-1 pb-5 pt-4">
+                <div className="mb-2 flex gap-2">
                   <span className="text-[10px] font-semibold uppercase tracking-wide text-navy/70 bg-navy/8 px-2 py-0.5">
                     {car.trustBadge}
                   </span>
                 </div>
-                <div className="flex justify-between items-baseline gap-2 mb-1">
+                <div className="mb-1 flex items-baseline justify-between gap-2">
                   <h3 className="text-base font-bold text-ink leading-snug">
                     {car.make} {car.model}
                   </h3>
@@ -204,11 +219,11 @@ function StockSection() {
                     ${car.price.toLocaleString('ru-RU')}
                   </span>
                 </div>
-                <p className="text-sm text-stone mb-3">
+                <p className="mb-3 text-sm text-stone">
                   {car.year} · {car.mileage.toLocaleString('ru-RU')} км · {car.engine}
                   {car.drivetrain ? ` · ${car.drivetrain}` : ''}
                 </p>
-                <span className="text-xs font-semibold text-navy/70 group-hover:text-navy transition-colors">
+                <span className="text-xs font-semibold text-navy/70 transition-colors group-hover:text-navy">
                   Подробнее →
                 </span>
               </div>
@@ -239,25 +254,28 @@ function AdvisorSection() {
       matchLabel: 'Хороший вариант для семьи',
       image: 'https://images.unsplash.com/photo-1748214547306-360d11024747?w=400&h=280&fit=crop&auto=format',
       why: 'Гибрид снижает расход в городе. Высокая надёжность, подтверждённая пробегами. Полный привод E-Four для любых условий.',
+      tradeoff: 'Гибрид потребует профильной диагностики.',
     },
     {
       make: 'VW Tiguan', year: 2020, price: 26900,
       matchLabel: 'Сбалансированный выбор',
       image: 'https://images.unsplash.com/photo-1656199133291-8bd65cc1369f?w=400&h=280&fit=crop&auto=format',
       why: 'Просторный салон, хорошая пассивная безопасность, умеренное обслуживание. Высокая ликвидность при перепродаже.',
+      tradeoff: 'Важно проверить историю DSG и регламент ТО.',
     },
     {
       make: 'Hyundai Tucson', year: 2021, price: 24500,
       matchLabel: 'Более доступный вариант',
       image: 'https://images.unsplash.com/photo-1748214547184-d994bfe53322?w=400&h=280&fit=crop&auto=format',
       why: 'Немного выгоднее по цене. Современный дизайн, богатая базовая комплектация.',
+      tradeoff: 'Меньше премиального ощущения, чем у немецких конкурентов.',
     },
   ]
 
   return (
-    <section className="bg-mist py-20 md:py-28">
+    <section className="bg-mist py-20 md:py-24">
       <div className="max-w-[1320px] mx-auto px-5 md:px-8">
-        <div className="grid lg:grid-cols-[380px_1fr] xl:grid-cols-[420px_1fr] gap-12 xl:gap-20 items-start">
+        <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] xl:gap-20">
           <div>
             <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-4">
               Подбор автомобиля
@@ -271,55 +289,29 @@ function AdvisorSection() {
               и объясним, почему каждый из них подходит именно вам.
             </p>
 
-            <div className="space-y-5 mb-8">
-              <div>
-                <p className="text-xs font-semibold text-stone uppercase tracking-wide mb-2">Бюджет</p>
-                <div className="flex flex-wrap gap-2">
-                  {['До $20 000', '$20 000 – $30 000', '$30 000 – $45 000', 'Свыше $45 000'].map(b => (
-                    <button
-                      key={b}
-                      onClick={() => setBudget(b)}
-                      className={`text-xs font-semibold px-3 py-2 border transition-colors duration-150 ${
-                        budget === b ? 'bg-navy text-sand border-navy' : 'border-slate text-ink hover:border-ink bg-snow'
-                      }`}
-                    >
-                      {b}
-                    </button>
-                  ))}
+            <div className="mb-8 border-y border-slate py-5">
+              {[
+                { label: 'Бюджет', value: budget, options: ['До $20 000', '$20 000 – $30 000', '$30 000 – $45 000', 'Свыше $45 000'], set: setBudget },
+                { label: 'Сценарий', value: purpose, options: ['Семья', 'Город', 'Работа', 'Загородные поездки'], set: setPurpose },
+                { label: 'Приоритет', value: priority, options: ['Надёжность', 'Комфорт', 'Динамика', 'Экономичность', 'Практичность'], set: setPriority },
+              ].map((group) => (
+                <div key={group.label} className="grid gap-3 py-3 sm:grid-cols-[110px_1fr]">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-stone">{group.label}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {group.options.map(option => (
+                      <button
+                        key={option}
+                        onClick={() => group.set(option)}
+                        className={`border px-3 py-1.5 text-xs font-semibold transition-colors duration-150 ${
+                          group.value === option ? 'border-navy bg-navy text-sand' : 'border-slate bg-snow text-ink hover:border-ink'
+                        }`}
+                      >
+                        {option}
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              </div>
-              <div>
-                <p className="text-xs font-semibold text-stone uppercase tracking-wide mb-2">Для чего?</p>
-                <div className="flex flex-wrap gap-2">
-                  {['Семья', 'Город', 'Работа', 'Загородные поездки'].map(p => (
-                    <button
-                      key={p}
-                      onClick={() => setPurpose(p)}
-                      className={`text-xs font-semibold px-3 py-2 border transition-colors duration-150 ${
-                        purpose === p ? 'bg-navy text-sand border-navy' : 'border-slate text-ink hover:border-ink bg-snow'
-                      }`}
-                    >
-                      {p}
-                    </button>
-                  ))}
-                </div>
-              </div>
-              <div>
-                <p className="text-xs font-semibold text-stone uppercase tracking-wide mb-2">Что важнее?</p>
-                <div className="flex flex-wrap gap-2">
-                  {['Надёжность', 'Комфорт', 'Динамика', 'Экономичность', 'Практичность'].map(p => (
-                    <button
-                      key={p}
-                      onClick={() => setPriority(p)}
-                      className={`text-xs font-semibold px-3 py-2 border transition-colors duration-150 ${
-                        priority === p ? 'bg-navy text-sand border-navy' : 'border-slate text-ink hover:border-ink bg-snow'
-                      }`}
-                    >
-                      {p}
-                    </button>
-                  ))}
-                </div>
-              </div>
+              ))}
             </div>
 
             <Link
@@ -330,26 +322,29 @@ function AdvisorSection() {
             </Link>
           </div>
 
-          <div>
+          <div className="self-center">
             <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-stone mb-5">
               Под ваш сценарий — {purpose.toLowerCase()}, {budget}
             </p>
-            <div className="space-y-4">
+            <div className="divide-y divide-slate border-y border-slate bg-snow">
               {results.map((r) => (
-                <div key={r.make} className="bg-snow flex gap-4 p-4 group hover:bg-sand transition-colors">
-                  <div className="w-28 h-20 flex-shrink-0 overflow-hidden bg-mist">
-                    <img src={r.image} alt={r.make} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div key={r.make} className="grid gap-4 p-4 transition-colors hover:bg-sand md:grid-cols-[150px_1fr] md:p-5">
+                  <div className="relative aspect-[16/10] overflow-hidden bg-mist md:aspect-auto">
+                    <Image src={r.image} alt={r.make} className="h-full w-full object-cover transition-transform duration-500" fill sizes="(max-width: 768px) 100vw, 150px" />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <div className="flex justify-between items-start gap-2 mb-1">
+                    <div className="mb-2 flex items-start justify-between gap-2">
                       <div className="font-bold text-ink text-sm">{r.make} · {r.year}</div>
                       <div className="text-sm font-extrabold text-navy flex-shrink-0">${r.price.toLocaleString('ru-RU')}</div>
                     </div>
-                    <p className="text-xs text-stone leading-relaxed">{r.why}</p>
-                    <div className="mt-2">
-                      <span className="text-[10px] font-semibold text-navy/60">
-                        {r.matchLabel}
-                      </span>
+                    <span className="mb-2 inline-block text-[10px] font-semibold uppercase tracking-wide text-navy/70">
+                      {r.matchLabel}
+                    </span>
+                    <p className="text-xs text-stone leading-relaxed">
+                      {r.why}
+                    </p>
+                    <div className="mt-3 border-t border-slate pt-2 text-xs text-stone">
+                      <span className="font-semibold text-ink">Компромисс: </span>{r.tradeoff}
                     </div>
                   </div>
                 </div>
@@ -384,9 +379,9 @@ function ImportCalcSection() {
   ]
 
   return (
-    <section className="bg-snow py-20 md:py-28">
+    <section className="bg-snow py-20 md:py-24">
       <div className="max-w-[1320px] mx-auto px-5 md:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 xl:gap-20 items-start">
+        <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] xl:gap-20">
           <div>
             <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-4">
               Калькулятор пригона
@@ -400,7 +395,7 @@ function ImportCalcSection() {
               Точные цифры предоставляет специалист — бесплатно.
             </p>
 
-            <div className="flex border border-slate mb-8 w-fit">
+            <div className="mb-8 flex w-fit border border-slate">
               {(['eu', 'russia'] as const).map(s => (
                 <button
                   key={s}
@@ -414,7 +409,7 @@ function ImportCalcSection() {
               ))}
             </div>
 
-            <div className="space-y-5">
+            <div className="max-w-xl space-y-5">
               <div>
                 <label className="block text-xs font-semibold text-stone uppercase tracking-wide mb-2">
                   Стоимость авто, $
@@ -446,39 +441,50 @@ function ImportCalcSection() {
             </div>
           </div>
 
-          <div>
-            <div className="bg-sand border border-slate p-6 md:p-8">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-2">
-                Ориентировочно · {source === 'eu' ? 'Европа' : 'Россия'}
+          <div className="border border-slate bg-sand p-6 md:p-8">
+            <div className="mb-7 border-b border-slate pb-7">
+              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">
+                Ориентировочная стоимость под ключ · {source === 'eu' ? 'Европа' : 'Россия'}
               </p>
-              <div className="text-4xl font-extrabold text-navy mb-1">${result.total.toLocaleString('ru-RU')}</div>
-              <p className="text-sm text-stone mb-7">ориентировочная стоимость под ключ</p>
+              <div className="text-5xl font-extrabold tracking-tight text-navy md:text-6xl">
+                ${result.total.toLocaleString('ru-RU')}
+              </div>
+              <p className="mt-3 max-w-lg text-sm leading-relaxed text-stone">
+                Это не оферта и не гарантированная цена. Расчёт помогает понять порядок бюджета до выбора конкретного автомобиля.
+              </p>
+            </div>
 
-              <div className="space-y-3 mb-6 border-t border-slate pt-6">
-                {rows.map(row => (
-                  <div key={row.label} className="flex justify-between items-center">
-                    <span className="text-sm text-stone">{row.label}</span>
-                    <span className="text-sm font-semibold text-ink">${row.value.toLocaleString('ru-RU')}</span>
-                  </div>
-                ))}
+            <div className="grid gap-8 md:grid-cols-[1fr_220px]">
+              <div>
+                <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.16em] text-stone">Из чего складывается сумма</p>
+                <div className="space-y-3">
+                  {rows.map(row => (
+                    <div key={row.label} className="flex justify-between items-center">
+                      <span className="text-sm text-stone">{row.label}</span>
+                      <span className="text-sm font-semibold text-ink">${row.value.toLocaleString('ru-RU')}</span>
+                    </div>
+                  ))}
+                </div>
               </div>
 
-              <p className="text-xs text-stone mb-6 leading-relaxed">
-                Расчёт ориентировочный. Таможенные ставки зависят от характеристик конкретного автомобиля.
-              </p>
-              <div className="flex flex-col gap-3">
-                <Link
-                  href="/import"
-                  className="block bg-navy text-sand px-5 py-3 text-sm font-semibold text-center hover:bg-navy-dark transition-colors"
-                >
-                  Получить точный расчёт
-                </Link>
-                <a
-                  href="#budget"
-                  className="block border border-slate text-ink px-5 py-3 text-sm font-semibold text-center hover:bg-mist transition-colors"
-                >
-                  Подобрать варианты в этот бюджет
-                </a>
+              <div className="flex flex-col justify-between gap-4 border-t border-slate pt-5 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+                <p className="text-xs leading-relaxed text-stone">
+                  Таможенные ставки и итоговая стоимость зависят от характеристик конкретного автомобиля.
+                </p>
+                <div className="flex flex-col gap-3">
+                  <Link
+                    href="/import"
+                    className="block bg-navy text-sand px-5 py-3 text-sm font-semibold text-center hover:bg-navy-dark transition-colors"
+                  >
+                    Получить точный расчёт
+                  </Link>
+                  <a
+                    href="#budget"
+                    className="block border border-slate text-ink px-5 py-3 text-sm font-semibold text-center hover:bg-mist transition-colors"
+                  >
+                    Подобрать варианты в этот бюджет
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -494,74 +500,101 @@ function BudgetSection() {
   const budgets = [15000, 20000, 25000, 30000, 40000]
   const [selected, setSelected] = useState(25000)
   const cars = budgetCarsData[selected] ?? []
+  const [featured, ...secondary] = cars
 
   return (
     <section id="budget" className="bg-sand py-20 md:py-28">
       <div className="max-w-[1320px] mx-auto px-5 md:px-8">
-        <div className="mb-10">
-          <span className="block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone mb-4">Пригон под бюджет</span>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-ink tracking-tight leading-tight mb-4">
-            Что можно привезти<br />за ваш бюджет?
-          </h2>
-          <p className="text-stone leading-relaxed max-w-2xl mb-8">
-            Укажите итоговую сумму «под ключ» в Беларуси.
-            Покажем реалистичные варианты с ориентировочной разбивкой расходов.
-          </p>
-          <div className="flex flex-wrap gap-2">
-            {budgets.map(b => (
-              <button
-                key={b}
-                onClick={() => setSelected(b)}
-                className={`px-5 py-2.5 text-sm font-bold border transition-colors duration-150 ${
-                  selected === b ? 'bg-navy text-sand border-navy' : 'border-slate text-ink hover:border-ink bg-snow'
-                }`}
-              >
-                ${b.toLocaleString('ru-RU')}
-              </button>
-            ))}
+        <div className="grid gap-10 lg:grid-cols-[360px_1fr] xl:gap-16">
+          <div>
+            <span className="mb-4 block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">Пригон под бюджет</span>
+            <h2 className="mb-4 text-3xl font-extrabold leading-tight tracking-tight text-ink md:text-4xl">
+              Что можно привезти<br />за ваш бюджет?
+            </h2>
+            <p className="mb-8 text-stone leading-relaxed">
+              Укажите итоговую сумму «под ключ» в Беларуси. Покажем реалистичные варианты
+              и примерную структуру расходов.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {budgets.map(b => (
+                <button
+                  key={b}
+                  onClick={() => setSelected(b)}
+                  className={`border px-5 py-2.5 text-sm font-bold transition-colors duration-150 ${
+                    selected === b ? 'border-navy bg-navy text-sand' : 'border-slate bg-snow text-ink hover:border-ink'
+                  }`}
+                >
+                  ${b.toLocaleString('ru-RU')}
+                </button>
+              ))}
+            </div>
+            <p className="mt-5 text-xs leading-relaxed text-stone">
+              Цифры демонстрационные и зависят от конкретного автомобиля, курса и платежей на дату покупки.
+            </p>
           </div>
-        </div>
 
-        <p className="text-sm font-medium text-stone mb-6">
-          Бюджет <span className="text-ink font-bold">${selected.toLocaleString('ru-RU')} под ключ</span> — ориентировочные варианты:
-        </p>
-
-        <div className="grid md:grid-cols-3 gap-6">
-          {cars.map(car => (
-            <div key={`${car.make}-${car.model}`} className="bg-snow">
-              <div className="aspect-[16/10] overflow-hidden bg-mist">
-                <img src={car.image} alt={`${car.make} ${car.model}`} className="w-full h-full object-cover" />
-              </div>
-              <div className="p-5">
-                <div className="font-bold text-ink mb-0.5">{car.make} {car.model} {car.year}</div>
-                <div className="text-xs text-stone mb-4">{car.engine}</div>
-                <div className="space-y-2 text-xs border-t border-slate pt-4">
-                  <div className="flex justify-between">
-                    <span className="text-stone">Покупка за рубежом</span>
-                    <span className="font-semibold text-ink">${car.abroadPrice.toLocaleString('ru-RU')}</span>
+          {featured && (
+            <div>
+              <p className="mb-4 text-sm font-medium text-stone">
+                Бюджет <span className="font-bold text-ink">${selected.toLocaleString('ru-RU')} под ключ</span> — ориентировочные варианты:
+              </p>
+              <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+                <div className="bg-snow">
+                  <div className="relative aspect-[16/9] overflow-hidden bg-mist">
+                    <Image src={featured.image} alt={`${featured.make} ${featured.model}`} className="h-full w-full object-cover" fill sizes="(max-width: 1024px) 100vw, 54vw" />
                   </div>
-                  <div className="flex justify-between">
-                    <span className="text-stone">Логистика</span>
-                    <span className="font-semibold text-ink">${car.logistics.toLocaleString('ru-RU')}</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-stone">Налоги и сборы</span>
-                    <span className="font-semibold text-ink">${car.taxes.toLocaleString('ru-RU')}</span>
-                  </div>
-                  <div className="flex justify-between border-t border-slate pt-2">
-                    <span className="font-bold text-ink">Итого</span>
-                    <span className="font-extrabold text-navy">${car.totalPrice.toLocaleString('ru-RU')}</span>
+                  <div className="p-6">
+                    <p className="mb-1 text-[10px] font-bold uppercase tracking-[0.16em] text-stone">Наиболее типичный вариант</p>
+                    <h3 className="text-xl font-extrabold text-ink">{featured.make} {featured.model} {featured.year}</h3>
+                    <p className="mb-5 text-sm text-stone">{featured.engine}</p>
+                    <div className="grid grid-cols-2 gap-px bg-slate text-xs">
+                      {[
+                        ['Покупка', featured.abroadPrice],
+                        ['Логистика', featured.logistics],
+                        ['Налоги и сборы', featured.taxes],
+                        ['Итого', featured.totalPrice],
+                      ].map(([label, value]) => (
+                        <div key={label} className="bg-snow p-3">
+                          <p className="mb-1 text-stone">{label}</p>
+                          <p className="font-extrabold text-ink">${Number(value).toLocaleString('ru-RU')}</p>
+                        </div>
+                      ))}
+                    </div>
+                    <Link
+                      href="/import"
+                      className="mt-5 inline-block bg-navy px-5 py-3 text-xs font-semibold text-sand transition-colors hover:bg-navy-dark"
+                    >
+                      Найти такой автомобиль
+                    </Link>
                   </div>
                 </div>
-                <Link
-                  href="/import"
-                  className="mt-4 block text-center text-xs font-semibold text-navy px-4 py-2.5 border border-navy/25 hover:bg-navy hover:text-sand transition-colors"
-                >
-                  Найти такой автомобиль
-                </Link>
+
+                <div className="space-y-4">
+                  {secondary.map(car => (
+                    <div key={`${car.make}-${car.model}`} className="grid grid-cols-[120px_1fr] border border-slate bg-snow">
+                      <div className="relative h-full overflow-hidden bg-mist">
+                        <Image src={car.image} alt={`${car.make} ${car.model}`} className="h-full w-full object-cover" fill sizes="120px" />
+                      </div>
+                      <div className="p-4">
+                        <p className="font-bold text-ink">{car.make} {car.model} {car.year}</p>
+                        <p className="mb-3 text-xs text-stone">{car.engine}</p>
+                        <div className="flex justify-between border-t border-slate pt-3 text-xs">
+                          <span className="text-stone">Под ключ</span>
+                          <span className="font-extrabold text-navy">${car.totalPrice.toLocaleString('ru-RU')}</span>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                  <Link
+                    href="/import"
+                    className="block border border-slate px-5 py-3 text-center text-xs font-semibold text-ink transition-colors hover:border-ink hover:bg-mist"
+                  >
+                    Найти такой автомобиль
+                  </Link>
+                </div>
               </div>
             </div>
-          ))}
+          )}
         </div>
       </div>
     </section>
@@ -723,8 +756,32 @@ function CompareSection() {
           </p>
         </div>
 
-        <div className="-mx-5 overflow-x-auto md:mx-0">
-          <div className="min-w-[760px] px-5 md:px-0">
+        <div className="space-y-4 md:hidden">
+          {compareData.cars.map((car, index) => (
+            <div key={car.name} className="border border-slate bg-snow">
+              <div className="relative aspect-[16/10] overflow-hidden bg-mist">
+                <Image src={car.image} alt={car.name} className="h-full w-full object-cover" fill sizes="100vw" />
+              </div>
+              <div className="p-5">
+                <h3 className="font-extrabold text-ink">{car.name}</h3>
+                <p className="mb-4 text-xs text-stone">{car.year} · {car.summary}</p>
+                <div className="divide-y divide-slate border-y border-slate">
+                  {compareData.rows.map((row) => (
+                    <div key={row.label} className="flex items-center justify-between gap-4 py-3">
+                      <span className="text-xs font-semibold text-stone">{row.label}</span>
+                      <span className={`text-right text-sm ${row.best === index ? 'font-extrabold text-navy' : 'font-semibold text-ink'}`}>
+                        {row.values[index]}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="hidden md:block">
+          <div>
             <div className="border border-slate bg-snow">
               <div className="grid grid-cols-[180px_repeat(3,minmax(0,1fr))] border-b border-slate bg-sand/45">
                 <div className="flex items-end border-r border-slate p-5">
@@ -734,8 +791,8 @@ function CompareSection() {
                 </div>
                 {compareData.cars.map(car => (
                   <div key={car.name} className="border-r border-slate last:border-r-0">
-                    <div className="aspect-[16/10] overflow-hidden bg-mist">
-                      <img src={car.image} alt={car.name} className="w-full h-full object-cover" />
+                    <div className="relative aspect-[16/10] overflow-hidden bg-mist">
+                      <Image src={car.image} alt={car.name} className="w-full h-full object-cover" fill sizes="(max-width: 1280px) 33vw, 380px" />
                     </div>
                     <div className="p-5">
                       <div className="text-base font-extrabold text-ink leading-tight">{car.name}</div>
@@ -878,17 +935,22 @@ function HowItWorksSection() {
           </h2>
         </div>
 
-        <div className="grid gap-px border border-slate bg-slate sm:grid-cols-2 lg:grid-cols-4">
-          {steps.map((step) => (
-            <div key={step.n} className="bg-mist p-5 md:p-6">
-              <div className="mb-5 flex items-center justify-between gap-4">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-navy">
+        <div className="grid border-y border-slate md:grid-cols-2 lg:grid-cols-4">
+          {steps.map((step, index) => (
+            <div
+              key={step.n}
+              className={`border-b border-slate py-5 md:px-5 lg:border-r lg:last:border-r-0 ${
+                index >= 4 ? 'lg:border-b-0' : ''
+              } ${index % 4 === 3 ? 'lg:border-r-0' : ''}`}
+            >
+              <div className="mb-3 flex items-center gap-4">
+                <span className="w-8 shrink-0 text-[11px] font-bold uppercase tracking-widest text-navy">
                   {step.n}
                 </span>
                 <span className="h-px flex-1 bg-navy/20" />
               </div>
               <h3 className="mb-2 text-sm font-extrabold text-ink">{step.title}</h3>
-              <p className="text-xs leading-relaxed text-stone">{step.desc}</p>
+              <p className="max-w-[260px] text-xs leading-relaxed text-stone">{step.desc}</p>
             </div>
           ))}
         </div>
@@ -991,8 +1053,8 @@ function DeliveredSection() {
         <div className="grid md:grid-cols-3 gap-6">
           {deliveredCars.map(car => (
             <div key={car.id}>
-              <div className="aspect-[16/10] overflow-hidden bg-mist mb-4">
-                <img src={car.image} alt={`${car.make} ${car.model}`} className="w-full h-full object-cover" />
+              <div className="relative aspect-[16/10] overflow-hidden bg-mist mb-4">
+                <Image src={car.image} alt={`${car.make} ${car.model}`} className="w-full h-full object-cover" fill sizes="(max-width: 768px) 100vw, 33vw" />
               </div>
               <div>
                 <div className="flex justify-between items-baseline mb-1">
@@ -1029,9 +1091,9 @@ function BlogSection() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {blogPosts.map(post => (
             <article key={post.id} className="group cursor-pointer">
-              <div className="aspect-[16/10] overflow-hidden bg-mist mb-4">
-                <img src={post.image} alt={post.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div className="relative aspect-[16/10] overflow-hidden bg-mist mb-4">
+                <Image src={post.image} alt={post.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw" />
               </div>
               <div className="flex gap-3 items-center mb-3">
                 <span className="text-[10px] font-semibold uppercase tracking-wide text-navy/70">

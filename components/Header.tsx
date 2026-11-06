@@ -42,6 +42,15 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
+  useEffect(() => {
+    if (!mobileOpen) return
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMobileOpen(false)
+    }
+    document.addEventListener('keydown', handleKeyDown)
+    return () => document.removeEventListener('keydown', handleKeyDown)
+  }, [mobileOpen])
+
   const navLinkClass = (href: string) => {
     const isActive = href === '/#about' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`)
     return (
@@ -110,13 +119,15 @@ export default function Header() {
           className="lg:hidden text-ink p-1 -mr-1"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Меню"
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-navigation"
         >
           <MenuIcon open={mobileOpen} />
         </button>
       </div>
 
       {mobileOpen && (
-        <div className="lg:hidden bg-sand border-t border-slate">
+        <div id="mobile-navigation" className="lg:hidden bg-sand border-t border-slate">
           <nav className="max-w-[1320px] mx-auto px-5 py-5 flex flex-col gap-1">
             {[
               { href: '/cars', label: 'Авто в наличии' },
