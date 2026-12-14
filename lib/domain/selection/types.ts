@@ -53,7 +53,6 @@ export interface VehicleRecommendation {
     maintenance: number
     insurance: number
     repairs: number
-    depreciation: number
   }
   internalScore: number
   isNearMatch: boolean

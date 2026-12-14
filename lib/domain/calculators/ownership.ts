@@ -15,14 +15,12 @@ export function calculateOwnership(
   const maintenanceAnnual = fuelType === 'hybrid' ? 1100 : fuelType === 'diesel' ? 1300 : 900
   const insuranceAnnual = 750
   const repairsAnnual = Math.round(carValueUSD * 0.022 * 3.3)
-  const depreciationAnnual = Math.round(carValueUSD * 0.13 * 3.3)
 
   return {
     fuel: Math.round(annualFuel / 12),
     maintenance: Math.round(maintenanceAnnual / 12),
     insurance: Math.round(insuranceAnnual / 12),
     repairs: Math.round(repairsAnnual / 12),
-    depreciation: Math.round(depreciationAnnual / 12),
-    total: Math.round((annualFuel + maintenanceAnnual + insuranceAnnual + repairsAnnual + depreciationAnnual) / 12),
+    total: Math.round((annualFuel + maintenanceAnnual + insuranceAnnual + repairsAnnual) / 12),
   }
 }

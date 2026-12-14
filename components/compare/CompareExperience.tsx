@@ -261,7 +261,6 @@ function CompareOwnership({ vehicles, scenario }: { vehicles: Vehicle[]; scenari
                 ['Обслуживание', estimate.maintenance],
                 ['Страхование / обязательные', estimate.insurance],
                 ['Резерв на ремонт', estimate.repairs],
-                ['Потеря стоимости', estimate.depreciation],
               ].map(([label, value]) => (
                 <div key={label} className="mb-2 flex justify-between gap-4 text-sm">
                   <span className="text-sand/55">{label}</span>

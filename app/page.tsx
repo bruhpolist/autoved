@@ -615,7 +615,6 @@ function OwnershipSection() {
     { label: 'ТО и обслуживание', value: r.maintenance },
     { label: 'Страховка и налоги', value: r.insurance },
     { label: 'Ремонтный резерв', value: r.repairs },
-    { label: 'Амортизация', value: r.depreciation },
   ]
   const maxVal = Math.max(...items.map(i => i.value))
 
@@ -632,7 +631,7 @@ function OwnershipSection() {
             </h2>
             <p className="text-sand/60 leading-relaxed mb-8">
               Цена покупки — только начало. Топливо, обслуживание, страховка
-              и амортизация складываются в реальную картину расходов.
+              и ремонтный резерв складываются в реальную картину расходов.
             </p>
 
             <div className="space-y-6">

@@ -312,7 +312,7 @@ export const blogPosts = [
     category: 'Финансы',
     readTime: '6 мин',
     image: 'https://images.unsplash.com/photo-1618767747322-64e376fd4826?w=600&h=380&fit=crop&auto=format',
-    excerpt: 'Цена покупки — лишь начало. Топливо, обслуживание, страховка и амортизация: считаем полную картину расходов.',
+    excerpt: 'Цена покупки — лишь начало. Топливо, обслуживание, страховка и ремонтный резерв: считаем регулярные расходы.',
   },
 ]
 
@@ -379,15 +379,13 @@ export function calculateOwnership(
   const maintenanceAnnual = fuelType === 'hybrid' ? 1100 : fuelType === 'diesel' ? 1300 : 900
   const insuranceAnnual = 750
   const repairsAnnual = Math.round(carValueUSD * 0.022 * 3.3)
-  const depreciationAnnual = Math.round(carValueUSD * 0.13 * 3.3)
 
   return {
     fuel: Math.round(annualFuel / 12),
     maintenance: Math.round(maintenanceAnnual / 12),
     insurance: Math.round(insuranceAnnual / 12),
     repairs: Math.round(repairsAnnual / 12),
-    depreciation: Math.round(depreciationAnnual / 12),
-    total: Math.round((annualFuel + maintenanceAnnual + insuranceAnnual + repairsAnnual + depreciationAnnual) / 12),
+    total: Math.round((annualFuel + maintenanceAnnual + insuranceAnnual + repairsAnnual) / 12),
   }
 }
 
