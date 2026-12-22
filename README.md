@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AutoVed
 
-## Getting Started
+Веб-приложение автомобильного сервиса в Беларуси. Помогает выбрать автомобиль из каталога, сравнить варианты, оценить расходы на пригон и оставить заявку на покупку, продажу или trade-in.
 
-First, run the development server:
+## Локальный запуск
 
-```bash
+Понадобятся Node.js и npm. Команды выполняются из корня проекта.
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Откройте [localhost:3000](http://localhost:3000). Для просмотра локального каталога и работы с калькуляторами начните без внешних сервисов. Для фактической доставки заявок и сохранения наблюдений рынка настройте интеграции ниже.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Пользовательские маршруты
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Маршрут | Сценарий |
+| --- | --- |
+| `/cars`, `/cars/[id]` | Каталог и карточка машины с характеристиками, оценкой пригодности и альтернативами |
+| `/compare` | Сравнение автомобилей и расходов на владение |
+| `/select` | Анкета для подбора по потребностям и бюджету |
+| `/import` | Расчёт бюджета пригона и оформление заявки |
+| `/sell` | Предварительная оценка и заявка на продажу или обмен |
 
-## Learn More
+Диагностические страницы `/dev/market` и `/dev/offers` предназначены для разработки. Расчёты и симуляции показывают ориентировочные значения.
 
-To learn more about Next.js, take a look at the following resources:
+## Интеграции
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Задайте серверные параметры в окружении Next.js, например в локальном `.env.local`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Заявки.** Настройте `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`, затем проверьте доставку по [руководству Telegram](docs/autoved-telegram-setup.md).
+- **Рыночные наблюдения.** Для PostgreSQL задайте `DATABASE_URL` и выполните `npm run market:migrate` с этой переменной в окружении команды. Импорт и требования к `MARKET_INGESTION_TOKEN` описаны в [руководстве по наблюдениям](docs/market-observations.md).
+- **Публичный адрес.** Укажите `NEXT_PUBLIC_SITE_URL` для канонических URL и карты сайта. Перед публикацией пройдите [чек-лист](docs/autoved-production-checklist.md).
 
-## Deploy on Vercel
+## Структура и проверки
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+`app/` содержит страницы и обработчики API Next.js, `components/` — интерфейс, `lib/domain/` — расчёты и правила, `lib/server/` — адаптеры PostgreSQL, поставщиков данных и Telegram.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```sh
+npm run lint
+npm test
+npm run build
+npx playwright install chromium
+npm run test:e2e
+```
+
+Развёртывание, контракты API и переменные окружения описаны в [техническом руководстве](PROJECT_TECHNICAL_DOCS.md). Пользовательские сценарии собраны в [руководстве по продукту](PROJECT_PRODUCT_GUIDE.md).
+
+## История Git
+
+История в этой ветке была реконструирована. Даты реконструированных коммитов распределены по условному графику. Хеш и дата автора исходного коммита указаны в полях `Original-Commit` и `Original-Author-Date`.
