@@ -14,8 +14,17 @@ export interface SubmitLeadResult {
   providerResult: LeadDeliveryResult
 }
 
-export async function submitLead(request: LeadRequest): Promise<SubmitLeadResult> {
+export async function submitLead(request: LeadRequest, requestKey?: string, requestHash?:string): Promise<SubmitLeadResult> {
   const lead = normalizeServerLead(request)
+  if (process.env.DATABASE_URL) {
+    try {
+      const { deliverAndPersist } = await import('./persistence')
+      return await deliverAndPersist(request, requestKey ?? lead.leadId, lead, deliverTelegram, requestHash)
+    } catch {
+      console.error('lead_persistence_failed', {leadId:lead.leadId})
+      return {ok:false,leadId:lead.leadId,providerResult:{success:false,provider:'telegram',errorCode:'storage_unavailable'}}
+    }
+  }
   const providerResult = await deliverTelegram(lead)
 
   console.info('lead_submission', {
@@ -28,7 +37,7 @@ export async function submitLead(request: LeadRequest): Promise<SubmitLeadResult
   })
 
   return {
-    ok: providerResult.success,
+    ok: providerResult.success && providerResult.provider === 'development',
     leadId: lead.leadId,
     providerResult,
   }

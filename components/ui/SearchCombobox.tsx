@@ -1,210 +1,130 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from "react";
+import styles from "./Select.module.css";
+import { normalizeComboboxDisabled } from "./combobox-state";
+export { normalizeComboboxDisabled } from "./combobox-state";
 
 export interface SearchComboboxOption {
-  value: string
-  label: string
-  disabled?: boolean
+  value: string;
+  label: string;
+  disabled?: boolean;
 }
-
 interface SearchComboboxProps {
-  label: string
-  value: string
-  inputValue: string
-  options: SearchComboboxOption[]
-  onInputChange: (value: string) => void
-  onChange: (value: string) => void
-  onClear?: () => void
-  placeholder?: string
-  disabled?: boolean | null
-  emptyText?: string
-  moreText?: string
-  limit?: number
+  id?: string;
+  label: string;
+  value: string;
+  inputValue: string;
+  options: SearchComboboxOption[];
+  onInputChange: (value: string) => void;
+  onChange: (value: string) => void;
+  onClear?: () => void;
+  placeholder?: string;
+  disabled?: boolean | null;
+  emptyText?: string;
+  moreText?: string;
+  limit?: number;
 }
 
 export default function SearchCombobox({
-  label,
-  value,
-  inputValue,
-  options,
-  onInputChange,
-  onChange,
-  onClear,
-  placeholder = 'Начните вводить',
-  disabled = false,
-  emptyText = 'Ничего не найдено',
-  moreText = 'Продолжайте вводить для уточнения',
-  limit = 10,
+  id, label, value, inputValue, options, onInputChange, onChange, onClear,
+  placeholder = "Начните вводить", disabled = false, emptyText = "Ничего не найдено",
+  moreText = "Продолжайте вводить для уточнения", limit = 10,
 }: SearchComboboxProps) {
-  const isDisabled = normalizeComboboxDisabled(disabled)
-  const [open, setOpen] = useState(false)
-  const [activeIndex, setActiveIndex] = useState(0)
-  const [visibleCount, setVisibleCount] = useState(limit)
-  const rootRef = useRef<HTMLDivElement>(null)
-  const inputRef = useRef<HTMLInputElement>(null)
-  const listboxId = useId()
-  const visibleOptions = useMemo(() => options.slice(0, visibleCount), [options, visibleCount])
-  const effectiveActiveIndex = Math.min(activeIndex, Math.max(visibleOptions.length - 1, 0))
-  const activeOption = visibleOptions[effectiveActiveIndex]
-  const showMore = options.length > visibleOptions.length
+  const isDisabled = normalizeComboboxDisabled(disabled);
+  const generatedId = useId();
+  const inputId = id ?? `${generatedId}-input`;
+  const listboxId = `${generatedId}-list`;
+  const rootRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const pointerOpen = useRef<boolean | null>(null);
+  const [open, setOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [scrollTarget, setScrollTarget] = useState<{value: string} | null>(null);
+  const [visibleCount, setVisibleCount] = useState(limit);
+  const visibleOptions = options.slice(0, visibleCount);
+  const currentIndex = Math.min(activeIndex, Math.max(visibleOptions.length - 1, 0));
+  const activeOption = visibleOptions[currentIndex];
+  const showMore = options.length > visibleCount;
 
   useEffect(() => {
-    const handlePointerDown = (event: PointerEvent) => {
-      if (!rootRef.current?.contains(event.target as Node)) {
-        setOpen(false)
-      }
-    }
+    const outside = (event: PointerEvent) => {
+      if (!rootRef.current?.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, []);
+  useEffect(() => {
+    if (open && scrollTarget) document.getElementById(`${listboxId}-${scrollTarget.value}`)?.scrollIntoView({block:"nearest"});
+  }, [open, scrollTarget, listboxId]);
 
-    document.addEventListener('pointerdown', handlePointerDown)
-    return () => document.removeEventListener('pointerdown', handlePointerDown)
-  }, [])
-
-  const selectOption = (option?: SearchComboboxOption) => {
-    if (!option || option.disabled) return
-    onChange(option.value)
-    setOpen(false)
+  function start() {
+    if (isDisabled) return;
+    const selectedIndex = Math.max(0, options.findIndex(option => option.value === value));
+    setActiveIndex(selectedIndex);
+    setVisibleCount(Math.max(limit, selectedIndex + 1));
+    setScrollTarget(options[selectedIndex] ? {value:options[selectedIndex].value} : null);
+    setOpen(true);
+  }
+  function select(option?: SearchComboboxOption) {
+    if (!option || option.disabled) return;
+    onChange(option.value);
+    inputRef.current?.focus();
+    setOpen(false);
+  }
+  function move(step: number) {
+    let next = open ? currentIndex + step : 0;
+    while (options[next]?.disabled) next += step;
+    next = Math.max(0, Math.min(next, options.length - 1));
+    setVisibleCount(count => Math.max(count, next + 1));
+    setActiveIndex(next);
+    setScrollTarget(options[next] ? {value:options[next].value} : null);
+    setOpen(true);
   }
 
-  const resetVisibleOptions = () => {
-    setVisibleCount(limit)
-    setActiveIndex(0)
-  }
-
-  const loadMoreOptions = () => {
-    if (!showMore) return
-    setVisibleCount((count) => Math.min(count + limit, options.length))
-  }
-
-  return (
-    <div ref={rootRef} className="relative">
-      <label className="mb-2 block text-xs font-semibold uppercase tracking-wide text-stone">
-        {label}
-      </label>
-      <div
-        role="combobox"
-        aria-expanded={open}
-        aria-controls={listboxId}
+  return <div ref={rootRef} className={`${styles.root} ${isDisabled ? styles.disabled : ""}`} data-open={open && !isDisabled}
+    onBlur={event => {
+      const root = event.currentTarget;
+      if (!root.contains(event.relatedTarget)) requestAnimationFrame(() => {
+        if (!root.contains(document.activeElement)) setOpen(false);
+      });
+    }}>
+    <label htmlFor={inputId} className={styles.label}>{label}</label>
+    <div className={styles.field}
+      onPointerDown={event=>{if(!(event.target as HTMLElement).closest("button"))pointerOpen.current=open;}}
+      onPointerCancel={()=>{pointerOpen.current=null;}}
+      onClick={event=>{
+        if((event.target as HTMLElement).closest("button")||isDisabled)return;
+        const wasOpen=pointerOpen.current ?? open;
+        pointerOpen.current=null;
+        inputRef.current?.focus();
+        if(wasOpen)setOpen(false);else start();
+      }}>
+      <input ref={inputRef} id={inputId} role="combobox" aria-label={label} aria-autocomplete="list"
+        aria-expanded={open && !isDisabled} aria-controls={listboxId}
         aria-activedescendant={open && activeOption ? `${listboxId}-${activeOption.value}` : undefined}
-        className={`flex min-h-11 w-full items-center border bg-snow px-4 transition-colors focus-within:border-navy ${open ? 'border-navy' : 'border-slate'} ${isDisabled ? 'cursor-not-allowed opacity-60' : ''}`}
-      >
-        <input
-          ref={inputRef}
-          value={inputValue}
-          disabled={isDisabled}
-          placeholder={placeholder}
-          onFocus={() => {
-            if (isDisabled) return
-            resetVisibleOptions()
-            setOpen(true)
-          }}
-          onChange={(event) => {
-            resetVisibleOptions()
-            onInputChange(event.target.value)
-            setOpen(true)
-          }}
-          onKeyDown={(event) => {
-            if (isDisabled) return
-            if (event.key === 'ArrowDown') {
-              event.preventDefault()
-              setOpen(true)
-              const isAtVisibleEnd = effectiveActiveIndex >= visibleOptions.length - 1
-              const nextIndex = showMore && isAtVisibleEnd
-                ? effectiveActiveIndex + 1
-                : Math.min(effectiveActiveIndex + 1, Math.max(visibleOptions.length - 1, 0))
-              setActiveIndex(nextIndex)
-              if (showMore && isAtVisibleEnd) {
-                loadMoreOptions()
-              }
-            }
-            if (event.key === 'ArrowUp') {
-              event.preventDefault()
-              setActiveIndex(Math.max(effectiveActiveIndex - 1, 0))
-            }
-            if (event.key === 'Enter') {
-              if (open && activeOption) {
-                event.preventDefault()
-                selectOption(activeOption)
-              }
-            }
-            if (event.key === 'Escape') {
-              setOpen(false)
-            }
-          }}
-          className="min-w-0 flex-1 appearance-none border-0 bg-transparent py-3 text-sm font-semibold text-ink shadow-none !outline-none !ring-0 placeholder:text-stone/50 focus:!border-0 focus:!outline-none focus:!ring-0 focus-visible:!outline-none focus-visible:!ring-0 disabled:cursor-not-allowed"
-          style={{ outline: 'none', boxShadow: 'none' }}
-        />
-        {(value || inputValue) && !isDisabled && (
-          <button
-            type="button"
-            aria-label="Очистить"
-            onClick={() => {
-              resetVisibleOptions()
-              onClear?.()
-              inputRef.current?.focus()
-              setOpen(true)
-            }}
-            className="ml-2 grid h-8 w-8 place-items-center text-stone outline-none ring-0 hover:text-ink focus:outline-none focus:ring-0 focus-visible:outline-none focus-visible:ring-0"
-          >
-            ×
-          </button>
-        )}
-        <svg
-          width="16"
-          height="16"
-          viewBox="0 0 16 16"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          className={`ml-2 shrink-0 text-stone transition-transform ${open ? 'rotate-180' : ''}`}
-          aria-hidden="true"
-        >
-          <path d="M4 6l4 4 4-4" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      </div>
-
-      {open && !isDisabled && (
-        <div
-          id={listboxId}
-          role="listbox"
-          onScroll={(event) => {
-            const list = event.currentTarget
-            if (list.scrollTop + list.clientHeight >= list.scrollHeight - 8) {
-              loadMoreOptions()
-            }
-          }}
-          className="absolute left-0 right-0 top-[calc(100%+6px)] z-[80] max-h-72 overflow-y-auto border border-slate bg-snow shadow-[0_18px_45px_rgba(17,17,16,0.14)]"
-        >
-          {visibleOptions.length > 0 ? (
-            visibleOptions.map((option, index) => {
-              const active = index === effectiveActiveIndex
-              const selected = option.value === value
-              return (
-                <button
-                  id={`${listboxId}-${option.value}`}
-                  key={option.value}
-                  type="button"
-                  role="option"
-                  aria-selected={selected}
-                  onMouseEnter={() => setActiveIndex(index)}
-                  onClick={() => selectOption(option)}
-                  className={`flex min-h-11 w-full items-center justify-between px-4 py-3 text-left text-sm transition-colors ${active ? 'bg-mist text-ink' : 'text-ink hover:bg-mist'} ${selected ? 'font-bold text-navy' : 'font-medium'}`}
-                >
-                  <span>{option.label}</span>
-                  {selected && <span aria-hidden="true">✓</span>}
-                </button>
-              )
-            })
-          ) : (
-            <div className="px-4 py-3 text-sm text-stone">{emptyText}</div>
-          )}
-          {showMore && <div className="border-t border-slate px-4 py-3 text-xs text-stone">{moreText}</div>}
-        </div>
-      )}
+        autoComplete="off" value={inputValue} disabled={isDisabled} placeholder={placeholder} className={styles.input}
+        onFocus={start}
+        onChange={event => {setVisibleCount(limit);setActiveIndex(0);setScrollTarget(null);onInputChange(event.target.value);setOpen(true);}}
+        onKeyDown={event => {
+          if (event.key === "ArrowDown" || event.key === "ArrowUp") {event.preventDefault();move(event.key === "ArrowDown" ? 1 : -1);}
+          if (event.key === "Enter" && open) {event.preventDefault();select(activeOption);}
+          if (event.key === "Escape" && open) {event.preventDefault();event.stopPropagation();setOpen(false);}
+        }} />
+      {(value || inputValue) && !isDisabled && <button type="button" className={styles.clear} aria-label={`Очистить: ${label}`}
+        onClick={() => {setActiveIndex(0);setVisibleCount(limit);onClear?.();inputRef.current?.focus();setOpen(true);}}>×</button>}
+      <svg className={styles.chevron} width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8"
+        aria-hidden="true" style={{transform:open ? "rotate(180deg)" : undefined}}><path d="M4 6l4 4 4-4" strokeLinecap="round" strokeLinejoin="round" /></svg>
     </div>
-  )
-}
-
-export function normalizeComboboxDisabled(disabled?: boolean | null) {
-  return disabled === true
+    {open && !isDisabled && <div id={listboxId} role="listbox" aria-label={label} className={styles.menu}
+      onScroll={event => {const list=event.currentTarget;if(list.scrollTop+list.clientHeight>=list.scrollHeight-8)setVisibleCount(count=>Math.min(count+limit,options.length));}}>
+      {visibleOptions.map((option,index) => <button key={option.value} id={`${listboxId}-${option.value}`} type="button" role="option"
+        tabIndex={-1} disabled={option.disabled} aria-selected={option.value===value} data-active={index===currentIndex}
+        className={styles.option} onMouseDown={event => event.preventDefault()} onMouseEnter={() => setActiveIndex(index)} onClick={() => select(option)}>
+        <span>{option.label}</span>{option.value===value && <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg>}
+      </button>)}
+      {!visibleOptions.length && <div className={styles.message}>{emptyText}</div>}
+      {showMore && <div className={styles.message}>{moreText}</div>}
+    </div>}
+  </div>;
 }

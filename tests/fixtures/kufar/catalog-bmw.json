@@ -1,0 +1,466 @@
+[
+  {
+    "value": "category_2010.mark_bmw.model_1er",
+    "labels": {
+      "ru": "1 Серии",
+      "by": "1 Серии"
+    },
+    "params": {
+      "content-count": "9",
+      "count": "54",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_2er",
+    "labels": {
+      "ru": "2 Серии",
+      "by": "2 Серии"
+    },
+    "params": {
+      "count": "28",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_2activetourer",
+    "labels": {
+      "ru": "2 Серии Active Tourer",
+      "by": "2 Серии Active Tourer"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "22",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_2grandtourer",
+    "labels": {
+      "ru": "2 Серии Gran Tourer",
+      "by": "2 Серии Gran Tourer"
+    },
+    "params": {
+      "count": "49",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_3er",
+    "labels": {
+      "ru": "3 Серии",
+      "by": "3 Серии"
+    },
+    "params": {
+      "content-count": "9",
+      "count": "555",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_321",
+    "labels": {
+      "ru": "321",
+      "by": "321"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_340",
+    "labels": {
+      "ru": "340",
+      "by": "340"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_4",
+    "labels": {
+      "ru": "4 Серии",
+      "by": "4 Серии"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "79",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_5er",
+    "labels": {
+      "ru": "5 Серии",
+      "by": "5 Серии"
+    },
+    "params": {
+      "content-count": "5",
+      "count": "1014",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_502",
+    "labels": {
+      "ru": "502",
+      "by": "502"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_6er",
+    "labels": {
+      "ru": "6 Серии",
+      "by": "6 Серии"
+    },
+    "params": {
+      "count": "23",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_7er",
+    "labels": {
+      "ru": "7 Серии",
+      "by": "7 Серии"
+    },
+    "params": {
+      "content-count": "8",
+      "count": "221",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_8er",
+    "labels": {
+      "ru": "8 Серии",
+      "by": "8 Серии"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_e3",
+    "labels": {
+      "ru": "E3",
+      "by": "E3"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_m3",
+    "labels": {
+      "ru": "M3",
+      "by": "M3"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_m4",
+    "labels": {
+      "ru": "M4",
+      "by": "M4"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_m5",
+    "labels": {
+      "ru": "M5",
+      "by": "M5"
+    },
+    "params": {
+      "count": "7",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x1",
+    "labels": {
+      "ru": "X1",
+      "by": "X1"
+    },
+    "params": {
+      "count": "65",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x2",
+    "labels": {
+      "ru": "X2",
+      "by": "X2"
+    },
+    "params": {
+      "count": "8",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x3",
+    "labels": {
+      "ru": "X3",
+      "by": "X3"
+    },
+    "params": {
+      "count": "164",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x3_m",
+    "labels": {
+      "ru": "X3 M",
+      "by": "X3 M"
+    },
+    "params": {
+      "count": "6",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x4",
+    "labels": {
+      "ru": "X4",
+      "by": "X4"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "27",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x5",
+    "labels": {
+      "ru": "X5",
+      "by": "X5"
+    },
+    "params": {
+      "content-count": "3",
+      "count": "279",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x5_m",
+    "labels": {
+      "ru": "X5 M",
+      "by": "X5 M"
+    },
+    "params": {
+      "count": "4",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x6",
+    "labels": {
+      "ru": "X6",
+      "by": "X6"
+    },
+    "params": {
+      "count": "86",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x6_m",
+    "labels": {
+      "ru": "X6 M",
+      "by": "X6 M"
+    },
+    "params": {
+      "count": "6",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_x7",
+    "labels": {
+      "ru": "X7",
+      "by": "X7"
+    },
+    "params": {
+      "count": "21",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_xm",
+    "labels": {
+      "ru": "XM",
+      "by": "XM"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_z4",
+    "labels": {
+      "ru": "Z4",
+      "by": "Z4"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_i3",
+    "labels": {
+      "ru": "i3",
+      "by": "i3"
+    },
+    "params": {
+      "count": "21",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_i4",
+    "labels": {
+      "ru": "i4",
+      "by": "i4"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_i5",
+    "labels": {
+      "ru": "i5",
+      "by": "i5"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_iX",
+    "labels": {
+      "ru": "iX",
+      "by": "iX"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_ix1",
+    "labels": {
+      "ru": "iX1",
+      "by": "iX1"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw.model_ix3",
+    "labels": {
+      "ru": "iX3",
+      "by": "iX3"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  }
+]

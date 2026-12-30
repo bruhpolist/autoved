@@ -70,11 +70,21 @@ export function evaluateMarketValuationFromListings(
     outlierCount: outliers.excluded.length,
     providerFailures: metadata.providerFailures,
   }
+  const yearCounts = new Map<number,number>()
+  for (const listing of outliers.included) yearCounts.set(listing.year,(yearCounts.get(listing.year)??0)+1)
+  const exactYearCount = yearCounts.get(query.year)??0
+  const sample = {
+    targetYear:query.year,candidateCount:listings.length,comparableCount:outliers.included.length,
+    exactYearCount,nearbyYearCount:outliers.included.length-exactYearCount,
+    minimumComparables:MIN_COMPARABLES_FOR_MARKET_VALUATION,
+    years:[...yearCounts].sort(([a],[b])=>a-b).map(([year,count])=>({year,count})),
+  }
 
   if (mixedWithoutNormalization) {
     return {
       status: 'insufficient_data',
       reason: 'Есть объявления в разных валютах без нормализации в USD',
+      sample,
       evaluatedAt: metadata.fetchedAt,
       diagnostics: diagnosticsBase,
     }
@@ -83,6 +93,7 @@ export function evaluateMarketValuationFromListings(
     return {
       status: 'insufficient_data',
       reason: 'Недостаточно сопоставимых объявлений для рыночного ориентира',
+      sample,
       evaluatedAt: metadata.fetchedAt,
       diagnostics: diagnosticsBase,
     }
@@ -94,6 +105,9 @@ export function evaluateMarketValuationFromListings(
   const retrievalEvidence = evaluateRetrievalEvidence(query, listings, retrievalPolicy, completedPassesFrom(listings))
   return {
     status: 'available',
+    sample,
+    statistics: stats,
+    listings: outliers.included.map(listing=>({id:listing.id,price:listing.price.normalizedUsd!,url:listing.url,year:listing.year,observedAt:listing.observedAt})),
     range: {
       low: Math.round(stats.lowerQuartile),
       high: Math.round(stats.upperQuartile),

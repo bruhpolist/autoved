@@ -1,6 +1,7 @@
 import type { BodyType, DrivetrainType, FuelType, TransmissionType, Vehicle } from './types'
 
 export function formatVehiclePrice(vehicle: Vehicle) {
+  if(!Number.isFinite(vehicle.pricing.amount)||vehicle.pricing.amount<=0) return 'Цена уточняется'
   const prefix = vehicle.pricing.currency === 'USD' ? '$' : ''
   return `${prefix}${vehicle.pricing.amount.toLocaleString('ru-RU')}`
 }
@@ -62,5 +63,7 @@ export function formatVehicleTitle(vehicle: Vehicle) {
 }
 
 export function formatVehicleSubtitle(vehicle: Vehicle) {
-  return `${vehicle.identity.year} · ${formatMileage(vehicle.specification.mileage)} · ${vehicle.specification.engine}`
+  return `${formatVehicleYear(vehicle.identity.year)} · ${formatMileage(vehicle.specification.mileage)} · ${vehicle.specification.engine}`
 }
+
+export function formatVehicleYear(year: number) { return year >= 1900 ? String(year) : "Год уточняется" }

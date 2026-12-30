@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AutoVed
 
-## Getting Started
+Next.js-приложение автомобильного сервиса: каталог, подбор и сравнение, калькулятор пригона, продажа автомобиля и встроенная CRM.
 
-First, run the development server:
+## Локальный запуск
 
-```bash
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Сайт: http://localhost:3000. CRM: http://localhost:3000/crm.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+В текущем локальном окружении PostgreSQL уже настроен: импортированы 10 автомобилей и 7 материалов главной. Для проверки CRM добавлены ещё 20 скрытых демонстрационных автомобилей, 8 клиентов и 12 демонстрационных заявок. Тестовый вход в CRM — `admin` / `admin`. Все сотрудники имеют полный доступ. Обычные новые сотрудники и смена пароля — через настройки CRM.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Для нового окружения необходимы `DATABASE_URL`, миграции и учётная запись. Подробная инструкция: [docs/crm-setup.md](docs/crm-setup.md). Для реальных заявок также нужны серверные настройки Telegram.
 
-## Learn More
+## Данные и публикация
 
-To learn more about Next.js, take a look at the following resources:
+Автомобили и материалы главной читаются из PostgreSQL. CRM сохраняет черновую и опубликованную версии отдельно. Публикация контролируется сервером; скрытие убирает автомобиль со всех публичных страниц, включая прямой URL. Проданные и зарезервированные машины сохраняют страницу, пока сотрудник явно её не скроет.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Заявки принимаются в порядке: подтверждённая доставка Telegram → сохранение в БД → успех клиенту. История обработки, комментарии и связь с клиентом доступны сотрудникам. Демонстрационные заявки и аналитика из Vite-прототипа не используются.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Проверки
 
-## Deploy on Vercel
+```sh
+npm run typecheck
+npm run lint
+npm test
+npm run test:crm
+npm run test:e2e
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+DB/E2E-тестам нужна отдельная тестовая база — настройка описана в CRM setup. Playwright использует безопасную тестовую доставку и отдельный каталог `.next-e2e`, поэтому может работать параллельно основному dev-серверу.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Документация
+
+- [Описание продукта](PROJECT_PRODUCT_GUIDE.md).
+- [Техническая документация](PROJECT_TECHNICAL_DOCS.md).
+- [Настройка CRM и БД](docs/crm-setup.md).
+- [Бесплатная проверка VIN и аудит VIN av.by](docs/vin-check.md).
+- [Фактическая реализация CRM](.agents/crm-implementation.md).
+- [Рабочая память и проверки](.agents/README.md).
+
+Папка `crm/` — исходный Figma Make-прототип для справки. Рабочая CRM находится в `app/crm`, `components/crm` и `lib/server/crm`. Прототип исключён из сборки приложения; его mockData не являются источником данных.

@@ -1,4 +1,5 @@
 import type { ComparableFactStatus, ComparableListingMatch, ComparableSelectionResult, MarketListing, VehicleMarketQuery } from './types'
+import {marketYearRange,strictMarketRejectionReasons} from './filters'
 
 export const ENGINE_CAPACITY_TOLERANCE_CC = 250
 export const ENGINE_POWER_TOLERANCE_HP = 35
@@ -78,25 +79,30 @@ function buildComparableAttributeCoverage(matches: ComparableListingMatch[]) {
 }
 
 function evaluateComparable(query: VehicleMarketQuery, listing: MarketListing): { match: ComparableListingMatch } | { reasons: string[] } {
+  if(query.matchMode==='strict'){
+    const reasons=strictMarketRejectionReasons(query,listing)
+    if(reasons.length)return {reasons}
+  }
+  if(query.yearRange){const range=marketYearRange(query);if(listing.year<range.from||listing.year>range.to)return {reasons:['Год вне выбранного диапазона']}}
   const reasons: string[] = []
   if (!sameText(query.make, listing.make)) reasons.push('Другая марка')
   if (!sameText(query.model, listing.model)) reasons.push('Другая модель')
   if (reasons.length) return { reasons }
 
   const listingGenerationKnown = Boolean(listing.generation)
-  const generationMatched = Boolean(query.generation && listing.generation && sameText(query.generation, listing.generation))
+  const generationMatched = Boolean(query.generation && listing.generation && (query.matchMode==='strict'||sameText(query.generation, listing.generation)))
   if (query.generation && listingGenerationKnown && !generationMatched) {
     return { reasons: ['Другое поколение'] }
   }
   const generationCompatible = generationMatched || !query.generation || !listingGenerationKnown
 
   const yearDistance = Math.abs(query.year - listing.year)
-  if (yearDistance > 5) return { reasons: ['Слишком далёкий год выпуска'] }
+  if (!query.yearRange&&yearDistance > 5) return { reasons: ['Слишком далёкий год выпуска'] }
 
-  const fuelMatch = factTextMatch(query.engine?.fuelType, listing.fuelType, fuelGroup)
+  const fuelMatch = query.matchMode==='strict'&&query.engine?.fuelType?'match':factTextMatch(query.engine?.fuelType, listing.fuelType, fuelGroup)
   if (fuelMatch === 'mismatch') return { reasons: ['Другой тип силовой установки'] }
 
-  const engineMatched = engineMatchStatus(query, listing)
+  const engineMatched = query.matchMode==='strict'?(query.engine?.engineCapacityCc||query.engine?.powerHp||query.engine?.fuelType?'match':'unknown'):engineMatchStatus(query, listing)
   const drivetrainMatched = factTextMatch(query.drivetrain, listing.drivetrain)
   const transmissionMatched = factTextMatch(query.transmission, listing.transmission)
   const knownConfigurationMatches = [fuelMatch, engineMatched, drivetrainMatched, transmissionMatched].filter((status) => status === 'match').length
@@ -119,13 +125,13 @@ function evaluateComparable(query: VehicleMarketQuery, listing: MarketListing): 
   const usableConfiguration = isCompatibleStatus(engineMatched) && isCompatibleStatus(fuelMatch)
   const reasonableMileage = mileageRelevance === 'very_close' || mileageRelevance === 'close' || mileageRelevance === 'acceptable' || mileageRelevance === 'unknown'
 
-  if (generationMatched && yearDistance <= 1 && strongConfiguration && reasonableMileage && knownConfigurationMatches >= 3) {
+  if (generationMatched && (query.yearRange||yearDistance <= 1) && strongConfiguration && reasonableMileage && knownConfigurationMatches >= 3) {
     return { match: buildMatch(query, listing, 'A', score, ['Поколение, год и конфигурация совпадают'], yearDistance, mileage, mileageRelevance, generationMatched, fuelMatch, engineMatched, drivetrainMatched, transmissionMatched) }
   }
-  if (generationCompatible && yearDistance <= 2 && usableConfiguration) {
+  if (generationCompatible && (query.yearRange||yearDistance <= 2) && usableConfiguration) {
     return { match: buildMatch(query, listing, 'B', score, ['Похожий год и совместимая конфигурация'], yearDistance, mileage, mileageRelevance, generationMatched, fuelMatch, engineMatched, drivetrainMatched, transmissionMatched) }
   }
-  if (generationCompatible && yearDistance <= 3 && isCompatibleStatus(fuelMatch) && isCompatibleStatus(engineMatched)) {
+  if (generationCompatible && (query.yearRange||yearDistance <= 3) && isCompatibleStatus(fuelMatch) && isCompatibleStatus(engineMatched)) {
     return { match: buildMatch(query, listing, 'C', score, ['Та же модель и близкий год'], yearDistance, mileage, mileageRelevance, generationMatched, fuelMatch, engineMatched, drivetrainMatched, transmissionMatched) }
   }
 

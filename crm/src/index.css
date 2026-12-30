@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-sand: #f4f1eb;
+  --color-mist: #eae6de;
+  --color-snow: #ffffff;
+  --color-slate: #ddd9cf;
+  --color-navy: #1d3a5f;
+  --color-navy-dark: #162d4a;
+  --color-ink: #1a1918;
+  --color-stone: #6b6760;
+
+  --font-sans: 'Onest', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-sand);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom thin scrollbar for dense CRM views */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f1eb;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc7bb;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1d3a5f;
+}

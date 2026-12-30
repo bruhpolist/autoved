@@ -1,0 +1,2069 @@
+{
+  "ads": [
+    {
+      "ad_id": 1093510170,
+      "ad_link": "https://auto.kufar.by/vi/1093510170",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-11-06T12:54:12Z",
+      "price_byn": "9395194",
+      "price_usd": "3140000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 64053,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1093478133,
+      "ad_link": "https://auto.kufar.by/vi/1093478133",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-11-06T07:31:42Z",
+      "price_byn": "10262903",
+      "price_usd": "3430000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 52180,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1080012840,
+      "ad_link": "https://auto.kufar.by/vi/1080012840",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-11-02T10:42:44Z",
+      "price_byn": "12267610",
+      "price_usd": "4100000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 69200,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Гродненская область",
+          "p": "region",
+          "v": 3,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Гродно",
+          "p": "area",
+          "v": "9",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1090991799,
+      "ad_link": "https://auto.kufar.by/vi/1090991799",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-10-30T10:31:32Z",
+      "price_byn": "10170148",
+      "price_usd": "3399000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 47770,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Гомельская область",
+          "p": "region",
+          "v": 2,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Гомель",
+          "p": "area",
+          "v": "5",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1088129156,
+      "ad_link": "https://auto.kufar.by/vi/1088129156",
+      "company_ad": false,
+      "currency": "BYR",
+      "list_time": "2026-10-29T04:33:34Z",
+      "price_byn": "9990000",
+      "price_usd": "3338792",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 91500,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Заводской",
+          "p": "area",
+          "v": "26",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1091375953,
+      "ad_link": "https://auto.kufar.by/vi/1091375953",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-10-26T19:47:35Z",
+      "price_byn": "13434529",
+      "price_usd": "4490000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "35000 км",
+          "p": "mileage",
+          "v": 35000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Брестская область",
+          "p": "region",
+          "v": 1,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Иваново",
+          "p": "area",
+          "v": "51",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1089913646,
+      "ad_link": "https://auto.kufar.by/vi/1089913646",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-10-18T12:51:41Z",
+      "price_byn": "11190454",
+      "price_usd": "3740000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 64161,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1089077337,
+      "ad_link": "https://auto.kufar.by/vi/1089077337",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-10-12T22:44:45Z",
+      "price_byn": "10621955",
+      "price_usd": "3550000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 61000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Гомельская область",
+          "p": "region",
+          "v": 2,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Речица",
+          "p": "area",
+          "v": "8",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1088900632,
+      "ad_link": "https://auto.kufar.by/vi/1088900632",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-10-11T17:57:31Z",
+      "price_byn": "9425115",
+      "price_usd": "3150000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "40000 км",
+          "p": "mileage",
+          "v": 40000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Могилевская область",
+          "p": "region",
+          "v": 4,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Могилев",
+          "p": "area",
+          "v": "13",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1088715367,
+      "ad_link": "https://auto.kufar.by/vi/1088715367",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-10-10T15:42:45Z",
+      "price_byn": "11070471",
+      "price_usd": "3699900",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "100000 км",
+          "p": "mileage",
+          "v": 100000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минская область",
+          "p": "region",
+          "v": 5,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Солигорск",
+          "p": "area",
+          "v": "45",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1088472929,
+      "ad_link": "https://auto.kufar.by/vi/1088472929",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-10-09T09:08:27Z",
+      "price_byn": "13105398",
+      "price_usd": "4380000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 42868,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Брестская область",
+          "p": "region",
+          "v": 1,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Пинск",
+          "p": "area",
+          "v": "4",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1081113448,
+      "ad_link": "https://auto.kufar.by/vi/1081113448",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-10-03T10:39:17Z",
+      "price_byn": "10681797",
+      "price_usd": "3570000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 92000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Первомайский",
+          "p": "area",
+          "v": "24",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1086633856,
+      "ad_link": "https://auto.kufar.by/vi/1086633856",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-09-26T16:29:17Z",
+      "price_byn": "12865731",
+      "price_usd": "4299900",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 58813,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1085730683,
+      "ad_link": "https://auto.kufar.by/vi/1085730683",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-09-19T12:45:06Z",
+      "price_byn": "10472350",
+      "price_usd": "3500000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 98000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минская область",
+          "p": "region",
+          "v": 5,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Молодечно",
+          "p": "area",
+          "v": "16",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1085483622,
+      "ad_link": "https://auto.kufar.by/vi/1085483622",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-09-17T12:53:02Z",
+      "price_byn": "8662130",
+      "price_usd": "2895000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 80072,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1044442554,
+      "ad_link": "https://auto.kufar.by/vi/1044442554",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-09-03T16:27:17Z",
+      "price_byn": "11639269",
+      "price_usd": "3890000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 83133,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Дизель",
+          "p": "cars_engine",
+          "v": "2",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "3.0 л",
+          "p": "cars_capacity",
+          "v": 190,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1083725422,
+      "ad_link": "https://auto.kufar.by/vi/1083725422",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-09-03T12:53:55Z",
+      "price_byn": "8766853",
+      "price_usd": "2930000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 75083,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1083607318,
+      "ad_link": "https://auto.kufar.by/vi/1083607318",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-09-02T15:26:31Z",
+      "price_byn": "10936126",
+      "price_usd": "3655000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 115000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1083418549,
+      "ad_link": "https://auto.kufar.by/vi/1083418549",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-09-01T09:23:28Z",
+      "price_byn": "12162886",
+      "price_usd": "4065000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 109474,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Задний",
+          "p": "cars_drive",
+          "v": "2",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1083077718,
+      "ad_link": "https://auto.kufar.by/vi/1083077718",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-08-29T12:51:39Z",
+      "price_byn": "13614055",
+      "price_usd": "4550000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 183700,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Дизель",
+          "p": "cars_engine",
+          "v": "2",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Брестская область",
+          "p": "region",
+          "v": 1,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Пинск",
+          "p": "area",
+          "v": "4",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1082489972,
+      "ad_link": "https://auto.kufar.by/vi/1082489972",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-08-25T13:00:18Z",
+      "price_byn": "10951086",
+      "price_usd": "3660000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 64047,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин (гибрид)",
+          "p": "cars_engine",
+          "v": "4",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Центральный",
+          "p": "area",
+          "v": "22",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1082265116,
+      "ad_link": "https://auto.kufar.by/vi/1082265116",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-08-23T19:03:34Z",
+      "price_byn": "10173140",
+      "price_usd": "3400000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 191000,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минская область",
+          "p": "region",
+          "v": 5,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Жодино",
+          "p": "area",
+          "v": "44",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1082255902,
+      "ad_link": "https://auto.kufar.by/vi/1082255902",
+      "company_ad": true,
+      "currency": "USD",
+      "list_time": "2026-08-23T17:18:07Z",
+      "price_byn": "11962416",
+      "price_usd": "3998000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 86237,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минск",
+          "p": "region",
+          "v": 7,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Фрунзенский",
+          "p": "area",
+          "v": "30",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    },
+    {
+      "ad_id": 1036939879,
+      "ad_link": "https://auto.kufar.by/vi/1036939879",
+      "company_ad": false,
+      "currency": "USD",
+      "list_time": "2026-08-14T17:53:03Z",
+      "price_byn": "12716425",
+      "price_usd": "4250000",
+      "remuneration_type": "1",
+      "type": "sell",
+      "ad_parameters": [
+        {
+          "pl": "Категория",
+          "vl": "Легковые авто",
+          "p": "category",
+          "v": 2010,
+          "pu": "cat"
+        },
+        {
+          "pl": "Год",
+          "vl": "2021",
+          "p": "regdate",
+          "v": "2021",
+          "pu": "rgd"
+        },
+        {
+          "pl": "Пробег, км",
+          "vl": "",
+          "p": "mileage",
+          "v": 45740,
+          "pu": "mlg"
+        },
+        {
+          "pl": "Тип двигателя",
+          "vl": "Бензин",
+          "p": "cars_engine",
+          "v": "1",
+          "pu": "cre"
+        },
+        {
+          "pl": "Объем, л",
+          "vl": "2.0 л",
+          "p": "cars_capacity",
+          "v": 12,
+          "pu": "crca"
+        },
+        {
+          "pl": "Коробка передач",
+          "vl": "Автоматическая",
+          "p": "cars_gearbox",
+          "v": "1",
+          "pu": "crg"
+        },
+        {
+          "pl": "Тип автоматической передачи",
+          "vl": "Автомат",
+          "p": "cars_autogearbox",
+          "v": "1",
+          "pu": "crag"
+        },
+        {
+          "pl": "Привод",
+          "vl": "Полный",
+          "p": "cars_drive",
+          "v": "3",
+          "pu": "crd"
+        },
+        {
+          "pl": "Регион",
+          "vl": "Минская область",
+          "p": "region",
+          "v": 5,
+          "pu": "rgn"
+        },
+        {
+          "pl": "Город / Район",
+          "vl": "Борисов",
+          "p": "area",
+          "v": "15",
+          "pu": "ar"
+        },
+        {
+          "pl": "Тип оплаты",
+          "vl": "Цена",
+          "p": "remuneration_type",
+          "v": "1",
+          "pu": "rtr"
+        }
+      ]
+    }
+  ],
+  "total": 24,
+  "pagination": {
+    "pages": [
+      {
+        "label": "self",
+        "num": 1,
+        "token": null
+      }
+    ]
+  }
+}

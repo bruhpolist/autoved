@@ -29,6 +29,7 @@ export interface Vehicle {
   id: string
   slug: string
   identity: {
+    vin?: string
     make: string
     model: string
     generation?: string
@@ -41,6 +42,7 @@ export interface Vehicle {
     previousAmount?: number
   }
   specification: {
+    owners?: number
     mileage: number
     engine: string
     engineCC: number

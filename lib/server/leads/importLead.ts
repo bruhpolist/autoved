@@ -9,8 +9,8 @@ export interface ImportLeadDeliveryResult {
   error?: string
 }
 
-export async function submitImportLead(request: ImportLeadRequest): Promise<ImportLeadDeliveryResult> {
-  const result = await submitLead(request)
+export async function submitImportLead(request: ImportLeadRequest, requestKey?: string, requestHash?:string): Promise<ImportLeadDeliveryResult> {
+  const result = await submitLead(request, requestKey, requestHash)
   return {
     ok: result.ok,
     provider: result.providerResult.provider,

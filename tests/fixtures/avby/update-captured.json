@@ -1,0 +1,4702 @@
+[
+  {
+    "request": {
+      "properties": [
+        {
+          "modified": true,
+          "name": "brands",
+          "property": 6,
+          "value": [
+            [
+              {
+                "name": "brand",
+                "value": 8,
+                "modified": true,
+                "previousValue": null
+              }
+            ]
+          ]
+        },
+        {
+          "name": "price_currency",
+          "value": 2
+        }
+      ]
+    },
+    "response": {
+      "properties": [
+        {
+          "id": 6,
+          "name": "brands",
+          "fallbackType": "compound_any",
+          "valueFormat": "array",
+          "options": [],
+          "value": [
+            [
+              {
+                "id": 5,
+                "name": "exclude",
+                "fallbackType": "boolean",
+                "valueFormat": "value",
+                "options": [],
+                "value": false
+              },
+              {
+                "id": 2,
+                "name": "brand",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 10297,
+                    "label": "Abarth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1444,
+                    "label": "Acura",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10423,
+                    "label": "Aito",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1,
+                    "label": "Alfa Romeo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5940,
+                    "label": "Alpina",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10651,
+                    "label": "Arcfox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5772,
+                    "label": "Asia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2325,
+                    "label": "Aston Martin",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6,
+                    "label": "Audi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10346,
+                    "label": "Avatr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10034,
+                    "label": "BAIC ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10337,
+                    "label": "Baojun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10530,
+                    "label": "BAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10457,
+                    "label": "Belgee",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1676,
+                    "label": "Bentley",
+                    "disabled": false
+                  },
+                  {
+                    "id": 8,
+                    "label": "BMW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2210,
+                    "label": "Brilliance",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1506,
+                    "label": "Buick",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5459,
+                    "label": "BYD",
+                    "disabled": false
+                  },
+                  {
+                    "id": 40,
+                    "label": "Cadillac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2632,
+                    "label": "Changan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1998,
+                    "label": "Chery",
+                    "disabled": false
+                  },
+                  {
+                    "id": 41,
+                    "label": "Chevrolet",
+                    "disabled": false
+                  },
+                  {
+                    "id": 42,
+                    "label": "Chrysler",
+                    "disabled": false
+                  },
+                  {
+                    "id": 43,
+                    "label": "Citroen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10236,
+                    "label": "Cupra",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1841,
+                    "label": "Dacia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 46,
+                    "label": "Daewoo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 47,
+                    "label": "Daihatsu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2578,
+                    "label": "Datsun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10287,
+                    "label": "Denza",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10824,
+                    "label": "DFSK",
+                    "disabled": false
+                  },
+                  {
+                    "id": 45,
+                    "label": "Dodge",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5780,
+                    "label": "Dongfeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10106,
+                    "label": "Dongfeng Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10563,
+                    "label": "DS",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10877,
+                    "label": "Epai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10303,
+                    "label": "EXEED",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10572,
+                    "label": "FangChengBao",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10761,
+                    "label": "Farizon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2465,
+                    "label": "FAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 288,
+                    "label": "Ferrari",
+                    "disabled": false
+                  },
+                  {
+                    "id": 301,
+                    "label": "Fiat",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2323,
+                    "label": "Fisker",
+                    "disabled": false
+                  },
+                  {
+                    "id": 330,
+                    "label": "Ford",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2355,
+                    "label": "Foton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10131,
+                    "label": "GAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2012,
+                    "label": "Geely",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10006,
+                    "label": "Genesis",
+                    "disabled": false
+                  },
+                  {
+                    "id": 372,
+                    "label": "GMC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1726,
+                    "label": "Great Wall",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2215,
+                    "label": "Hafei",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5070,
+                    "label": "Haima",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5782,
+                    "label": "Haval",
+                    "disabled": false
+                  },
+                  {
+                    "id": 11074,
+                    "label": "Hedmos",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10279,
+                    "label": "HiPhi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 383,
+                    "label": "Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10275,
+                    "label": "Hongqi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10259,
+                    "label": "Hozon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1498,
+                    "label": "Hummer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10326,
+                    "label": "Hycan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 433,
+                    "label": "Hyundai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1343,
+                    "label": "Infiniti",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2022,
+                    "label": "Iran Khodro",
+                    "disabled": false
+                  },
+                  {
+                    "id": 461,
+                    "label": "Isuzu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10813,
+                    "label": "IVECO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2030,
+                    "label": "JAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 526,
+                    "label": "Jaguar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 540,
+                    "label": "Jeep",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10362,
+                    "label": "Jetour",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10450,
+                    "label": "Jetta",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10548,
+                    "label": "Jiyue",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10517,
+                    "label": "Jmev",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10463,
+                    "label": "Kaiyi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10612,
+                    "label": "Karma",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10930,
+                    "label": "KGM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 545,
+                    "label": "Kia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1279,
+                    "label": "Lada (ВАЗ)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2437,
+                    "label": "Lamborghini",
+                    "disabled": false
+                  },
+                  {
+                    "id": 572,
+                    "label": "Lancia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 584,
+                    "label": "Land Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10268,
+                    "label": "Leapmotor",
+                    "disabled": false
+                  },
+                  {
+                    "id": 589,
+                    "label": "Lexus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10209,
+                    "label": "Li Auto",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2586,
+                    "label": "Lifan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 601,
+                    "label": "Lincoln",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10907,
+                    "label": "Lingxi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10519,
+                    "label": "Livan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2295,
+                    "label": "Lotus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10998,
+                    "label": "Lucid",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10471,
+                    "label": "Lynk & Co",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10733,
+                    "label": "Maple",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1625,
+                    "label": "Maserati",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10592,
+                    "label": "Maxus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 634,
+                    "label": "Mazda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5970,
+                    "label": "McLaren",
+                    "disabled": false
+                  },
+                  {
+                    "id": 683,
+                    "label": "Mercedes-Benz",
+                    "disabled": false
+                  },
+                  {
+                    "id": 825,
+                    "label": "Mercury",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1906,
+                    "label": "MG",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10510,
+                    "label": "MHERO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1850,
+                    "label": "MINI",
+                    "disabled": false
+                  },
+                  {
+                    "id": 834,
+                    "label": "Mitsubishi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10411,
+                    "label": "Nio",
+                    "disabled": false
+                  },
+                  {
+                    "id": 892,
+                    "label": "Nissan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10483,
+                    "label": "Omoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 966,
+                    "label": "Opel",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10539,
+                    "label": "Ora",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10727,
+                    "label": "Oting",
+                    "disabled": false
+                  },
+                  {
+                    "id": 989,
+                    "label": "Peugeot",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1012,
+                    "label": "Plymouth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10042,
+                    "label": "Polestar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1022,
+                    "label": "Pontiac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1485,
+                    "label": "Porsche",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1609,
+                    "label": "Proton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10226,
+                    "label": "RAM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5503,
+                    "label": "Ravon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1039,
+                    "label": "Renault",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10100,
+                    "label": "Renault Samsung",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10624,
+                    "label": "Rivian",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5800,
+                    "label": "Roewe",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1067,
+                    "label": "Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10836,
+                    "label": "Rox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1085,
+                    "label": "Saab",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5029,
+                    "label": "Saipa",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1703,
+                    "label": "Saturn",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2698,
+                    "label": "Scion",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1091,
+                    "label": "SEAT",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10289,
+                    "label": "SERES",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10545,
+                    "label": "Shenlan (Deepal)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10447,
+                    "label": "Shineray",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1126,
+                    "label": "Skoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10308,
+                    "label": "Skywell",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2449,
+                    "label": "Smart",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1597,
+                    "label": "SsangYong",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10759,
+                    "label": "Stelato",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1136,
+                    "label": "Subaru",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1155,
+                    "label": "Suzuki",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10620,
+                    "label": "Tank",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2521,
+                    "label": "Tesla",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1181,
+                    "label": "Toyota",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1216,
+                    "label": "Volkswagen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1238,
+                    "label": "Volvo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5437,
+                    "label": "Vortex",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10244,
+                    "label": "Voyah",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1857,
+                    "label": "Wartburg",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10067,
+                    "label": "Weltmeister",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10617,
+                    "label": "Wey",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10334,
+                    "label": "Wuling",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10584,
+                    "label": "Xiaomi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6019,
+                    "label": "Xpeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10185,
+                    "label": "Zeekr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2510,
+                    "label": "Zotye",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5066,
+                    "label": "ZX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5076,
+                    "label": "Богдан",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1310,
+                    "label": "ГАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10094,
+                    "label": "ЕрАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1551,
+                    "label": "ЗАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2894,
+                    "label": "ИЖ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2345,
+                    "label": "ЛуАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2051,
+                    "label": "Москвич",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5252,
+                    "label": "РАФ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5032,
+                    "label": "ТагАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1464,
+                    "label": "УАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5019,
+                    "label": "Эксклюзив",
+                    "disabled": false
+                  }
+                ],
+                "value": {
+                  "id": 8,
+                  "label": "BMW",
+                  "disabled": false
+                }
+              },
+              {
+                "id": 3,
+                "name": "model",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 5860,
+                    "label": "1 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2575,
+                    "label": "2 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5861,
+                    "label": "2 серия Active Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5862,
+                    "label": "2 серия Gran Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5863,
+                    "label": "3 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2496,
+                    "label": "4 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5865,
+                    "label": "5 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 83,
+                    "label": "6 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5866,
+                    "label": "7 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1635,
+                    "label": "8 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2691,
+                    "label": "i3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10243,
+                    "label": "i4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10581,
+                    "label": "i5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10473,
+                    "label": "i7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2596,
+                    "label": "i8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10124,
+                    "label": "iX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10524,
+                    "label": "iX1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10139,
+                    "label": "iX3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5769,
+                    "label": "M2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 52,
+                    "label": "M3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5469,
+                    "label": "M4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 81,
+                    "label": "M5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2430,
+                    "label": "M6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10073,
+                    "label": "M8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2207,
+                    "label": "X1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5841,
+                    "label": "X2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1661,
+                    "label": "X3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10204,
+                    "label": "X3M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2563,
+                    "label": "X4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5984,
+                    "label": "X4M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5867,
+                    "label": "X5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5873,
+                    "label": "X5M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1946,
+                    "label": "X6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5874,
+                    "label": "X6M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5965,
+                    "label": "X7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10328,
+                    "label": "XM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5870,
+                    "label": "Z3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5871,
+                    "label": "Z4",
+                    "disabled": false
+                  }
+                ],
+                "value": null
+              },
+              {
+                "id": 4,
+                "name": "generation",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [],
+                "value": null
+              }
+            ]
+          ]
+        }
+      ],
+      "count": 8403,
+      "sorting": [
+        {
+          "id": 1,
+          "label": "актуальные"
+        },
+        {
+          "id": 2,
+          "label": "дешёвые"
+        },
+        {
+          "id": 3,
+          "label": "дорогие"
+        },
+        {
+          "id": 4,
+          "label": "новые объявления"
+        },
+        {
+          "id": 5,
+          "label": "старые объявления"
+        },
+        {
+          "id": 8,
+          "label": "с наименьшим пробегом"
+        },
+        {
+          "id": 6,
+          "label": "новые по году"
+        },
+        {
+          "id": 7,
+          "label": "старые по году"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "properties": [
+        {
+          "modified": true,
+          "name": "brands",
+          "property": 6,
+          "value": [
+            [
+              {
+                "name": "exclude",
+                "value": false
+              },
+              {
+                "name": "brand",
+                "value": 8
+              },
+              {
+                "name": "model",
+                "value": 5867,
+                "modified": true,
+                "previousValue": null
+              }
+            ]
+          ]
+        },
+        {
+          "name": "price_currency",
+          "value": 2
+        }
+      ]
+    },
+    "response": {
+      "properties": [
+        {
+          "id": 6,
+          "name": "brands",
+          "fallbackType": "compound_any",
+          "valueFormat": "array",
+          "options": [],
+          "value": [
+            [
+              {
+                "id": 5,
+                "name": "exclude",
+                "fallbackType": "boolean",
+                "valueFormat": "value",
+                "options": [],
+                "value": false
+              },
+              {
+                "id": 2,
+                "name": "brand",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 10297,
+                    "label": "Abarth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1444,
+                    "label": "Acura",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10423,
+                    "label": "Aito",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1,
+                    "label": "Alfa Romeo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5940,
+                    "label": "Alpina",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10651,
+                    "label": "Arcfox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5772,
+                    "label": "Asia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2325,
+                    "label": "Aston Martin",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6,
+                    "label": "Audi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10346,
+                    "label": "Avatr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10034,
+                    "label": "BAIC ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10337,
+                    "label": "Baojun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10530,
+                    "label": "BAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10457,
+                    "label": "Belgee",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1676,
+                    "label": "Bentley",
+                    "disabled": false
+                  },
+                  {
+                    "id": 8,
+                    "label": "BMW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2210,
+                    "label": "Brilliance",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1506,
+                    "label": "Buick",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5459,
+                    "label": "BYD",
+                    "disabled": false
+                  },
+                  {
+                    "id": 40,
+                    "label": "Cadillac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2632,
+                    "label": "Changan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1998,
+                    "label": "Chery",
+                    "disabled": false
+                  },
+                  {
+                    "id": 41,
+                    "label": "Chevrolet",
+                    "disabled": false
+                  },
+                  {
+                    "id": 42,
+                    "label": "Chrysler",
+                    "disabled": false
+                  },
+                  {
+                    "id": 43,
+                    "label": "Citroen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10236,
+                    "label": "Cupra",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1841,
+                    "label": "Dacia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 46,
+                    "label": "Daewoo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 47,
+                    "label": "Daihatsu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2578,
+                    "label": "Datsun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10287,
+                    "label": "Denza",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10824,
+                    "label": "DFSK",
+                    "disabled": false
+                  },
+                  {
+                    "id": 45,
+                    "label": "Dodge",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5780,
+                    "label": "Dongfeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10106,
+                    "label": "Dongfeng Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10563,
+                    "label": "DS",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10877,
+                    "label": "Epai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10303,
+                    "label": "EXEED",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10572,
+                    "label": "FangChengBao",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10761,
+                    "label": "Farizon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2465,
+                    "label": "FAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 288,
+                    "label": "Ferrari",
+                    "disabled": false
+                  },
+                  {
+                    "id": 301,
+                    "label": "Fiat",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2323,
+                    "label": "Fisker",
+                    "disabled": false
+                  },
+                  {
+                    "id": 330,
+                    "label": "Ford",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2355,
+                    "label": "Foton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10131,
+                    "label": "GAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2012,
+                    "label": "Geely",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10006,
+                    "label": "Genesis",
+                    "disabled": false
+                  },
+                  {
+                    "id": 372,
+                    "label": "GMC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1726,
+                    "label": "Great Wall",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2215,
+                    "label": "Hafei",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5070,
+                    "label": "Haima",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5782,
+                    "label": "Haval",
+                    "disabled": false
+                  },
+                  {
+                    "id": 11074,
+                    "label": "Hedmos",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10279,
+                    "label": "HiPhi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 383,
+                    "label": "Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10275,
+                    "label": "Hongqi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10259,
+                    "label": "Hozon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1498,
+                    "label": "Hummer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10326,
+                    "label": "Hycan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 433,
+                    "label": "Hyundai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1343,
+                    "label": "Infiniti",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2022,
+                    "label": "Iran Khodro",
+                    "disabled": false
+                  },
+                  {
+                    "id": 461,
+                    "label": "Isuzu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10813,
+                    "label": "IVECO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2030,
+                    "label": "JAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 526,
+                    "label": "Jaguar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 540,
+                    "label": "Jeep",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10362,
+                    "label": "Jetour",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10450,
+                    "label": "Jetta",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10548,
+                    "label": "Jiyue",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10517,
+                    "label": "Jmev",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10463,
+                    "label": "Kaiyi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10612,
+                    "label": "Karma",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10930,
+                    "label": "KGM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 545,
+                    "label": "Kia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1279,
+                    "label": "Lada (ВАЗ)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2437,
+                    "label": "Lamborghini",
+                    "disabled": false
+                  },
+                  {
+                    "id": 572,
+                    "label": "Lancia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 584,
+                    "label": "Land Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10268,
+                    "label": "Leapmotor",
+                    "disabled": false
+                  },
+                  {
+                    "id": 589,
+                    "label": "Lexus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10209,
+                    "label": "Li Auto",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2586,
+                    "label": "Lifan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 601,
+                    "label": "Lincoln",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10907,
+                    "label": "Lingxi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10519,
+                    "label": "Livan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2295,
+                    "label": "Lotus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10998,
+                    "label": "Lucid",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10471,
+                    "label": "Lynk & Co",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10733,
+                    "label": "Maple",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1625,
+                    "label": "Maserati",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10592,
+                    "label": "Maxus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 634,
+                    "label": "Mazda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5970,
+                    "label": "McLaren",
+                    "disabled": false
+                  },
+                  {
+                    "id": 683,
+                    "label": "Mercedes-Benz",
+                    "disabled": false
+                  },
+                  {
+                    "id": 825,
+                    "label": "Mercury",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1906,
+                    "label": "MG",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10510,
+                    "label": "MHERO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1850,
+                    "label": "MINI",
+                    "disabled": false
+                  },
+                  {
+                    "id": 834,
+                    "label": "Mitsubishi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10411,
+                    "label": "Nio",
+                    "disabled": false
+                  },
+                  {
+                    "id": 892,
+                    "label": "Nissan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10483,
+                    "label": "Omoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 966,
+                    "label": "Opel",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10539,
+                    "label": "Ora",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10727,
+                    "label": "Oting",
+                    "disabled": false
+                  },
+                  {
+                    "id": 989,
+                    "label": "Peugeot",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1012,
+                    "label": "Plymouth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10042,
+                    "label": "Polestar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1022,
+                    "label": "Pontiac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1485,
+                    "label": "Porsche",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1609,
+                    "label": "Proton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10226,
+                    "label": "RAM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5503,
+                    "label": "Ravon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1039,
+                    "label": "Renault",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10100,
+                    "label": "Renault Samsung",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10624,
+                    "label": "Rivian",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5800,
+                    "label": "Roewe",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1067,
+                    "label": "Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10836,
+                    "label": "Rox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1085,
+                    "label": "Saab",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5029,
+                    "label": "Saipa",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1703,
+                    "label": "Saturn",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2698,
+                    "label": "Scion",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1091,
+                    "label": "SEAT",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10289,
+                    "label": "SERES",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10545,
+                    "label": "Shenlan (Deepal)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10447,
+                    "label": "Shineray",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1126,
+                    "label": "Skoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10308,
+                    "label": "Skywell",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2449,
+                    "label": "Smart",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1597,
+                    "label": "SsangYong",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10759,
+                    "label": "Stelato",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1136,
+                    "label": "Subaru",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1155,
+                    "label": "Suzuki",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10620,
+                    "label": "Tank",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2521,
+                    "label": "Tesla",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1181,
+                    "label": "Toyota",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1216,
+                    "label": "Volkswagen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1238,
+                    "label": "Volvo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5437,
+                    "label": "Vortex",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10244,
+                    "label": "Voyah",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1857,
+                    "label": "Wartburg",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10067,
+                    "label": "Weltmeister",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10617,
+                    "label": "Wey",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10334,
+                    "label": "Wuling",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10584,
+                    "label": "Xiaomi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6019,
+                    "label": "Xpeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10185,
+                    "label": "Zeekr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2510,
+                    "label": "Zotye",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5066,
+                    "label": "ZX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5076,
+                    "label": "Богдан",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1310,
+                    "label": "ГАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10094,
+                    "label": "ЕрАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1551,
+                    "label": "ЗАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2894,
+                    "label": "ИЖ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2345,
+                    "label": "ЛуАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2051,
+                    "label": "Москвич",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5252,
+                    "label": "РАФ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5032,
+                    "label": "ТагАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1464,
+                    "label": "УАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5019,
+                    "label": "Эксклюзив",
+                    "disabled": false
+                  }
+                ],
+                "value": {
+                  "id": 8,
+                  "label": "BMW",
+                  "disabled": false
+                }
+              },
+              {
+                "id": 3,
+                "name": "model",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 5860,
+                    "label": "1 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2575,
+                    "label": "2 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5861,
+                    "label": "2 серия Active Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5862,
+                    "label": "2 серия Gran Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5863,
+                    "label": "3 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2496,
+                    "label": "4 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5865,
+                    "label": "5 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 83,
+                    "label": "6 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5866,
+                    "label": "7 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1635,
+                    "label": "8 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2691,
+                    "label": "i3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10243,
+                    "label": "i4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10581,
+                    "label": "i5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10473,
+                    "label": "i7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2596,
+                    "label": "i8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10124,
+                    "label": "iX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10524,
+                    "label": "iX1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10139,
+                    "label": "iX3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5769,
+                    "label": "M2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 52,
+                    "label": "M3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5469,
+                    "label": "M4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 81,
+                    "label": "M5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2430,
+                    "label": "M6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10073,
+                    "label": "M8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2207,
+                    "label": "X1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5841,
+                    "label": "X2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1661,
+                    "label": "X3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10204,
+                    "label": "X3M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2563,
+                    "label": "X4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5984,
+                    "label": "X4M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5867,
+                    "label": "X5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5873,
+                    "label": "X5M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1946,
+                    "label": "X6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5874,
+                    "label": "X6M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5965,
+                    "label": "X7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10328,
+                    "label": "XM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5870,
+                    "label": "Z3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5871,
+                    "label": "Z4",
+                    "disabled": false
+                  }
+                ],
+                "value": {
+                  "id": 5867,
+                  "label": "X5",
+                  "disabled": false
+                }
+              },
+              {
+                "id": 4,
+                "name": "generation",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 14111,
+                    "label": "G65",
+                    "name": "g65",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2026
+                    }
+                  },
+                  {
+                    "id": 12934,
+                    "label": "G05 · Рестайлинг",
+                    "name": "g05-restajling-2023-2026",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2023,
+                      "yearTo": 2026
+                    }
+                  },
+                  {
+                    "id": 4476,
+                    "label": "G05",
+                    "name": "g05-2018-2023",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2018,
+                      "yearTo": 2023
+                    }
+                  },
+                  {
+                    "id": 4475,
+                    "label": "F15",
+                    "name": "f15-2013-2018",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2013,
+                      "yearTo": 2018
+                    }
+                  },
+                  {
+                    "id": 10133,
+                    "label": "E70 · Рестайлинг",
+                    "name": "e70-restajling-2010-2013",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2010,
+                      "yearTo": 2013
+                    }
+                  },
+                  {
+                    "id": 4473,
+                    "label": "E70",
+                    "name": "e70-2006-2010",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2006,
+                      "yearTo": 2010
+                    }
+                  },
+                  {
+                    "id": 12975,
+                    "label": "E53 · Рестайлинг",
+                    "name": "e53-restajling-2003-2006",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2003,
+                      "yearTo": 2006
+                    }
+                  },
+                  {
+                    "id": 4471,
+                    "label": "E53",
+                    "name": "e53-1999-2004",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 1999,
+                      "yearTo": 2004
+                    }
+                  }
+                ],
+                "value": null
+              }
+            ]
+          ]
+        }
+      ],
+      "count": 1015,
+      "sorting": [
+        {
+          "id": 1,
+          "label": "актуальные"
+        },
+        {
+          "id": 2,
+          "label": "дешёвые"
+        },
+        {
+          "id": 3,
+          "label": "дорогие"
+        },
+        {
+          "id": 4,
+          "label": "новые объявления"
+        },
+        {
+          "id": 5,
+          "label": "старые объявления"
+        },
+        {
+          "id": 8,
+          "label": "с наименьшим пробегом"
+        },
+        {
+          "id": 6,
+          "label": "новые по году"
+        },
+        {
+          "id": 7,
+          "label": "старые по году"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "properties": [
+        {
+          "modified": true,
+          "name": "brands",
+          "property": 6,
+          "value": [
+            [
+              {
+                "name": "exclude",
+                "value": false
+              },
+              {
+                "name": "brand",
+                "value": 8
+              },
+              {
+                "name": "model",
+                "value": 5867
+              },
+              {
+                "name": "generation",
+                "value": 4476,
+                "modified": true,
+                "previousValue": null
+              }
+            ]
+          ]
+        },
+        {
+          "name": "year",
+          "value": {
+            "max": 2021,
+            "min": null
+          }
+        },
+        {
+          "name": "price_currency",
+          "value": 2
+        }
+      ]
+    },
+    "response": {
+      "properties": [
+        {
+          "id": 6,
+          "name": "brands",
+          "fallbackType": "compound_any",
+          "valueFormat": "array",
+          "options": [],
+          "value": [
+            [
+              {
+                "id": 5,
+                "name": "exclude",
+                "fallbackType": "boolean",
+                "valueFormat": "value",
+                "options": [],
+                "value": false
+              },
+              {
+                "id": 2,
+                "name": "brand",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 10297,
+                    "label": "Abarth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1444,
+                    "label": "Acura",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10423,
+                    "label": "Aito",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1,
+                    "label": "Alfa Romeo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5940,
+                    "label": "Alpina",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10651,
+                    "label": "Arcfox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5772,
+                    "label": "Asia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2325,
+                    "label": "Aston Martin",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6,
+                    "label": "Audi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10346,
+                    "label": "Avatr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10034,
+                    "label": "BAIC ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10337,
+                    "label": "Baojun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10530,
+                    "label": "BAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10457,
+                    "label": "Belgee",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1676,
+                    "label": "Bentley",
+                    "disabled": false
+                  },
+                  {
+                    "id": 8,
+                    "label": "BMW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2210,
+                    "label": "Brilliance",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1506,
+                    "label": "Buick",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5459,
+                    "label": "BYD",
+                    "disabled": false
+                  },
+                  {
+                    "id": 40,
+                    "label": "Cadillac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2632,
+                    "label": "Changan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1998,
+                    "label": "Chery",
+                    "disabled": false
+                  },
+                  {
+                    "id": 41,
+                    "label": "Chevrolet",
+                    "disabled": false
+                  },
+                  {
+                    "id": 42,
+                    "label": "Chrysler",
+                    "disabled": false
+                  },
+                  {
+                    "id": 43,
+                    "label": "Citroen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10236,
+                    "label": "Cupra",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1841,
+                    "label": "Dacia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 46,
+                    "label": "Daewoo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 47,
+                    "label": "Daihatsu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2578,
+                    "label": "Datsun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10287,
+                    "label": "Denza",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10824,
+                    "label": "DFSK",
+                    "disabled": false
+                  },
+                  {
+                    "id": 45,
+                    "label": "Dodge",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5780,
+                    "label": "Dongfeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10106,
+                    "label": "Dongfeng Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10563,
+                    "label": "DS",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10877,
+                    "label": "Epai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10303,
+                    "label": "EXEED",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10572,
+                    "label": "FangChengBao",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10761,
+                    "label": "Farizon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2465,
+                    "label": "FAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 288,
+                    "label": "Ferrari",
+                    "disabled": false
+                  },
+                  {
+                    "id": 301,
+                    "label": "Fiat",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2323,
+                    "label": "Fisker",
+                    "disabled": false
+                  },
+                  {
+                    "id": 330,
+                    "label": "Ford",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2355,
+                    "label": "Foton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10131,
+                    "label": "GAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2012,
+                    "label": "Geely",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10006,
+                    "label": "Genesis",
+                    "disabled": false
+                  },
+                  {
+                    "id": 372,
+                    "label": "GMC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1726,
+                    "label": "Great Wall",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2215,
+                    "label": "Hafei",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5070,
+                    "label": "Haima",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5782,
+                    "label": "Haval",
+                    "disabled": false
+                  },
+                  {
+                    "id": 11074,
+                    "label": "Hedmos",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10279,
+                    "label": "HiPhi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 383,
+                    "label": "Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10275,
+                    "label": "Hongqi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10259,
+                    "label": "Hozon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1498,
+                    "label": "Hummer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10326,
+                    "label": "Hycan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 433,
+                    "label": "Hyundai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1343,
+                    "label": "Infiniti",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2022,
+                    "label": "Iran Khodro",
+                    "disabled": false
+                  },
+                  {
+                    "id": 461,
+                    "label": "Isuzu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10813,
+                    "label": "IVECO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2030,
+                    "label": "JAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 526,
+                    "label": "Jaguar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 540,
+                    "label": "Jeep",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10362,
+                    "label": "Jetour",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10450,
+                    "label": "Jetta",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10548,
+                    "label": "Jiyue",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10517,
+                    "label": "Jmev",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10463,
+                    "label": "Kaiyi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10612,
+                    "label": "Karma",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10930,
+                    "label": "KGM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 545,
+                    "label": "Kia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1279,
+                    "label": "Lada (ВАЗ)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2437,
+                    "label": "Lamborghini",
+                    "disabled": false
+                  },
+                  {
+                    "id": 572,
+                    "label": "Lancia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 584,
+                    "label": "Land Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10268,
+                    "label": "Leapmotor",
+                    "disabled": false
+                  },
+                  {
+                    "id": 589,
+                    "label": "Lexus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10209,
+                    "label": "Li Auto",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2586,
+                    "label": "Lifan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 601,
+                    "label": "Lincoln",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10907,
+                    "label": "Lingxi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10519,
+                    "label": "Livan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2295,
+                    "label": "Lotus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10998,
+                    "label": "Lucid",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10471,
+                    "label": "Lynk & Co",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10733,
+                    "label": "Maple",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1625,
+                    "label": "Maserati",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10592,
+                    "label": "Maxus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 634,
+                    "label": "Mazda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5970,
+                    "label": "McLaren",
+                    "disabled": false
+                  },
+                  {
+                    "id": 683,
+                    "label": "Mercedes-Benz",
+                    "disabled": false
+                  },
+                  {
+                    "id": 825,
+                    "label": "Mercury",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1906,
+                    "label": "MG",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10510,
+                    "label": "MHERO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1850,
+                    "label": "MINI",
+                    "disabled": false
+                  },
+                  {
+                    "id": 834,
+                    "label": "Mitsubishi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10411,
+                    "label": "Nio",
+                    "disabled": false
+                  },
+                  {
+                    "id": 892,
+                    "label": "Nissan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10483,
+                    "label": "Omoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 966,
+                    "label": "Opel",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10539,
+                    "label": "Ora",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10727,
+                    "label": "Oting",
+                    "disabled": false
+                  },
+                  {
+                    "id": 989,
+                    "label": "Peugeot",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1012,
+                    "label": "Plymouth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10042,
+                    "label": "Polestar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1022,
+                    "label": "Pontiac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1485,
+                    "label": "Porsche",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1609,
+                    "label": "Proton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10226,
+                    "label": "RAM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5503,
+                    "label": "Ravon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1039,
+                    "label": "Renault",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10100,
+                    "label": "Renault Samsung",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10624,
+                    "label": "Rivian",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5800,
+                    "label": "Roewe",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1067,
+                    "label": "Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10836,
+                    "label": "Rox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1085,
+                    "label": "Saab",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5029,
+                    "label": "Saipa",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1703,
+                    "label": "Saturn",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2698,
+                    "label": "Scion",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1091,
+                    "label": "SEAT",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10289,
+                    "label": "SERES",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10545,
+                    "label": "Shenlan (Deepal)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10447,
+                    "label": "Shineray",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1126,
+                    "label": "Skoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10308,
+                    "label": "Skywell",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2449,
+                    "label": "Smart",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1597,
+                    "label": "SsangYong",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10759,
+                    "label": "Stelato",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1136,
+                    "label": "Subaru",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1155,
+                    "label": "Suzuki",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10620,
+                    "label": "Tank",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2521,
+                    "label": "Tesla",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1181,
+                    "label": "Toyota",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1216,
+                    "label": "Volkswagen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1238,
+                    "label": "Volvo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5437,
+                    "label": "Vortex",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10244,
+                    "label": "Voyah",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1857,
+                    "label": "Wartburg",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10067,
+                    "label": "Weltmeister",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10617,
+                    "label": "Wey",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10334,
+                    "label": "Wuling",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10584,
+                    "label": "Xiaomi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6019,
+                    "label": "Xpeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10185,
+                    "label": "Zeekr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2510,
+                    "label": "Zotye",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5066,
+                    "label": "ZX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5076,
+                    "label": "Богдан",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1310,
+                    "label": "ГАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10094,
+                    "label": "ЕрАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1551,
+                    "label": "ЗАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2894,
+                    "label": "ИЖ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2345,
+                    "label": "ЛуАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2051,
+                    "label": "Москвич",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5252,
+                    "label": "РАФ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5032,
+                    "label": "ТагАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1464,
+                    "label": "УАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5019,
+                    "label": "Эксклюзив",
+                    "disabled": false
+                  }
+                ],
+                "value": {
+                  "id": 8,
+                  "label": "BMW",
+                  "disabled": false
+                }
+              },
+              {
+                "id": 3,
+                "name": "model",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 5860,
+                    "label": "1 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2575,
+                    "label": "2 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5861,
+                    "label": "2 серия Active Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5862,
+                    "label": "2 серия Gran Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5863,
+                    "label": "3 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2496,
+                    "label": "4 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5865,
+                    "label": "5 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 83,
+                    "label": "6 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5866,
+                    "label": "7 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1635,
+                    "label": "8 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2691,
+                    "label": "i3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10243,
+                    "label": "i4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10581,
+                    "label": "i5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10473,
+                    "label": "i7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2596,
+                    "label": "i8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10124,
+                    "label": "iX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10524,
+                    "label": "iX1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10139,
+                    "label": "iX3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5769,
+                    "label": "M2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 52,
+                    "label": "M3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5469,
+                    "label": "M4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 81,
+                    "label": "M5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2430,
+                    "label": "M6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10073,
+                    "label": "M8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2207,
+                    "label": "X1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5841,
+                    "label": "X2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1661,
+                    "label": "X3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10204,
+                    "label": "X3M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2563,
+                    "label": "X4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5984,
+                    "label": "X4M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5867,
+                    "label": "X5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5873,
+                    "label": "X5M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1946,
+                    "label": "X6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5874,
+                    "label": "X6M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5965,
+                    "label": "X7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10328,
+                    "label": "XM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5870,
+                    "label": "Z3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5871,
+                    "label": "Z4",
+                    "disabled": false
+                  }
+                ],
+                "value": {
+                  "id": 5867,
+                  "label": "X5",
+                  "disabled": false
+                }
+              },
+              {
+                "id": 4,
+                "name": "generation",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 14111,
+                    "label": "G65",
+                    "name": "g65",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2026
+                    }
+                  },
+                  {
+                    "id": 12934,
+                    "label": "G05 · Рестайлинг",
+                    "name": "g05-restajling-2023-2026",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2023,
+                      "yearTo": 2026
+                    }
+                  },
+                  {
+                    "id": 4476,
+                    "label": "G05",
+                    "name": "g05-2018-2023",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2018,
+                      "yearTo": 2023
+                    }
+                  },
+                  {
+                    "id": 4475,
+                    "label": "F15",
+                    "name": "f15-2013-2018",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2013,
+                      "yearTo": 2018
+                    }
+                  },
+                  {
+                    "id": 10133,
+                    "label": "E70 · Рестайлинг",
+                    "name": "e70-restajling-2010-2013",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2010,
+                      "yearTo": 2013
+                    }
+                  },
+                  {
+                    "id": 4473,
+                    "label": "E70",
+                    "name": "e70-2006-2010",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2006,
+                      "yearTo": 2010
+                    }
+                  },
+                  {
+                    "id": 12975,
+                    "label": "E53 · Рестайлинг",
+                    "name": "e53-restajling-2003-2006",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 2003,
+                      "yearTo": 2006
+                    }
+                  },
+                  {
+                    "id": 4471,
+                    "label": "E53",
+                    "name": "e53-1999-2004",
+                    "disabled": false,
+                    "metadata": {
+                      "yearFrom": 1999,
+                      "yearTo": 2004
+                    }
+                  }
+                ],
+                "value": {
+                  "id": 4476,
+                  "label": "G05",
+                  "name": "g05-2018-2023",
+                  "disabled": false,
+                  "metadata": {
+                    "yearFrom": 2018,
+                    "yearTo": 2023
+                  }
+                }
+              }
+            ]
+          ]
+        }
+      ],
+      "count": 214,
+      "sorting": [
+        {
+          "id": 1,
+          "label": "актуальные"
+        },
+        {
+          "id": 2,
+          "label": "дешёвые"
+        },
+        {
+          "id": 3,
+          "label": "дорогие"
+        },
+        {
+          "id": 4,
+          "label": "новые объявления"
+        },
+        {
+          "id": 5,
+          "label": "старые объявления"
+        },
+        {
+          "id": 8,
+          "label": "с наименьшим пробегом"
+        },
+        {
+          "id": 6,
+          "label": "новые по году"
+        },
+        {
+          "id": 7,
+          "label": "старые по году"
+        }
+      ]
+    }
+  },
+  {
+    "request": {
+      "properties": [
+        {
+          "modified": true,
+          "name": "brands",
+          "property": 6,
+          "value": [
+            [
+              {
+                "name": "exclude",
+                "value": false
+              },
+              {
+                "name": "brand",
+                "value": 8,
+                "modified": true,
+                "previousValue": null
+              }
+            ]
+          ]
+        },
+        {
+          "name": "price_currency",
+          "value": 2
+        }
+      ]
+    },
+    "response": {
+      "properties": [
+        {
+          "id": 6,
+          "name": "brands",
+          "fallbackType": "compound_any",
+          "valueFormat": "array",
+          "options": [],
+          "value": [
+            [
+              {
+                "id": 5,
+                "name": "exclude",
+                "fallbackType": "boolean",
+                "valueFormat": "value",
+                "options": [],
+                "value": false
+              },
+              {
+                "id": 2,
+                "name": "brand",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 10297,
+                    "label": "Abarth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1444,
+                    "label": "Acura",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10423,
+                    "label": "Aito",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1,
+                    "label": "Alfa Romeo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5940,
+                    "label": "Alpina",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10651,
+                    "label": "Arcfox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5772,
+                    "label": "Asia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2325,
+                    "label": "Aston Martin",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6,
+                    "label": "Audi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10346,
+                    "label": "Avatr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10034,
+                    "label": "BAIC ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10337,
+                    "label": "Baojun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10530,
+                    "label": "BAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10457,
+                    "label": "Belgee",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1676,
+                    "label": "Bentley",
+                    "disabled": false
+                  },
+                  {
+                    "id": 8,
+                    "label": "BMW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2210,
+                    "label": "Brilliance",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1506,
+                    "label": "Buick",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5459,
+                    "label": "BYD",
+                    "disabled": false
+                  },
+                  {
+                    "id": 40,
+                    "label": "Cadillac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2632,
+                    "label": "Changan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1998,
+                    "label": "Chery",
+                    "disabled": false
+                  },
+                  {
+                    "id": 41,
+                    "label": "Chevrolet",
+                    "disabled": false
+                  },
+                  {
+                    "id": 42,
+                    "label": "Chrysler",
+                    "disabled": false
+                  },
+                  {
+                    "id": 43,
+                    "label": "Citroen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10236,
+                    "label": "Cupra",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1841,
+                    "label": "Dacia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 46,
+                    "label": "Daewoo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 47,
+                    "label": "Daihatsu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2578,
+                    "label": "Datsun",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10287,
+                    "label": "Denza",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10824,
+                    "label": "DFSK",
+                    "disabled": false
+                  },
+                  {
+                    "id": 45,
+                    "label": "Dodge",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5780,
+                    "label": "Dongfeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10106,
+                    "label": "Dongfeng Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10563,
+                    "label": "DS",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10877,
+                    "label": "Epai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10303,
+                    "label": "EXEED",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10572,
+                    "label": "FangChengBao",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10761,
+                    "label": "Farizon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2465,
+                    "label": "FAW",
+                    "disabled": false
+                  },
+                  {
+                    "id": 288,
+                    "label": "Ferrari",
+                    "disabled": false
+                  },
+                  {
+                    "id": 301,
+                    "label": "Fiat",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2323,
+                    "label": "Fisker",
+                    "disabled": false
+                  },
+                  {
+                    "id": 330,
+                    "label": "Ford",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2355,
+                    "label": "Foton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10131,
+                    "label": "GAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2012,
+                    "label": "Geely",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10006,
+                    "label": "Genesis",
+                    "disabled": false
+                  },
+                  {
+                    "id": 372,
+                    "label": "GMC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1726,
+                    "label": "Great Wall",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2215,
+                    "label": "Hafei",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5070,
+                    "label": "Haima",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5782,
+                    "label": "Haval",
+                    "disabled": false
+                  },
+                  {
+                    "id": 11074,
+                    "label": "Hedmos",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10279,
+                    "label": "HiPhi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 383,
+                    "label": "Honda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10275,
+                    "label": "Hongqi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10259,
+                    "label": "Hozon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1498,
+                    "label": "Hummer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10326,
+                    "label": "Hycan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 433,
+                    "label": "Hyundai",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1343,
+                    "label": "Infiniti",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2022,
+                    "label": "Iran Khodro",
+                    "disabled": false
+                  },
+                  {
+                    "id": 461,
+                    "label": "Isuzu",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10813,
+                    "label": "IVECO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2030,
+                    "label": "JAC",
+                    "disabled": false
+                  },
+                  {
+                    "id": 526,
+                    "label": "Jaguar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 540,
+                    "label": "Jeep",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10362,
+                    "label": "Jetour",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10450,
+                    "label": "Jetta",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10548,
+                    "label": "Jiyue",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10517,
+                    "label": "Jmev",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10463,
+                    "label": "Kaiyi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10612,
+                    "label": "Karma",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10930,
+                    "label": "KGM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 545,
+                    "label": "Kia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1279,
+                    "label": "Lada (ВАЗ)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2437,
+                    "label": "Lamborghini",
+                    "disabled": false
+                  },
+                  {
+                    "id": 572,
+                    "label": "Lancia",
+                    "disabled": false
+                  },
+                  {
+                    "id": 584,
+                    "label": "Land Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10268,
+                    "label": "Leapmotor",
+                    "disabled": false
+                  },
+                  {
+                    "id": 589,
+                    "label": "Lexus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10209,
+                    "label": "Li Auto",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2586,
+                    "label": "Lifan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 601,
+                    "label": "Lincoln",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10907,
+                    "label": "Lingxi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10519,
+                    "label": "Livan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2295,
+                    "label": "Lotus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10998,
+                    "label": "Lucid",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10471,
+                    "label": "Lynk & Co",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10733,
+                    "label": "Maple",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1625,
+                    "label": "Maserati",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10592,
+                    "label": "Maxus",
+                    "disabled": false
+                  },
+                  {
+                    "id": 634,
+                    "label": "Mazda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5970,
+                    "label": "McLaren",
+                    "disabled": false
+                  },
+                  {
+                    "id": 683,
+                    "label": "Mercedes-Benz",
+                    "disabled": false
+                  },
+                  {
+                    "id": 825,
+                    "label": "Mercury",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1906,
+                    "label": "MG",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10510,
+                    "label": "MHERO",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1850,
+                    "label": "MINI",
+                    "disabled": false
+                  },
+                  {
+                    "id": 834,
+                    "label": "Mitsubishi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10411,
+                    "label": "Nio",
+                    "disabled": false
+                  },
+                  {
+                    "id": 892,
+                    "label": "Nissan",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10483,
+                    "label": "Omoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 966,
+                    "label": "Opel",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10539,
+                    "label": "Ora",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10727,
+                    "label": "Oting",
+                    "disabled": false
+                  },
+                  {
+                    "id": 989,
+                    "label": "Peugeot",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1012,
+                    "label": "Plymouth",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10042,
+                    "label": "Polestar",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1022,
+                    "label": "Pontiac",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1485,
+                    "label": "Porsche",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1609,
+                    "label": "Proton",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10226,
+                    "label": "RAM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5503,
+                    "label": "Ravon",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1039,
+                    "label": "Renault",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10100,
+                    "label": "Renault Samsung",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10624,
+                    "label": "Rivian",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5800,
+                    "label": "Roewe",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1067,
+                    "label": "Rover",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10836,
+                    "label": "Rox",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1085,
+                    "label": "Saab",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5029,
+                    "label": "Saipa",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1703,
+                    "label": "Saturn",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2698,
+                    "label": "Scion",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1091,
+                    "label": "SEAT",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10289,
+                    "label": "SERES",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10545,
+                    "label": "Shenlan (Deepal)",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10447,
+                    "label": "Shineray",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1126,
+                    "label": "Skoda",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10308,
+                    "label": "Skywell",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2449,
+                    "label": "Smart",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1597,
+                    "label": "SsangYong",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10759,
+                    "label": "Stelato",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1136,
+                    "label": "Subaru",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1155,
+                    "label": "Suzuki",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10620,
+                    "label": "Tank",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2521,
+                    "label": "Tesla",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1181,
+                    "label": "Toyota",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1216,
+                    "label": "Volkswagen",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1238,
+                    "label": "Volvo",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5437,
+                    "label": "Vortex",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10244,
+                    "label": "Voyah",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1857,
+                    "label": "Wartburg",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10067,
+                    "label": "Weltmeister",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10617,
+                    "label": "Wey",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10334,
+                    "label": "Wuling",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10584,
+                    "label": "Xiaomi",
+                    "disabled": false
+                  },
+                  {
+                    "id": 6019,
+                    "label": "Xpeng",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10185,
+                    "label": "Zeekr",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2510,
+                    "label": "Zotye",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5066,
+                    "label": "ZX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5076,
+                    "label": "Богдан",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1310,
+                    "label": "ГАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10094,
+                    "label": "ЕрАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1551,
+                    "label": "ЗАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2894,
+                    "label": "ИЖ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2345,
+                    "label": "ЛуАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2051,
+                    "label": "Москвич",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5252,
+                    "label": "РАФ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5032,
+                    "label": "ТагАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1464,
+                    "label": "УАЗ",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5019,
+                    "label": "Эксклюзив",
+                    "disabled": false
+                  }
+                ],
+                "value": {
+                  "id": 8,
+                  "label": "BMW",
+                  "disabled": false
+                }
+              },
+              {
+                "id": 3,
+                "name": "model",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [
+                  {
+                    "id": 5860,
+                    "label": "1 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2575,
+                    "label": "2 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5861,
+                    "label": "2 серия Active Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5862,
+                    "label": "2 серия Gran Tourer",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5863,
+                    "label": "3 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2496,
+                    "label": "4 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5865,
+                    "label": "5 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 83,
+                    "label": "6 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5866,
+                    "label": "7 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1635,
+                    "label": "8 серия",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2691,
+                    "label": "i3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10243,
+                    "label": "i4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10581,
+                    "label": "i5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10473,
+                    "label": "i7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2596,
+                    "label": "i8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10124,
+                    "label": "iX",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10524,
+                    "label": "iX1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10139,
+                    "label": "iX3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5769,
+                    "label": "M2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 52,
+                    "label": "M3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5469,
+                    "label": "M4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 81,
+                    "label": "M5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2430,
+                    "label": "M6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10073,
+                    "label": "M8",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2207,
+                    "label": "X1",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5841,
+                    "label": "X2",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1661,
+                    "label": "X3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10204,
+                    "label": "X3M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 2563,
+                    "label": "X4",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5984,
+                    "label": "X4M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5867,
+                    "label": "X5",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5873,
+                    "label": "X5M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 1946,
+                    "label": "X6",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5874,
+                    "label": "X6M",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5965,
+                    "label": "X7",
+                    "disabled": false
+                  },
+                  {
+                    "id": 10328,
+                    "label": "XM",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5870,
+                    "label": "Z3",
+                    "disabled": false
+                  },
+                  {
+                    "id": 5871,
+                    "label": "Z4",
+                    "disabled": false
+                  }
+                ],
+                "value": null
+              },
+              {
+                "id": 4,
+                "name": "generation",
+                "fallbackType": "select",
+                "valueFormat": "value",
+                "options": [],
+                "value": null
+              }
+            ]
+          ]
+        }
+      ],
+      "count": 8400,
+      "sorting": [
+        {
+          "id": 1,
+          "label": "актуальные"
+        },
+        {
+          "id": 2,
+          "label": "дешёвые"
+        },
+        {
+          "id": 3,
+          "label": "дорогие"
+        },
+        {
+          "id": 4,
+          "label": "новые объявления"
+        },
+        {
+          "id": 5,
+          "label": "старые объявления"
+        },
+        {
+          "id": 8,
+          "label": "с наименьшим пробегом"
+        },
+        {
+          "id": 6,
+          "label": "новые по году"
+        },
+        {
+          "id": 7,
+          "label": "старые по году"
+        }
+      ]
+    }
+  }
+]

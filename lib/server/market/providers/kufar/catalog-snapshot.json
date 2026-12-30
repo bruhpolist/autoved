@@ -1,0 +1,1762 @@
+{
+  "capturedAt": "2026-11-10",
+  "source": "https://api.kufar.by/catalog/v1/nodes",
+  "brands": [
+    {
+      "label": "AC",
+      "value": "category_2010.mark_ac"
+    },
+    {
+      "label": "AM General",
+      "value": "category_2010.mark_am_general"
+    },
+    {
+      "label": "AMC",
+      "value": "category_2010.mark_amc"
+    },
+    {
+      "label": "Abarth",
+      "value": "category_2010.mark_abarth"
+    },
+    {
+      "label": "Acura",
+      "value": "category_2010.mark_acura"
+    },
+    {
+      "label": "Adler",
+      "value": "category_2010.mark_adler"
+    },
+    {
+      "label": "Aeolus",
+      "value": "category_2010.mark_aeolus"
+    },
+    {
+      "label": "Aito",
+      "value": "category_2010.mark_aito"
+    },
+    {
+      "label": "Alfa Romeo",
+      "value": "category_2010.mark_alfa_romeo"
+    },
+    {
+      "label": "Alpina",
+      "value": "category_2010.mark_alpina"
+    },
+    {
+      "label": "Apal",
+      "value": "category_2010.mark_apal"
+    },
+    {
+      "label": "Arcfox",
+      "value": "category_2010.mark_arcfox"
+    },
+    {
+      "label": "Aro",
+      "value": "category_2010.mark_aro"
+    },
+    {
+      "label": "Audi",
+      "value": "category_2010.mark_audi"
+    },
+    {
+      "label": "Avatr",
+      "value": "category_2010.mark_avatr"
+    },
+    {
+      "label": "BAIC",
+      "value": "category_2010.mark_baic"
+    },
+    {
+      "label": "BMW",
+      "value": "category_2010.mark_bmw"
+    },
+    {
+      "label": "BYD",
+      "value": "category_2010.mark_byd"
+    },
+    {
+      "label": "Bajaj",
+      "value": "category_2010.mark_bajaj"
+    },
+    {
+      "label": "Baojun",
+      "value": "category_2010.mark_baojun"
+    },
+    {
+      "label": "BelGee",
+      "value": "category_2010.mark_belgee"
+    },
+    {
+      "label": "Bentley",
+      "value": "category_2010.mark_bentley"
+    },
+    {
+      "label": "Brilliance",
+      "value": "category_2010.mark_brilliance"
+    },
+    {
+      "label": "Buick",
+      "value": "category_2010.mark_buick"
+    },
+    {
+      "label": "Cadillac",
+      "value": "category_2010.mark_cadillac"
+    },
+    {
+      "label": "Changan",
+      "value": "category_2010.mark_changan"
+    },
+    {
+      "label": "Chery",
+      "value": "category_2010.mark_chery"
+    },
+    {
+      "label": "Chevrolet",
+      "value": "category_2010.mark_chevrolet"
+    },
+    {
+      "label": "Chrysler",
+      "value": "category_2010.mark_chrysler"
+    },
+    {
+      "label": "Citroen",
+      "value": "category_2010.mark_citroen"
+    },
+    {
+      "label": "Cord",
+      "value": "category_2010.mark_cord"
+    },
+    {
+      "label": "DS",
+      "value": "category_2010.mark_ds"
+    },
+    {
+      "label": "DW Hower",
+      "value": "category_2010.mark_dw_hower"
+    },
+    {
+      "label": "Dacia",
+      "value": "category_2010.mark_dacia"
+    },
+    {
+      "label": "Daewoo",
+      "value": "category_2010.mark_daewoo"
+    },
+    {
+      "label": "Daihatsu",
+      "value": "category_2010.mark_daihatsu"
+    },
+    {
+      "label": "Datsun",
+      "value": "category_2010.mark_datsun"
+    },
+    {
+      "label": "Denza",
+      "value": "category_2010.mark_denza"
+    },
+    {
+      "label": "Dodge",
+      "value": "category_2010.mark_dodge"
+    },
+    {
+      "label": "DongFeng",
+      "value": "category_2010.mark_dongfeng"
+    },
+    {
+      "label": "Dongfeng Honda",
+      "value": "category_2010.mark_dongfenghonda"
+    },
+    {
+      "label": "EXEED",
+      "value": "category_2010.mark_exeed"
+    },
+    {
+      "label": "FAW",
+      "value": "category_2010.mark_faw"
+    },
+    {
+      "label": "FangChengBao",
+      "value": "category_2010.mark_fangchengbao"
+    },
+    {
+      "label": "Farizon",
+      "value": "category_2010.mark_farizon"
+    },
+    {
+      "label": "Fiat",
+      "value": "category_2010.mark_fiat"
+    },
+    {
+      "label": "Ford",
+      "value": "category_2010.mark_ford"
+    },
+    {
+      "label": "Foton",
+      "value": "category_2010.mark_foton"
+    },
+    {
+      "label": "GAC",
+      "value": "category_2010.mark_gac"
+    },
+    {
+      "label": "GMC",
+      "value": "category_2010.mark_gmc"
+    },
+    {
+      "label": "Geely",
+      "value": "category_2010.mark_geely"
+    },
+    {
+      "label": "Genesis",
+      "value": "category_2010.mark_genesis"
+    },
+    {
+      "label": "Geo",
+      "value": "category_2010.mark_geo"
+    },
+    {
+      "label": "Great Wall",
+      "value": "category_2010.mark_great_wall"
+    },
+    {
+      "label": "Hafei",
+      "value": "category_2010.mark_hafei"
+    },
+    {
+      "label": "Haima",
+      "value": "category_2010.mark_haima"
+    },
+    {
+      "label": "Haval",
+      "value": "category_2010.mark_haval"
+    },
+    {
+      "label": "Hispano-Suiza",
+      "value": "category_2010.mark_hispanosuiza"
+    },
+    {
+      "label": "Honda",
+      "value": "category_2010.mark_honda"
+    },
+    {
+      "label": "Hongqi",
+      "value": "category_2010.mark_hongqi"
+    },
+    {
+      "label": "Hozon",
+      "value": "category_2010.mark_hozon"
+    },
+    {
+      "label": "HuangHai",
+      "value": "category_2010.mark_huanghai"
+    },
+    {
+      "label": "Hummer",
+      "value": "category_2010.mark_hummer"
+    },
+    {
+      "label": "Hycan",
+      "value": "category_2010.mark_hycan"
+    },
+    {
+      "label": "Hyundai",
+      "value": "category_2010.mark_hyundai"
+    },
+    {
+      "label": "Infiniti",
+      "value": "category_2010.mark_infiniti"
+    },
+    {
+      "label": "Iran Khodro",
+      "value": "category_2010.mark_iran_khodro"
+    },
+    {
+      "label": "Isuzu",
+      "value": "category_2010.mark_isuzu"
+    },
+    {
+      "label": "Iveco",
+      "value": "category_2010.mark_iveco"
+    },
+    {
+      "label": "JAC",
+      "value": "category_2010.mark_jac"
+    },
+    {
+      "label": "JMC",
+      "value": "category_2010.mark_jmc"
+    },
+    {
+      "label": "Jaguar",
+      "value": "category_2010.mark_jaguar"
+    },
+    {
+      "label": "Jeep",
+      "value": "category_2010.mark_jeep"
+    },
+    {
+      "label": "Jensen",
+      "value": "category_2010.mark_jensen"
+    },
+    {
+      "label": "Jetour",
+      "value": "category_2010.mark_jetour"
+    },
+    {
+      "label": "Jmev",
+      "value": "category_2010.mark_jmev"
+    },
+    {
+      "label": "KGM",
+      "value": "category_2010.mark_kgm"
+    },
+    {
+      "label": "Kia",
+      "value": "category_2010.mark_kia"
+    },
+    {
+      "label": "LADA (ВАЗ)",
+      "value": "category_2010.mark_lada_vaz"
+    },
+    {
+      "label": "Lancia",
+      "value": "category_2010.mark_lancia"
+    },
+    {
+      "label": "Land Rover",
+      "value": "category_2010.mark_land_rover"
+    },
+    {
+      "label": "Leapmotor",
+      "value": "category_2010.mark_leapmotor"
+    },
+    {
+      "label": "Lexus",
+      "value": "category_2010.mark_lexus"
+    },
+    {
+      "label": "Li Auto",
+      "value": "category_2010.mark_lixiang"
+    },
+    {
+      "label": "Lifan",
+      "value": "category_2010.mark_lifan"
+    },
+    {
+      "label": "Lincoln",
+      "value": "category_2010.mark_lincoln"
+    },
+    {
+      "label": "Lotus",
+      "value": "category_2010.mark_lotus"
+    },
+    {
+      "label": "Lynk",
+      "value": "category_2010.mark_lynk"
+    },
+    {
+      "label": "M-Hero",
+      "value": "category_2010.mark_mhero"
+    },
+    {
+      "label": "MG",
+      "value": "category_2010.mark_mg"
+    },
+    {
+      "label": "MINI",
+      "value": "category_2010.mark_mini"
+    },
+    {
+      "label": "Maserati",
+      "value": "category_2010.mark_maserati"
+    },
+    {
+      "label": "Maxus",
+      "value": "category_2010.mark_maxus"
+    },
+    {
+      "label": "Mazda",
+      "value": "category_2010.mark_mazda"
+    },
+    {
+      "label": "Mercedes-Benz",
+      "value": "category_2010.mark_mercedesbenz"
+    },
+    {
+      "label": "Mercury",
+      "value": "category_2010.mark_mercury"
+    },
+    {
+      "label": "Microcar",
+      "value": "category_2010.mark_microcar"
+    },
+    {
+      "label": "Mitsubishi",
+      "value": "category_2010.mark_mitsubishi"
+    },
+    {
+      "label": "Nio",
+      "value": "category_2010.mark_nio"
+    },
+    {
+      "label": "Nissan",
+      "value": "category_2010.mark_nissan"
+    },
+    {
+      "label": "Oldsmobile",
+      "value": "category_2010.mark_oldsmobile"
+    },
+    {
+      "label": "Opel",
+      "value": "category_2010.mark_opel"
+    },
+    {
+      "label": "Oting",
+      "value": "category_2010.mark_oting"
+    },
+    {
+      "label": "Peugeot",
+      "value": "category_2010.mark_peugeot"
+    },
+    {
+      "label": "Plymouth",
+      "value": "category_2010.mark_plymouth"
+    },
+    {
+      "label": "Polestar",
+      "value": "category_2010.mark_polestar"
+    },
+    {
+      "label": "Pontiac",
+      "value": "category_2010.mark_pontiac"
+    },
+    {
+      "label": "Porsche",
+      "value": "category_2010.mark_porsche"
+    },
+    {
+      "label": "Proton",
+      "value": "category_2010.mark_proton"
+    },
+    {
+      "label": "RAM",
+      "value": "category_2010.mark_ram"
+    },
+    {
+      "label": "Ravon",
+      "value": "category_2010.mark_ravon"
+    },
+    {
+      "label": "Reliant",
+      "value": "category_2010.mark_reliant"
+    },
+    {
+      "label": "Renault",
+      "value": "category_2010.mark_renault"
+    },
+    {
+      "label": "Renault Samsung",
+      "value": "category_2010.mark_renault_samsung"
+    },
+    {
+      "label": "Rezvani",
+      "value": "category_2010.mark_rezvani"
+    },
+    {
+      "label": "Rover",
+      "value": "category_2010.mark_rover"
+    },
+    {
+      "label": "Rox",
+      "value": "category_2010.mark_rox"
+    },
+    {
+      "label": "SEAT",
+      "value": "category_2010.mark_seat"
+    },
+    {
+      "label": "Saab",
+      "value": "category_2010.mark_saab"
+    },
+    {
+      "label": "Saturn",
+      "value": "category_2010.mark_saturn"
+    },
+    {
+      "label": "Scion",
+      "value": "category_2010.mark_scion"
+    },
+    {
+      "label": "Seres",
+      "value": "category_2010.mark_seres"
+    },
+    {
+      "label": "Shenlan (Deepal)",
+      "value": "category_2010.mark_shenlan"
+    },
+    {
+      "label": "Shineray",
+      "value": "category_2010.mark_shineray"
+    },
+    {
+      "label": "Skoda",
+      "value": "category_2010.mark_skoda"
+    },
+    {
+      "label": "Skywell",
+      "value": "category_2010.mark_skywell"
+    },
+    {
+      "label": "Smart",
+      "value": "category_2010.mark_smart"
+    },
+    {
+      "label": "Spectre",
+      "value": "category_2010.mark_spectre"
+    },
+    {
+      "label": "SsangYong",
+      "value": "category_2010.mark_ssangyong"
+    },
+    {
+      "label": "Stelato",
+      "value": "category_2010.mark_stelato"
+    },
+    {
+      "label": "Subaru",
+      "value": "category_2010.mark_subaru"
+    },
+    {
+      "label": "Suzuki",
+      "value": "category_2010.mark_suzuki"
+    },
+    {
+      "label": "Tank",
+      "value": "category_2010.mark_tank"
+    },
+    {
+      "label": "Tatra",
+      "value": "category_2010.mark_tatra"
+    },
+    {
+      "label": "Tesla",
+      "value": "category_2010.mark_tesla"
+    },
+    {
+      "label": "Toyota",
+      "value": "category_2010.mark_toyota"
+    },
+    {
+      "label": "Trabant",
+      "value": "category_2010.mark_trabant"
+    },
+    {
+      "label": "Volkswagen",
+      "value": "category_2010.mark_volkswagen"
+    },
+    {
+      "label": "Volvo",
+      "value": "category_2010.mark_volvo"
+    },
+    {
+      "label": "Vortex",
+      "value": "category_2010.mark_vortex"
+    },
+    {
+      "label": "Voyah",
+      "value": "category_2010.mark_voyah"
+    },
+    {
+      "label": "Wartburg",
+      "value": "category_2010.mark_wartburg"
+    },
+    {
+      "label": "Weltmeister",
+      "value": "category_2010.mark_weltmeister"
+    },
+    {
+      "label": "Wuling",
+      "value": "category_2010.mark_wuling"
+    },
+    {
+      "label": "Xiaomi",
+      "value": "category_2010.mark_xiaomi"
+    },
+    {
+      "label": "Xpeng",
+      "value": "category_2010.mark_xpeng"
+    },
+    {
+      "label": "ZX",
+      "value": "category_2010.mark_zx"
+    },
+    {
+      "label": "Zeekr",
+      "value": "category_2010.mark_zeekr"
+    },
+    {
+      "label": "Zotye",
+      "value": "category_2010.mark_zotye"
+    },
+    {
+      "label": "ГАЗ",
+      "value": "category_2010.mark_gaz"
+    },
+    {
+      "label": "Гоночный Автомобиль",
+      "value": "category_2010.mark_gonochnyj_avtomobil"
+    },
+    {
+      "label": "ЗАЗ",
+      "value": "category_2010.mark_zaz"
+    },
+    {
+      "label": "ИЖ",
+      "value": "category_2010.mark_izh"
+    },
+    {
+      "label": "ЛуАЗ",
+      "value": "category_2010.mark_luaz"
+    },
+    {
+      "label": "Москвич",
+      "value": "category_2010.mark_moskvich"
+    },
+    {
+      "label": "СМЗ",
+      "value": "category_2010.mark_smz"
+    },
+    {
+      "label": "УАЗ",
+      "value": "category_2010.mark_uaz"
+    }
+  ],
+  "modelsByMake": {
+    "category_2010.mark_bmw": [
+      {
+        "label": "1 Серии",
+        "value": "category_2010.mark_bmw.model_1er"
+      },
+      {
+        "label": "2 Серии",
+        "value": "category_2010.mark_bmw.model_2er"
+      },
+      {
+        "label": "2 Серии Active Tourer",
+        "value": "category_2010.mark_bmw.model_2activetourer"
+      },
+      {
+        "label": "2 Серии Gran Tourer",
+        "value": "category_2010.mark_bmw.model_2grandtourer"
+      },
+      {
+        "label": "3 Серии",
+        "value": "category_2010.mark_bmw.model_3er"
+      },
+      {
+        "label": "321",
+        "value": "category_2010.mark_bmw.model_321"
+      },
+      {
+        "label": "340",
+        "value": "category_2010.mark_bmw.model_340"
+      },
+      {
+        "label": "4 Серии",
+        "value": "category_2010.mark_bmw.model_4"
+      },
+      {
+        "label": "5 Серии",
+        "value": "category_2010.mark_bmw.model_5er"
+      },
+      {
+        "label": "502",
+        "value": "category_2010.mark_bmw.model_502"
+      },
+      {
+        "label": "6 Серии",
+        "value": "category_2010.mark_bmw.model_6er"
+      },
+      {
+        "label": "7 Серии",
+        "value": "category_2010.mark_bmw.model_7er"
+      },
+      {
+        "label": "8 Серии",
+        "value": "category_2010.mark_bmw.model_8er"
+      },
+      {
+        "label": "E3",
+        "value": "category_2010.mark_bmw.model_e3"
+      },
+      {
+        "label": "M3",
+        "value": "category_2010.mark_bmw.model_m3"
+      },
+      {
+        "label": "M4",
+        "value": "category_2010.mark_bmw.model_m4"
+      },
+      {
+        "label": "M5",
+        "value": "category_2010.mark_bmw.model_m5"
+      },
+      {
+        "label": "X1",
+        "value": "category_2010.mark_bmw.model_x1"
+      },
+      {
+        "label": "X2",
+        "value": "category_2010.mark_bmw.model_x2"
+      },
+      {
+        "label": "X3",
+        "value": "category_2010.mark_bmw.model_x3"
+      },
+      {
+        "label": "X3 M",
+        "value": "category_2010.mark_bmw.model_x3_m"
+      },
+      {
+        "label": "X4",
+        "value": "category_2010.mark_bmw.model_x4"
+      },
+      {
+        "label": "X5",
+        "value": "category_2010.mark_bmw.model_x5"
+      },
+      {
+        "label": "X5 M",
+        "value": "category_2010.mark_bmw.model_x5_m"
+      },
+      {
+        "label": "X6",
+        "value": "category_2010.mark_bmw.model_x6"
+      },
+      {
+        "label": "X6 M",
+        "value": "category_2010.mark_bmw.model_x6_m"
+      },
+      {
+        "label": "X7",
+        "value": "category_2010.mark_bmw.model_x7"
+      },
+      {
+        "label": "XM",
+        "value": "category_2010.mark_bmw.model_xm"
+      },
+      {
+        "label": "Z4",
+        "value": "category_2010.mark_bmw.model_z4"
+      },
+      {
+        "label": "i3",
+        "value": "category_2010.mark_bmw.model_i3"
+      },
+      {
+        "label": "i4",
+        "value": "category_2010.mark_bmw.model_i4"
+      },
+      {
+        "label": "i5",
+        "value": "category_2010.mark_bmw.model_i5"
+      },
+      {
+        "label": "iX",
+        "value": "category_2010.mark_bmw.model_iX"
+      },
+      {
+        "label": "iX1",
+        "value": "category_2010.mark_bmw.model_ix1"
+      },
+      {
+        "label": "iX3",
+        "value": "category_2010.mark_bmw.model_ix3"
+      }
+    ],
+    "category_2010.mark_toyota": [
+      {
+        "label": "4runner",
+        "value": "category_2010.mark_toyota.model_4runner"
+      },
+      {
+        "label": "Alphard",
+        "value": "category_2010.mark_toyota.model_alphard"
+      },
+      {
+        "label": "Aqua",
+        "value": "category_2010.mark_toyota.model_aqua"
+      },
+      {
+        "label": "Auris",
+        "value": "category_2010.mark_toyota.model_auris"
+      },
+      {
+        "label": "Avalon",
+        "value": "category_2010.mark_toyota.model_avalon"
+      },
+      {
+        "label": "Avensis",
+        "value": "category_2010.mark_toyota.model_avensis"
+      },
+      {
+        "label": "Avensis Verso",
+        "value": "category_2010.mark_toyota.model_avensis_verso"
+      },
+      {
+        "label": "Aygo",
+        "value": "category_2010.mark_toyota.model_aygo"
+      },
+      {
+        "label": "C-Hr",
+        "value": "category_2010.mark_toyota.model_c_hr"
+      },
+      {
+        "label": "Camry",
+        "value": "category_2010.mark_toyota.model_camry"
+      },
+      {
+        "label": "Camry Solara",
+        "value": "category_2010.mark_toyota.model_camry_solara"
+      },
+      {
+        "label": "Carina",
+        "value": "category_2010.mark_toyota.model_carina"
+      },
+      {
+        "label": "Carina E",
+        "value": "category_2010.mark_toyota.model_carina_e"
+      },
+      {
+        "label": "Celica",
+        "value": "category_2010.mark_toyota.model_celica"
+      },
+      {
+        "label": "Corolla",
+        "value": "category_2010.mark_toyota.model_corolla"
+      },
+      {
+        "label": "Corolla Cross",
+        "value": "category_2010.mark_toyota.model_corolla_cross"
+      },
+      {
+        "label": "Corolla Levin",
+        "value": "category_2010.mark_toyota.model_corolla_levin"
+      },
+      {
+        "label": "Corolla Verso",
+        "value": "category_2010.mark_toyota.model_corolla_verso"
+      },
+      {
+        "label": "Corona",
+        "value": "category_2010.mark_toyota.model_corona"
+      },
+      {
+        "label": "Echo",
+        "value": "category_2010.mark_toyota.model_echo"
+      },
+      {
+        "label": "FJ Cruiser",
+        "value": "category_2010.mark_toyota.model_fj_cruiser"
+      },
+      {
+        "label": "Gt86",
+        "value": "category_2010.mark_toyota.model_gt86"
+      },
+      {
+        "label": "Hiace",
+        "value": "category_2010.mark_toyota.model_hiace"
+      },
+      {
+        "label": "Highlander",
+        "value": "category_2010.mark_toyota.model_highlander"
+      },
+      {
+        "label": "Hilux",
+        "value": "category_2010.mark_toyota.model_hilux"
+      },
+      {
+        "label": "Kluger",
+        "value": "category_2010.mark_toyota.model_kluger"
+      },
+      {
+        "label": "Land Cruiser",
+        "value": "category_2010.mark_toyota.model_land_cruiser"
+      },
+      {
+        "label": "Land Cruiser Prado",
+        "value": "category_2010.mark_toyota.model_land_cruiser_prado"
+      },
+      {
+        "label": "Lite Ace",
+        "value": "category_2010.mark_toyota.model_lite_ace"
+      },
+      {
+        "label": "Matrix",
+        "value": "category_2010.mark_toyota.model_matrix"
+      },
+      {
+        "label": "Paseo",
+        "value": "category_2010.mark_toyota.model_paseo"
+      },
+      {
+        "label": "Picnic",
+        "value": "category_2010.mark_toyota.model_picnic"
+      },
+      {
+        "label": "Previa",
+        "value": "category_2010.mark_toyota.model_previa"
+      },
+      {
+        "label": "Prius",
+        "value": "category_2010.mark_toyota.model_prius"
+      },
+      {
+        "label": "Prius Prime",
+        "value": "category_2010.mark_toyota.model_priusprime"
+      },
+      {
+        "label": "Prius c",
+        "value": "category_2010.mark_toyota.model_prius_c"
+      },
+      {
+        "label": "Prius v (+)",
+        "value": "category_2010.mark_toyota.model_priusplus"
+      },
+      {
+        "label": "Proace",
+        "value": "category_2010.mark_toyota.model_proace"
+      },
+      {
+        "label": "RAV4",
+        "value": "category_2010.mark_toyota.model_rav_4"
+      },
+      {
+        "label": "Sienna",
+        "value": "category_2010.mark_toyota.model_sienna"
+      },
+      {
+        "label": "Starlet",
+        "value": "category_2010.mark_toyota.model_starlet"
+      },
+      {
+        "label": "Supra",
+        "value": "category_2010.mark_toyota.model_supra"
+      },
+      {
+        "label": "Tacoma",
+        "value": "category_2010.mark_toyota.model_tacoma"
+      },
+      {
+        "label": "Tercel",
+        "value": "category_2010.mark_toyota.model_tercel"
+      },
+      {
+        "label": "Tundra",
+        "value": "category_2010.mark_toyota.model_tundra"
+      },
+      {
+        "label": "Urban Cruiser",
+        "value": "category_2010.mark_toyota.model_urban_cruiser"
+      },
+      {
+        "label": "Vellfire",
+        "value": "category_2010.mark_toyota.model_vellfire"
+      },
+      {
+        "label": "Venza",
+        "value": "category_2010.mark_toyota.model_venza"
+      },
+      {
+        "label": "Verso",
+        "value": "category_2010.mark_toyota.model_verso"
+      },
+      {
+        "label": "Verso-S",
+        "value": "category_2010.mark_toyota.model_verso_s"
+      },
+      {
+        "label": "Yaris",
+        "value": "category_2010.mark_toyota.model_yaris"
+      },
+      {
+        "label": "Yaris Verso",
+        "value": "category_2010.mark_toyota.model_yaris_verso"
+      },
+      {
+        "label": "bZ3X",
+        "value": "category_2010.mark_toyota.model_bz3x"
+      },
+      {
+        "label": "bZ4X",
+        "value": "category_2010.mark_toyota.model_bz4x"
+      },
+      {
+        "label": "bZ5",
+        "value": "category_2010.mark_toyota.model_bz5"
+      },
+      {
+        "label": "iQ",
+        "value": "category_2010.mark_toyota.model_iq"
+      }
+    ],
+    "category_2010.mark_volkswagen": [
+      {
+        "label": "Amarok",
+        "value": "category_2010.mark_volkswagen.model_amarok"
+      },
+      {
+        "label": "Arteon",
+        "value": "category_2010.mark_volkswagen.model_arteon"
+      },
+      {
+        "label": "Atlas",
+        "value": "category_2010.mark_volkswagen.model_atlas"
+      },
+      {
+        "label": "Atlas Cross Sport",
+        "value": "category_2010.mark_volkswagen.model_atlas_cross_sport"
+      },
+      {
+        "label": "Beetle",
+        "value": "category_2010.mark_volkswagen.model_beetle"
+      },
+      {
+        "label": "Bora",
+        "value": "category_2010.mark_volkswagen.model_bora"
+      },
+      {
+        "label": "Caddy",
+        "value": "category_2010.mark_volkswagen.model_caddy"
+      },
+      {
+        "label": "Caddy MAXI",
+        "value": "category_2010.mark_volkswagen.model_caddyMaxi"
+      },
+      {
+        "label": "Caravelle",
+        "value": "category_2010.mark_volkswagen.model_caravelle"
+      },
+      {
+        "label": "Eos",
+        "value": "category_2010.mark_volkswagen.model_eos"
+      },
+      {
+        "label": "Eurovan",
+        "value": "category_2010.mark_volkswagen.model_eurovan"
+      },
+      {
+        "label": "Fox",
+        "value": "category_2010.mark_volkswagen.model_fox"
+      },
+      {
+        "label": "Gol",
+        "value": "category_2010.mark_volkswagen.model_gol"
+      },
+      {
+        "label": "Golf",
+        "value": "category_2010.mark_volkswagen.model_golf"
+      },
+      {
+        "label": "Golf Alltrack",
+        "value": "category_2010.mark_volkswagen.model_golfalltrack"
+      },
+      {
+        "label": "Golf Country",
+        "value": "category_2010.mark_volkswagen.model_golf_country"
+      },
+      {
+        "label": "Golf GTI",
+        "value": "category_2010.mark_volkswagen.model_golf_gti"
+      },
+      {
+        "label": "Golf Plus",
+        "value": "category_2010.mark_volkswagen.model_golf_plus"
+      },
+      {
+        "label": "Golf R",
+        "value": "category_2010.mark_volkswagen.model_golf_r"
+      },
+      {
+        "label": "Golf R32",
+        "value": "category_2010.mark_volkswagen.model_golf_r32"
+      },
+      {
+        "label": "Golf Sportsvan",
+        "value": "category_2010.mark_volkswagen.model_golf_sportsvan"
+      },
+      {
+        "label": "Id.3",
+        "value": "category_2010.mark_volkswagen.model_id3"
+      },
+      {
+        "label": "Id.4",
+        "value": "category_2010.mark_volkswagen.model_id4"
+      },
+      {
+        "label": "Id.6",
+        "value": "category_2010.mark_volkswagen.model_id6"
+      },
+      {
+        "label": "Jetta",
+        "value": "category_2010.mark_volkswagen.model_jetta"
+      },
+      {
+        "label": "Lupo",
+        "value": "category_2010.mark_volkswagen.model_lupo"
+      },
+      {
+        "label": "Multivan",
+        "value": "category_2010.mark_volkswagen.model_multivan"
+      },
+      {
+        "label": "Passat",
+        "value": "category_2010.mark_volkswagen.model_passat"
+      },
+      {
+        "label": "Passat (North America)",
+        "value": "category_2010.mark_volkswagen.model_passat_na"
+      },
+      {
+        "label": "Passat Alltrack",
+        "value": "category_2010.mark_volkswagen.model_passatAlltrack"
+      },
+      {
+        "label": "Passat CC",
+        "value": "category_2010.mark_volkswagen.model_passat_cc"
+      },
+      {
+        "label": "Phaeton",
+        "value": "category_2010.mark_volkswagen.model_phaeton"
+      },
+      {
+        "label": "Pointer",
+        "value": "category_2010.mark_volkswagen.model_pointer"
+      },
+      {
+        "label": "Polo",
+        "value": "category_2010.mark_volkswagen.model_polo"
+      },
+      {
+        "label": "Polo GTI",
+        "value": "category_2010.mark_volkswagen.model_polo_gti"
+      },
+      {
+        "label": "Polo Sedan",
+        "value": "category_2010.mark_volkswagen.model_polosedan"
+      },
+      {
+        "label": "Santana",
+        "value": "category_2010.mark_volkswagen.model_santana"
+      },
+      {
+        "label": "Scirocco",
+        "value": "category_2010.mark_volkswagen.model_scirocco"
+      },
+      {
+        "label": "Sharan",
+        "value": "category_2010.mark_volkswagen.model_sharan"
+      },
+      {
+        "label": "T-Cross",
+        "value": "category_2010.mark_volkswagen.model_t_cross"
+      },
+      {
+        "label": "T-Roc",
+        "value": "category_2010.mark_volkswagen.model_t_roc"
+      },
+      {
+        "label": "T6 Caravelle",
+        "value": "category_2010.mark_volkswagen.model_t6Caravelle"
+      },
+      {
+        "label": "Taigo",
+        "value": "category_2010.mark_volkswagen.model_taigo"
+      },
+      {
+        "label": "Taos",
+        "value": "category_2010.mark_volkswagen.model_taos"
+      },
+      {
+        "label": "Taro",
+        "value": "category_2010.mark_volkswagen.model_taro"
+      },
+      {
+        "label": "Teramont",
+        "value": "category_2010.mark_volkswagen.model_teramont"
+      },
+      {
+        "label": "Tharu",
+        "value": "category_2010.mark_volkswagen.model_tharu"
+      },
+      {
+        "label": "Tiguan",
+        "value": "category_2010.mark_volkswagen.model_tiguan"
+      },
+      {
+        "label": "Tiguan Allspace",
+        "value": "category_2010.mark_volkswagen.model_tiguanAllspace"
+      },
+      {
+        "label": "Touareg",
+        "value": "category_2010.mark_volkswagen.model_touareg"
+      },
+      {
+        "label": "Touran",
+        "value": "category_2010.mark_volkswagen.model_touran"
+      },
+      {
+        "label": "Transporter",
+        "value": "category_2010.mark_volkswagen.model_transporter"
+      },
+      {
+        "label": "Type 3",
+        "value": "category_2010.mark_volkswagen.model_type_3"
+      },
+      {
+        "label": "Type 4",
+        "value": "category_2010.mark_volkswagen.model_type_4"
+      },
+      {
+        "label": "Vento",
+        "value": "category_2010.mark_volkswagen.model_vento"
+      },
+      {
+        "label": "e-Golf",
+        "value": "category_2010.mark_volkswagen.model_egolf"
+      },
+      {
+        "label": "up!",
+        "value": "category_2010.mark_volkswagen.model_up"
+      }
+    ],
+    "category_2010.mark_skoda": [
+      {
+        "label": "105",
+        "value": "category_2010.mark_skoda.model_120"
+      },
+      {
+        "label": "Citigo",
+        "value": "category_2010.mark_skoda.model_citigo"
+      },
+      {
+        "label": "Fabia",
+        "value": "category_2010.mark_skoda.model_fabia"
+      },
+      {
+        "label": "Fabia RS",
+        "value": "category_2010.mark_skoda.model_fabia_rs"
+      },
+      {
+        "label": "Favorit",
+        "value": "category_2010.mark_skoda.model_favorit"
+      },
+      {
+        "label": "Felicia",
+        "value": "category_2010.mark_skoda.model_felicia"
+      },
+      {
+        "label": "Forman",
+        "value": "category_2010.mark_skoda.model_forman"
+      },
+      {
+        "label": "Karoq",
+        "value": "category_2010.mark_skoda.model_karoq"
+      },
+      {
+        "label": "Kodiaq",
+        "value": "category_2010.mark_skoda.model_kodiaq"
+      },
+      {
+        "label": "Octavia",
+        "value": "category_2010.mark_skoda.model_octavia"
+      },
+      {
+        "label": "Octavia RS",
+        "value": "category_2010.mark_skoda.model_octavia_rs"
+      },
+      {
+        "label": "Praktik",
+        "value": "category_2010.mark_skoda.model_praktik"
+      },
+      {
+        "label": "Rapid",
+        "value": "category_2010.mark_skoda.model_rapid"
+      },
+      {
+        "label": "Roomster",
+        "value": "category_2010.mark_skoda.model_roomster"
+      },
+      {
+        "label": "Superb",
+        "value": "category_2010.mark_skoda.model_superb"
+      },
+      {
+        "label": "Yeti",
+        "value": "category_2010.mark_skoda.model_yeti"
+      }
+    ],
+    "category_2010.mark_audi": [
+      {
+        "label": "100",
+        "value": "category_2010.mark_audi.model_100"
+      },
+      {
+        "label": "200",
+        "value": "category_2010.mark_audi.model_200"
+      },
+      {
+        "label": "80",
+        "value": "category_2010.mark_audi.model_80"
+      },
+      {
+        "label": "90",
+        "value": "category_2010.mark_audi.model_90"
+      },
+      {
+        "label": "A1",
+        "value": "category_2010.mark_audi.model_a1"
+      },
+      {
+        "label": "A2",
+        "value": "category_2010.mark_audi.model_a2"
+      },
+      {
+        "label": "A3",
+        "value": "category_2010.mark_audi.model_a3"
+      },
+      {
+        "label": "A4",
+        "value": "category_2010.mark_audi.model_a4"
+      },
+      {
+        "label": "A4 Allroad",
+        "value": "category_2010.mark_audi.model_a4_allroad"
+      },
+      {
+        "label": "A5",
+        "value": "category_2010.mark_audi.model_a5"
+      },
+      {
+        "label": "A6",
+        "value": "category_2010.mark_audi.model_a6"
+      },
+      {
+        "label": "A6 Allroad",
+        "value": "category_2010.mark_audi.model_allroad"
+      },
+      {
+        "label": "A7",
+        "value": "category_2010.mark_audi.model_a7"
+      },
+      {
+        "label": "A8",
+        "value": "category_2010.mark_audi.model_a8"
+      },
+      {
+        "label": "E-Tron",
+        "value": "category_2010.mark_audi.model_e_tron"
+      },
+      {
+        "label": "Q2",
+        "value": "category_2010.mark_audi.model_q2"
+      },
+      {
+        "label": "Q3",
+        "value": "category_2010.mark_audi.model_q3"
+      },
+      {
+        "label": "Q3 Sportback",
+        "value": "category_2010.mark_audi.model_q3_sportback"
+      },
+      {
+        "label": "Q4 e-tron",
+        "value": "category_2010.mark_audi.model_q4etron"
+      },
+      {
+        "label": "Q4 e-tron Sportback",
+        "value": "category_2010.mark_audi.model_q4etronsportback"
+      },
+      {
+        "label": "Q5",
+        "value": "category_2010.mark_audi.model_q5"
+      },
+      {
+        "label": "Q5 Sportback",
+        "value": "category_2010.mark_audi.model_q5_sportback"
+      },
+      {
+        "label": "Q7",
+        "value": "category_2010.mark_audi.model_q7"
+      },
+      {
+        "label": "Q8",
+        "value": "category_2010.mark_audi.model_q8"
+      },
+      {
+        "label": "Q8 e-tron",
+        "value": "category_2010.mark_audi.model_q8etron"
+      },
+      {
+        "label": "RS 5",
+        "value": "category_2010.mark_audi.model_rs5"
+      },
+      {
+        "label": "RS 6",
+        "value": "category_2010.mark_audi.model_rs6"
+      },
+      {
+        "label": "RS Q8",
+        "value": "category_2010.mark_audi.model_rs_q8"
+      },
+      {
+        "label": "S3",
+        "value": "category_2010.mark_audi.model_s3"
+      },
+      {
+        "label": "S4",
+        "value": "category_2010.mark_audi.model_s4"
+      },
+      {
+        "label": "S5",
+        "value": "category_2010.mark_audi.model_s5"
+      },
+      {
+        "label": "S6",
+        "value": "category_2010.mark_audi.model_s6"
+      },
+      {
+        "label": "S8",
+        "value": "category_2010.mark_audi.model_s8"
+      },
+      {
+        "label": "SQ5",
+        "value": "category_2010.mark_audi.model_sq5"
+      },
+      {
+        "label": "SQ7",
+        "value": "category_2010.mark_audi.model_sq7"
+      },
+      {
+        "label": "TT",
+        "value": "category_2010.mark_audi.model_tt"
+      },
+      {
+        "label": "V8",
+        "value": "category_2010.mark_audi.model_v8"
+      }
+    ],
+    "category_2010.mark_nissan": [
+      {
+        "label": "100nx",
+        "value": "category_2010.mark_nissan.model_100nx"
+      },
+      {
+        "label": "200sx",
+        "value": "category_2010.mark_nissan.model_200sx"
+      },
+      {
+        "label": "Almera",
+        "value": "category_2010.mark_nissan.model_almera"
+      },
+      {
+        "label": "Almera Classic",
+        "value": "category_2010.mark_nissan.model_almera_classic"
+      },
+      {
+        "label": "Almera Tino",
+        "value": "category_2010.mark_nissan.model_almera_tino"
+      },
+      {
+        "label": "Altima",
+        "value": "category_2010.mark_nissan.model_altima"
+      },
+      {
+        "label": "Ariya",
+        "value": "category_2010.mark_nissan.model_ariya"
+      },
+      {
+        "label": "Bluebird",
+        "value": "category_2010.mark_nissan.model_bluebird"
+      },
+      {
+        "label": "Bluebird Sylphy",
+        "value": "category_2010.mark_nissan.model_bluebird_sylphy"
+      },
+      {
+        "label": "Elgrand",
+        "value": "category_2010.mark_nissan.model_elgrand"
+      },
+      {
+        "label": "Juke",
+        "value": "category_2010.mark_nissan.model_juke"
+      },
+      {
+        "label": "Juke Nismo",
+        "value": "category_2010.mark_nissan.model_juke_nismo"
+      },
+      {
+        "label": "Kicks",
+        "value": "category_2010.mark_nissan.model_kicks"
+      },
+      {
+        "label": "Laurel",
+        "value": "category_2010.mark_nissan.model_laurel"
+      },
+      {
+        "label": "Leaf",
+        "value": "category_2010.mark_nissan.model_leaf"
+      },
+      {
+        "label": "Maxima",
+        "value": "category_2010.mark_nissan.model_maxima"
+      },
+      {
+        "label": "Micra",
+        "value": "category_2010.mark_nissan.model_micra"
+      },
+      {
+        "label": "Murano",
+        "value": "category_2010.mark_nissan.model_murano"
+      },
+      {
+        "label": "Navara (Frontier)",
+        "value": "category_2010.mark_nissan.model_navara"
+      },
+      {
+        "label": "Note",
+        "value": "category_2010.mark_nissan.model_note"
+      },
+      {
+        "label": "Nv200",
+        "value": "category_2010.mark_nissan.model_nv200"
+      },
+      {
+        "label": "Nv300",
+        "value": "category_2010.mark_nissan.model_nv300"
+      },
+      {
+        "label": "Pathfinder",
+        "value": "category_2010.mark_nissan.model_pathfinder"
+      },
+      {
+        "label": "Patrol",
+        "value": "category_2010.mark_nissan.model_patrol"
+      },
+      {
+        "label": "Pixo",
+        "value": "category_2010.mark_nissan.model_pixo"
+      },
+      {
+        "label": "Prairie",
+        "value": "category_2010.mark_nissan.model_prairie"
+      },
+      {
+        "label": "Primastar",
+        "value": "category_2010.mark_nissan.model_primastar"
+      },
+      {
+        "label": "Primera",
+        "value": "category_2010.mark_nissan.model_primera"
+      },
+      {
+        "label": "Pulsar",
+        "value": "category_2010.mark_nissan.model_pulsar"
+      },
+      {
+        "label": "Qashqai",
+        "value": "category_2010.mark_nissan.model_qashqai"
+      },
+      {
+        "label": "Qashqai+2",
+        "value": "category_2010.mark_nissan.model_qashqai_plus_2"
+      },
+      {
+        "label": "Quest",
+        "value": "category_2010.mark_nissan.model_quest"
+      },
+      {
+        "label": "Rogue",
+        "value": "category_2010.mark_nissan.model_rogue"
+      },
+      {
+        "label": "Rogue Sport",
+        "value": "category_2010.mark_nissan.model_rogueSport"
+      },
+      {
+        "label": "Sentra",
+        "value": "category_2010.mark_nissan.model_sentra"
+      },
+      {
+        "label": "Serena",
+        "value": "category_2010.mark_nissan.model_serena"
+      },
+      {
+        "label": "Sunny",
+        "value": "category_2010.mark_nissan.model_sunny"
+      },
+      {
+        "label": "Teana",
+        "value": "category_2010.mark_nissan.model_teana"
+      },
+      {
+        "label": "Terra",
+        "value": "category_2010.mark_nissan.model_terra"
+      },
+      {
+        "label": "Terrano",
+        "value": "category_2010.mark_nissan.model_terrano"
+      },
+      {
+        "label": "Tiida",
+        "value": "category_2010.mark_nissan.model_tiida"
+      },
+      {
+        "label": "Titan",
+        "value": "category_2010.mark_nissan.model_titan"
+      },
+      {
+        "label": "Urvan",
+        "value": "category_2010.mark_nissan.model_urvan"
+      },
+      {
+        "label": "Vanette",
+        "value": "category_2010.mark_nissan.model_vanette"
+      },
+      {
+        "label": "Versa",
+        "value": "category_2010.mark_nissan.model_versa"
+      },
+      {
+        "label": "X-Trail",
+        "value": "category_2010.mark_nissan.model_x_trail"
+      },
+      {
+        "label": "Xterra",
+        "value": "category_2010.mark_nissan.model_xterra"
+      },
+      {
+        "label": "e-NV200",
+        "value": "category_2010.mark_nissan.model_eNV200"
+      }
+    ],
+    "category_2010.mark_honda": [
+      {
+        "label": "Accord",
+        "value": "category_2010.mark_honda.model_accord"
+      },
+      {
+        "label": "CR-Z",
+        "value": "category_2010.mark_honda.model_cr_z"
+      },
+      {
+        "label": "City",
+        "value": "category_2010.mark_honda.model_city"
+      },
+      {
+        "label": "Civic",
+        "value": "category_2010.mark_honda.model_civic"
+      },
+      {
+        "label": "Civic Type R",
+        "value": "category_2010.mark_honda.model_civic_type_r"
+      },
+      {
+        "label": "Concerto",
+        "value": "category_2010.mark_honda.model_concerto"
+      },
+      {
+        "label": "Cr-V",
+        "value": "category_2010.mark_honda.model_cr_v"
+      },
+      {
+        "label": "Cr-X",
+        "value": "category_2010.mark_honda.model_cr_x"
+      },
+      {
+        "label": "Crosstour",
+        "value": "category_2010.mark_honda.model_crosstour"
+      },
+      {
+        "label": "Element",
+        "value": "category_2010.mark_honda.model_element"
+      },
+      {
+        "label": "Elysion",
+        "value": "category_2010.mark_honda.model_elysion"
+      },
+      {
+        "label": "FCX Clarity",
+        "value": "category_2010.mark_honda.model_fcx_clarity"
+      },
+      {
+        "label": "FR-V",
+        "value": "category_2010.mark_honda.model_fr_v"
+      },
+      {
+        "label": "Fit",
+        "value": "category_2010.mark_honda.model_fit"
+      },
+      {
+        "label": "Hr-V",
+        "value": "category_2010.mark_honda.model_hr_v"
+      },
+      {
+        "label": "Insight",
+        "value": "category_2010.mark_honda.model_insight"
+      },
+      {
+        "label": "Jazz",
+        "value": "category_2010.mark_honda.model_jazz"
+      },
+      {
+        "label": "Legend",
+        "value": "category_2010.mark_honda.model_legend"
+      },
+      {
+        "label": "Logo",
+        "value": "category_2010.mark_honda.model_logo"
+      },
+      {
+        "label": "Odyssey (North America)",
+        "value": "category_2010.mark_honda.model_odyssey_na"
+      },
+      {
+        "label": "Passport",
+        "value": "category_2010.mark_honda.model_passport"
+      },
+      {
+        "label": "Pilot",
+        "value": "category_2010.mark_honda.model_pilot"
+      },
+      {
+        "label": "Prelude",
+        "value": "category_2010.mark_honda.model_prelude"
+      },
+      {
+        "label": "Ridgeline",
+        "value": "category_2010.mark_honda.model_ridgeline"
+      },
+      {
+        "label": "Shuttle",
+        "value": "category_2010.mark_honda.model_shuttle"
+      },
+      {
+        "label": "Stepwgn",
+        "value": "category_2010.mark_honda.model_stepwagon"
+      },
+      {
+        "label": "Stream",
+        "value": "category_2010.mark_honda.model_stream"
+      },
+      {
+        "label": "e:NP2",
+        "value": "category_2010.mark_honda.model_eNP2"
+      },
+      {
+        "label": "e:NS1",
+        "value": "category_2010.mark_honda.model_eNS1"
+      }
+    ]
+  }
+}

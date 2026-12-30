@@ -24,6 +24,7 @@ export default function VehicleImage({
       {image ? (
         <Image
           src={image.url}
+          unoptimized={image.url.startsWith("/api/media/")}
           alt={image.alt}
           fill
           sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw"

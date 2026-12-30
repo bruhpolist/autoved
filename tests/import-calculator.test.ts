@@ -194,7 +194,7 @@ test('boundary vehicle year is specialist clarification without consumer date in
 })
 
 test('consumer form does not expose regulatory or currency mechanics', () => {
-  const source = readFileSync('app/import/page.tsx', 'utf8')
+  const source = readFileSync('app/(public)/import/page.tsx', 'utf8')
   assert.equal(source.includes('Дата выпуска'), false)
   assert.equal(source.includes('Структура расчёта'), false)
   assert.equal(source.includes('Статус ЕАЭС'), false)

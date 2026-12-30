@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from 'react'
+import {useVehiclePreview} from '@/components/vehicles/PreviewContext'
 import LeadModal from './LeadModal'
 import { createVehicleLeadSnapshot } from '@/lib/domain/leads/snapshots'
 import type { VehicleLeadSnapshot } from '@/lib/domain/leads/types'
@@ -15,6 +16,7 @@ export default function VehicleLeadButton({
   children: React.ReactNode
   className: string
 }) {
+  const preview=useVehiclePreview()
   const [snapshot, setSnapshot] = useState<VehicleLeadSnapshot | undefined>()
   const buttonRef = useRef<HTMLButtonElement>(null)
 
@@ -25,7 +27,7 @@ export default function VehicleLeadButton({
 
   return (
     <>
-      <button ref={buttonRef} type="button" onClick={() => setSnapshot(createVehicleLeadSnapshot(vehicle))} className={className}>
+      <button ref={buttonRef} type="button" disabled={preview} onClick={() => setSnapshot(createVehicleLeadSnapshot(vehicle))} className={className}>
         {children}
       </button>
       <LeadModal

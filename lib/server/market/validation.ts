@@ -10,9 +10,19 @@ export function validateVehicleMarketQuery(value: unknown): MarketQueryValidatio
   const make = stringValue(value.make, 1, 80)
   const model = stringValue(value.model, 1, 100)
   const year = numberValue(value.year)
-  if (!make || !model || !year || year < MIN_VEHICLE_YEAR || year > MAX_VEHICLE_YEAR) return invalid('Некорректный автомобиль')
+  if (!make || !model || !Number.isInteger(year) || !year || year < MIN_VEHICLE_YEAR || year > MAX_VEHICLE_YEAR) return invalid('Некорректный автомобиль')
+  let yearRange:VehicleMarketQuery['yearRange']
+  if(value.yearRange!==undefined){
+    if(!isRecord(value.yearRange)||typeof value.yearRange.from!=='number'||typeof value.yearRange.to!=='number'||!Number.isInteger(value.yearRange.from)||!Number.isInteger(value.yearRange.to)||value.yearRange.from<MIN_VEHICLE_YEAR||value.yearRange.to>MAX_VEHICLE_YEAR||value.yearRange.from>value.yearRange.to)return invalid('Укажите корректный диапазон годов: «от» не может быть больше «до»')
+    yearRange={from:value.yearRange.from,to:value.yearRange.to}
+  }
 
   const engine = isRecord(value.engine) ? value.engine : undefined
+  if(value.engine!==undefined&&!engine)return invalid('Некорректные параметры двигателя')
+  for(const key of ['engineCapacityCc','powerHp'] as const){if(engine?.[key]!==undefined&&(typeof engine[key]!=='number'||!Number.isFinite(engine[key])||Number(engine[key])<=0))return invalid('Некорректные параметры двигателя')}
+  if(engine?.fuelType!==undefined&&!['gasoline','diesel','hybrid','gasoline hybrid','diesel hybrid','electric','gasoline lpg','gasoline methane'].includes(String(engine.fuelType)))return invalid('Неизвестный тип топлива')
+  if(value.drivetrain!==undefined&&value.drivetrain!==''&&!['all','front','rear'].includes(String(value.drivetrain)))return invalid('Неизвестный тип привода')
+  if(value.transmission!==undefined&&value.transmission!==''&&!['automatic','manual','robot','cvt'].includes(String(value.transmission)))return invalid('Неизвестный тип КПП')
   const mileageKm = optionalNumber(value.mileageKm)
   if (mileageKm !== undefined && mileageKm < 0) return invalid('Некорректный пробег')
 
@@ -23,6 +33,7 @@ export function validateVehicleMarketQuery(value: unknown): MarketQueryValidatio
       model,
       generation: optionalString(value.generation, 160),
       year,
+      yearRange,
       engine: engine ? {
         fuelType: optionalString(engine.fuelType, 80),
         engineCapacityCc: optionalPositiveNumber(engine.engineCapacityCc),

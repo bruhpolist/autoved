@@ -41,3 +41,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Isolated test and production verification artifacts
+/.next-e2e/
+/.next-verify/
+/.taste-skill/inspect*/
+/.taste-skill/screenshots/
+
+# Local UI inspection artifacts
+/.taste-skill/

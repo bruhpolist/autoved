@@ -1,0 +1,6 @@
+.root { display:grid; gap:12px; padding:20px 0; margin-block-end:20px; border-block-end:1px solid var(--color-slate,#ddd8ce); }
+.heading { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.heading h3 { margin:0; font-size:14px; font-weight:600; }
+.heading button { min-height:36px; padding:6px 10px; border:1px solid var(--color-slate,#ddd8ce); color:var(--color-navy,#1d3a5f); background:var(--color-snow,#fff); font-size:12px; }
+.root p { margin:0; font-size:12px; line-height:1.6; color:var(--color-stone,#6b6760); }
+.root .price { font-size:22px; color:var(--color-ink,#1a1918); font-weight:700; line-height:1.3; }

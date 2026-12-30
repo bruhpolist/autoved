@@ -1,4 +1,11 @@
 @import "tailwindcss";
+@source not "../crm";
+
+@font-face {font-family:"Onest";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/onest-400.ttf") format("truetype");}
+@font-face {font-family:"Onest";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/onest-500.ttf") format("truetype");}
+@font-face {font-family:"Onest";font-style:normal;font-weight:600;font-display:swap;src:url("/fonts/onest-600.ttf") format("truetype");}
+@font-face {font-family:"Onest";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/onest-700.ttf") format("truetype");}
+@font-face {font-family:"Onest";font-style:normal;font-weight:800;font-display:swap;src:url("/fonts/onest-800.ttf") format("truetype");}
 
 :root {
   --background: #f4f1eb;
@@ -83,3 +90,21 @@ select:focus-visible {
   outline: 2px solid #1d3a5f;
   outline-offset: 0;
 }
+
+/* Vehicle titles can be entered by CRM staff, including long unbroken model names. */
+.vehicle-card,.vehicle-detail{overflow-wrap:anywhere}
+.vehicle-card h3{min-width:0}
+
+/* The same gallery is used in the catalogue, vehicle page and CRM preview. */
+.vehicle-gallery { min-width: 0; }
+.vehicle-gallery-arrow { position:absolute; top:50%; translate:0 -50%; display:grid; place-items:center; width:40px; height:40px; border:1px solid #ffffff80; border-radius:50%; background:#fff; color:var(--color-ink); cursor:pointer; }
+.vehicle-gallery-previous { inset-inline-start:12px; }
+.vehicle-gallery-next { inset-inline-end:12px; }
+.vehicle-gallery-counter { position:absolute; inset-inline-end:12px; bottom:12px; padding:4px 9px; border-radius:4px; background:#1a1918d9; color:#fff; font-size:12px; font-variant-numeric:tabular-nums; pointer-events:none; }
+.vehicle-gallery-thumbnails { display:flex; gap:8px; overflow-x:auto; overscroll-behavior-inline:contain; padding-block:12px 4px; }
+.vehicle-gallery-thumbnail { position:relative; flex:0 0 88px; aspect-ratio:16/10; overflow:hidden; border:2px solid transparent; background:var(--color-mist); cursor:pointer; }
+.vehicle-gallery-thumbnail[aria-pressed="true"] { border-color:var(--color-navy); }
+.vehicle-gallery button:focus-visible { outline:2px solid var(--color-navy); outline-offset:2px; }
+@media(hover:hover) { .vehicle-gallery-arrow:hover { background:var(--color-sand); } }
+@media(prefers-reduced-motion:no-preference) { .vehicle-gallery-arrow:active { scale:0.96; transition:scale 150ms ease-out; } }
+[dir="rtl"] .vehicle-gallery-arrow svg { scale:-1 1; }

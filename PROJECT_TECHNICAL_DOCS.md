@@ -2,6 +2,8 @@
 
 Документация для разработчиков по текущему Next.js проекту AutoVed.
 
+Обновлено 2026-11-04: CRM реализована; актуальная архитектура — раздел 15 и `.agents/crm-implementation.md`. Раздел 14 сохранён как история первоначального аудита.
+
 ## 1. Назначение проекта
 
 AutoVed — это веб-приложение для автомобильного сервиса в Беларуси. Проект объединяет несколько продуктовых направлений:
@@ -40,15 +42,18 @@ AutoVed — это веб-приложение для автомобильног
 
 ```text
 app/
-  page.tsx                      Главная страница
-  cars/page.tsx                 Каталог автомобилей
-  cars/[id]/page.tsx            Детальная страница автомобиля
-  import/page.tsx               Калькулятор пригона и заявка на импорт
-  select/page.tsx               Персональный подбор автомобиля
-  compare/page.tsx              Сравнение автомобилей
-  sell/page.tsx                 Продажа автомобиля / trade-in
-  dev/market/page.tsx           Dev-интерфейс диагностики рынка
-  dev/offers/page.tsx           Dev-интерфейс расчёта предложений
+  layout.tsx                    Общий html/body
+  (public)/layout.tsx            Публичные Header/Footer/settings provider
+  (public)/page.tsx              Главная страница
+  (public)/cars/page.tsx         Каталог: server loader → client experience
+  (public)/cars/[id]/page.tsx     Detail loader → общий VehicleDetailView
+  (public)/import/page.tsx        Калькулятор пригона и заявка
+  (public)/select/page.tsx        Персональный подбор
+  (public)/compare/page.tsx       Сравнение автомобилей
+  (public)/sell/page.tsx          Продажа автомобиля / trade-in
+  (public)/dev/...               Прежние dev-only инструменты
+  crm/login/page.tsx             Вход сотрудников
+  crm/(workspace)/...            Защищённые страницы CRM
   api/...                       Серверные API route handlers
 
 components/
@@ -57,11 +62,13 @@ components/
   selection/                    UI персонального подбора
   compare/                      UI сравнения автомобилей
   ui/                           Общие UI-компоненты, например SearchCombobox
+  crm/                          Рабочие CRM shell, редактор, формы и списки
 
 lib/
   data/                         Локальные данные инвентаря и таксономии
   domain/                       Доменные модели и бизнес-логика
   server/                       Серверные адаптеры, API-валидация, провайдеры
+  server/crm/                   Session/DAL, каталог, контент и настройки
 
 scripts/
   Скрипты для рынка, миграций, Kufar и Telegram preview
@@ -115,7 +122,7 @@ Dev-страницы:
 - поддерживает заголовок `Idempotency-Key`;
 - нормализует заявку на сервере;
 - отправляет заявку через Telegram provider;
-- возвращает `200` и `{ ok: true, leadId }` при успешной доставке;
+- возвращает `200` и `{ ok: true, leadId }` после подтверждения Telegram и сохранения заявки в PostgreSQL;
 - возвращает `503`, если доставка в provider не удалась.
 
 Ключевые файлы:
@@ -242,6 +249,8 @@ Kufar / live provider:
 - `lib/domain/vehicles/types.ts`
 - `lib/domain/vehicles/repository.ts`
 - `lib/data/vehicles.ts`
+
+Рабочий inventory теперь PostgreSQL через `lib/server/crm/vehicles.ts`; compatibility repository server-only/async. `lib/data/vehicles.ts` — первоначальный seed/тесты, не runtime fallback. У Vehicle дополнительно сохраняется private VIN и число владельцев.
 
 Основная модель `Vehicle` содержит:
 
@@ -397,15 +406,16 @@ Offer engine поддерживает simulation и readiness evaluation. Он �
 - ставит `receivedAt`;
 - нормализует `source` и `leadIntent`;
 - форматирует Telegram HTML;
-- отправляет сообщение через Telegram API.
+- отправляет сообщение через Telegram API;
+- после успешного ответа Telegram сохраняет delivery receipt и accepted lead в PostgreSQL; только затем возвращает успех.
 
 ## 8. Доставка заявок и надёжность
 
 Поведение lead pipeline:
 
-- успешной считается только заявка, по которой provider подтвердил доставку;
+- успешной считается только заявка, по которой Telegram подтвердил доставку и затем завершилось сохранение в PostgreSQL;
 - ошибки provider возвращают controlled error codes;
-- `/api/leads` поддерживает `Idempotency-Key`, чтобы не дублировать успешные отправки;
+- оба lead API поддерживают `Idempotency-Key`; durable receipt и advisory lock защищают повторы между процессами;
 - API routes используют rate limiting;
 - honeypot поле `website` отсекает часть bot submissions.
 
@@ -420,7 +430,10 @@ Telegram formatter:
 
 Текущие источники данных:
 
-- инвентарь автомобилей: `lib/data/vehicles.ts`;
+- текущий инвентарь главной/catalog/detail/select/compare: PostgreSQL `crm_vehicles`, только published/visible projection;
+- материалы главной: PostgreSQL `crm_content`; прежние статические модели используются как источник разрешённого первоначального импорта;
+- заявки/сотрудники/клиенты/настройки/медиа: таблицы `crm_*`, описаны в разделе 15;
+- `budgetCarsData` в `lib/cars.ts`: справочные примеры бюджета, не текущий инвентарь;
 - таксономия автомобилей: локальный JSON и public chunks;
 - market observations: PostgreSQL при наличии `DATABASE_URL`;
 - Kufar provider: код существует за явным feature flag и provider boundary.
@@ -476,8 +489,47 @@ E2E тесты покрывают:
 
 ## 13. Технические ограничения и зоны внимания
 
-- `lib/data/vehicles.ts` пока является статическим инвентарём. Для реального production-инвентаря нужен repository/API boundary.
-- `/api/leads/import` является legacy endpoint относительно unified `/api/leads`; в будущем его нужно либо удалить, либо явно оставить под отдельный контракт.
+- Для runtime-каталога и CRM нужен доступный PostgreSQL; статический fallback намеренно не используется.
+- `/api/leads/import` сохранён как совместимый legacy endpoint над тем же Telegram → PostgreSQL pipeline.
 - Рыночная оценка зависит от качества и свежести market observations.
 - Telegram delivery зависит от внешнего Telegram API и корректной настройки bot token/chat ID.
 - Расчёт владения намеренно ограничен регулярными эксплуатационными расходами.
+
+## 14. CRM: результат первоначального аудита (история, 2026-11-04)
+
+**Фактический статус:** CRM не интегрирована. Папка `crm/` содержит отдельный Figma Make React/Vite-прототип с локальным состоянием и демонстрационными записями. В нём нет рабочих API, persistence, auth и загрузки файлов. «Сохранение» и «публикация» в прототипе не изменяют сайт. Архитектурный план подготовлен и ожидает подтверждения владельца; runtime-код и схема БД на этапе аудита не менялись.
+
+Уточнения фактической архитектуры:
+
+- Нет пользователей, сессий и ролей сотрудников. Bearer-token market ingestion защищает техническую загрузку наблюдений, а не CRM.
+- Единственная SQL-миграция создаёт market observations, price history и ingestion batches. Таблиц инвентаря, заявок, клиентов, CMS и настроек нет. Скрипт `market:migrate` запускает только файл `001_market_store.sql`.
+- Заявки нормализуются и доставляются в Telegram, но не сохраняются в БД. Основной endpoint использует process-local idempotency; legacy import endpoint — нет. Старые сообщения Telegram автоматически недоступны будущей CRM как таблица заявок.
+- Главная и остальные автомобильные страницы используют разные статические модели; переход на БД должен охватить обе. Domain comparison helper также читает repository напрямую: его загрузку нужно отделить от чистой клиентской логики.
+- Публичных article/story detail routes и каталога on_order нет. Статьи/истории — блоки главной. `/import` — калькулятор и заявка на услугу.
+- Настройки расчётов — TypeScript-конфигурация; lead analytics — development console events, без persisted page views/conversion. Onest указан в CSS, но его загрузка публичным root layout не настроена.
+
+**Предложено, ещё не реализовано:** protected `/crm/*` в том же Next-приложении; route groups для отделения публичного Header/Footer без изменения URL; единый pg server-only repository с публичными DTO; draft/published revisions одного Vehicle; независимые publication/readiness/availability; общий CarCard/VehicleDetailView для несохранённого preview; durable leads/outbox/idempotency; персональная авторизация и capability checks на каждой серверной операции. Политика on_order, reserved/sold visibility, вход/роли и семантика принятия заявки требуют согласования. Ни одна демонстрационная запись не должна автоматически попадать в production.
+
+Baseline с входящим `crm/`: 168 unit/domain tests прошли (через `node --import tsx --conditions=react-server --test tests/*.test.ts`, поскольку sandbox блокирует IPC tsx CLI). Полный type check: 36 ошибок в CRM. Полный lint: 4 errors/32 warnings в CRM; отдельный lint действующего кода прошёл. Webpack compilation проходит, production build падает на type check CRM. Playwright: 64 passed/8 failed из 72; два import journey на четырёх viewport не находят `getByLabel('Стоимость автомобиля, $')`. В NumberField/TextField `app/import/page.tsx` label не связан с input. Это исходная проблема доступности; последующие шаги этих двух сценариев ещё не проверены. CRM browser/production visual gate не выполнялся.
+
+Рабочая документация аудита: [.agents/README.md](.agents/README.md). Полная карта: [.agents/site-map.md](.agents/site-map.md), поля: [.agents/crm-field-mapping.md](.agents/crm-field-mapping.md), архитектурный план/миграции/вопросы: [.agents/crm-integration-plan.md](.agents/crm-integration-plan.md), результаты и приёмка: [.agents/crm-testing-checklist.md](.agents/crm-testing-checklist.md). План нельзя трактовать как уже работающую функцию.
+
+## 15. Реализованная CRM (2026-11-04)
+
+После подтверждения плана и уточнений владельца CRM интегрирована. Авторизация — персональный login/password (salted scrypt), pg sessions с token hash и HttpOnly/SameSite/Secure production cookie. Все сотрудники имеют полные права. Protected layout/страницы и каждый admin API проверяют сессию; mutations требуют Origin. Login имеет rate limit; logout и смена пароля отзывают сессии. `/crm` вне публичного Header/Footer, private metadata noindex.
+
+Публичные страницы перенесены в `app/(public)` без изменения URL. Главная, каталог, detail, select, compare и sitemap используют server-only PostgreSQL loaders. `comparison` получает inventory параметром, клиентский каталог отделён от server loader. Static inventory fallback удалён из runtime; `lib/cars.ts`/demoVehicles используются для первоначального импорта и тестов, budgetCarsData остаются справочными примерами бюджета.
+
+`002_crm.sql` добавляет users/sessions, vehicles, audit, media, delivery receipts, leads/comments, clients, content и settings. `scripts/setup-crm.ts` применяет SQL-файлы через ledger/advisory lock. По разрешению владельца в локальную autoved импортированы 10 машин и 7 материалов главной, без INITIAL_* CRM. Повторный seed не перезаписывает CRM edits. Test admin создаётся только локально; персональный bootstrap возможен через `--create-user` и серверные CRM_ADMIN_USERNAME/CRM_ADMIN_PASSWORD. Удалённые окружения не менялись.
+
+`crm_vehicles` хранит draft/published JSONB одного Vehicle, visible, optimistic version и timestamps. Save draft не изменяет public snapshot, publish проверяется общей runtime shape/readiness в транзакции под row lock. Audit фиксирует изменения. Hide закрывает ID/slug, выдачу и sitemap; reserved/sold остаются видимыми по прямому адресу, пока не скрыты явно. VIN удаляется из public projection; поле owners сохраняет сведения legacy вёрстки. Preview использует общие CarCard/VehicleDetailView, отключает lead actions и переходы, не создаёт публичный draft URL.
+
+Uploads реально декодируются sharp: JPG/PNG/WebP, ≤8 МиБ/24 Мп, auto-orient/resize/re-encode WebP. Bytes находятся в PostgreSQL. `/api/media/[id]` проверяет публикацию/visible либо сессию; response private/no-store. Нет demo upload timers и S3-заглушки. Автоматического garbage collection неиспользуемых assets пока нет.
+
+Публичный pipeline изменён по решению владельца: validation → serialize idempotency key → Telegram success → durable receipt → accepted lead → ok. Telegram failure не создаёт записей. Receipt позволяет восстановить accepted lead после сбоя вставки без повторного уведомления. Разрыв после успеха Telegram до фиксации receipt остаётся границей exactly-once между двумя внешними системами; возвращается ошибка, а не ложное принятие. Обе прежние API-точки сохранены. У accepted lead исходный snapshot неизменяем; processing/assignee/client/comments/audit — отдельные поля/таблицы. Outbox/принятия до Telegram нет.
+
+Контент — реальные Home delivery/article teaser модели с draft/publish/hide. Settings versioned, contacts/location/service margin/logistics/FX; public provider передаёт operations в **существующий** import calculator, включая budget discovery и trace FX snapshot. Ownership-константы/regulatory rules/offer approval через CRM не редактируются. Analytics читает accepted leads и inventory; page views/session events/conversion отсутствуют и не имитируются.
+
+Vite reference `crm/` исключён из root TS/ESLint/Tailwind; установленный стек сохранён. Sharp/@next/env явно указаны как прямые зависимости используемых импортов. Onest обслуживается локальными font assets/OFL. `AUTOVED_BUILD_TARGET=e2e|verify` изолирует `.next-e2e`/`.next-verify` от обычного dev. PostgreSQL/E2E tests используют autoved_crm_test, Telegram/Kufar в них отключены; production bypass не разрешён.
+
+Все схемы, ограничения и реализация: [.agents/crm-implementation.md](.agents/crm-implementation.md). Запуск: [docs/crm-setup.md](docs/crm-setup.md). Итоговые результаты проверок: [.agents/crm-testing-checklist.md](.agents/crm-testing-checklist.md).

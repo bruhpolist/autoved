@@ -1,0 +1,604 @@
+[
+  {
+    "value": "category_2010.mark_hyundai.model_accent",
+    "labels": {
+      "ru": "Accent",
+      "by": "Accent"
+    },
+    "params": {
+      "count": "147",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_atos",
+    "labels": {
+      "ru": "Atos",
+      "by": "Atos"
+    },
+    "params": {
+      "count": "19",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_avante",
+    "labels": {
+      "ru": "Avante",
+      "by": "Avante"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_coupe",
+    "labels": {
+      "ru": "Coupe",
+      "by": "Coupe"
+    },
+    "params": {
+      "count": "14",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_creta",
+    "labels": {
+      "ru": "Creta",
+      "by": "Creta"
+    },
+    "params": {
+      "count": "50",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_elantra",
+    "labels": {
+      "ru": "Elantra",
+      "by": "Elantra"
+    },
+    "params": {
+      "count": "90",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_entourage",
+    "labels": {
+      "ru": "Entourage",
+      "by": "Entourage"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_equus",
+    "labels": {
+      "ru": "Equus",
+      "by": "Equus"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_galloper",
+    "labels": {
+      "ru": "Galloper",
+      "by": "Galloper"
+    },
+    "params": {
+      "count": "7",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_genesis",
+    "labels": {
+      "ru": "Genesis",
+      "by": "Genesis"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_genesis_coupe",
+    "labels": {
+      "ru": "Genesis Coupe",
+      "by": "Genesis Coupe"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_getz",
+    "labels": {
+      "ru": "Getz",
+      "by": "Getz"
+    },
+    "params": {
+      "count": "30",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_grandSantaFe",
+    "labels": {
+      "ru": "Grand Santa Fe",
+      "by": "Grand Santa Fe"
+    },
+    "params": {
+      "count": "13",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_grand_starex",
+    "labels": {
+      "ru": "Grand Starex",
+      "by": "Grand Starex"
+    },
+    "params": {
+      "count": "9",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_grandeur",
+    "labels": {
+      "ru": "Grandeur",
+      "by": "Grandeur"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_h_1_starex",
+    "labels": {
+      "ru": "H-1",
+      "by": "H-1"
+    },
+    "params": {
+      "count": "12",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_h200",
+    "labels": {
+      "ru": "H200",
+      "by": "H200"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_ioniq",
+    "labels": {
+      "ru": "Ioniq",
+      "by": "Ioniq"
+    },
+    "params": {
+      "count": "10",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_kona",
+    "labels": {
+      "ru": "Kona",
+      "by": "Kona"
+    },
+    "params": {
+      "count": "20",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_lafesta",
+    "labels": {
+      "ru": "Lafesta",
+      "by": "Lafesta"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_lantra",
+    "labels": {
+      "ru": "Lantra",
+      "by": "Lantra"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "60",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_lavita",
+    "labels": {
+      "ru": "Lavita",
+      "by": "Lavita"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_matrix",
+    "labels": {
+      "ru": "Matrix",
+      "by": "Matrix"
+    },
+    "params": {
+      "count": "21",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_palisade",
+    "labels": {
+      "ru": "Palisade",
+      "by": "Palisade"
+    },
+    "params": {
+      "count": "71",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_pony",
+    "labels": {
+      "ru": "Pony",
+      "by": "Pony"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_santa_fe",
+    "labels": {
+      "ru": "Santa Fe",
+      "by": "Santa Fe"
+    },
+    "params": {
+      "count": "297",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_santamo",
+    "labels": {
+      "ru": "Santamo",
+      "by": "Santamo"
+    },
+    "params": {
+      "count": "9",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_solaris",
+    "labels": {
+      "ru": "Solaris",
+      "by": "Solaris"
+    },
+    "params": {
+      "count": "83",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_sonata",
+    "labels": {
+      "ru": "Sonata",
+      "by": "Sonata"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "77",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_starex",
+    "labels": {
+      "ru": "Starex",
+      "by": "Starex"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_staria",
+    "labels": {
+      "ru": "Staria",
+      "by": "Staria"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_terracan",
+    "labels": {
+      "ru": "Terracan",
+      "by": "Terracan"
+    },
+    "params": {
+      "count": "10",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_tiburon",
+    "labels": {
+      "ru": "Tiburon",
+      "by": "Tiburon"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_trajet",
+    "labels": {
+      "ru": "Trajet",
+      "by": "Trajet"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "11",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_tucson",
+    "labels": {
+      "ru": "Tucson",
+      "by": "Tucson"
+    },
+    "params": {
+      "count": "160",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_veloster",
+    "labels": {
+      "ru": "Veloster",
+      "by": "Veloster"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_venue",
+    "labels": {
+      "ru": "Venue",
+      "by": "Venue"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_veracruz",
+    "labels": {
+      "ru": "Veracruz",
+      "by": "Veracruz"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_xg",
+    "labels": {
+      "ru": "XG",
+      "by": "XG"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_i10",
+    "labels": {
+      "ru": "i10",
+      "by": "i10"
+    },
+    "params": {
+      "count": "16",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_i20",
+    "labels": {
+      "ru": "i20",
+      "by": "i20"
+    },
+    "params": {
+      "count": "10",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_i30",
+    "labels": {
+      "ru": "i30",
+      "by": "i30"
+    },
+    "params": {
+      "count": "27",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_i40",
+    "labels": {
+      "ru": "i40",
+      "by": "i40"
+    },
+    "params": {
+      "count": "24",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_ix20",
+    "labels": {
+      "ru": "ix20",
+      "by": "ix20"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_ix35",
+    "labels": {
+      "ru": "ix35",
+      "by": "ix35"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "68",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai.model_ix55",
+    "labels": {
+      "ru": "ix55",
+      "by": "ix55"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_model_v2",
+      "node_type": "model",
+      "url_name": "cmdl2"
+    }
+  }
+]

@@ -1,12 +1,16 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import { normalizeComboboxDisabled } from '../components/ui/SearchCombobox'
+import { normalizeComboboxDisabled } from '../components/ui/combobox-state'
 import { fetchKufarPage, nextCursor, parseKufarResponse, clearKufarCache } from '../lib/server/market/providers/kufar/client'
 import { getKufarProviderConfig } from '../lib/server/market/providers/kufar/config'
 import { normalizeKufarAd } from '../lib/server/market/providers/kufar/normalizer'
 import { KufarMarketSearchProvider } from '../lib/server/market/providers/kufar/provider'
 import { buildKufarSearchRequests, createKufarCacheKey } from '../lib/server/market/providers/kufar/request'
-import { mapVehicleMarketQueryToKufar, normalizeName } from '../lib/server/market/providers/kufar/taxonomy'
+import { mapVehicleMarketQueryToKufar, normalizeName,resolveVehicleMarketQueryToKufar,parseKufarCatalog,clearKufarCatalogCache } from '../lib/server/market/providers/kufar/taxonomy'
+import brands from './fixtures/kufar/catalog-brands.json'
+import bmwModels from './fixtures/kufar/catalog-bmw.json'
+import hyundaiModels from './fixtures/kufar/catalog-hyundai.json'
+import x3Capture from './fixtures/kufar/bmw-x3-2021.json'
 import type { KufarRawAd } from '../lib/server/market/providers/kufar/types'
 import { getEnabledMarketSearchProviders } from '../lib/server/market/providers/registry'
 import type { VehicleMarketQuery } from '../lib/domain/market/types'
@@ -41,7 +45,11 @@ test('kufar taxonomy maps BMW X5 and Toyota RAV4 deterministically', () => {
   assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, make: 'Škoda', model: 'Octavia', generation: undefined })?.model.value, 'category_2010.mark_skoda.model_octavia')
   assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, make: 'Audi', model: 'A6', generation: undefined })?.model.value, 'category_2010.mark_audi.model_a6')
   assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, make: 'Nissan', model: 'Qashqai', generation: undefined })?.model.value, 'category_2010.mark_nissan.model_qashqai')
-  assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, model: 'X5 M' }), undefined)
+  assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, model: 'X5 M' })?.model.value, 'category_2010.mark_bmw.model_x5_m')
+  assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, model: 'X3' })?.model.value, 'category_2010.mark_bmw.model_x3')
+  assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, model: 'X3 M' })?.model.value, 'category_2010.mark_bmw.model_x3_m')
+  assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, make:'Honda',model: 'CR-V' })?.model.value, 'category_2010.mark_honda.model_cr_v')
+  assert.equal(mapVehicleMarketQueryToKufar({ ...bmwX5Query, model: '3 Series' })?.model.value, 'category_2010.mark_bmw.model_3er')
 })
 
 test('kufar request builder uses only verified base and vehicle params', () => {
@@ -258,6 +266,9 @@ test('kufar provider is disabled unless explicit env flag is true', () => {
 
 test('kufar provider preserves mapping unavailable diagnostic reason', async () => {
   const original = process.env.MARKET_KUFAR_ENABLED
+  const originalFetch = globalThis.fetch
+  clearKufarCatalogCache()
+  globalThis.fetch = async () => Response.json(brands)
   process.env.MARKET_KUFAR_ENABLED = 'true'
   try {
     const provider = getEnabledMarketSearchProviders().find((candidate) => candidate.id === 'kufar')
@@ -265,11 +276,14 @@ test('kufar provider preserves mapping unavailable diagnostic reason', async () 
     const result = await provider.search({ make: 'Unknown', model: 'Neverland', year: 2020 })
 
     assert.equal(result.observations.length, 0)
-    assert.equal(result.diagnostics.attempted, false)
+    assert.equal(result.diagnostics.attempted, true)
+    assert.equal(result.diagnostics.requestCount, 1)
     assert.equal(result.diagnostics.mappingStatus, 'unavailable')
     assert.equal(result.diagnostics.reason, 'mapping_unavailable')
   } finally {
     process.env.MARKET_KUFAR_ENABLED = original
+    globalThis.fetch = originalFetch
+    clearKufarCatalogCache()
   }
 })
 
@@ -403,3 +417,26 @@ function rawAd(overrides: {
     ad_parameters: parameters,
   }
 }
+
+test('kufar dynamically resolves models outside the snapshot, caches catalog and never guesses unknown IDs',async()=>{
+ clearKufarCatalogCache();let calls=0;
+ // This make is intentionally absent from the model snapshot: exercise the real catalog contract.
+ const target={make:'Hyundai',model:'Tucson',year:2021};
+ const fetcher:typeof fetch=async input=>{calls++;const url=new URL(String(input));assert.equal(url.origin,'https://api.kufar.by');assert.equal(url.searchParams.get('tag'),'category_2010.mark_hyundai');return Response.json(hyundaiModels);};
+ const first=await resolveVehicleMarketQueryToKufar(target,getKufarProviderConfig(),fetcher);
+ assert.equal(first.mapping?.model.value,'category_2010.mark_hyundai.model_tucson');assert.equal(first.requestCount,1);
+ const camelCase=await resolveVehicleMarketQueryToKufar({...target,model:'Grand Santa Fe'},getKufarProviderConfig(),fetcher);assert.equal(camelCase.mapping?.model.value,'category_2010.mark_hyundai.model_grandSantaFe');
+ const second=await resolveVehicleMarketQueryToKufar(target,getKufarProviderConfig(),fetcher);assert.equal(calls,1);assert.equal(second.cacheHitCount,1);
+ const unknown=await resolveVehicleMarketQueryToKufar({...target,model:'Tucson imaginary'},getKufarProviderConfig(),fetcher);assert.equal(unknown.mapping,undefined);assert.equal(calls,1);
+ assert.throws(()=>parseKufarCatalog({},'category_2010'),/malformed_catalog/);
+ assert.throws(()=>parseKufarCatalog(bmwModels,'category_2010.mark_hyundai'),/malformed_catalog/);
+ clearKufarCatalogCache();
+});
+test('kufar BMW X3 captured live response reaches valuation through the provider',async()=>{
+ clearKufarCache();const originalFetch=globalThis.fetch;const requests:URL[]=[];
+ globalThis.fetch=async input=>{const url=new URL(String(input));requests.push(url);assert.equal(url.searchParams.get('cmdl2'),'category_2010.mark_bmw.model_x3');return Response.json(x3Capture);};
+ try{
+  const result=await new KufarMarketSearchProvider({...getKufarProviderConfig(),maxPages:1}).search({make:'BMW',model:'X3',year:2021});
+  assert.ok(requests.length>0);assert.equal(result.observations.length,24);assert.ok(result.observations.every(row=>row.vehicle.model==='X3'&&row.vehicle.year===2021));assert.equal(result.diagnostics.mappingStatus,'mapped');
+ }finally{globalThis.fetch=originalFetch;clearKufarCache();}
+});

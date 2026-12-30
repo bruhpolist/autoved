@@ -1,0 +1,135 @@
+.root {
+  --select-surface: var(--color-snow, #fff);
+  --select-border: var(--color-slate, #ddd8ce);
+  --select-ink: var(--color-ink, #1a1918);
+  --select-muted: var(--color-stone, #6b6760);
+  --select-accent: var(--color-navy, #1d3a5f);
+  --select-hover: var(--color-mist, #ebe7df);
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  text-align: start;
+}
+.root[data-open="true"] { z-index: 60; }
+.root .label {
+  display: block;
+  margin: 0;
+  color: var(--select-muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-transform: uppercase;
+  letter-spacing: .025em;
+}
+.root .field, .root .trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 0 14px;
+  border: 1px solid var(--select-border);
+  border-radius: 0;
+  background: var(--select-surface);
+  color: var(--select-ink);
+  font: inherit;
+  text-align: start;
+  box-shadow: none;
+}
+.root .trigger { padding-block: 11px; font-size: 14px; font-weight: 600; line-height: 1.5; cursor: pointer; }
+.root .trigger > span { min-width: 0; overflow-wrap: anywhere; }
+.root .input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 11px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--select-ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  outline: 0;
+  box-shadow: none;
+}
+.root .input::placeholder, .placeholder { color: var(--select-muted); opacity: .6; }
+.root .input:focus-visible { outline: 0; }
+.root .field:focus-within, .root[data-open="true"] .field, .root[data-open="true"] .trigger { border-color: var(--select-accent); }
+.root .trigger:focus-visible { outline: 2px solid var(--select-accent); outline-offset: 2px; }
+.disabled .field, .root .trigger:disabled { cursor: not-allowed; opacity: .6; }
+.root .input:disabled { cursor: not-allowed; }
+.root .clear {
+  display: grid;
+  place-items: center;
+  flex: 0 0 28px;
+  min-height: 28px;
+  width: 28px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--select-muted);
+  font-size: 20px;
+  cursor: pointer;
+}
+.root .clear:focus-visible { outline: 2px solid var(--select-accent); outline-offset: 1px; }
+.chevron { flex: 0 0 16px; color: var(--select-muted); }
+.root .menu {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(100% + 6px);
+  z-index: 80;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  max-height: min(288px, 40dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--select-border);
+  border-radius: 0;
+  background: var(--select-surface);
+  box-shadow: 0 18px 45px rgb(17 17 16 / .14);
+}
+.root .option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 0;
+  background: var(--select-surface);
+  color: var(--select-ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: start;
+  cursor: pointer;
+  scale: 1;
+}
+.root .option[data-active="true"], .root .option[aria-selected="true"] { background: var(--select-hover); }
+.root .option[aria-selected="true"] { color: var(--select-accent); font-weight: 600; }
+.root .option:disabled { opacity: .5; cursor: not-allowed; }
+.root .option:focus-visible { outline: 2px solid var(--select-accent); outline-offset: -2px; }
+.root .message { padding: 12px 16px; margin: 0; color: var(--select-muted); font-size: 12px; }
+.root .search { padding: 8px; border-block-end: 1px solid var(--select-border); }
+.root .search input { width: 100%; min-height: 40px; padding: 8px; border: 1px solid var(--select-border); border-radius: 0; font-size: 14px; }
+.options { max-height: 240px; overflow-y: auto; overscroll-behavior: contain; }
+.compact .trigger { min-height: 40px; padding: 8px 12px; font-size: 12px; }
+@media (hover: hover) { .root .option:not(:disabled):hover { background: var(--select-hover); } }
+@media (prefers-reduced-motion: no-preference) { .root .trigger { transition: border-color 150ms; } }

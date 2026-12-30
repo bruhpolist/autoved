@@ -1,0 +1,2088 @@
+[
+  {
+    "value": "category_2010.mark_ac",
+    "labels": {
+      "ru": "AC",
+      "by": "AC"
+    },
+    "params": {
+      "count": "17",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_am_general",
+    "labels": {
+      "ru": "AM General",
+      "by": "AM General"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_amc",
+    "labels": {
+      "ru": "AMC",
+      "by": "AMC"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_abarth",
+    "labels": {
+      "ru": "Abarth",
+      "by": "Abarth"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_acura",
+    "labels": {
+      "ru": "Acura",
+      "by": "Acura"
+    },
+    "params": {
+      "content-count": "12",
+      "count": "65",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_adler",
+    "labels": {
+      "ru": "Adler",
+      "by": "Adler"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_aeolus",
+    "labels": {
+      "ru": "Aeolus",
+      "by": "Aeolus"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_aito",
+    "labels": {
+      "ru": "Aito",
+      "by": "Aito"
+    },
+    "params": {
+      "count": "8",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_alfa_romeo",
+    "labels": {
+      "ru": "Alfa Romeo",
+      "by": "Alfa Romeo"
+    },
+    "params": {
+      "content-count": "11",
+      "count": "179",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_alpina",
+    "labels": {
+      "ru": "Alpina",
+      "by": "Alpina"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_apal",
+    "labels": {
+      "ru": "Apal",
+      "by": "Apal"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_arcfox",
+    "labels": {
+      "ru": "Arcfox",
+      "by": "Arcfox"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_aro",
+    "labels": {
+      "ru": "Aro",
+      "by": "Aro"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_audi",
+    "labels": {
+      "ru": "Audi",
+      "by": "Audi"
+    },
+    "params": {
+      "content-count": "59",
+      "count": "2958",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_avatr",
+    "labels": {
+      "ru": "Avatr",
+      "by": "Avatr"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_baic",
+    "labels": {
+      "ru": "BAIC",
+      "by": "BAIC"
+    },
+    "params": {
+      "count": "8",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bmw",
+    "labels": {
+      "ru": "BMW",
+      "by": "BMW"
+    },
+    "params": {
+      "content-count": "41",
+      "count": "2916",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_byd",
+    "labels": {
+      "ru": "BYD",
+      "by": "BYD"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "76",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bajaj",
+    "labels": {
+      "ru": "Bajaj",
+      "by": "Bajaj"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_baojun",
+    "labels": {
+      "ru": "Baojun",
+      "by": "Baojun"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_belgee",
+    "labels": {
+      "ru": "BelGee",
+      "by": "BelGee"
+    },
+    "params": {
+      "count": "119",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_bentley",
+    "labels": {
+      "ru": "Bentley",
+      "by": "Bentley"
+    },
+    "params": {
+      "content-count": "5",
+      "count": "4",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_brilliance",
+    "labels": {
+      "ru": "Brilliance",
+      "by": "Brilliance"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_buick",
+    "labels": {
+      "ru": "Buick",
+      "by": "Buick"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "329",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_cadillac",
+    "labels": {
+      "ru": "Cadillac",
+      "by": "Cadillac"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "36",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_changan",
+    "labels": {
+      "ru": "Changan",
+      "by": "Changan"
+    },
+    "params": {
+      "count": "244",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_chery",
+    "labels": {
+      "ru": "Chery",
+      "by": "Chery"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "96",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_chevrolet",
+    "labels": {
+      "ru": "Chevrolet",
+      "by": "Chevrolet"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "1694",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_chrysler",
+    "labels": {
+      "ru": "Chrysler",
+      "by": "Chrysler"
+    },
+    "params": {
+      "content-count": "3",
+      "count": "334",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_citroen",
+    "labels": {
+      "ru": "Citroen",
+      "by": "Citroen"
+    },
+    "params": {
+      "content-count": "10",
+      "count": "2886",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_cord",
+    "labels": {
+      "ru": "Cord",
+      "by": "Cord"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_ds",
+    "labels": {
+      "ru": "DS",
+      "by": "DS"
+    },
+    "params": {
+      "count": "56",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_dw_hower",
+    "labels": {
+      "ru": "DW Hower",
+      "by": "DW Hower"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_dacia",
+    "labels": {
+      "ru": "Dacia",
+      "by": "Dacia"
+    },
+    "params": {
+      "content-count": "3",
+      "count": "107",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_daewoo",
+    "labels": {
+      "ru": "Daewoo",
+      "by": "Daewoo"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "304",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_daihatsu",
+    "labels": {
+      "ru": "Daihatsu",
+      "by": "Daihatsu"
+    },
+    "params": {
+      "count": "34",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_datsun",
+    "labels": {
+      "ru": "Datsun",
+      "by": "Datsun"
+    },
+    "params": {
+      "count": "15",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_denza",
+    "labels": {
+      "ru": "Denza",
+      "by": "Denza"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_dodge",
+    "labels": {
+      "ru": "Dodge",
+      "by": "Dodge"
+    },
+    "params": {
+      "content-count": "5",
+      "count": "237",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_dongfeng",
+    "labels": {
+      "ru": "DongFeng",
+      "by": "DongFeng"
+    },
+    "params": {
+      "count": "66",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_dongfenghonda",
+    "labels": {
+      "ru": "Dongfeng Honda",
+      "by": "Dongfeng Honda"
+    },
+    "params": {
+      "count": "4",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_exeed",
+    "labels": {
+      "ru": "EXEED",
+      "by": "EXEED"
+    },
+    "params": {
+      "count": "6",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_faw",
+    "labels": {
+      "ru": "FAW",
+      "by": "FAW"
+    },
+    "params": {
+      "count": "16",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_fangchengbao",
+    "labels": {
+      "ru": "FangChengBao",
+      "by": "FangChengBao"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_farizon",
+    "labels": {
+      "ru": "Farizon",
+      "by": "Farizon"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_fiat",
+    "labels": {
+      "ru": "Fiat",
+      "by": "Fiat"
+    },
+    "params": {
+      "content-count": "20",
+      "count": "815",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_ford",
+    "labels": {
+      "ru": "Ford",
+      "by": "Ford"
+    },
+    "params": {
+      "content-count": "34",
+      "count": "3737",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_foton",
+    "labels": {
+      "ru": "Foton",
+      "by": "Foton"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_gac",
+    "labels": {
+      "ru": "GAC",
+      "by": "GAC"
+    },
+    "params": {
+      "count": "6",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_gmc",
+    "labels": {
+      "ru": "GMC",
+      "by": "GMC"
+    },
+    "params": {
+      "count": "329",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_geely",
+    "labels": {
+      "ru": "Geely",
+      "by": "Geely"
+    },
+    "params": {
+      "content-count": "6",
+      "count": "1049",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_genesis",
+    "labels": {
+      "ru": "Genesis",
+      "by": "Genesis"
+    },
+    "params": {
+      "count": "17",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_geo",
+    "labels": {
+      "ru": "Geo",
+      "by": "Geo"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_great_wall",
+    "labels": {
+      "ru": "Great Wall",
+      "by": "Great Wall"
+    },
+    "params": {
+      "count": "43",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hafei",
+    "labels": {
+      "ru": "Hafei",
+      "by": "Hafei"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_haima",
+    "labels": {
+      "ru": "Haima",
+      "by": "Haima"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_haval",
+    "labels": {
+      "ru": "Haval",
+      "by": "Haval"
+    },
+    "params": {
+      "count": "50",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hispanosuiza",
+    "labels": {
+      "ru": "Hispano-Suiza",
+      "by": "Hispano-Suiza"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_honda",
+    "labels": {
+      "ru": "Honda",
+      "by": "Honda"
+    },
+    "params": {
+      "content-count": "5",
+      "count": "709",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hongqi",
+    "labels": {
+      "ru": "Hongqi",
+      "by": "Hongqi"
+    },
+    "params": {
+      "count": "4",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hozon",
+    "labels": {
+      "ru": "Hozon",
+      "by": "Hozon"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_huanghai",
+    "labels": {
+      "ru": "HuangHai",
+      "by": "HuangHai"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hummer",
+    "labels": {
+      "ru": "Hummer",
+      "by": "Hummer"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hycan",
+    "labels": {
+      "ru": "Hycan",
+      "by": "Hycan"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_hyundai",
+    "labels": {
+      "ru": "Hyundai",
+      "by": "Hyundai"
+    },
+    "params": {
+      "content-count": "8",
+      "count": "1434",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_infiniti",
+    "labels": {
+      "ru": "Infiniti",
+      "by": "Infiniti"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "124",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_iran_khodro",
+    "labels": {
+      "ru": "Iran Khodro",
+      "by": "Iran Khodro"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "12",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_isuzu",
+    "labels": {
+      "ru": "Isuzu",
+      "by": "Isuzu"
+    },
+    "params": {
+      "count": "8",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_iveco",
+    "labels": {
+      "ru": "Iveco",
+      "by": "Iveco"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jac",
+    "labels": {
+      "ru": "JAC",
+      "by": "JAC"
+    },
+    "params": {
+      "count": "14",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jmc",
+    "labels": {
+      "ru": "JMC",
+      "by": "JMC"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jaguar",
+    "labels": {
+      "ru": "Jaguar",
+      "by": "Jaguar"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "76",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jeep",
+    "labels": {
+      "ru": "Jeep",
+      "by": "Jeep"
+    },
+    "params": {
+      "count": "137",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jensen",
+    "labels": {
+      "ru": "Jensen",
+      "by": "Jensen"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jetour",
+    "labels": {
+      "ru": "Jetour",
+      "by": "Jetour"
+    },
+    "params": {
+      "count": "32",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_jmev",
+    "labels": {
+      "ru": "Jmev",
+      "by": "Jmev"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_kgm",
+    "labels": {
+      "ru": "KGM",
+      "by": "KGM"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_kia",
+    "labels": {
+      "ru": "Kia",
+      "by": "Kia"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "1521",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lada_vaz",
+    "labels": {
+      "ru": "LADA (ВАЗ)",
+      "by": "LADA (ВАЗ)"
+    },
+    "params": {
+      "content-count": "30",
+      "count": "1546",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lancia",
+    "labels": {
+      "ru": "Lancia",
+      "by": "Lancia"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "63",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_land_rover",
+    "labels": {
+      "ru": "Land Rover",
+      "by": "Land Rover"
+    },
+    "params": {
+      "count": "159",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_leapmotor",
+    "labels": {
+      "ru": "Leapmotor",
+      "by": "Leapmotor"
+    },
+    "params": {
+      "count": "4",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lexus",
+    "labels": {
+      "ru": "Lexus",
+      "by": "Lexus"
+    },
+    "params": {
+      "count": "131",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lixiang",
+    "labels": {
+      "ru": "Li Auto",
+      "by": "Li Auto"
+    },
+    "params": {
+      "count": "22",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lifan",
+    "labels": {
+      "ru": "Lifan",
+      "by": "Lifan"
+    },
+    "params": {
+      "count": "70",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lincoln",
+    "labels": {
+      "ru": "Lincoln",
+      "by": "Lincoln"
+    },
+    "params": {
+      "count": "48",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lotus",
+    "labels": {
+      "ru": "Lotus",
+      "by": "Lotus"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_lynk",
+    "labels": {
+      "ru": "Lynk",
+      "by": "Lynk"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mhero",
+    "labels": {
+      "ru": "M-Hero",
+      "by": "M-Hero"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mg",
+    "labels": {
+      "ru": "MG",
+      "by": "MG"
+    },
+    "params": {
+      "count": "12",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mini",
+    "labels": {
+      "ru": "MINI",
+      "by": "MINI"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "111",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_maserati",
+    "labels": {
+      "ru": "Maserati",
+      "by": "Maserati"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_maxus",
+    "labels": {
+      "ru": "Maxus",
+      "by": "Maxus"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mazda",
+    "labels": {
+      "ru": "Mazda",
+      "by": "Mazda"
+    },
+    "params": {
+      "content-count": "17",
+      "count": "1308",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mercedesbenz",
+    "labels": {
+      "ru": "Mercedes-Benz",
+      "by": "Mercedes-Benz"
+    },
+    "params": {
+      "content-count": "32",
+      "count": "1834",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mercury",
+    "labels": {
+      "ru": "Mercury",
+      "by": "Mercury"
+    },
+    "params": {
+      "count": "8",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_microcar",
+    "labels": {
+      "ru": "Microcar",
+      "by": "Microcar"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_mitsubishi",
+    "labels": {
+      "ru": "Mitsubishi",
+      "by": "Mitsubishi"
+    },
+    "params": {
+      "content-count": "5",
+      "count": "800",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_nio",
+    "labels": {
+      "ru": "Nio",
+      "by": "Nio"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_nissan",
+    "labels": {
+      "ru": "Nissan",
+      "by": "Nissan"
+    },
+    "params": {
+      "content-count": "27",
+      "count": "2206",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_oldsmobile",
+    "labels": {
+      "ru": "Oldsmobile",
+      "by": "Oldsmobile"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_opel",
+    "labels": {
+      "ru": "Opel",
+      "by": "Opel"
+    },
+    "params": {
+      "content-count": "30",
+      "count": "4524",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_oting",
+    "labels": {
+      "ru": "Oting",
+      "by": "Oting"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_peugeot",
+    "labels": {
+      "ru": "Peugeot",
+      "by": "Peugeot"
+    },
+    "params": {
+      "content-count": "17",
+      "count": "4560",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_plymouth",
+    "labels": {
+      "ru": "Plymouth",
+      "by": "Plymouth"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_polestar",
+    "labels": {
+      "ru": "Polestar",
+      "by": "Polestar"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_pontiac",
+    "labels": {
+      "ru": "Pontiac",
+      "by": "Pontiac"
+    },
+    "params": {
+      "count": "28",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_porsche",
+    "labels": {
+      "ru": "Porsche",
+      "by": "Porsche"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "56",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_proton",
+    "labels": {
+      "ru": "Proton",
+      "by": "Proton"
+    },
+    "params": {
+      "count": "23",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_ram",
+    "labels": {
+      "ru": "RAM",
+      "by": "RAM"
+    },
+    "params": {
+      "count": "7",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_ravon",
+    "labels": {
+      "ru": "Ravon",
+      "by": "Ravon"
+    },
+    "params": {
+      "count": "7",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_reliant",
+    "labels": {
+      "ru": "Reliant",
+      "by": "Reliant"
+    },
+    "params": {
+      "count": "37",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_renault",
+    "labels": {
+      "ru": "Renault",
+      "by": "Renault"
+    },
+    "params": {
+      "content-count": "31",
+      "count": "4219",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_renault_samsung",
+    "labels": {
+      "ru": "Renault Samsung",
+      "by": "Renault Samsung"
+    },
+    "params": {
+      "count": "6",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_rezvani",
+    "labels": {
+      "ru": "Rezvani",
+      "by": "Rezvani"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_rover",
+    "labels": {
+      "ru": "Rover",
+      "by": "Rover"
+    },
+    "params": {
+      "content-count": "8",
+      "count": "272",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_rox",
+    "labels": {
+      "ru": "Rox",
+      "by": "Rox"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_seat",
+    "labels": {
+      "ru": "SEAT",
+      "by": "SEAT"
+    },
+    "params": {
+      "content-count": "7",
+      "count": "503",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_saab",
+    "labels": {
+      "ru": "Saab",
+      "by": "Saab"
+    },
+    "params": {
+      "content-count": "3",
+      "count": "65",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_saturn",
+    "labels": {
+      "ru": "Saturn",
+      "by": "Saturn"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_scion",
+    "labels": {
+      "ru": "Scion",
+      "by": "Scion"
+    },
+    "params": {
+      "count": "8",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_seres",
+    "labels": {
+      "ru": "Seres",
+      "by": "Seres"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_shenlan",
+    "labels": {
+      "ru": "Shenlan (Deepal)",
+      "by": "Shenlan (Deepal)"
+    },
+    "params": {
+      "count": "71",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_shineray",
+    "labels": {
+      "ru": "Shineray",
+      "by": "Shineray"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_skoda",
+    "labels": {
+      "ru": "Skoda",
+      "by": "Skoda"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "924",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_skywell",
+    "labels": {
+      "ru": "Skywell",
+      "by": "Skywell"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_smart",
+    "labels": {
+      "ru": "Smart",
+      "by": "Smart"
+    },
+    "params": {
+      "count": "14",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_spectre",
+    "labels": {
+      "ru": "Spectre",
+      "by": "Spectre"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_ssangyong",
+    "labels": {
+      "ru": "SsangYong",
+      "by": "SsangYong"
+    },
+    "params": {
+      "count": "64",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_stelato",
+    "labels": {
+      "ru": "Stelato",
+      "by": "Stelato"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_subaru",
+    "labels": {
+      "ru": "Subaru",
+      "by": "Subaru"
+    },
+    "params": {
+      "count": "146",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_suzuki",
+    "labels": {
+      "ru": "Suzuki",
+      "by": "Suzuki"
+    },
+    "params": {
+      "count": "206",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_tank",
+    "labels": {
+      "ru": "Tank",
+      "by": "Tank"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_tatra",
+    "labels": {
+      "ru": "Tatra",
+      "by": "Tatra"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_tesla",
+    "labels": {
+      "ru": "Tesla",
+      "by": "Tesla"
+    },
+    "params": {
+      "count": "192",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_toyota",
+    "labels": {
+      "ru": "Toyota",
+      "by": "Toyota"
+    },
+    "params": {
+      "content-count": "4",
+      "count": "1458",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_trabant",
+    "labels": {
+      "ru": "Trabant",
+      "by": "Trabant"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_volkswagen",
+    "labels": {
+      "ru": "Volkswagen",
+      "by": "Volkswagen"
+    },
+    "params": {
+      "content-count": "61",
+      "count": "6097",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_volvo",
+    "labels": {
+      "ru": "Volvo",
+      "by": "Volvo"
+    },
+    "params": {
+      "content-count": "1",
+      "count": "1219",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_vortex",
+    "labels": {
+      "ru": "Vortex",
+      "by": "Vortex"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_voyah",
+    "labels": {
+      "ru": "Voyah",
+      "by": "Voyah"
+    },
+    "params": {
+      "count": "30",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_wartburg",
+    "labels": {
+      "ru": "Wartburg",
+      "by": "Wartburg"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_weltmeister",
+    "labels": {
+      "ru": "Weltmeister",
+      "by": "Weltmeister"
+    },
+    "params": {
+      "count": "5",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_wuling",
+    "labels": {
+      "ru": "Wuling",
+      "by": "Wuling"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_xiaomi",
+    "labels": {
+      "ru": "Xiaomi",
+      "by": "Xiaomi"
+    },
+    "params": {
+      "count": "6",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_xpeng",
+    "labels": {
+      "ru": "Xpeng",
+      "by": "Xpeng"
+    },
+    "params": {
+      "count": "1",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_zx",
+    "labels": {
+      "ru": "ZX",
+      "by": "ZX"
+    },
+    "params": {
+      "count": "2",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_zeekr",
+    "labels": {
+      "ru": "Zeekr",
+      "by": "Zeekr"
+    },
+    "params": {
+      "count": "9",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_zotye",
+    "labels": {
+      "ru": "Zotye",
+      "by": "Zotye"
+    },
+    "params": {
+      "count": "7",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_gaz",
+    "labels": {
+      "ru": "ГАЗ",
+      "by": "ГАЗ"
+    },
+    "params": {
+      "count": "135",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_gonochnyj_avtomobil",
+    "labels": {
+      "ru": "Гоночный Автомобиль",
+      "by": "Гоночный Автомобиль"
+    },
+    "params": {
+      "count": "7",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_zaz",
+    "labels": {
+      "ru": "ЗАЗ",
+      "by": "ЗАЗ"
+    },
+    "params": {
+      "count": "72",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_izh",
+    "labels": {
+      "ru": "ИЖ",
+      "by": "ИЖ"
+    },
+    "params": {
+      "count": "10",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_luaz",
+    "labels": {
+      "ru": "ЛуАЗ",
+      "by": "ЛуАЗ"
+    },
+    "params": {
+      "count": "34",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_moskvich",
+    "labels": {
+      "ru": "Москвич",
+      "by": "Москвич"
+    },
+    "params": {
+      "count": "90",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_smz",
+    "labels": {
+      "ru": "СМЗ",
+      "by": "СМЗ"
+    },
+    "params": {
+      "count": "3",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  },
+  {
+    "value": "category_2010.mark_uaz",
+    "labels": {
+      "ru": "УАЗ",
+      "by": "УАЗ"
+    },
+    "params": {
+      "content-count": "2",
+      "count": "101",
+      "name": "cars_brand_v2",
+      "node_type": "mark",
+      "url_name": "cbnd2"
+    }
+  }
+]

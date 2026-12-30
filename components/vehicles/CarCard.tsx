@@ -1,14 +1,15 @@
 "use client";
 
 import Link from 'next/link'
-import { useState } from 'react'
+import {useVehiclePreview} from './PreviewContext'
 import {
   formatMileage,
   formatVehiclePrice,
   formatVehicleTitle,
+  formatVehicleYear,
 } from '@/lib/domain/vehicles/formatters'
 import type { Vehicle } from '@/lib/domain/vehicles/types'
-import VehicleImage from './VehicleImage'
+import VehicleGallery from './VehicleGallery'
 
 interface CarCardProps {
   vehicle: Vehicle
@@ -25,25 +26,17 @@ export default function CarCard({
   variant = 'default',
   eager = false,
 }: CarCardProps) {
-  const [hovered, setHovered] = useState(false)
+  const preview=useVehiclePreview()
   const inCompare = compareIds.includes(vehicle.id)
   const compareDisabled = compareIds.length >= 3 && !inCompare
-  const href = `/cars/${vehicle.slug}`
+  const href = preview ? '#' : `/cars/${vehicle.slug}`
   const trustBadge = vehicle.content.trustBadge
 
   if (variant === 'preview') {
     return (
-      <Link
-        href={href}
-        className="group block"
-        onMouseEnter={() => setHovered(true)}
-        onMouseLeave={() => setHovered(false)}
-      >
-        <VehicleImage
-          vehicle={vehicle}
-          imageClassName={`h-full w-full object-cover transition-transform duration-500 ${hovered ? 'scale-105' : 'scale-100'}`}
-          eager={eager}
-        />
+      <div className="vehicle-card group block">
+        <VehicleGallery vehicle={vehicle} compact href={preview ? undefined : href} eager={eager} />
+        <Link href={href} aria-disabled={preview} onClick={preview ? e => e.preventDefault() : undefined} className="block">
         <div className="border-b border-slate px-1 pb-5 pt-4">
           {trustBadge && (
             <div className="mb-2 flex gap-2">
@@ -61,29 +54,24 @@ export default function CarCard({
             </span>
           </div>
           <p className="mb-3 text-sm text-stone">
-            {vehicle.identity.year} · {formatMileage(vehicle.specification.mileage)} · {vehicle.specification.engine}
+            {formatVehicleYear(vehicle.identity.year)} · {formatMileage(vehicle.specification.mileage)} · {vehicle.specification.engine}
             {vehicle.specification.drivetrain === 'all' ? ' · Полный привод' : ''}
           </p>
           <span className="text-xs font-semibold text-navy/70 transition-colors group-hover:text-navy">
             Подробнее →
           </span>
         </div>
-      </Link>
+        </Link>
+      </div>
     )
   }
 
   return (
     <div
-      className={`group relative bg-sand transition-shadow ${inCompare ? 'outline outline-2 outline-navy/25 outline-offset-0' : ''}`}
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
+      className={`vehicle-card group relative bg-sand transition-shadow ${inCompare ? 'outline outline-2 outline-navy/25 outline-offset-0' : ''}`}
     >
-      <Link href={href} className="block">
-        <VehicleImage
-          vehicle={vehicle}
-          imageClassName={`h-full w-full object-cover transition-transform duration-500 ${hovered ? 'scale-105' : 'scale-100'}`}
-          eager={eager}
-        />
+      <VehicleGallery vehicle={vehicle} compact href={preview ? undefined : href} eager={eager} />
+      <Link href={href} aria-disabled={preview} onClick={preview?(e)=>e.preventDefault():undefined} className="block">
         <div className="px-4 pb-3 pt-4">
           <div className="mb-2.5 flex flex-wrap gap-1.5">
             {trustBadge && (
@@ -106,12 +94,12 @@ export default function CarCard({
             </span>
           </div>
           <p className="text-xs text-stone">
-            {vehicle.identity.year} · {formatMileage(vehicle.specification.mileage)} · {vehicle.specification.engine}
+            {formatVehicleYear(vehicle.identity.year)} · {formatMileage(vehicle.specification.mileage)} · {vehicle.specification.engine}
           </p>
         </div>
       </Link>
       <div className="flex items-center justify-between gap-2 px-4 pb-4">
-        <Link href={href} className="text-xs font-semibold text-navy/60 transition-colors hover:text-navy">
+        <Link href={href} aria-disabled={preview} onClick={preview?(e)=>e.preventDefault():undefined} className="text-xs font-semibold text-navy/60 transition-colors hover:text-navy">
           Подробнее →
         </Link>
         {onToggleCompare && (

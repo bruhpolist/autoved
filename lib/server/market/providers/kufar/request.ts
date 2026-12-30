@@ -2,6 +2,7 @@ import 'server-only'
 
 import type { VehicleMarketQuery } from '@/lib/domain/market/types'
 import type { KufarMappedVehicle, KufarProviderConfig, KufarSearchPass, KufarSearchRequest } from './types'
+import {marketYearRange} from '@/lib/domain/market/filters'
 
 const verifiedBaseParams = {
   lang: 'ru',
@@ -13,6 +14,8 @@ const verifiedBaseParams = {
 const fuelToKufar: Record<string, string> = {
   gasoline: '1',
   diesel: '2',
+  'gasoline lpg': '3',
+  'gasoline methane': '6',
   'gasoline hybrid': '4',
   electric: '5',
   'diesel hybrid': '7',
@@ -46,19 +49,20 @@ export function buildKufarSearchRequests(
   pass: KufarSearchPass,
   config: KufarProviderConfig
 ): KufarSearchRequest[] {
-  return yearsForPass(query.year, pass).map((year) => {
+  const strict=query.matchMode==='strict',range=marketYearRange(query)
+  return (strict?[query.year]:yearsForPass(query.year, pass)).map((year) => {
     const params = new URLSearchParams({
       ...verifiedBaseParams,
       size: String(config.pageSize),
       cbnd2: mapping.make.value,
       cmdl2: mapping.model.value,
-      rgd: String(year),
+      rgd: strict?(range.from===range.to?String(range.from):`r:${range.from},${range.to}`):String(year),
     })
 
     if (pass === 'strong') {
       const fuel = query.engine?.fuelType ? fuelToKufar[query.engine.fuelType] : undefined
       if (fuel) params.set('cre', fuel)
-      const capacity = capacityValue(query.engine?.engineCapacityCc)
+      const capacity = strict&&query.engine?.engineCapacityCc?capacityToKufar[Math.round(query.engine.engineCapacityCc/100)*100]:capacityValue(query.engine?.engineCapacityCc)
       if (capacity && query.engine?.fuelType !== 'electric') params.set('crca', capacity)
       const transmission = query.transmission ? transmissionToKufar[query.transmission] : undefined
       if (transmission) params.set('crg', transmission)

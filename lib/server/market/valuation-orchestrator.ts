@@ -120,10 +120,17 @@ function logMarketRuntime(event: string, payload: Record<string, unknown>) {
   console.info(event, JSON.stringify(payload))
 }
 
-function providerFailureReason(error: unknown) {
+function providerFailureReason(error: unknown): import('./providers/types').MarketProviderDiagnosticReason {
   const message = error instanceof Error ? error.message : ''
   if (message.includes('aborted') || message.includes('AbortError')) return 'provider_timeout'
-  if (message.includes('kufar_http_')) return 'provider_http_error'
+  if (message.includes('avby_access_denied')) return 'provider_access_denied'
+  if (message.includes('avby_rate_limited')) return 'provider_rate_limited'
+  if (message.includes('avby_timeout')) return 'provider_timeout'
+  if (message.includes('kufar_timeout')) return 'provider_timeout'
+  if (message.includes('avby_parse_error')) return 'provider_parse_error'
+  if (message.includes('avby_mapping_unavailable')) return 'mapping_unavailable'
+  if (message.includes('kufar_http_') || message.includes('avby_http_error')) return 'provider_http_error'
   if (message.includes('kufar_malformed_response')) return 'provider_parse_error'
+  if (message.includes('kufar_malformed_catalog')) return 'provider_parse_error'
   return 'provider_search_failed'
 }

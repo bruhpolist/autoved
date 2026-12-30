@@ -12,13 +12,18 @@ export interface JsonBodyFailure {
 export type JsonBodyResult = JsonBodySuccess | JsonBodyFailure
 
 export async function readJsonBody(request: Request, maxBytes: number): Promise<JsonBodyResult> {
+  const body = await readTextBody(request, maxBytes)
+  return body.ok ? parseJson(body.value) : body
+}
+
+export async function readTextBody(request: Pick<Request, "headers" | "body">, maxBytes: number): Promise<{ ok: true; value: string } | JsonBodyFailure> {
   const declaredLength = Number(request.headers.get('content-length') ?? 0)
   if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
     return { ok: false, status: 413, error: 'Payload too large' }
   }
 
   if (!request.body) {
-    return parseJson('')
+    return { ok: true, value: '' }
   }
 
   const reader = request.body.getReader()
@@ -49,7 +54,7 @@ export async function readJsonBody(request: Request, maxBytes: number): Promise<
     offset += chunk.byteLength
   }
 
-  return parseJson(new TextDecoder().decode(buffer))
+  return { ok: true, value: new TextDecoder().decode(buffer) }
 }
 
 function parseJson(raw: string): JsonBodyResult {

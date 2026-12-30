@@ -117,6 +117,8 @@ export interface VehicleMarketQuery {
   model: string
   generation?: string
   year: number
+  yearRange?: {from:number;to:number}
+  matchMode?: 'strict'
   engine?: {
     fuelType?: string
     engineCapacityCc?: number
@@ -232,9 +234,22 @@ export interface ValuationDiagnostics {
   confidenceReasons: string[]
 }
 
+export interface MarketSampleSummary {
+  targetYear: number
+  candidateCount: number
+  comparableCount: number
+  exactYearCount: number
+  nearbyYearCount: number
+  minimumComparables: number
+  years: Array<{year:number;count:number}>
+}
+
 export type MarketValuation =
   | {
       status: 'available'
+      sample?: MarketSampleSummary
+      statistics?: MarketStatistics
+      listings?: Array<{id:string;price:number;url?:string;year:number;observedAt:string}>
       range: {
         low: number
         high: number
@@ -254,6 +269,7 @@ export type MarketValuation =
     }
   | {
       status: 'insufficient_data'
+      sample?: MarketSampleSummary
       reason: string
       evaluatedAt: string
       diagnostics: MarketSearchDiagnostics

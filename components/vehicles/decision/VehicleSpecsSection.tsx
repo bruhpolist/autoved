@@ -1,10 +1,11 @@
+import { formatVehicleYear } from "@/lib/domain/vehicles/formatters"
 import VehicleSpecs from '@/components/vehicles/VehicleSpecs'
 import { formatBodyType, formatMileage } from '@/lib/domain/vehicles/formatters'
 import type { Vehicle } from '@/lib/domain/vehicles/types'
 
 export default function VehicleSpecsSection({ vehicle }: { vehicle: Vehicle }) {
   const extraRows = [
-    { label: 'Год', value: String(vehicle.identity.year) },
+    { label: 'Год', value: formatVehicleYear(vehicle.identity.year) },
     { label: 'Пробег', value: formatMileage(vehicle.specification.mileage) },
     vehicle.specification.bodyType && { label: 'Кузов', value: formatBodyType(vehicle.specification.bodyType, vehicle.specification.bodyTypeLabel) },
     vehicle.source.country && { label: 'Страна происхождения', value: vehicle.source.country },

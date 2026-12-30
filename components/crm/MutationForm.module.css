@@ -1,0 +1,15 @@
+.field { display:grid; gap:8px; align-content:start; }
+.field.field > label { margin:0; }
+.grouped .group { display:grid; grid-template-columns:minmax(160px, .8fr) minmax(0,2fr); gap:32px; padding-block:24px; border-block-start:1px solid var(--crm-border); }
+.grouped .groupIntro h3 { margin:0 0 8px; font-size:14px; font-weight:600; }
+.grouped .groupIntro p { margin:0; color:var(--crm-muted); font-size:12px; line-height:1.6; max-width:32ch; }
+.groupFields { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:start; }
+.groupFields.single { grid-template-columns:minmax(0,1fr); max-width:340px; }
+.groupFields.pair { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.grouped .field > label { font-size:12px; color:var(--crm-muted); line-height:1.5; }
+.grouped .field input:not([type="hidden"]) { min-height:46px; border-radius:0; border-color:var(--color-slate,#ddd8ce); }
+.grouped .footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px; padding:20px; border:1px solid var(--crm-border); border-radius:6px; background:var(--crm-ground); }
+.grouped .footer > p { flex:1 1 340px; max-width:68ch; margin:0; font-size:13px; line-height:1.6; color:var(--crm-muted); }
+.grouped .footer :global(.crm-primary) { min-width:160px; min-height:44px; }
+@container(max-width:850px) { .grouped .group { grid-template-columns:minmax(0,1fr); gap:20px; } .grouped .groupIntro p { max-width:65ch; } }
+@container(max-width:550px) { .groupFields,.groupFields.pair { grid-template-columns:minmax(0,1fr); } .groupFields.single { max-width:none; } .grouped .footer :global(.crm-actions),.grouped .footer :global(.crm-primary) { width:100%; } }

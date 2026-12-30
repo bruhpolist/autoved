@@ -149,6 +149,7 @@ function litersToCc(value?: number) {
 }
 
 function getConcreteTotalRange(result: ImportCalculationResult) {
+  if (result.totalRange) return result.totalRange
   const base = result.estimatedTotal ?? 0
   const estimate = result.logistics.amount ?? 0
   return {
@@ -158,6 +159,7 @@ function getConcreteTotalRange(result: ImportCalculationResult) {
 }
 
 function getKnownCostPart(result: ImportCalculationResult) {
+  if (result.vehicleAcquisition && result.estimatedTotal) return result.estimatedTotal
   const values = [
     result.vehicleAcquisition,
     result.auctionAndTransactionCosts.amount,

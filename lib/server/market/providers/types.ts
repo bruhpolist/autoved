@@ -94,6 +94,8 @@ export type MarketRetrievalStopReason =
   | 'normalization_zero_results'
 
 export type MarketProviderDiagnosticReason =
+  | 'provider_access_denied'
+  | 'provider_rate_limited'
   | 'provider_disabled'
   | 'provider_not_registered'
   | 'mapping_unavailable'

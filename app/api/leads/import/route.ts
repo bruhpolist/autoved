@@ -3,6 +3,7 @@ import { submitImportLead } from '@/lib/server/leads/importLead'
 import { validateImportLeadRequest } from '@/lib/server/leads/validateImportLead'
 import { readJsonBody } from '@/lib/server/security/body'
 import { checkRateLimit } from '@/lib/server/security/rate-limit'
+import {payloadHash,normalizeIdempotencyKey} from '@/lib/server/security/idempotency'
 
 const MAX_BODY_BYTES = 64_000
 const IMPORT_LEAD_RATE_LIMIT_MAX = process.env.NODE_ENV === 'development' ? 60 : 6
@@ -29,7 +30,10 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: validation.error }, { status: validation.status })
   }
 
-  const result = await submitImportLead(validation.value)
+  const key=normalizeIdempotencyKey(request.headers.get('idempotency-key'))
+  if(key===null) return NextResponse.json({ok:false,error:'Invalid idempotency key'},{status:400})
+  const result = await submitImportLead(validation.value,key,payloadHash(body))
+  if(result.error==='idempotency_conflict')return NextResponse.json({ok:false,error:'Idempotency key conflict'},{status:409})
   if (!result.ok) {
     return NextResponse.json({ ok: false, error: 'Lead delivery failed' }, { status: 503 })
   }

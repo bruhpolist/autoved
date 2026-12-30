@@ -7,6 +7,7 @@ import {
   formatTransmission,
   formatVehiclePrice,
   formatVehicleTitle,
+  formatVehicleYear,
 } from '@/lib/domain/vehicles/formatters'
 import type { Vehicle } from '@/lib/domain/vehicles/types'
 
@@ -28,13 +29,13 @@ export default function VehicleHero({ vehicle }: { vehicle: Vehicle }) {
 
           <aside className="lg:sticky lg:top-24">
             <span className="mb-4 block text-[11px] font-semibold uppercase tracking-[0.18em] text-stone">
-              Автомобиль в наличии
+              {{available:'Автомобиль в наличии',reserved:'Зарезервирован',sold:'Автомобиль продан',incoming:'Автомобиль в пути'}[vehicle.availability.status]}
             </span>
             <h1 className="mb-3 text-3xl font-extrabold leading-tight tracking-tight text-ink md:text-4xl">
               {formatVehicleTitle(vehicle)}
             </h1>
             <p className="mb-5 text-sm leading-relaxed text-stone md:text-base">
-              {vehicle.identity.year} · {formatMileage(vehicle.specification.mileage)} · {formatFuelType(vehicle.specification.fuelType)} · {formatTransmission(vehicle.specification.transmission, vehicle.specification.transmissionLabel)} · {formatDrivetrain(vehicle.specification.drivetrain)}
+              {formatVehicleYear(vehicle.identity.year)} · {formatMileage(vehicle.specification.mileage)} · {formatFuelType(vehicle.specification.fuelType)} · {formatTransmission(vehicle.specification.transmission, vehicle.specification.transmissionLabel)} · {formatDrivetrain(vehicle.specification.drivetrain)}
             </p>
             <div className="mb-5 text-4xl font-extrabold tracking-tight text-navy md:text-5xl">
               {formatVehiclePrice(vehicle)}
@@ -59,7 +60,7 @@ export default function VehicleHero({ vehicle }: { vehicle: Vehicle }) {
 
             <div className="mb-6 flex flex-col gap-3 sm:flex-row lg:flex-col">
               <VehicleLeadButton vehicle={vehicle} className="bg-navy px-5 py-3.5 text-center text-sm font-bold text-sand transition-colors hover:bg-navy-dark">
-                Записаться на просмотр
+                {available?'Записаться на просмотр':'Уточнить похожие варианты'}
               </VehicleLeadButton>
               <VehicleLeadButton vehicle={vehicle} className="border border-slate px-5 py-3.5 text-center text-sm font-bold text-ink transition-colors hover:border-ink hover:bg-mist">
                 Задать вопрос

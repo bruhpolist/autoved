@@ -54,9 +54,10 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: validation.error }, { status: validation.status })
   }
 
-  const result = await submitLead(validation.value)
+  const result = await submitLead(validation.value, idempotencyKey, hash)
   if (!result.ok) {
     clearIdempotentRequest(idempotencyKey)
+    if (result.providerResult.errorCode === 'idempotency_conflict') return NextResponse.json({ok:false,error:'Idempotency key conflict'},{status:409})
     return NextResponse.json({ ok: false, leadId: result.leadId, error: 'Lead delivery failed' }, { status: 503 })
   }
 

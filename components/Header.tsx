@@ -31,7 +31,7 @@ function MenuIcon({ open }: { open: boolean }) {
   )
 }
 
-export default function Header() {
+export default function Header({telegramUrl}:{telegramUrl:string}) {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const pathname = usePathname()
@@ -99,7 +99,7 @@ export default function Header() {
 
         <div className="hidden lg:flex items-center gap-4">
           <a
-            href="https://t.me/autoved"
+            href={telegramUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-sm font-medium text-stone hover:text-navy transition-colors duration-150"
@@ -146,7 +146,7 @@ export default function Header() {
             ))}
             <div className="pt-4 flex flex-col gap-3">
               <a
-                href="https://t.me/autoved"
+                href={telegramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-sm font-medium text-stone"

@@ -244,12 +244,18 @@ Verified request parameters used in production:
 
 Year ranges are implemented as bounded exact-year requests because live range encodings were not verified. Generation filtering is intentionally omitted until a reliable taxonomy source and query behavior are verified; AutoVed's existing comparable selection remains responsible for final generation compatibility.
 
-Current mapping snapshot is deliberately narrow and deterministic:
+Make and model IDs come from Kufar's public catalog, whose URLs are declared in the listing page's filter schema:
 
-- BMW X5 -> `category_2010.mark_bmw.model_x5`
-- Toyota RAV4 -> `category_2010.mark_toyota.model_rav_4`
+```txt
+https://api.kufar.by/catalog/v1/nodes?tag=category_2010&view=taxonomy&with-content=true
+https://api.kufar.by/catalog/v1/nodes?tag=<make.value>&view=taxonomy&with-content=true
+```
 
-Do not use fuzzy matching for provider IDs. If a model cannot be mapped deterministically, Kufar returns no observations rather than searching the whole marketplace.
+The source-captured snapshot (2026-11-10) includes 157 makes and 278 models for BMW, Toyota, Volkswagen, Skoda, Audi, Nissan and Honda. Models outside that snapshot are resolved from the selected make's current catalog; new makes trigger a refresh of the root catalog. Successful catalog responses are cached for one hour (maximum 100 entries); simultaneous identical requests share one fetch. Catalog calls count toward the provider request budget. IDs retain the provider's original spelling, including mixed case (e.g. Hyundai Grand Santa Fe).
+
+Matching uses exact normalized names and explicit aliases such as VW/Volkswagen, RAV4/RAV 4, BMW 3 Series/3 Серии and Mercedes E-Class/E-Класс. X3, X3 M and iX3 remain separate models. IDs are never constructed from input or guessed with fuzzy matching. Unknown or ambiguous names yield `mapping_unavailable`, with a specific CRM message instead of a generic source failure.
+
+Live verification on 2026-11-10 succeeded for BMW X3 2021, Honda CR-V 2021 and Hyundai Tucson 2021, including full normalization and valuation through an in-memory repository. The exact-year BMW X3 API response contained 24 ads; the provider's widened selection also includes nearby years. Sanitized catalog and BMW X3 response fixtures live in `tests/fixtures/kufar/`; account, contact and image fields are omitted.
 
 Kufar provider behavior:
 

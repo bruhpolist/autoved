@@ -532,7 +532,8 @@ test('telegram delivery posts safe plain text to configured chat', async () => {
     snapshot: createVehicleLeadSnapshot(vehicles[0]),
   })
 
-  assert.equal(result.ok, true)
+  // Telegram success alone does not accept a lead without persistence.
+  assert.equal(result.ok, false)
   assert.equal(result.providerResult.externalId, '42')
   assert.equal(requestedUrl, 'https://api.telegram.org/bottoken:test/sendMessage')
   assert.equal(requestedBody?.chat_id, '-1001234567890')

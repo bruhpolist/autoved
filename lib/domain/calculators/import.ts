@@ -1,3 +1,4 @@
+import {configuredImportTotal,type ImportFormulas,type ImportFormulaValues} from "./import-formulas";
 import type { DrivetrainType, FuelType } from '../vehicles/types'
 
 export type ImportCalculationMode = 'totalBudget' | 'vehiclePrice'
@@ -53,6 +54,7 @@ export interface VehicleMarketEstimate {
 }
 
 export interface ImportCalculationTrace {
+  commercialFormulas?: ImportFormulas;
   intent: ImportConsumerIntent
   normalizedVehicleFacts: {
     vehicleYear?: number
@@ -106,7 +108,17 @@ export interface ImportLogisticsConfig {
   estimate: number
 }
 
+export interface ImportOperations {
+  formulas?: ImportFormulas;
+  formulaFields?: Partial<ImportFormulaValues>;
+  minimumMargin: number
+  europeLogistics: ImportLogisticsConfig
+  russiaLogistics: ImportLogisticsConfig
+  exchangeRates: ExchangeRateSnapshot
+}
+
 export interface ImportCalculationInput {
+  operations?: ImportOperations
   mode: ImportCalculationMode
   totalBudget?: number
   vehiclePrice?: number
@@ -145,6 +157,7 @@ export interface ImportCalculationInput {
 }
 
 export interface ConsumerImportInput {
+  operations?: ImportOperations
   intent?: ImportConsumerIntent
   mode: ImportCalculationMode
   totalBudget?: number
@@ -191,6 +204,7 @@ export interface ImportCalculationResult {
   riskReserve: ImportCalculationComponent
   businessComponents?: BusinessRegulatoryComponents
   estimatedTotal?: number
+  totalRange?: { min: number; max: number }
   missingInputs: string[]
   assumptions: string[]
   disclaimers: string[]
@@ -270,7 +284,7 @@ interface RecyclingFeeCalculation {
 
 const regulatoryDate = '2026-09-28'
 
-const serviceEconomics: ImportServiceEconomicsConfig = {
+export const defaultImportServiceEconomics: ImportServiceEconomicsConfig = {
   minimumMargin: 1500,
   riskReserve: {
     minimumAmount: 700,
@@ -391,14 +405,14 @@ const recyclingBusinessIceRates = [
 
 export function calculateImportPlan(input: ImportCalculationInput): ImportCalculationResult {
   const normalizedInput = normalizeInput(input)
-  const logistics = getLogisticsEstimate(normalizedInput.sourceMarket)
+  const logistics = getLogisticsEstimate(normalizedInput.sourceMarket, normalizedInput.operations)
   const planningEstimate = normalizedInput.mode === 'totalBudget' ? calculatePlanningEstimate(normalizedInput, logistics) : undefined
   const vehicleBase = normalizedInput.mode === 'vehiclePrice'
     ? normalizedInput.vehiclePrice
     : planningEstimate?.targetSearchBudget ?? solveSafeAcquisitionBudget(normalizedInput, logistics.estimate)
   const transactionCosts = vehicleBase ? estimateTransactionCosts(vehicleBase, normalizedInput.sourceMarket) : undefined
-  const serviceMargin = vehicleBase ? estimateServiceMargin(vehicleBase, serviceEconomics) : undefined
-  const riskReserve = vehicleBase ? estimateRiskReserve(vehicleBase, serviceEconomics.riskReserve) : undefined
+  const serviceMargin = vehicleBase ? estimateServiceMargin(vehicleBase, economicsFor(normalizedInput)) : undefined
+  const riskReserve = vehicleBase ? estimateRiskReserve(vehicleBase, economicsFor(normalizedInput).riskReserve) : undefined
   const customs = vehicleBase ? calculateCustoms({ ...normalizedInput, vehiclePrice: vehicleBase }) : calculateCustoms(normalizedInput)
   const recycling = vehicleBase ? calculateRecyclingFee({ ...normalizedInput, vehiclePrice: vehicleBase }) : calculateRecyclingFee(normalizedInput)
   const customsUSD = convertEURToUSD(customs.amountEUR, normalizedInput.exchangeRates)
@@ -413,7 +427,7 @@ export function calculateImportPlan(input: ImportCalculationInput): ImportCalcul
     recycling.status !== 'requiresClarification' &&
     missingInputs.length === 0
   const estimatedTotal = vehicleBase && transactionCosts && serviceMargin && riskReserve
-    ? Math.round(vehicleBase + transactionCosts + logistics.estimate + serviceMargin + riskReserve + (customsUSD ?? 0) + (recyclingUSD ?? 0))
+    ? Math.round(allInCost(vehicleBase,normalizedInput.sourceMarket,logistics.estimate,customsUSD??0,recyclingUSD??0,normalizedInput.operations))
     : normalizedInput.totalBudget
   const confidence: ImportCalculationConfidence = regulatoryComplete
     ? 'verifiedEstimate'
@@ -481,6 +495,10 @@ export function calculateImportPlan(input: ImportCalculationInput): ImportCalcul
     },
     businessComponents: normalizedInput.dealStructure === 'business' ? buildBusinessComponents(recycling) : undefined,
     estimatedTotal,
+    totalRange: vehicleBase ? {
+      min: Math.round(allInCost(vehicleBase, normalizedInput.sourceMarket, logistics.min, customsUSD ?? 0, recyclingUSD ?? 0, normalizedInput.operations)),
+      max: Math.round(allInCost(vehicleBase, normalizedInput.sourceMarket, logistics.max, customsUSD ?? 0, recyclingUSD ?? 0, normalizedInput.operations)),
+    } : undefined,
     missingInputs,
     assumptions: buildAssumptions(normalizedInput, logistics, regulatoryComplete),
     disclaimers: [
@@ -569,10 +587,6 @@ function calculatePlanningCostAtPrice(
   ageBands: PersonalVehicleAgeBand[],
   engineCcRange: { min: number; max: number } | undefined
 ) {
-  const sourceMarket = getPlanningSourceMarket(input.sourceMarket)
-  const transaction = estimateTransactionCosts(price, sourceMarket)
-  const service = estimateServiceMargin(price, serviceEconomics)
-  const risk = estimateRiskReserve(price, serviceEconomics.riskReserve)
   const customs = calculatePlanningCustomsRange(price, input, ageBands, engineCcRange)
   const recyclingFee = calculatePlanningRecyclingRange(input, ageBands)
   const customsMin = customs.min ?? 0
@@ -581,8 +595,8 @@ function calculatePlanningCostAtPrice(
   const recyclingMax = recyclingFee.max ?? recyclingMin
 
   return {
-    min: price + transaction + logistics.min + service + risk + customsMin + recyclingMin,
-    max: price + transaction + logistics.max + service + risk + customsMax + recyclingMax,
+    min: allInCost(price,input.sourceMarket,logistics.min,customsMin,recyclingMin,input.operations),
+    max: allInCost(price,input.sourceMarket,logistics.max,customsMax,recyclingMax,input.operations),
     customs,
     recyclingFee,
   }
@@ -665,7 +679,8 @@ export function normalizeImportInput(input: ConsumerImportInput): ImportCalculat
     destinationMarket: 'belarus',
     dealStructure: input.mode === 'vehiclePrice' ? 'personal' : 'undetermined',
     eaeuStatus: 'unknown',
-    exchangeRates: configuredImportExchangeRates,
+    operations: input.operations,
+    exchangeRates: input.operations?.exchangeRates ?? configuredImportExchangeRates,
     vehiclePreference: {
       ...input.vehiclePreference,
       yearFrom: input.mode === 'totalBudget' && !useSpecificVehicleYear ? input.yearFrom : input.vehiclePreference?.yearFrom,
@@ -699,6 +714,7 @@ export function buildImportCalculationTrace(
 
   return {
     intent,
+    ...(input.operations?.formulas?{commercialFormulas:{...input.operations.formulas}}:{}),
     normalizedVehicleFacts: {
       vehicleYear: normalized.vehicleYear,
       fuelType: normalized.fuelType,
@@ -869,7 +885,7 @@ function solveSafeAcquisitionBudget(input: ImportCalculationInput, logisticsEsti
     if (customs.status === 'requiresClarification' || recycling.status === 'requiresClarification') return undefined
     if (customs.amountEUR && customsUSD === undefined) return undefined
     if (recycling.amountBYN && recyclingUSD === undefined) return undefined
-    return allInCost(price, input.sourceMarket, logisticsEstimate, customsUSD ?? 0, recyclingUSD ?? 0)
+    return allInCost(price, input.sourceMarket, logisticsEstimate, customsUSD ?? 0, recyclingUSD ?? 0, input.operations)
   }
 
   if (canCalculateRegulatory(1000) === undefined) return undefined
@@ -886,14 +902,10 @@ function solveSafeAcquisitionBudget(input: ImportCalculationInput, logisticsEsti
   return Math.max(0, Math.floor(low / 100) * 100)
 }
 
-function allInCost(vehiclePrice: number, sourceMarket: ImportSourceMarket, logistics: number, customsUSD: number, recyclingUSD: number) {
-  return vehiclePrice +
-    estimateTransactionCosts(vehiclePrice, sourceMarket) +
-    logistics +
-    estimateServiceMargin(vehiclePrice, serviceEconomics) +
-    estimateRiskReserve(vehiclePrice, serviceEconomics.riskReserve) +
-    customsUSD +
-    recyclingUSD
+function allInCost(vehiclePrice: number, sourceMarket: ImportSourceMarket, logistics: number, customsUSD: number, recyclingUSD: number, operations?: ImportOperations) {
+  return configuredImportTotal({purchasePrice:vehiclePrice,transactionCosts:estimateTransactionCosts(vehiclePrice,sourceMarket),logistics,
+    serviceFee:estimateServiceMargin(vehiclePrice,economicsFor({operations})),riskReserve:estimateRiskReserve(vehiclePrice,economicsFor({operations}).riskReserve),
+    customs:customsUSD,recyclingFee:recyclingUSD},sourceMarket,operations?.formulas,operations?.formulaFields)
 }
 
 function resolvePersonalAgeBand(input: ImportCalculationInput): { status: 'resolved'; ageBand: PersonalVehicleAgeBand } | { status: 'requiresClarification'; reason: string } {
@@ -983,9 +995,9 @@ function selectPrimaryRuleset(input: ImportCalculationInput) {
   return placeholderRulesets[input.destinationMarket]
 }
 
-function getPlanningAgeBands(yearFrom?: number, exactYear = false): PersonalVehicleAgeBand[] {
+function getPlanningAgeBands(yearFrom?: number, exactYear = false, asOf = regulatoryDate): PersonalVehicleAgeBand[] {
   if (!yearFrom) return ['lte3', 'gt3lte5', 'gt5']
-  const calculationDate = new Date(regulatoryDate)
+  const calculationDate = new Date(asOf)
   const currentYear = calculationDate.getUTCFullYear()
   const bands = new Set<PersonalVehicleAgeBand>()
   const endYear = exactYear ? yearFrom : currentYear
@@ -1088,7 +1100,10 @@ function estimateRiskReserve(vehiclePrice: number, config: RiskReserveConfig) {
   return Math.round(Math.min(config.maximumAmount ?? raw, raw))
 }
 
-function getLogisticsEstimate(sourceMarket: ImportSourceMarket): ImportLogisticsConfig {
+function economicsFor(input: {operations?: ImportOperations}) {return {...defaultImportServiceEconomics, minimumMargin:input.operations?.minimumMargin ?? defaultImportServiceEconomics.minimumMargin}}
+
+function getLogisticsEstimate(sourceMarket: ImportSourceMarket, operations?: ImportOperations): ImportLogisticsConfig {
+  if(operations){if(sourceMarket==='europe')return operations.europeLogistics;if(sourceMarket==='russia')return operations.russiaLogistics;return {min:Math.min(operations.europeLogistics.min,operations.russiaLogistics.min),max:Math.max(operations.europeLogistics.max,operations.russiaLogistics.max),estimate:Math.round((operations.europeLogistics.estimate+operations.russiaLogistics.estimate)/200)*100}}
   if (sourceMarket === 'russia') return { min: 500, max: 1000, estimate: 750 }
   if (sourceMarket === 'europe') return { min: 800, max: 1500, estimate: 1200 }
   return { min: 500, max: 1500, estimate: 1000 }
@@ -1140,10 +1155,13 @@ export function calculateImport(
   carValueUSD: number,
   year: number,
   engineCC: number,
-  source: 'eu' | 'russia'
+  source: 'eu' | 'russia',
+  operations?: ImportOperations
 ) {
   const result = calculateImportPlan({
     mode: 'vehiclePrice',
+    operations,
+    exchangeRates:operations?.exchangeRates,
     vehiclePrice: carValueUSD,
     vehicleYear: year,
     engineCapacity: engineCC,
@@ -1160,4 +1178,22 @@ export function calculateImport(
     service: result.service.amount ?? 0,
     total: result.estimatedTotal ?? carValueUSD,
   }
+}
+
+/** Conservative year-based fallback for staff quotes; unresolved regimes remain undefined. */
+export function indicativeImportRegulatoryCosts(input:ImportCalculationInput) {
+  const normalized=normalizeInput(input);
+  const result=calculateImportPlan(normalized);
+  let customs=result.customs.status === "notApplicable" ? 0 : result.customs.amount;
+  let recyclingFee=result.recyclingFee.status === "notApplicable" ? 0 : result.recyclingFee.amount;
+  let indicative=false;
+  if(input.vehicleYear&&input.dealStructure==="personal") {
+    const bands=getPlanningAgeBands(input.vehicleYear,true,input.calculationDate);
+    if(customs===undefined&&input.sourceMarket==="europe"&&(input.fuelType==="gasoline"||input.fuelType==="diesel")&&input.engineCapacity) {
+      customs=calculatePlanningCustomsRange(input.vehiclePrice??1,normalized,bands,{min:input.engineCapacity,max:input.engineCapacity}).max;
+      indicative=customs!==undefined;
+    }
+    if(recyclingFee===undefined){recyclingFee=calculatePlanningRecyclingRange(normalized,bands).max;indicative=indicative||recyclingFee!==undefined;}
+  }
+  return {customs,recyclingFee,indicative,result};
 }

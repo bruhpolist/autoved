@@ -6,7 +6,6 @@ import {
   formatMileage,
   formatVehiclePrice,
 } from '@/lib/domain/vehicles/formatters'
-import { getVehicleByIdOrSlug } from '@/lib/domain/vehicles/repository'
 import type { Vehicle } from '@/lib/domain/vehicles/types'
 import type { CompareScenario, ComparisonDifference, VehicleTradeoff } from './types'
 
@@ -19,9 +18,9 @@ export function parseCompareIds(ids: string | string[] | undefined): string[] {
   return unique.slice(0, 3)
 }
 
-export function getVehiclesForComparison(ids: string[]): Vehicle[] {
+export function getVehiclesForComparison(ids: string[], inventory: Vehicle[]): Vehicle[] {
   return ids
-    .map((id) => getVehicleByIdOrSlug(id))
+    .map((id) => inventory.find(v=>v.id===id||v.slug===id))
     .filter(Boolean) as Vehicle[]
 }
 

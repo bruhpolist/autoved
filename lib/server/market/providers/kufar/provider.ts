@@ -2,13 +2,14 @@ import 'server-only'
 
 import type { MarketObservation, MarketRetrievalPass, VehicleMarketQuery } from '@/lib/domain/market/types'
 import { observationToListing } from '@/lib/domain/market/identity'
+import {strictMarketRejectionReasons} from '@/lib/domain/market/filters'
 import { buildMarketRetrievalPolicy, evaluateRetrievalEvidence } from '@/lib/domain/market/retrieval-policy'
 import type { MarketRetrievalStopReason, MarketSearchProvider, MarketSearchProviderResult } from '../types'
 import { KUFAR_PROVIDER_ID, getKufarProviderConfig } from './config'
 import { fetchKufarPage, nextCursor } from './client'
 import { normalizeKufarAd } from './normalizer'
 import { buildKufarSearchRequests } from './request'
-import { mapVehicleMarketQueryToKufar } from './taxonomy'
+import { resolveVehicleMarketQueryToKufar } from './taxonomy'
 import type { KufarProviderConfig, KufarSearchPass } from './types'
 import { KufarFieldAuditCollector } from './audit'
 
@@ -21,24 +22,25 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
 
   async search(query: VehicleMarketQuery): Promise<MarketSearchProviderResult> {
     const startedAt = Date.now()
-    const mapping = mapVehicleMarketQueryToKufar(query)
+    const resolution = await resolveVehicleMarketQueryToKufar(query, this.config)
+    const mapping = resolution.mapping
     if (!mapping) {
       return {
         observations: [],
         diagnostics: {
           providerId: this.id,
           endpoint: this.config.endpoint,
-          attempted: false,
+          attempted: resolution.requestCount > 0,
           mappingStatus: 'unavailable',
           reason: 'mapping_unavailable',
           stopReason: 'mapping_unavailable',
           retrievalLimitReached: false,
           config: providerDiagnosticConfig(this.config),
           searchPasses: [],
-          requestCount: 0,
+          requestCount: resolution.requestCount,
           pageCount: 0,
           httpStatuses: [],
-          cacheHitCount: 0,
+          cacheHitCount: resolution.cacheHitCount,
           rawCount: 0,
           normalizedCount: 0,
           rejectedCount: 0,
@@ -51,12 +53,12 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
 
     const observations = new Map<string, MarketObservation>()
     const seenRawIds = new Set<string>()
-    let requestCount = 0
+    let requestCount = resolution.requestCount
     let pageCount = 0
     let rawCount = 0
     let rejectedCount = 0
     let duplicateRawCount = 0
-    let cacheHitCount = 0
+    let cacheHitCount = resolution.cacheHitCount
     const httpStatuses: number[] = []
     const passDiagnostics: NonNullable<MarketSearchProviderResult['diagnostics']['passDiagnostics']> = []
     const executedPasses: MarketRetrievalPass[] = []
@@ -71,7 +73,7 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
       maxObservations: this.config.maxObservations,
     })
 
-    for (const pass of searchPasses) {
+    for (const pass of query.matchMode==='strict'?['strong'] as const:searchPasses) {
       executedPasses.push(pass)
       const requests = buildKufarSearchRequests(query, mapping, pass, this.config)
       for (const request of requests) {
@@ -124,6 +126,7 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
               passDiagnostic.rejectedCount += 1
               continue
             }
+            if(query.matchMode==='strict'&&strictMarketRejectionReasons(query,observationToListing(normalized.observation)).length){rejectedCount++;passDiagnostic.rejectedCount++;continue}
             observations.set(normalized.observation.id, {
               ...normalized.observation,
               retrieval: { pass },
@@ -144,6 +147,7 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
           if (!cursor) break
         }
         passDiagnostics.push(passDiagnostic)
+        if(query.matchMode==='strict'&&passDiagnostic.stopReason==='max_pages_reached')lowLevelStopReason='max_pages_reached'
         if (requestCount >= retrievalPolicy.maxRequests) {
           lowLevelStopReason = 'request_budget_reached'
           break
@@ -159,7 +163,7 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
         retrievalPolicy,
         executedPasses
       )
-      if (retrievalEvidence.evidenceSufficient) {
+      if (retrievalEvidence.evidenceSufficient && !(query.matchMode==='strict'&&lowLevelStopReason)) {
         stopReason = 'evidence_sufficient'
         break
       }
@@ -217,7 +221,7 @@ export class KufarMarketSearchProvider implements MarketSearchProvider {
         duplicateRawCount,
         deduplicatedCount: observations.size,
         durationMs: Date.now() - startedAt,
-        status: reason ? 'partial' : rejectedCount > 0 ? 'partial' : 'success',
+        status: reason || rejectedCount > 0 || (query.matchMode==='strict'&&['max_pages_reached','max_observations_reached','request_budget_reached'].includes(stopReason)) ? 'partial' : 'success',
       },
     }
   }
