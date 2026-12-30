@@ -11,7 +11,7 @@ CRM: `http://localhost:3000/crm`. Тестовый пользователь: `ad
 ## Установка в другом окружении
 
 1. Установить зависимости `npm ci` и создать PostgreSQL-базу.
-2. Задать `DATABASE_URL` в серверном окружении или `.env.local`, например `postgresql://USER:PASSWORD@localhost:5432/autoved`. Для работающей отправки заявок также нужны `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`, см. `autoved-telegram-setup.md`.
+2. Задать `DATABASE_URL` в серверном окружении или `.env.local`, например `postgresql://USER:PASSWORD@localhost:5432/autoved`. В production задать `NEXT_PUBLIC_SITE_URL` равным внешнему HTTPS-адресу сайта: CRM использует его для проверки источника запросов и перенаправлений за reverse proxy. Для работающей отправки заявок также нужны `TELEGRAM_BOT_TOKEN` и `TELEGRAM_CHAT_ID`, см. `autoved-telegram-setup.md`.
 3. Выполнить `npm run crm:setup`. Команда применяет SQL-миграции по ledger, не удаляет существующие таблицы/данные. Прежний `market:migrate` сохранён.
 4. Если нужны именно исходные автомобили и контент текущей вёрстки: `npm run crm:setup -- --seed-existing`. Повторный запуск не перезаписывает отредактированные записи. INITIAL_* из папки crm никогда не импортируются.
 5. Для локальной тестовой учётной записи: `npm run crm:setup -- --test-admin`. Команда разрешена только для локального PostgreSQL и не перезаписывает имеющийся пароль.

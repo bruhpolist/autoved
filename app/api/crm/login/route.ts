@@ -2,14 +2,14 @@ import { NextResponse } from "next/server";
 import { randomBytes } from "node:crypto";
 import { db } from "@/lib/server/db";
 import { verifyPassword, tokenHash } from "@/lib/server/crm/password";
-import { sameOrigin, SESSION_COOKIE } from "@/lib/server/crm/auth";
+import { crmRequestOrigin, sameOrigin, SESSION_COOKIE } from "@/lib/server/crm/auth";
 import { checkRateLimit } from "@/lib/server/security/rate-limit";
 import { readJsonBody, readTextBody } from "@/lib/server/security/body";
 export async function POST(request: Request) {
   const isForm = request.headers.get("content-type")?.split(";")[0].trim() === "application/x-www-form-urlencoded";
   function failure(error: string, status: number, code: string, headers?: HeadersInit) {
     if (isForm) {
-      const response = NextResponse.redirect(new URL(`/crm/login?error=${code}`, request.url), 303);
+      const response = NextResponse.redirect(new URL(`/crm/login?error=${code}`, crmRequestOrigin(request)), 303);
       if (headers) new Headers(headers).forEach((value, key) => response.headers.set(key, value));
       return response;
     }
@@ -60,7 +60,7 @@ export async function POST(request: Request) {
       [tokenHash(token), user.id],
     );
     const response = isForm
-      ? NextResponse.redirect(new URL("/crm", request.url), 303)
+      ? NextResponse.redirect(new URL("/crm", crmRequestOrigin(request)), 303)
       : NextResponse.json({ ok: true });
     response.cookies.set(SESSION_COOKIE, token, {
       httpOnly: true,

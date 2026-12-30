@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { db } from "../db";
 import { tokenHash } from "./password";
+export { crmRequestOrigin, sameOrigin } from "../security/origin";
 export const SESSION_COOKIE = "autoved_crm_session";
 export interface Staff {
   id: string;
@@ -21,8 +22,4 @@ export async function requireStaff() {
   const user = await currentStaff();
   if (!user) redirect("/crm/login");
   return user;
-}
-export function sameOrigin(request: Request) {
-  const origin = request.headers.get("origin");
-  return Boolean(origin && origin === new URL(request.url).origin);
 }
